@@ -663,6 +663,92 @@
    "word_file": "uploads/t-cell-proliferation-by-cfse-dilution.docx",
    "pptx_file": "uploads/t-cell-proliferation-by-cfse-dilution.pptx",
    "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "Primer Design and Validation for qPCR",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-11-28",
+   "duration": "About 1 h + two 3–4 h runs",
+   "summary": "Design a SYBR Green qPCR primer pair (70–150 bp amplicon, Tm 60–63 °C, 40–60% GC, exon-junction aware), then validate it with an annealing-temperature gradient, primer titration, a 5-point 10-fold standard curve (90–110% efficiency, R² > 0.99) and melt-curve and no-RT checks.",
+   "keywords": "qPCR primer design validation efficiency standard curve melt curve annealing temperature SYBR Green exon junction Primer-BLAST NTC no-RT",
+   "sources": [
+    {
+     "citation": "Bio-Rad Laboratories. The Ultimate qPCR Assay Design Guide. Bulletin 6894 Ver B; 2019.",
+     "link": "https://biology.lafayette.edu/wp-content/uploads/sites/77/2021/11/The-Ultimate-qPCR-Assay-Design-Guide.pdf"
+    },
+    {
+     "citation": "MilliporeSigma. PCR Assay Optimization and Validation (technical article, A Technical Guide to PCR Technologies).",
+     "link": "https://www.sigmaaldrich.com/US/en/technical-documents/technical-article/genomics/pcr/assay-optimization-and-validation"
+    },
+    {
+     "citation": "Puckrin Z, Kennedy S, Haberthur K. Your qPCR Primer Design Workflow: From Target Gene to Working Primer Set. Bitesize Bio; 2026.",
+     "link": "https://bitesizebio.com/87763/qpcr-primer-design/"
+    },
+    {
+     "citation": "Bilodeau S. The qPCR Standard Curve: The Key to Good qPCR Data. Bitesize Bio; 2022 (updated 2026).",
+     "link": "https://bitesizebio.com/31470/obligate-qpcr-standard-curve/"
+    },
+    {
+     "citation": "QIAGEN. PCR primer design (Bench Guide, Knowledge Hub).",
+     "link": "https://www.qiagen.com/pe/knowledge-and-support/knowledge-hub/bench-guide/pcr/introduction/pcr-primer-design"
+    }
+   ],
+   "word_file": "uploads/primer-design-and-validation-for-qpcr.docx",
+   "pptx_file": "uploads/primer-design-and-validation-for-qpcr.pptx",
+   "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "BAC DNA Preparation",
+   "category": "Cloning & CRISPR",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-11-28",
+   "duration": "2 days (8 h hands-on)",
+   "summary": "Isolate intact, genomic-DNA-free BAC DNA from 500 mL of E. coli (chloramphenicol 20 µg/mL) by gentle alkaline lysis, ATP-dependent exonuclease digestion and anion-exchange chromatography, with shear-avoidance handling and pulsed-field QC.",
+   "keywords": "BAC DNA preparation bacterial artificial chromosome alkaline lysis exonuclease QIAGEN Large-Construct DH10B chloramphenicol pulsed-field gel wide-bore tips",
+   "sources": [
+    {
+     "citation": "QIAGEN. QIAGEN Large-Construct Kit Handbook, for isolation of genomic DNA-free BAC, PAC, P1 and cosmid DNA. Catalogue 12462; 05/2002.",
+     "link": "https://www.med.upenn.edu/robertsonlab/assets/user-content/documents/qiagen-large-construct-kit-handbook.pdf"
+    },
+    {
+     "citation": "Gong S. Preparation of BAC DNA by Double Acetate Precipitation and CsCl Gradient. Northwestern University Transgenic and Targeted Mutagenesis Laboratory; 14 October 2004.",
+     "link": "https://www.cgm.northwestern.edu/docs/prep_bac_dna_microinjection.pdf"
+    },
+    {
+     "citation": "Li Laboratory, UConn Health. Preparation of BAC DNA by double acetate precipitation and CsCl gradient (lab protocol; 2017 upload).",
+     "link": "https://health.uconn.edu/li-lab/wp-content/uploads/sites/129/2017/06/preparation_of_bac_dna.pdf"
+    }
+   ],
+   "word_file": "uploads/bac-dna-preparation.docx",
+   "pptx_file": "uploads/bac-dna-preparation.pptx",
+   "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "Co-Immunoprecipitation",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-11-28",
+   "duration": "2 days (5 h + blot)",
+   "summary": "Lyse mammalian cells in a non-denaturing NP-40 buffer with fresh inhibitors, capture a bait with antibody and Protein A/G magnetic beads, wash three times and detect a co-purifying partner by western blot with input, isotype IgG and beads-only controls.",
+   "keywords": "co-immunoprecipitation co-IP protein interaction Protein A/G magnetic beads NP-40 lysis western blot isotype IgG input HEK293T",
+   "sources": [
+    {
+     "citation": "New England Biolabs. Immunoprecipitation using Protein A/G Magnetic Beads (protocol).",
+     "link": "https://www.neb.com/protocols/immunoprecipitation-using-protein-ag-magnetic-beads"
+    },
+    {
+     "citation": "Besson A. Immunoprecipitation and GST pull-down. Bio-protocol Preprint prep526; 2020.",
+     "link": "https://bio-protocol.org/prep526"
+    },
+    {
+     "citation": "Miller A. Co-immunoprecipitation Protocol: Your Practical Guide to Co-IPs. Bitesize Bio; 2014 (updated 2026).",
+     "link": "https://bitesizebio.com/29290/co-immunoprecipitation-protocol/"
+    }
+   ],
+   "word_file": "uploads/co-immunoprecipitation.docx",
+   "pptx_file": "uploads/co-immunoprecipitation.pptx",
+   "staged_dir": "review/2026-11-28/"
   }
  ]
 }
