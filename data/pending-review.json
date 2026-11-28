@@ -749,6 +749,100 @@
    "word_file": "uploads/co-immunoprecipitation.docx",
    "pptx_file": "uploads/co-immunoprecipitation.pptx",
    "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "Expansion Microscopy",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-11-28",
+   "duration": "2 days (about 7 h hands-on)",
+   "summary": "Physically expand fixed, immunostained cultured cells about 4.5-fold: fibronectin coverslips, PFA fixation, antibody staining, Acryloyl-X anchoring, sodium acrylate gelation, proteinase K digestion, water expansion and imaging with a conventional microscope.",
+   "keywords": "expansion microscopy ExM proExM Acryloyl-X sodium acrylate polyacrylamide gel proteinase K super-resolution cultured cells immunofluorescence",
+   "sources": [
+    {
+     "citation": "Asano SM, Gao R, Wassie AT, Tillberg PW, Chen F, Boyden ES. Expansion microscopy: protocols for imaging proteins and RNA in cells and tissues. Curr Protoc Cell Biol. 2018;80(1):e56.",
+     "link": "https://doi.org/10.1002/cpcb.56"
+    },
+    {
+     "citation": "Zhang C, Kang JS, Asano SM, Gao R, Boyden ES. Expansion microscopy for beginners: visualizing microtubules in expanded cultured HeLa cells. Curr Protoc Neurosci. 2020;92(1):e96.",
+     "link": "https://doi.org/10.1002/cpns.96"
+    },
+    {
+     "citation": "Gaudreau-Lapierre A, Mulatz K, Béïque J-C, Trinkle-Mulcahy L. Expansion microscopy-based imaging of nuclear structures in cultured cells. STAR Protoc. 2021;2(3):100630.",
+     "link": "https://doi.org/10.1016/j.xpro.2021.100630"
+    }
+   ],
+   "word_file": "uploads/expansion-microscopy.docx",
+   "pptx_file": "uploads/expansion-microscopy.pptx",
+   "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "shRNA Lentiviral Knockdown",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-28",
+   "duration": "about 10 days (about 6 h hands-on)",
+   "summary": "Package pLKO.1 shRNA lentivirus in HEK293T cells by PEI transfection with psPAX2 and pMD2.G, harvest and filter at 48 and 72 h, transduce target cells with polybrene, select with puromycin by kill curve and validate knockdown by qPCR and western blot.",
+   "keywords": "shRNA lentivirus knockdown pLKO.1 HEK293T psPAX2 pMD2.G PEI polybrene puromycin kill curve transduction",
+   "sources": [
+    {
+     "citation": "Addgene. Lentivirus Production Protocol (PEI transfection of 293T cells). Last reviewed August 2, 2023.",
+     "link": "https://www.addgene.org/protocols/lentivirus-production/"
+    },
+    {
+     "citation": "Addgene. pLKO.1 – TRC Cloning Vector protocol (Addgene plasmid 10878; version 1.0, December 2006).",
+     "link": "https://www.addgene.org/protocols/plko/"
+    },
+    {
+     "citation": "Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint prep1294; 2021.",
+     "link": "https://bio-protocol.org/prep1294"
+    },
+    {
+     "citation": "RNAi Core Facility, Academia Sinica. Lentivirus infection protocol, version 3 (2005).",
+     "link": "https://rnai.genmed.sinica.edu.tw/file/download_protocols/3_LentivirusInfectionV3.pdf"
+    },
+    {
+     "citation": "RNAi Core Facility, Academia Sinica. Puromycin kill curve (2014 hands-on workshop).",
+     "link": "https://rnai.genmed.sinica.edu.tw/file/workshop/2014hands-on/3.Puromycin%20kill%20curve.pdf"
+    }
+   ],
+   "word_file": "uploads/shrna-lentiviral-knockdown.docx",
+   "pptx_file": "uploads/shrna-lentiviral-knockdown.pptx",
+   "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "Anaerobic Culture Techniques",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-11-28",
+   "duration": "2–3 days (about 4 h hands-on)",
+   "summary": "Prepare pre-reduced Wilkins-Chalgren broth with resazurin and cysteine in Hungate tubes, then inoculate by syringe and grow anaerobes in an anaerobic chamber or jar, with catalyst, indicator, aerotolerance and safety checks.",
+   "keywords": "anaerobic culture Hungate tube resazurin pre-reduced medium anaerobic chamber GasPak Bacteroides cysteine palladium catalyst",
+   "sources": [
+    {
+     "citation": "Bacic MK, Smith CJ. Laboratory maintenance and cultivation of Bacteroides species. Curr Protoc Microbiol. 2008;Unit 13C.1.",
+     "link": "https://doi.org/10.1002/9780471729259.mc13c01s9"
+    },
+    {
+     "citation": "Koblitz J. Cultivation of Anaerobes. DSMZ MediaDive, Leibniz Institute DSMZ.",
+     "link": "https://bacmedia.dsmz.de/docs/cultivation/anaerobes"
+    },
+    {
+     "citation": "DSMZ MediaDive. Medium 339: Wilkins-Chalgren Anaerobe Broth. Leibniz Institute DSMZ.",
+     "link": "https://bacmedia.dsmz.de/medium/339"
+    },
+    {
+     "citation": "Wagner AO, Markt R, Mutschlechner M, Lackner N, Prem EM, Praeg N, Illmer P. Medium preparation for the cultivation of microorganisms under strictly anaerobic/anoxic conditions. J Vis Exp. 2019;(150):e60155.",
+     "link": "https://doi.org/10.3791/60155"
+    },
+    {
+     "citation": "Rimbey J. Overcoming the challenges of growing anaerobic bacteria. ATCC blog; June 12, 2024.",
+     "link": "https://www.atcc.org/blogs/2024/overcoming-the-challenges-of-growing-anaerobic-bacteria"
+    }
+   ],
+   "word_file": "uploads/anaerobic-culture-techniques.docx",
+   "pptx_file": "uploads/anaerobic-culture-techniques.pptx",
+   "staged_dir": "review/2026-11-28/"
   }
  ]
 }
