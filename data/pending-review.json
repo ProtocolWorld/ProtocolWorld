@@ -199,6 +199,92 @@
       "word_file": "uploads/agarose-gel-electrophoresis-of-dna.docx",
       "pptx_file": "uploads/agarose-gel-electrophoresis-of-dna.pptx",
       "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "Lentiviral Particle Production",
+      "category": "Cloning & CRISPR",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-29",
+      "duration": "5 days (about 6 h hands-on)",
+      "summary": "Produce VSV-G-pseudotyped lentivirus in HEK293T cells by PEI transfection of transfer, psPAX2 and pMD2.G plasmids, then harvest, filter, concentrate, freeze and titer the virus.",
+      "keywords": "lentivirus lentiviral particle production HEK293T PEI transfection psPAX2 pMD2.G VSV-G packaging concentration Lenti-X PEG titer polybrene transduction BSL-2",
+      "sources": [
+        {
+          "citation": "Addgene. Lentivirus Production Protocol (last reviewed August 2, 2023).",
+          "link": "https://www.addgene.org/protocols/lentivirus-production/"
+        },
+        {
+          "citation": "Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint (2021).",
+          "link": "https://bio-protocol.org/prep1294"
+        },
+        {
+          "citation": "Galloway Laboratory, MIT. Virus production in HEK293T cells. Galloway Lab Protocols documentation (2026).",
+          "link": "https://gallowaylabmit.github.io/protocols/en/latest/protocols/tc/virus/virus_production.html"
+        },
+        {
+          "citation": "University of Geneva Vector Lab. Lentivector production (PEI and PEG-it protocol).",
+          "link": "https://www.unige.ch/medecine/vectorlab/recipes/lentis-production"
+        }
+      ],
+      "word_file": "uploads/lentiviral-particle-production.docx",
+      "pptx_file": "uploads/lentiviral-particle-production.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "His-Tag Protein Purification by Ni-NTA",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-11-29",
+      "duration": "2 days (about 8 h hands-on)",
+      "summary": "Purify a polyhistidine-tagged recombinant protein from E. coli lysate on Ni-NTA agarose under native conditions: buffers, lysis, batch or gravity binding, imidazole washes and elution, SDS-PAGE and resin regeneration.",
+      "keywords": "His-tag Ni-NTA IMAC protein purification imidazole E. coli lysate native elution Bradford SDS-PAGE nickel resin regeneration",
+      "sources": [
+        {
+          "citation": "Laganowsky A. Native His-Tag Purification. Eisenberg Laboratory, UCLA-DOE Institute (2008; adapted from Protein Production and Purification, Nature Methods 5:135–146).",
+          "link": "https://www.doe-mbi.ucla.edu/LabProtocols/native_buffers_his_column.php"
+        },
+        {
+          "citation": "QB3-Berkeley. Protein Purification (His6-GFP, Ni-NTA spin purification). Lab Fundamentals Bootcamp manual.",
+          "link": "https://qb3.berkeley.edu/macrolab/protocols/protein-purification/"
+        },
+        {
+          "citation": "Lykke-Andersen Laboratory, UC San Diego. Purification of His-tagged protein.",
+          "link": "https://labs.biology.ucsd.edu/lykkeandersen/protocols/18.html"
+        }
+      ],
+      "word_file": "uploads/his-tag-protein-purification-by-ni-nta.docx",
+      "pptx_file": "uploads/his-tag-protein-purification-by-ni-nta.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "Single-Molecule RNA FISH (smFISH)",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-11-29",
+      "duration": "2 days (about 6 h hands-on)",
+      "summary": "Detect and count single mRNA molecules in fixed adherent cells with fluorescent oligo probe sets: fixation, permeabilization, 37 °C hybridization, DAPI, mounting, widefield z-stack imaging and FISH-quant spot detection.",
+      "keywords": "smFISH single molecule RNA FISH fluorescence in situ hybridization mRNA counting Stellaris probes FISH-quant adherent cells formamide",
+      "sources": [
+        {
+          "citation": "Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells. Bio-protocol 8(21): e3070 (2018).",
+          "link": "https://bio-protocol.org/e3070"
+        },
+        {
+          "citation": "Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells (PubMed Central copy, PMC8342053).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8342053"
+        },
+        {
+          "citation": "Lee JY, Wing PAC, Castello A, McKeating JA, Davis I. Single-molecule fluorescence in situ hybridisation (smFISH). Bio-protocol Preprint prep1716 (2022).",
+          "link": "https://bio-protocol.org/prep1716"
+        },
+        {
+          "citation": "Parker DM, Parker R. Protocol for determining the contribution of protein and RNA to condensate organization by permeabilizing and enzyme-treating live U-2 OS cells. STAR Protocols (2025).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12013489"
+        }
+      ],
+      "word_file": "uploads/single-molecule-rna-fish-smfish.docx",
+      "pptx_file": "uploads/single-molecule-rna-fish-smfish.pptx",
+      "staged_dir": "review/2026-11-29/"
     }
   ]
 }
