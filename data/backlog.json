@@ -1078,19 +1078,19 @@
   {
    "title": "Regulatory T Cell Suppression Assay",
    "category": "Immunology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Digital Droplet PCR (ddPCR)",
    "category": "Molecular Biology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Yeast Gap-Repair Cloning",
    "category": "Cloning & CRISPR",
-   "status": "pending",
+   "status": "staged",
    "organism": "Yeast"
   },
   {

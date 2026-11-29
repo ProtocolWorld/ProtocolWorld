@@ -937,6 +937,108 @@
    "word_file": "uploads/kinase-assay-with-radioactive-atp.docx",
    "pptx_file": "uploads/kinase-assay-with-radioactive-atp.pptx",
    "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "Regulatory T Cell Suppression Assay",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-29",
+   "duration": "6–7 days (about 8 h hands-on over 2 sessions)",
+   "summary": "A dye-dilution co-culture assay that measures how well sorted CD4⁺ Foxp3⁺ regulatory T cells (Tregs) restrain the division of CellTrace Violet–labeled responder T cells. Written for mouse (C57BL/6, Foxp3 reporter) with human differences noted.",
+   "keywords": "Treg suppression assay regulatory T cells Foxp3 CellTrace Violet CFSE proliferation flow cytometry anti-CD3 co-culture mouse human immunology",
+   "sources": [
+    {
+     "citation": "Collison LW, Vignali DAA (2011). In vitro Treg suppression assays. Methods Mol Biol 707:21–37.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3043080"
+    },
+    {
+     "citation": "Ellestad KK, Anderson CC (2016). Protocol: In vitro T cell proliferation and Treg suppression assay with CellTrace Violet. Bio-protocol 6(1):e1698.",
+     "link": "https://bio-protocol.org/e1698"
+    },
+    {
+     "citation": "Harvard Medical School, Center for Blood Research (CBDM) laboratory. CFSE/CFDA Treg suppression assay (laboratory protocol, PDF).",
+     "link": "https://cbdm.hms.harvard.edu/assets/Protocols/cell%20cultures%20preps/CFSECFDATregSuppressionAssayMDrev.pdf"
+    },
+    {
+     "citation": "Søndergaard JN, Tulyeu J, Priest D, Sakaguchi S, Wing JB (2025). Assessing human Treg suppression at single-cell resolution using mass cytometry. Bio-protocol 15(16):e5424.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12378424/"
+    },
+    {
+     "citation": "Ward ST, Li K-K, Curbishley SM (2014). A method for conducting suppression assays using small numbers of tissue-isolated regulatory T cells. MethodsX 1:168–174.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4340526"
+    }
+   ],
+   "word_file": "uploads/regulatory-t-cell-suppression-assay.docx",
+   "pptx_file": "uploads/regulatory-t-cell-suppression-assay.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Digital Droplet PCR (ddPCR)",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "6–8 hours",
+   "summary": "Absolute, standard-free quantification of a target copy number or rare mutation by partitioning a 20 µL probe-based PCR into about 20,000 droplets on a Bio-Rad QX200/QX600 system. Positive and negative droplets are counted after PCR and converted to copies/µL with Poisson statistics.",
+   "keywords": "ddPCR droplet digital PCR Bio-Rad QX200 QX600 absolute quantification copy number rare mutation FAM HEX probe Poisson threshold",
+   "sources": [
+    {
+     "citation": "Bio-Rad Laboratories. ddPCR Gene Expression Probe Assays Product Insert, document 10000156269 (Ver E).",
+     "link": "https://www.bio-rad.com/sites/default/files/2022-07/10000156269.pdf"
+    },
+    {
+     "citation": "Bio-Rad Laboratories. Droplet Digital PCR Applications Guide.",
+     "link": "https://www.bumc.bu.edu/gsi/files/2019/01/ddPCR-Applications-Guide.pdf"
+    },
+    {
+     "citation": "Hindson BJ, et al., Colston BW (2011). High-throughput droplet digital PCR system for absolute quantitation of DNA copy number. Anal Chem 83(22):8604–8610. doi:10.1021/ac202028g.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3216358"
+    },
+    {
+     "citation": "Bio-Rad Laboratories. QX ONE and QX200 ddPCR Quantification Standard Kit User Guide, document 10000250352 (Ver B).",
+     "link": "https://www.bio-rad.com/sites/default/files/2026-02/10000250352.pdf"
+    }
+   ],
+   "word_file": "uploads/digital-droplet-pcr-ddpcr.docx",
+   "pptx_file": "uploads/digital-droplet-pcr-ddpcr.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Yeast Gap-Repair Cloning",
+   "category": "Cloning & CRISPR",
+   "organism": "Yeast",
+   "date": "2026-11-29",
+   "duration": "6–8 days (about 6 hours hands-on)",
+   "summary": "Assemble a plasmid in Saccharomyces cerevisiae by co-transforming a linearized vector with a PCR insert carrying 40–50 bp homology arms, then recover the plasmid into E. coli and verify it.",
+   "keywords": "yeast gap repair homologous recombination plasmid cloning Saccharomyces cerevisiae LiAc PEG carrier DNA transformation plasmid rescue homology arms in vivo assembly allele retrieval",
+   "sources": [
+    {
+     "citation": "Finnigan GC, Thorner J (2015). Complex in vivo ligation using homologous recombination and high-efficiency plasmid rescue from Saccharomyces cerevisiae. Bio-protocol 5(13):e1521.",
+     "link": "https://bio-protocol.org/e1521"
+    },
+    {
+     "citation": "Koshland Lab, UC Berkeley MCB. High efficiency transformation (LiAc/ss-DNA/PEG protocol, after Agatep et al., 1998, Technical Tips Online). Web protocol.",
+     "link": "https://mcb.berkeley.edu/labs/koshland/Protocols/YEAST/LiAc.html"
+    },
+    {
+     "citation": "Schedl Lab, Washington University in St. Louis (prepared by S. Nayak, 2010). Yeast transformation (after Gietz and Woods, 2002, Methods Enzymol 350:87–96). Web protocol.",
+     "link": "https://sites.wustl.edu/tslab/protocols/transformation-stuff/yeast-transformation/"
+    },
+    {
+     "citation": "Ip K, Yadin R, George KW (2020). High-throughput DNA assembly using yeast homologous recombination. In: Chandran S, George KW (eds) DNA Cloning and Assembly, Methods Mol Biol 2205:79–89. doi:10.1007/978-1-0716-0908-8_5.",
+     "link": "https://doi.org/10.1007/978-1-0716-0908-8_5"
+    },
+    {
+     "citation": "Piccirillo S, Wang H-L, Fisher TJ, Honigberg SM (2011). GAL1-SceI directed site-specific genomic (gsSSG) mutagenesis. BMC Biotechnol 11:120. doi:10.1186/1472-6750-11-120.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3251539"
+    },
+    {
+     "citation": "Fields Lab, University of Washington. Cloning by co-transformation and recombination in yeast. Web protocol.",
+     "link": "https://depts.washington.edu/sfields/protocols/cloning_protocol.html"
+    }
+   ],
+   "word_file": "uploads/yeast-gap-repair-cloning.docx",
+   "pptx_file": "uploads/yeast-gap-repair-cloning.pptx",
+   "staged_dir": "review/2026-11-29/"
   }
  ]
 }
