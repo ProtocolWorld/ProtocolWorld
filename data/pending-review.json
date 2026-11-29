@@ -843,6 +843,100 @@
    "word_file": "uploads/anaerobic-culture-techniques.docx",
    "pptx_file": "uploads/anaerobic-culture-techniques.pptx",
    "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "C. elegans Heat Shock Assay",
+   "category": "Model Organisms",
+   "organism": "C. elegans",
+   "date": "2026-11-28",
+   "duration": "About 3 days (3–4 h hands-on)",
+   "summary": "Induce and measure the C. elegans heat shock response with a 33 °C, 1 h water-bath shock of synchronized young adults, read out by hsp-16.2/hsp-70 GFP reporters, RT-qPCR and thermorecovery, with survival-assay variants.",
+   "keywords": "C. elegans heat shock response HSF-1 hsp-16.2 hsp-70 GFP reporter RT-qPCR thermorecovery thermotolerance water bath",
+   "sources": [
+    {
+     "citation": "Golden NL, Plagens RN, Kim Guisbert KS, Guisbert E. Standardized methods for measuring induction of the heat shock response in Caenorhabditis elegans. J Vis Exp. 2020;(161):e61030. doi:10.3791/61030.",
+     "link": "https://jove.com/pdf/61030"
+    },
+    {
+     "citation": "Zevian SC, Yanowitz JL. Methodological considerations for heat shock of the nematode Caenorhabditis elegans. Methods. 2014;68(3):450–457. doi:10.1016/j.ymeth.2014.04.015.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4112136"
+    },
+    {
+     "citation": "Brown ME, Hernandez-Urbina DA, Kumsta C. Low humidity enhances thermotolerance in Caenorhabditis elegans. microPublication Biology. 2024. doi:10.17912/micropub.biology.001404.",
+     "link": "https://micropublication.org/static/pdf/micropub-biology-001404.pdf"
+    }
+   ],
+   "word_file": "uploads/c-elegans-heat-shock-assay.docx",
+   "pptx_file": "uploads/c-elegans-heat-shock-assay.pptx",
+   "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "Oxford Nanopore Library Preparation",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-11-28",
+   "duration": "About 65 min library prep plus 30 min flow cell loading",
+   "summary": "Prepare a ligation-based Oxford Nanopore library (SQK-LSK114) from 1 µg of high-molecular-weight DNA: FFPE repair and end-prep, adapter ligation, AMPure XP cleanups, then flow cell priming and loading.",
+   "keywords": "Oxford Nanopore SQK-LSK114 ligation sequencing library preparation MinION AMPure XP end-prep adapter ligation flow cell loading long reads",
+   "sources": [
+    {
+     "citation": "Oxford Nanopore Technologies. Ligation sequencing DNA V14 (SQK-LSK114), document GDE_9161_v114_revAC_24Sep2025.",
+     "link": "https://nanoporetech.com/document/genomic-dna-by-ligation-sqk-lsk114"
+    },
+    {
+     "citation": "University of Texas Health Science Center at Houston, Cancer Genomics Core. Genomic DNA by ligation checklist (PromethION), based on GDE_9161_v114_revAC, 2025.",
+     "link": "https://www.uth.edu/cgc/documents/genomic-dna-ligation-checklist.pdf"
+    },
+    {
+     "citation": "University of Texas Health Science Center at Houston, Cancer Genomics Core. Nanopore ligation sequencing DNA: sample submission and workflow.",
+     "link": "https://www.uth.edu/cgc/sequencing-service/nanopore-ligation-sequencing-dna"
+    },
+    {
+     "citation": "Oxford Nanopore Technologies. Ligation sequencing gDNA V14 (SQK-LSK114), RRMS protocol, document RRMS_9180_v114_revM_19Sep2025.",
+     "link": "https://nanoporetech.com/document/ligation-sequencing-gdna-lsk114-rrms"
+    }
+   ],
+   "word_file": "uploads/oxford-nanopore-library-preparation.docx",
+   "pptx_file": "uploads/oxford-nanopore-library-preparation.pptx",
+   "staged_dir": "review/2026-11-28/"
+  },
+  {
+   "title": "Kinase Assay with Radioactive ATP",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-11-28",
+   "duration": "About 1 day plus overnight exposure (6–7 h hands-on)",
+   "summary": "Measure protein kinase activity in a 30 µL reaction with [γ-32P]ATP, then resolve by SDS-PAGE and detect by phosphorimaging, with controls, quantitation and P-32 shielding, survey and waste practice.",
+   "keywords": "in vitro kinase assay gamma-32P ATP radioactive phosphorylation SDS-PAGE phosphorimager P-32 safety MBP substrate",
+   "sources": [
+    {
+     "citation": "Karra AS, Stippec S, Cobb MH. Assaying protein kinase activity with radiolabeled ATP. J Vis Exp. 2017;(123):55504. doi:10.3791/55504.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5608137"
+    },
+    {
+     "citation": "Yang T, Terman JR. Characterizing PKA-mediated phosphorylation of plexin using purified proteins. Methods Mol Biol. 2017;1493:147–159. doi:10.1007/978-1-4939-6448-2_10.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5563127"
+    },
+    {
+     "citation": "Denic V, Yu H. In vitro kinase assay. Bio-protocol Preprint. 2022;prep1895.",
+     "link": "https://bio-protocol.org/prep1895"
+    },
+    {
+     "citation": "University of Michigan Environment, Health & Safety. Phosphorus-32 data sheet (Radiological Safety Guidance). Revised 09/20/18.",
+     "link": "https://ehs.umich.edu/wp-content/uploads/2016/04/Phosphorus-32.pdf"
+    },
+    {
+     "citation": "University at Buffalo Environment, Health and Safety. Working with P-32. 2020.",
+     "link": "https://www.buffalo.edu/administrative-services/managing-facilities/environment-health-and-safety/working-safely/radiation-safety/safe-handling-of-radioactive-material/working-with-p32.html"
+    },
+    {
+     "citation": "Worcester Polytechnic Institute Environmental Health & Safety. HP-27: P-32.",
+     "link": "https://www.wpi.edu/offices/environmental-health-safety/radiation/regulations/procedures/p32"
+    }
+   ],
+   "word_file": "uploads/kinase-assay-with-radioactive-atp.docx",
+   "pptx_file": "uploads/kinase-assay-with-radioactive-atp.pptx",
+   "staged_dir": "review/2026-11-28/"
   }
  ]
 }
