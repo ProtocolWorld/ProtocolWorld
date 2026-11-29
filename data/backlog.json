@@ -1204,19 +1204,19 @@
     {
       "title": "Formaldehyde Agarose Gel Electrophoresis of RNA",
       "category": "Molecular Biology",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Lentiviral Transduction of Mammalian Cells",
       "category": "Cloning & CRISPR",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Strep-Tag Protein Purification",
       "category": "Protein Analysis",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {

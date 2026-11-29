@@ -469,6 +469,108 @@
       "word_file": "uploads/mixed-lymphocyte-reaction.docx",
       "pptx_file": "uploads/mixed-lymphocyte-reaction.pptx",
       "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "Formaldehyde Agarose Gel Electrophoresis of RNA",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-11-29",
+      "duration": "About 4 h",
+      "summary": "Separate total RNA under denaturing conditions: 10× MOPS, 1% formaldehyde agarose gel casting, sample denaturation at 65–70 °C, running at 5 V/cm, staining and judging integrity by the 28S:18S ratio.",
+      "keywords": "RNA gel formaldehyde agarose MOPS denaturing electrophoresis RNA integrity 28S 18S rRNA Northern blot formamide load dye ethidium bromide RNase-free",
+      "sources": [
+        {
+          "citation": "Thermo Fisher Scientific. Agarose Gel Electrophoresis of RNA (protocol modified from Current Protocols in Molecular Biology, Section 4.9).",
+          "link": "https://thermofisher.com/hk/en/home/references/protocols/nucleic-acid-purification-and-analysis/rna-protocol/agarose-gel-electrophoresis-of-rna.html"
+        },
+        {
+          "citation": "Wendel Lab, Iowa State University. RNA Gels With Formaldehyde Electrophoresis (protocol updated May 2003).",
+          "link": "https://faculty.sites.iastate.edu/jfw/rna-gels-formaldehyde-electrophoresis"
+        },
+        {
+          "citation": "Murphy Lab, Emory University Department of Pharmacology and Chemical Biology. Making Northern Blots of Agarose Gels.",
+          "link": "https://med.emory.edu/departments/pharmacology-chemical-biology/murphy-lab/docs-images/agarose_northerns.pdf"
+        },
+        {
+          "citation": "Preparation and Examination of Formaldehyde-Agarose Gels (protocol page maintained by B. Faulkner-Jones, University of Melbourne; last modified 1995; copy hosted by National Taiwan University).",
+          "link": "https://homepage.ntu.edu.tw/~jmhu/hulab/protocols/RNA%20gel.pdf"
+        }
+      ],
+      "word_file": "uploads/formaldehyde-agarose-gel-electrophoresis-of-rna.docx",
+      "pptx_file": "uploads/formaldehyde-agarose-gel-electrophoresis-of-rna.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "Lentiviral Transduction of Mammalian Cells",
+      "category": "Cloning & CRISPR",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-29",
+      "duration": "4 h + 1–2 wk selection",
+      "summary": "Transduce adherent mammalian cells with lentivirus: polybrene medium, virus dilution series, 6-well format, optional spinoculation, puromycin kill curve and selection, controls, and BSL-2+ biosafety and decontamination.",
+      "keywords": "lentivirus lentiviral transduction polybrene puromycin selection MOI kill curve stable cell line spinoculation BSL-2 shRNA CRISPR mammalian cells bleach",
+      "sources": [
+        {
+          "citation": "Addgene. Generating Stable Cell Lines with Lentivirus (protocol, last reviewed September 9, 2023).",
+          "link": "https://www.addgene.org/protocols/generating-stable-cell-lines"
+        },
+        {
+          "citation": "MilliporeSigma (Sigma-Aldrich). General Adherent Cells: General protocol for creation of adherent stable cells using MISSION lentiviral particles.",
+          "link": "https://www.sigmaaldrich.com/ES/en/technical-documents/technical-article/genomics/gene-expression-and-silencing/general-adherent-cells"
+        },
+        {
+          "citation": "The RNAi Consortium. Section III: Lentiviral Infection (protocol, August 27, 2007; copy hosted by Academia Sinica).",
+          "link": "https://rnai.genmed.sinica.edu.tw/file/download_protocols/3_LentivirusInfectionV4.pdf"
+        },
+        {
+          "citation": "Emory University Environmental Health and Safety Office. Lentivirus and Lentiviral Vectors.",
+          "link": "https://ehso.emory.edu/sso/bars/lentivirus.html"
+        },
+        {
+          "citation": "Carnegie Mellon University EHS. Standard Operating Procedure: Working Safely with Lentiviral Vectors (revision 3, March 2025).",
+          "link": "https://www.cmu.edu/ehs/Laboratory-Safety/biological-safety/documents/ehs-standard-operating-procedures-for-lentiviral-vectors.pdf"
+        },
+        {
+          "citation": "Cornell University Environment, Health and Safety. Lentiviral Vectors (3rd Generation and above) Biological Agent Reference Sheet (revised January 17, 2024).",
+          "link": "https://bars.ehs.cornell.edu/node/1784"
+        }
+      ],
+      "word_file": "uploads/lentiviral-transduction-of-mammalian-cells.docx",
+      "pptx_file": "uploads/lentiviral-transduction-of-mammalian-cells.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "Strep-Tag Protein Purification",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-11-29",
+      "duration": "3–4 h",
+      "summary": "One-step purification of Strep-tag II fusion proteins from E. coli lysate on a gravity Strep-Tactin column: Buffers W, E and R, lysis, loading, washing, desthiobiotin elution, HABA regeneration, avidin and troubleshooting.",
+      "keywords": "Strep-tag II Strep-Tactin affinity purification desthiobiotin HABA biotin avidin gravity column E. coli lysate recombinant protein SDS-PAGE",
+      "sources": [
+        {
+          "citation": "IBA Lifesciences. Protein purification with Strep-Tactin resins: Affinity-based protein purification with gravity flow columns (PR03-0011, April 2022).",
+          "link": "https://www.iba-lifesciences.com/media/a8/ef/82/1689763557/Protocol%20Strep-Tactin_Column_Purification.pdf"
+        },
+        {
+          "citation": "IBA GmbH. Expression and purification of proteins using Strep-Tactin XT and Twin-Strep-tag: A comprehensive manual (PR86-0004, August 2017; copy hosted by Fisher Scientific).",
+          "link": "https://assets.fishersci.com/TFS-Assets/CCG/EU/IBA-Solutions-For-Life-Science/manuals/Manual_Strep-TactinXT-Purification_2-4030-002.pdf"
+        },
+        {
+          "citation": "MilliporeSigma. Strep-Tag II Fusion Tag Provides Rapid One-Step Affinity Purification (technical article).",
+          "link": "https://sigmaaldrich.com/technical-documents/articles/biology/streptag-ii-fusion-tag.html"
+        },
+        {
+          "citation": "Ivanov KI, Bašić M, Varjosalo M, Mäkinen K. One-step purification of twin-Strep-tagged proteins and their complexes on Strep-Tactin resin cross-linked with bis(sulfosuccinimidyl) suberate (BS3). J Vis Exp. 2014;(86):51536.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4174720"
+        },
+        {
+          "citation": "Schmidt TGM, Skerra A. The Strep-tag system for one-step purification and high-affinity detection or capturing of proteins. Nat Protoc. 2007;2:1528–1535.",
+          "link": "https://www.nature.com/articles/nprot.2007.209/"
+        }
+      ],
+      "word_file": "uploads/strep-tag-protein-purification.docx",
+      "pptx_file": "uploads/strep-tag-protein-purification.pptx",
+      "staged_dir": "review/2026-11-29/"
     }
   ]
 }
