@@ -101,6 +101,104 @@
       "word_file": "uploads/pacbio-hifi-library-preparation.docx",
       "pptx_file": "uploads/pacbio-hifi-library-preparation.pptx",
       "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "Non-Radioactive Kinase Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-11-29",
+      "duration": "About 3.5 h",
+      "summary": "luminescent ADP-Glo-format kinase assay in 384-well plates: reaction buffer, ATP/ADP standard curve, kinase and inhibitor titration, 1 h reaction, ADP-Glo and detection reagents, percent conversion, Z′ and luciferase counter-screen.",
+      "keywords": "non-radioactive kinase assay ADP-Glo luminescent ADP detection kinase inhibitor IC50 384-well standard curve Z prime luciferase",
+      "sources": [
+        {
+          "citation": "Promega Corporation. ADP-Glo™ Kinase Assay Technical Manual, TM313 (revised 7/23).",
+          "link": "https://www.promega.com/resources/protocols/technical-manuals/0/adp-glo-kinase-assay-protocol"
+        },
+        {
+          "citation": "Tanega C, Shen M, Mott BT, et al. Comparison of bioluminescent kinase assays using substrate depletion and product formation. Assay Drug Dev Technol. 2009;7(6):606–614.",
+          "link": "https://doi.org/10.1089/adt.2009.0230"
+        },
+        {
+          "citation": "Davis MI, Auld DS, Inglese J. Bioluminescence methods for assaying kinases in quantitative high-throughput screening (qHTS) format. Methods Mol Biol. 2016;1360:47–58.",
+          "link": "https://doi.org/10.1007/978-1-4939-3073-9_4"
+        },
+        {
+          "citation": "Zegzouti H, Alves J, Worzella T, et al. Screening and profiling kinase inhibitors with a luminescent ADP detection platform. Promega Notes. 2011.",
+          "link": "https://www.promega.com/resources/pubhub/screening-and-profiling-kinase-inhibitors-with-a-luminescent-adp-detection-platform"
+        },
+        {
+          "citation": "Chang C, Shi X, Jensen LE, et al. ADP-Glo kinase assay. Bio-protocol (Bio101 entry).",
+          "link": "https://bio-protocol.org/bio101/r10177426"
+        }
+      ],
+      "word_file": "uploads/non-radioactive-kinase-assay.docx",
+      "pptx_file": "uploads/non-radioactive-kinase-assay.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "B Cell Isolation and Activation",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-29",
+      "duration": "About 3 h isolation + 3–4 days culture",
+      "summary": "Isolate untouched mouse splenic B cells by anti-CD43 magnetic negative selection and activate them with LPS or anti-CD40 plus IL-4: ACK lysis, LS column, purity check, CFSE labeling, 4 × 10⁵ cells per well culture, proliferation and class switching readouts.",
+      "keywords": "B cell isolation activation mouse spleen CD43 MACS negative selection LPS anti-CD40 IL-4 CFSE class switch recombination B220",
+      "sources": [
+        {
+          "citation": "Zaheen A, Martin A. Induction and assessment of class switch recombination in purified murine B cells. J Vis Exp. 2010;(42):2130.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156022"
+        },
+        {
+          "citation": "Ramezani-Rad P, Rickert RC. Quick and easy purification of murine untouched naive B cells or germinal center B cells by MACS. STAR Protoc. 2021;2(1):100369.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7933803"
+        },
+        {
+          "citation": "Desikan SA, Chavan S, Ou P, Roman CAJ, Huan C. A MACS protocol for purification of untouched germinal center B cells from unimmunized or germinal center-induced mice. STAR Protoc. 2022;3(2):101388.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9117920"
+        }
+      ],
+      "word_file": "uploads/b-cell-isolation-and-activation.docx",
+      "pptx_file": "uploads/b-cell-isolation-and-activation.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "Agarose Gel Electrophoresis of DNA",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-11-29",
+      "duration": "About 1.5–2 h",
+      "summary": "Cast, load, run and image an agarose gel: percentage vs fragment size, TAE and TBE recipes, SYBR Safe or ethidium bromide, loading dye, voltage and run time, ladders, troubleshooting smears, smiling and faint bands.",
+      "keywords": "agarose gel electrophoresis DNA TAE TBE ethidium bromide SYBR Safe ladder loading dye voltage smear fragment size",
+      "sources": [
+        {
+          "citation": "Addgene. Protocol – How to run an agarose gel (last updated Feb. 20, 2018).",
+          "link": "https://www.addgene.org/protocols/gel-electrophoresis/"
+        },
+        {
+          "citation": "MIT OpenCourseWare. 7.15 Experimental Molecular Genetics, Spring 2015: Agarose gel electrophoresis (handout).",
+          "link": "https://ocw.mit.edu/courses/7-15-experimental-molecular-genetics-spring-2015/8cdeb8521c76bfd92e5575959fbe15af_MIT7_15S15_Agarose.pdf"
+        },
+        {
+          "citation": "Lawrence Berkeley National Laboratory, CAF group. Agarose gel electrophoresis of dsDNA (protocol).",
+          "link": "https://cafgroup.lbl.gov/protocols/general-molecular-biology/agarose-gel-electrophoresis-of-dsdna"
+        },
+        {
+          "citation": "MilliporeSigma. TAE and TBE running buffers recipe (2026).",
+          "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/gel-electrophoresis/tae-and-tbe-running-buffers-recipe"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Nucleic acid gel electrophoresis troubleshooting (Invitrogen School of Molecular Biology).",
+          "link": "https://www.thermofisher.com/us/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/na-electrophoresis-education/na-electrophoresis-troubleshooting.html"
+        },
+        {
+          "citation": "Mello H. How to get a picture-perfect agarose gel. Bitesize Bio, 2020 (updated 2025).",
+          "link": "https://bitesizebio.com/50016/troubleshooting-agarose-gel/"
+        }
+      ],
+      "word_file": "uploads/agarose-gel-electrophoresis-of-dna.docx",
+      "pptx_file": "uploads/agarose-gel-electrophoresis-of-dna.pptx",
+      "staged_dir": "review/2026-11-29/"
     }
   ]
 }
