@@ -75,7 +75,7 @@ function card(p) {
   return `<article class="card${ph ? " has-pic" : ""}">
     ${pic}<div class="tags"><span class="tag">${esc(p.category || "Protocol")}</span><span class="tag org">${esc(orgOf(p))}</span></div>
     <h3>${rd ? `<a class="tl" href="${esc(rd)}">${esc(p.title)}</a>` : esc(p.title)}</h3>
-    <p>${esc(p.summary)}</p>
+    <p class="sum">${esc(p.summary)}</p>${rd ? `<a class="more" href="${esc(rd)}">Read more →</a>` : ""}
     <div class="meta">${esc(fmtDate(p.date))}${p.duration ? " · " + esc(p.duration) : ""}${p.updated ? ` · <span class="upd" title="${esc(p.revision_note || "")}">Updated ${esc(fmtDate(p.updated))}</span>` : ""}</div>
     <div class="dl">${read}${word}${ppt}</div>
     ${sourcesHtml(p)}
