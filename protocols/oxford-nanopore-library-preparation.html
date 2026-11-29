@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oxford Nanopore Library Preparation – Protocol | Protocol World</title>
+<meta name="description" content="Prepare a ligation-based Oxford Nanopore library (SQK-LSK114) from 1 µg of high-molecular-weight DNA: FFPE repair and end-prep, adapter ligation, AMPure XP cleanups, then flow cell priming and loading.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/oxford-nanopore-library-preparation.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Oxford Nanopore Library Preparation – Protocol World"><meta property="og:description" content="Prepare a ligation-based Oxford Nanopore library (SQK-LSK114) from 1 µg of high-molecular-weight DNA: FFPE repair and end-prep, adapter ligation, AMPure XP cleanups, then flow cell priming and loading."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/oxford-nanopore-library-preparation.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Oxford Nanopore Library Preparation", "description": "Prepare a ligation-based Oxford Nanopore library (SQK-LSK114) from 1 µg of high-molecular-weight DNA: FFPE repair and end-prep, adapter ligation, AMPure XP cleanups, then flow cell priming and loading.", "datePublished": "2026-11-28", "keywords": "Oxford Nanopore SQK-LSK114 ligation sequencing library preparation MinION AMPure XP end-prep adapter ligation flow cell loading long reads", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/oxford-nanopore-library-preparation.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Oxford Nanopore Technologies. Ligation sequencing DNA V14 (SQK-LSK114), document GDE_9161_v114_revAC_24Sep2025.", "University of Texas Health Science Center at Houston, Cancer Genomics Core. Genomic DNA by ligation checklist (PromethION), based on GDE_9161_v114_revAC, 2025.", "University of Texas Health Science Center at Houston, Cancer Genomics Core. Nanopore ligation sequencing DNA: sample submission and workflow.", "Oxford Nanopore Technologies. Ligation sequencing gDNA V14 (SQK-LSK114), RRMS protocol, document RRMS_9180_v114_revM_19Sep2025."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Genomics &amp; Sequencing</span><span>General Lab Methods</span></p>
+<h1>Oxford Nanopore Library Preparation</h1>
+<p class="meta">About 65 min library prep plus 30 min flow cell loading · 2026-11-28</p>
+<p class="sum">Prepare a ligation-based Oxford Nanopore library (SQK-LSK114) from 1 µg of high-molecular-weight DNA: FFPE repair and end-prep, adapter ligation, AMPure XP cleanups, then flow cell priming and loading.</p>
+<p class="dl"><a href="../uploads/oxford-nanopore-library-preparation.docx" download>⬇ Word (.docx)</a><a href="../uploads/oxford-nanopore-library-preparation.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To convert 1 µg (or 100–200 fmol) of high-molecular-weight genomic DNA into an adapter-ligated library for MinION or GridION sequencing, using the Oxford Nanopore Ligation Sequencing Kit V14 (SQK-LSK114).</p>
+<h2>Principle</h2>
+<p>Ends of the DNA are repaired and A-tailed in one enzymatic step (FFPE DNA repair plus Ultra II end-prep). Motor-protein-loaded sequencing adapters are then ligated to the A-tailed ends with a T4 ligase, and AMPure XP bead washes remove enzymes, buffers, and free adapters. Long Fragment Buffer (LFB) selectively retains fragments of about 3 kb or longer, whereas Short Fragment Buffer (SFB) keeps all sizes [1]. The final library is mixed with sequencing buffer and library beads and loaded onto a primed R10.4.1 flow cell [1][2]. Volumes for PromethION flow cells differ from MinION volumes and must not be mixed [2].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Genomic DNA</td><td>1 µg or 100–200 fmol in 47 µL nuclease-free water; high molecular weight, pure, quantified by Qubit</td></tr><tr><td>Ligation Sequencing Kit V14 (SQK-LSK114)</td><td>Provides Ligation Adapter (LA), Ligation Buffer (LNB), Long and Short Fragment Buffers (LFB, SFB), Elution Buffer (EB), Sequencing Buffer (SB), Library Beads (LIB) or Library Solution (LIS), DNA Control Sample (DCS)</td></tr><tr><td>NEBNext FFPE DNA Repair Mix and Buffer v2</td><td>2 µL Mix and 7 µL Buffer per reaction</td></tr><tr><td>NEBNext Ultra II End Prep Enzyme Mix</td><td>3 µL per reaction</td></tr><tr><td>Salt-T4 DNA Ligase (NEB M0467)</td><td>10 µL per reaction; older NEBNext Quick Ligation modules are alternatives</td></tr><tr><td>AMPure XP beads (AXP)</td><td>60 µL after end-prep, 40 µL after ligation; resuspend fully before use</td></tr><tr><td>80% ethanol</td><td>Freshly made in nuclease-free water; about 500 µL per sample for the first wash step</td></tr><tr><td>Flow Cell Flush (FCF) and Flow Cell Tether (FCT)</td><td>1,170 µL FCF and 30 µL FCT per MinION flow cell</td></tr><tr><td>Bovine serum albumin</td><td>50 mg/mL, 5 µL per flow cell (0.2 mg/mL final); do not substitute other albumins</td></tr><tr><td>Qubit dsDNA HS assay (Q32851)</td><td>1 µL per measurement</td></tr><tr><td>Tubes</td><td>1.5 mL DNA LoBind tubes and 0.2 mL thin-walled PCR tubes</td></tr><tr><td>R10.4.1 flow cell</td><td>FLO-MIN114 for MinION or GridION; pore count must pass the flow cell check</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Thermal cycler</li>
+<li>Magnetic rack for 1.5 mL tubes</li>
+<li>Hula rotator mixer or equivalent</li>
+<li>Qubit fluorometer</li>
+<li>Pipettes (P1000 to P2) with filter tips</li>
+<li>Microcentrifuge</li>
+<li>Ice bucket</li>
+<li>MinION or GridION device with software</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Quantify the DNA by Qubit and confirm purity and fragment length; use 1 µg (or 100–200 fmol) and adjust to 47 µL with nuclease-free water in a 1.5 mL LoBind tube [1].  (15 min)</li>
+<li>Thaw reagents. Keep the FFPE and end-prep enzymes on ice, spin tubes down before first use, and do not vortex the enzymes or the viscous LNB [1].  (10 min)</li>
+<li>In a 0.2 mL PCR tube combine 47 µL DNA, 1 µL DCS (optional, or use sample), 7 µL FFPE Repair Buffer v2, 2 µL FFPE Repair Mix, and 3 µL Ultra II End-prep Enzyme Mix (60 µL) [1].  (5 min)</li>
+<li>Mix by pipetting 10–20 times, spin down briefly, and run 20 °C for 5 min, then 65 °C for 5 min, then hold at 4 °C [1].  (10 min)</li>
+<li>Add 60 µL resuspended AXP beads (1:1), flick to mix, and rotate for 5 min at room temperature; pellet on the magnet until the supernatant is clear and discard it [1].  (10 min)</li>
+<li>Wash the pellet twice on the magnet with 200 µL freshly made 80% ethanol without disturbing the beads; remove all ethanol and air-dry for about 30 s without cracking [1].  (5 min)</li>
+<li>Resuspend in 61 µL nuclease-free water, incubate 2 min at room temperature, pellet for at least 1 min, and keep 61 µL of eluate; measure 1 µL by Qubit [1].  (5 min)</li>
+<li>In a 1.5 mL LoBind tube add in order: 60 µL end-prepped DNA, 5 µL Ligation Adapter (LA), 25 µL Ligation Buffer (LNB), and 10 µL Salt-T4 DNA Ligase (100 µL) [1].  (5 min)</li>
+<li>Mix gently by flicking or pipetting (never vortex), spin down, and incubate for 10 min at room temperature [1].  (10 min)</li>
+<li>Add 40 µL resuspended AXP beads (0.4:1), flick to mix, rotate 5 min at room temperature, pellet on the magnet, and remove the supernatant [1].  (10 min)</li>
+<li>Wash twice with 250 µL LFB (enriches fragments of about 3 kb or longer) or SFB (keeps all sizes); flick beads fully into suspension each time, then pellet [1].  (10 min)</li>
+<li>Remove residual buffer, briefly air-dry for about 30 s, and resuspend in 15 µL Elution Buffer (EB); incubate 10 min at room temperature (37 °C helps recover very long DNA) [1].  (10 min)</li>
+<li>Pellet at least 1 min, transfer 15 µL of eluate to a new LoBind tube, and keep 12 µL as the library; measure 1 µL by Qubit and store on ice or at 4 °C [1].  (5 min)</li>
+<li>Calculate the loading amount: 100 fmol for fragments under 1 kb, 35–50 fmol for 1–10 kb, or 300 ng for fragments over 10 kb; if yield is low, load the whole library [1].  (5 min)</li>
+<li>Run a flow cell check; the warranty minimum is 800 active pores for MinION or GridION, checked within 12 weeks of purchase. Equilibrate the flow cell at room temperature for 20 min [1].  (25 min)</li>
+<li>Thaw SB, LIB, FCT, and FCF at room temperature, vortex, and keep on ice. Prepare the priming mix: 1,170 µL FCF, 5 µL BSA (50 mg/mL), and 30 µL FCT (1,205 µL) [1].  (10 min)</li>
+<li>Open the priming port, draw back only 20–30 µL to clear any bubble, then load 800 µL priming mix through the priming port and wait 5 min [1].  (6 min)</li>
+<li>Prepare the library mix: 37.5 µL SB, 25.5 µL LIB (mixed right before use because beads settle quickly), and 12 µL DNA library (75 µL total) [1].  (5 min)</li>
+<li>Load 200 µL priming mix through the priming port, then add the 75 µL library dropwise to the SpotON port, letting each drop enter before the next [1].  (5 min)</li>
+<li>Replace the SpotON cover, fit the light shield immediately, and start the run in the sequencing software [1].  (5 min)</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>The end-prepped, cleaned DNA (step 7) can be stored overnight at 4 °C [1].</li>
+<li>The final library can be kept on ice or at 4 °C until loading, or at −80 °C in LoBind tubes if more than 3 months before use [1].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>Qubit readings after end-prep and after ligation show recovery of most of the input mass; a large drop should be investigated.</li>
+<li>Mass in the final 12 µL library is usually sufficient to load the amount specified for the fragment length.</li>
+<li>Active pore count after loading and pore occupancy during the run indicate whether loading was adequate; low occupancy points to too little library [1][2].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Optional DNA Control Sample (DCS), 1 µL, in the end-prep reaction</li>
+<li>Qubit measurement of the end-prep and ligation eluates</li>
+<li>Pre-run flow cell check against the warranty minimum</li>
+<li>A no-template blank for reagent contamination if the project requires it</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Very low library yield</td><td>Degraded or impure input, bead loss, or old reagents</td><td>Check input quality; resuspend beads thoroughly; use fresh 80% ethanol</td></tr><tr><td>Few long reads</td><td>Sheared DNA or SFB wash used</td><td>Pipette gently, avoid vortexing, and use LFB for long fragments</td></tr><tr><td>Low pore occupancy</td><td>Too little library or FCT not added</td><td>Load the recommended mass; add FCT to the priming mix</td></tr><tr><td>Loss of pores after loading</td><td>Air bubbles in the pore array</td><td>Draw back only 20–30 µL and keep the array covered with liquid</td></tr><tr><td>Viscous ligation mix, poor mixing</td><td>LNB was vortexed or poorly mixed</td><td>Mix LNB by pipetting; add reagents in the stated order</td></tr><tr><td>Unexpected volumes</td><td>PromethION volumes used on MinION flow cell</td><td>Follow the protocol for your flow cell type</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Wear gloves and a lab coat; ethanol is flammable and must be kept away from flames.</li>
+<li>Handle enzymes and buffers according to supplier safety data sheets.</li>
+<li>Dispose of used flow cells, tips, and tubes as laboratory waste according to local rules; use biohazard waste if the DNA source was infectious.</li>
+<li>Do not mix DNA from different samples in the same workspace without clean technique to avoid cross-contamination.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Oxford Nanopore Technologies. Ligation sequencing DNA V14 (SQK-LSK114), document GDE_9161_v114_revAC_24Sep2025. <a href="https://nanoporetech.com/document/genomic-dna-by-ligation-sqk-lsk114" rel="noopener">https://nanoporetech.com/document/genomic-dna-by-ligation-sqk-lsk114</a></li><li>University of Texas Health Science Center at Houston, Cancer Genomics Core. Genomic DNA by ligation checklist (PromethION), based on GDE_9161_v114_revAC, 2025. <a href="https://www.uth.edu/cgc/documents/genomic-dna-ligation-checklist.pdf" rel="noopener">https://www.uth.edu/cgc/documents/genomic-dna-ligation-checklist.pdf</a></li><li>University of Texas Health Science Center at Houston, Cancer Genomics Core. Nanopore ligation sequencing DNA: sample submission and workflow. <a href="https://www.uth.edu/cgc/sequencing-service/nanopore-ligation-sequencing-dna" rel="noopener">https://www.uth.edu/cgc/sequencing-service/nanopore-ligation-sequencing-dna</a></li><li>Oxford Nanopore Technologies. Ligation sequencing gDNA V14 (SQK-LSK114), RRMS protocol, document RRMS_9180_v114_revM_19Sep2025. <a href="https://nanoporetech.com/document/ligation-sequencing-gdna-lsk114-rrms" rel="noopener">https://nanoporetech.com/document/ligation-sequencing-gdna-lsk114-rrms</a></li></ol></main></body></html>

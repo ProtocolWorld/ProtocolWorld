@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RNA FISH (Fluorescence In Situ Hybridization) – Protocol | Protocol World</title>
+<meta name="description" content="Detect and count single RNA molecules in fixed adherent mammalian cells with a set of about 48 fluorescent 20-nt probes, from fixation and hybridization to wide-field z-stack imaging and spot counting.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/rna-fish-fluorescence-in-situ-hybridization.html">
+<meta property="og:type" content="article"><meta property="og:title" content="RNA FISH (Fluorescence In Situ Hybridization) – Protocol World"><meta property="og:description" content="Detect and count single RNA molecules in fixed adherent mammalian cells with a set of about 48 fluorescent 20-nt probes, from fixation and hybridization to wide-field z-stack imaging and spot counting."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/rna-fish-fluorescence-in-situ-hybridization.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "RNA FISH (Fluorescence In Situ Hybridization)", "description": "Detect and count single RNA molecules in fixed adherent mammalian cells with a set of about 48 fluorescent 20-nt probes, from fixation and hybridization to wide-field z-stack imaging and spot counting.", "datePublished": "2026-11-29", "keywords": "RNA FISH smFISH single molecule fluorescence in situ hybridization Stellaris probes formamide dextran sulfate adherent cells mRNA lncRNA FISH-quant spot counting wide-field imaging", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/rna-fish-fluorescence-in-situ-hybridization.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Haimovich G, Gerst JE (2018). Single-molecule fluorescence in situ hybridization (smFISH) for RNA detection in adherent animal cells. Bio-protocol 8(21):e3070. doi:10.21769/BioProtoc.3070.", "LGC Biosearch Technologies (2021). Stellaris RNA FISH protocol for adherent cells (document GEN/883/SW/0521).", "Shaffer SM, Wu M-T, Levesque MJ, Raj A (2013). Turbo FISH: a method for rapid single molecule RNA FISH. PLoS ONE 8(9):e75120. doi:10.1371/journal.pone.0075120.", "Single-probe RNA FISH in yeast (2018). Bio-protocol e2868. Imaging-buffer and controls guidance for yeast cells."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Imaging &amp; Microscopy</span><span>General Lab Methods</span></p>
+<h1>RNA FISH (Fluorescence In Situ Hybridization)</h1>
+<p class="meta">2 days (about 5 hours hands-on) · 2026-11-29</p>
+<p class="sum">Detect and count single RNA molecules in fixed adherent mammalian cells with a set of about 48 fluorescent 20-nt probes, from fixation and hybridization to wide-field z-stack imaging and spot counting.</p>
+<p class="dl"><a href="../uploads/rna-fish-fluorescence-in-situ-hybridization.docx" download>⬇ Word (.docx)</a><a href="../uploads/rna-fish-fluorescence-in-situ-hybridization.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To detect and count individual RNA molecules in fixed adherent mammalian cells with a set of fluorescently labeled oligonucleotide probes (single-molecule RNA FISH), and to see where each transcript sits in the cell.</p>
+<h2>Principle</h2>
+<p>A set of about 48 short (20-nt) DNA probes, each carrying one fluorophore, is hybridized to the same target RNA. Each probe alone is too dim to see, but together they make the single transcript appear as a bright diffraction-limited spot that can be counted in wide-field z-stacks [1][2]. Formamide and salt (SSC) set the stringency, dextran sulfate speeds hybridization, and tRNA, BSA and a ribonuclease inhibitor reduce background and RNA loss [1]. Precise fixation and permeabilization times and thorough washes control the signal-to-background ratio [1][3]. Alcohol-fixed cells and higher probe concentrations can shorten hybridization from hours to minutes, but this is a different, less common variant [3].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Adherent cells on coverslips</td><td>Round 18 mm #1.5 coverslips in 12-well plates, at 70–80% confluence and not above 80–90% [1][2]</td></tr><tr><td>RNase-free 1× PBS</td><td>For washes; keep all solutions and tips RNase-free [1]</td></tr><tr><td>Fixative</td><td>4% paraformaldehyde in PBS, made fresh (for example 1 mL 32% PFA plus 7 mL PBS); 3.7% formaldehyde is an equivalent alternative [1][2]</td></tr><tr><td>Quench buffer</td><td>100 mM glycine in PBS [1]</td></tr><tr><td>Permeabilization</td><td>0.1% Triton X-100 in PBS for 10 min at room temperature [1]; alternatively 70% ethanol for at least 1 h at 2–8 °C [2][3]</td></tr><tr><td>Wash (pre-hybridization) buffer</td><td>2× SSC with 10% deionized formamide, made fresh [1][2]</td></tr><tr><td>Hybridization buffer</td><td>10% formamide, 10% dextran sulfate, 1 mg/mL E. coli tRNA, 0.2 mg/mL BSA, 2× SSC, 2 mM vanadyl ribonucleoside complex (VRC); store at −20 °C and add probe fresh [1]</td></tr><tr><td>RNA FISH probe set</td><td>About 48 × 20-nt probes (at least 25) with one fluorophore each; stock 12.5–25 µM in nuclease-free water or TE, stored dark at −20 °C [1][2]</td></tr><tr><td>DAPI</td><td>0.5 µg/mL in 2× SSC [1]</td></tr><tr><td>Mounting medium</td><td>Anti-fade medium such as ProLong or Vectashield [1][2]</td></tr><tr><td>Humidified hybridization chamber</td><td>150 mm dish with wet paper towel and a sheet of Parafilm [2]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Chemical fume hood</li>
+<li>37 °C incubator or oven</li>
+<li>Wide-field fluorescence microscope, 60–100× oil objective (NA ≥1.3), z-drive, sCMOS camera [1][2]</li>
+<li>Fine forceps and 27 G needle</li>
+<li>FISH-quant or Fiji for image analysis [1]</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Seed cells on sterile coverslips in 12-well plates the day before so they reach about 70% confluence at fixation [1][2].  (Day 0)</li>
+<li>In the hood, wash the cells three times with 1 mL RNase-free PBS at room temperature [1].  (5 min)</li>
+<li>Fix with 1 mL of 4% PFA in PBS for exactly 10 min at room temperature; longer fixation raises background [1][2].  (10 min)</li>
+<li>Quench in 100 mM glycine in PBS for 10 min, then wash twice in PBS for 10 min each [1].  (30 min)</li>
+<li>Permeabilize in 0.1% Triton X-100 in PBS for exactly 10 min, then wash twice in PBS for 10 min each [1].  (30 min)</li>
+<li>Alternative to step 5: store fixed cells in 70% ethanol at 2–8 °C for at least 1 h and up to 1 week [2][3].  (1 h–1 week)</li>
+<li>Equilibrate coverslips in 1 mL of 2× SSC with 10% formamide for 30 min at room temperature [1].  (30 min)</li>
+<li>Make the probe mix by adding probe to hybridization buffer for 125–250 nM final; calibrate on the first run. Prepare 45–100 µL per coverslip [1][2].</li>
+<li>Place the drop on Parafilm in the humidified chamber and lay the coverslip on it cells down. Seal the chamber and wrap it in foil [1][2].</li>
+<li>Hybridize at 37 °C in the dark for at least 4 h and up to 16 h [1][2].  (4–16 h)</li>
+<li>Lift the coverslip cells up into 1 mL pre-hybridization buffer and incubate 15 min at 37 °C; repeat once with fresh buffer, in the dark [1].  (30 min)</li>
+<li>Rinse three times quickly in 2× SSC, stain 1 min in DAPI (0.5 µg/mL in 2× SSC), then wash 5 min in 2× SSC [1].  (10 min)</li>
+<li>Mount cells down in 20 µL anti-fade on a slide (5–15 µL Vectashield works too); cure in the dark for several hours, ideally over 24 h [1][2].</li>
+<li>Image on a wide-field microscope: 100× oil objective, 0.2–0.3 µm z-steps through at least 30 planes, 1–3 s per FISH channel, short DAPI exposure [1].  (1–2 h)</li>
+<li>Detect spots in 3D with FISH-quant or similar, set one intensity threshold from the negative control, and count spots per segmented cell [1][3].</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>After fixation and quench (step 4): cells can be held in PBS at 4 °C overnight [1].</li>
+<li>In ethanol (step 6): store at 2–8 °C for up to 1 week [2].</li>
+<li>After mounting: keep slides in the dark at room temperature for several days or at −20 °C for the long term [1].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>Bright, diffraction-limited spots of similar intensity, each representing one RNA molecule, spread across the cytoplasm for a typical mRNA [1].</li>
+<li>Abundant or nuclear-retained RNAs show denser spots or large bright nuclear foci, which can be quantified by intensity relative to single spots.</li>
+<li>The negative control shows about zero spots after thresholding [1].</li>
+<li>Counts per cell vary between cells; report distributions from at least 50–100 cells rather than only a mean.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>A negative sample that lacks the target (knockout cells or a cell line from a different species) to set the threshold [1]</li>
+<li>No-probe sample to measure autofluorescence</li>
+<li>A probe set against an abundant housekeeping mRNA as a positive control</li>
+<li>Optional second probe set in a different dye on the same RNA to check that spots co-localize [1]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>No spots or very dim spots</td><td>RNase contamination, too few probes, short transcript, probe degraded</td><td>Use RNase-free supplies, at least 25 probes, protect probes from light, recalibrate probe concentration [1][2]</td></tr><tr><td>High diffuse background</td><td>Washes too short, fixation or permeabilization too long, probe too concentrated</td><td>Keep the stated times, do the full 15–30 min washes, titrate the probe down [1]</td></tr><tr><td>Granular signal in other channels</td><td>DAPI autofluorescence in some cell lines</td><td>Image DAPI last, shorten DAPI exposure, or omit DAPI [1]</td></tr><tr><td>Cells lost from coverslip</td><td>Overgrown cells, rough handling</td><td>Keep confluence below 80–90%, lift coverslips gently with forceps [1]</td></tr><tr><td>Signal fades quickly</td><td>Bleaching during imaging or no anti-fade</td><td>Use anti-fade mounting medium, image the same day if using Vectashield, minimize focusing time [1][2]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Formaldehyde and formamide are toxic; work in a fume hood with gloves and eye protection. Formamide is a reproductive toxin.</li>
+<li>Collect formaldehyde- and formamide-containing waste in labeled hazardous waste containers.</li>
+<li>Handle DAPI, a DNA stain, with gloves and dispose of it as chemical waste.</li>
+<li>Seal mounted slides and discard coverslips and glass in a sharps container.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Haimovich G, Gerst JE (2018). Single-molecule fluorescence in situ hybridization (smFISH) for RNA detection in adherent animal cells. Bio-protocol 8(21):e3070. doi:10.21769/BioProtoc.3070. <a href="https://bio-protocol.org/e3070" rel="noopener">https://bio-protocol.org/e3070</a></li><li>LGC Biosearch Technologies (2021). Stellaris RNA FISH protocol for adherent cells (document GEN/883/SW/0521). <a href="https://biosearchassets.biosearchtech.com/assetsv6/bti_stellaris_protocol_adherent_cell.pdf" rel="noopener">https://biosearchassets.biosearchtech.com/assetsv6/bti_stellaris_protocol_adherent_cell.pdf</a></li><li>Shaffer SM, Wu M-T, Levesque MJ, Raj A (2013). Turbo FISH: a method for rapid single molecule RNA FISH. PLoS ONE 8(9):e75120. doi:10.1371/journal.pone.0075120. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3774626/" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC3774626/</a></li><li>Single-probe RNA FISH in yeast (2018). Bio-protocol e2868. Imaging-buffer and controls guidance for yeast cells. <a href="https://bio-protocol.org/e2868" rel="noopener">https://bio-protocol.org/e2868</a></li></ol></main></body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RT-qPCR Reaction Setup and Cycling with SYBR Green Detection – Protocol | Protocol World</title>
+<meta name="description" content="Set up a SYBR Green RT-qPCR plate: design and validate primers, plan replicates and controls (NTC and no-RT), assemble one-step or two-step master mixes with vendor example volumes, run cycling and a melt curve, and check the data before analysis.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/rt-qpcr-reaction-setup-and-cycling-with-sybr-green-detection.html">
+<meta property="og:type" content="article"><meta property="og:title" content="RT-qPCR Reaction Setup and Cycling with SYBR Green Detection – Protocol World"><meta property="og:description" content="Set up a SYBR Green RT-qPCR plate: design and validate primers, plan replicates and controls (NTC and no-RT), assemble one-step or two-step master mixes with vendor example volumes, run cycling and a melt curve, and check the data before analysis."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/rt-qpcr-reaction-setup-and-cycling-with-sybr-green-detection.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "RT-qPCR Reaction Setup and Cycling with SYBR Green Detection", "description": "Set up a SYBR Green RT-qPCR plate: design and validate primers, plan replicates and controls (NTC and no-RT), assemble one-step or two-step master mixes with vendor example volumes, run cycling and a melt curve, and check the data before analysis.", "datePublished": "2026-11-28", "keywords": "RT-qPCR SYBR Green qPCR setup one-step two-step master mix cycling melt curve no-template control no-RT Cq primers reaction volume", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/rt-qpcr-reaction-setup-and-cycling-with-sybr-green-detection.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["MilliporeSigma. Universal SYBR Green qPCR protocol (technical document; 2025).", "MilliporeSigma. Reverse transcription protocol using SYBR Green dye detection (one-step; technical document; 2023).", "Thermo Fisher Scientific (Life Technologies). VeriQuest SYBR Green One-Step qRT-PCR Master Mix (2×) brief protocol, product 75705; January 23, 2017.", "CASRAI Editorial Board. SYBR Green real-time PCR protocol: setup, cycling and melt curve (secondary guide based on the Thermo Fisher PowerUp SYBR Green user guide); 2026."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Molecular Biology</span><span>General Lab Methods</span></p>
+<h1>RT-qPCR Reaction Setup and Cycling with SYBR Green Detection</h1>
+<p class="meta">About 3 h (one-step) or 4 h (two-step) · 2026-11-28</p>
+<p class="sum">Set up a SYBR Green RT-qPCR plate: design and validate primers, plan replicates and controls (NTC and no-RT), assemble one-step or two-step master mixes with vendor example volumes, run cycling and a melt curve, and check the data before analysis.</p>
+<p class="dl"><a href="../uploads/rt-qpcr-reaction-setup-and-cycling-with-sybr-green-detection.docx" download>⬇ Word (.docx)</a><a href="../uploads/rt-qpcr-reaction-setup-and-cycling-with-sybr-green-detection.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To set up, run and quality-check an RT-qPCR plate with SYBR Green detection, including no-template and no-RT controls and a melt curve, so that Cq values are ready for relative quantification.</p>
+<h2>Principle</h2>
+<p>In RT-qPCR, RNA is first reverse transcribed to cDNA, either in the same tube as the PCR (one-step) or separately (two-step). SYBR Green fluoresces when bound to double-stranded DNA, so signal rises with each cycle; the cycle at which it crosses a threshold (Cq) reflects the starting amount of target. A melt curve afterwards shows whether a single product formed. Reaction compositions and cycling depend on the master mix, so the numbers below are examples from vendor protocols; follow your own kit&#x27;s manual [1][2][3][4].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Total RNA or cDNA</td><td>One-step: for example 1 pg–100 ng total RNA per reaction [3], or 250–2,500 ng for the Sigma kit [2]. Two-step: cDNA diluted 1:10 for medium to high targets, 1:2–1:5 for rare transcripts [1]</td></tr><tr><td>SYBR Green master mix (2×)</td><td>With hot-start polymerase; one-step mixes add a reverse transcriptase [1][2][3]</td></tr><tr><td>Primers</td><td>10 µM stocks; final 150–900 nM, optimum about 200–500 nM; 0.5 µM or less limits primer-dimers [1][3]</td></tr><tr><td>Reverse transcriptase mix (one-step)</td><td>For example 0.5 µL of 100× per 50 µL reaction (0.2 µL per 20 µL) [3]</td></tr><tr><td>PCR-grade water</td><td>For the no-template controls and to bring volumes up</td></tr><tr><td>Reference dye (optional)</td><td>ROX, instrument-specific; some systems do not use it [1][2][4]</td></tr><tr><td>Optical plates and seals</td><td>Compatible with the instrument [4]</td></tr><tr><td>Positive control</td><td>A sample known to express the target [1]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Real-time PCR instrument</li>
+<li>Plate centrifuge (1,000–2,000 × g)</li>
+<li>Calibrated pipettes with filter tips</li>
+<li>Ice block and a clean PCR workstation</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Design primers for amplicons of about 100–150 bp (products under 800 bp) and check specificity with primer software. Order primers as 10 µM stocks [1].  (ahead)</li>
+<li>Plan the plate: samples and a positive control in duplicate or triplicate, duplicate no-template controls (NTC) per primer pair, and no-RT controls for one-step runs [1][3].  (15 min)</li>
+<li>Keep reagents and RNA on ice. Thaw and mix the master mix gently [2][3].</li>
+<li>One-step example (Sigma kit, 25 µL): 12.5 µL 2× buffer, 1.125 µL each primer (10 µM), 9.1 µL water, 0.125 µL MMLV RT; dispense 24 µL then add 1 µL RNA [2].  (20 min)</li>
+<li>One-step example (VeriQuest, 20 µL): 10 µL 2× mix, 0.2 µL RT enzyme, 1 µL each 10 µM primer (500 nM), RNA, water to 20 µL. Make at least 10% extra master mix [3].</li>
+<li>Two-step example (20 µL): 10 µL 2× mix, 0.2–0.45 µM of each primer, water, and 4 µL diluted cDNA. Add 10% overage to the master mix [1].</li>
+<li>No-RT control: make a master mix with water in place of the RT enzyme. NTC: water in place of template [2][3][4].  (5 min)</li>
+<li>Seal the plate with optical film, mix gently, then centrifuge 2–5 min at 1,000–2,000 × g to remove bubbles [3][4].  (5 min)</li>
+<li>Set up the run. One-step cycling (Sigma): 42–44 °C for 30 min (RT), 94 °C for 30 s, then 40 cycles of 95 °C 5 s, 55 °C 15 s, 72 °C 10 s [2].  (1.5 h)</li>
+<li>One-step cycling (VeriQuest): 50 °C for 10 min, 95 °C for 10 min, then 35–45 cycles of 95 °C 15 s and 60 °C 30 s with fluorescence read at 60 °C [3].</li>
+<li>Two-step standard cycling: 94 °C for 2 min, then 40 cycles of 94 °C 15 s and 60 °C 1 min (anneal and extend, read). Use 5 °C below the lowest primer Tm if it is under 60 °C [1].  (1.5 h)</li>
+<li>Add a melt curve after amplification: for example 95 °C 15 s, 60 °C 1 min, then ramp to 95 °C at 0.15 °C/s with continuous reads [4].</li>
+<li>Set the threshold in the exponential (log-linear) phase, not in the plateau, and use the same threshold for all samples of a gene [1].  (10 min)</li>
+<li>Check controls: NTC wells should show no Cq, no-RT wells should be negative or very late, and every sample melt curve should show one peak [1][3][4].</li>
+<li>Export Cq values. For relative expression see the ΔΔCt protocol on this site; for absolute amounts, run a standard curve of about five dilutions that brackets your samples [1].</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>After sealing the plate (step 8): a plate can wait up to 72 h at room temperature in the dark before running, with SYBR-based PowerUp mixes [4].</li>
+<li>After the run: melt analysis can follow within 72 h if the plate is kept dark [4].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>Sigmoidal amplification curves for all samples, with replicates within about 0.5 Cq of each other.</li>
+<li>A single sharp melt peak per primer pair, showing one product.</li>
+<li>No amplification (no Cq) in NTC wells [1][4].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>NTC for every primer pair (water instead of template) [1][4]</li>
+<li>No-RT control (omit the RT enzyme) to detect genomic DNA [2][3]</li>
+<li>Positive control sample [1]</li>
+<li>Replicate wells for each sample [1]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Signal in the NTC</td><td>Contamination or primer-dimers</td><td>Use fresh aliquots, separate pre- and post-PCR areas and check the melt curve [1][4]</td></tr><tr><td>Multiple melt peaks</td><td>Nonspecific products or primer-dimers</td><td>Raise the annealing temperature, lower primer concentration or redesign primers [1]</td></tr><tr><td>Late or no Cq</td><td>Too little template or inhibitors</td><td>Raise template amount or dilute to relieve inhibition; check RNA quality [1][4]</td></tr><tr><td>High replicate variability</td><td>Pipetting error or bubbles</td><td>Use a master mix, spin the plate and pipette larger volumes [1][3]</td></tr><tr><td>Curves peak then fall</td><td>Baseline set too late</td><td>Adjust baseline cycles [1]</td></tr><tr><td>Reaction inhibited</td><td>Hot-start step too long or too much template</td><td>Keep activation within the manufacturer&#x27;s time and test a dilution series [1]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>SYBR Green binds DNA; wear gloves and dispose of tips and plates as chemical waste.</li>
+<li>Keep amplified plates sealed and never open them in the pre-PCR area.</li>
+<li>Handle human or animal RNA at the biosafety level your institution requires.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>MilliporeSigma. Universal SYBR Green qPCR protocol (technical document; 2025). <a href="https://www.sigmaaldrich.com/US/en/technical-documents/protocol/genomics/qpcr/sybr-green-qpcr" rel="noopener">https://www.sigmaaldrich.com/US/en/technical-documents/protocol/genomics/qpcr/sybr-green-qpcr</a></li><li>MilliporeSigma. Reverse transcription protocol using SYBR Green dye detection (one-step; technical document; 2023). <a href="https://www.sigmaaldrich.com/technical-documents/protocol/genomics/pcr/reverse-transcription-one-step-sybr-green-i-dye-detection" rel="noopener">https://www.sigmaaldrich.com/technical-documents/protocol/genomics/pcr/reverse-transcription-one-step-sybr-green-i-dye-detection</a></li><li>Thermo Fisher Scientific (Life Technologies). VeriQuest SYBR Green One-Step qRT-PCR Master Mix (2×) brief protocol, product 75705; January 23, 2017. <a href="https://assets.thermofisher.com/TFS-Assets/LSG/manuals/75705B.pdf" rel="noopener">https://assets.thermofisher.com/TFS-Assets/LSG/manuals/75705B.pdf</a></li><li>CASRAI Editorial Board. SYBR Green real-time PCR protocol: setup, cycling and melt curve (secondary guide based on the Thermo Fisher PowerUp SYBR Green user guide); 2026. <a href="https://casrai.org/guides/sybr-green-real-time-pcr-protocol" rel="noopener">https://casrai.org/guides/sybr-green-real-time-pcr-protocol</a></li></ol></main></body></html>

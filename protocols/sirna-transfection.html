@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>siRNA Transfection – Protocol | Protocol World</title>
+<meta name="description" content="Reverse transfection of siRNA with a lipid reagent in a 24-well plate, with dose titration, controls and knockdown validation by RT-qPCR and western blot.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/sirna-transfection.html">
+<meta property="og:type" content="article"><meta property="og:title" content="siRNA Transfection – Protocol World"><meta property="og:description" content="Reverse transfection of siRNA with a lipid reagent in a 24-well plate, with dose titration, controls and knockdown validation by RT-qPCR and western blot."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/sirna-transfection.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "siRNA Transfection", "description": "Reverse transfection of siRNA with a lipid reagent in a 24-well plate, with dose titration, controls and knockdown validation by RT-qPCR and western blot.", "datePublished": "2026-11-28", "keywords": ["siRNA", "transfection", "knockdown", "RNAiMAX", "RNAi", "controls"], "url": "https://protocolworld.github.io/ProtocolWorld/protocols/sirna-transfection.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Thermo Fisher Scientific. RNAiMAX Reverse Transfections (Lipofectamine RNAiMAX protocol page).", "QIAGEN. Guidelines for transfection of siRNA (Transfection Bench Guide).", "QIAGEN. Performing appropriate RNAi control experiments (Transfection Bench Guide).", "Han H (2018). RNA interference to knock down gene expression. Methods Mol Biol 1706:293–302. doi:10.1007/978-1-4939-7471-9_16."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Cell Culture</span><span>Mammalian Cells</span></p>
+<h1>siRNA Transfection</h1>
+<p class="meta">About 1 h hands-on + 24–72 h incubation · 2026-11-28</p>
+<p class="sum">Reverse transfection of siRNA with a lipid reagent in a 24-well plate, with dose titration, controls and knockdown validation by RT-qPCR and western blot.</p>
+<p class="dl"><a href="../uploads/sirna-transfection.docx" download>⬇ Word (.docx)</a><a href="../uploads/sirna-transfection.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To knock down a target gene transiently in cultured mammalian cells by delivering small interfering RNA (siRNA) with a cationic lipid reagent, and to confirm and interpret the knockdown with appropriate controls.</p>
+<h2>Principle</h2>
+<p>A synthetic 21-nucleotide siRNA duplex is loaded into the RNA-induced silencing complex, which cleaves the matching mRNA and lowers protein output. Lipid reagents such as Lipofectamine RNAiMAX package the duplex into complexes that cells take up. In reverse transfection the complexes are formed in the well and the cells are added on top, which saves a day and works well for many adherent lines [1][2]. High siRNA doses cause off-target effects and toxicity, so the lowest effective dose is used, together with negative, positive and mock controls and, ideally, a second independent siRNA [2][3][4].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>siRNA duplexes</td><td>Target-specific siRNA (test 2–4 sequences per gene); resuspend in RNase-free water to 20 µM; avoid more than five freeze–thaw cycles [4]</td></tr><tr><td>Negative control siRNA</td><td>Non-targeting siRNA with no significant homology to any known gene of the host species [3][4]</td></tr><tr><td>Positive control siRNA</td><td>A validated siRNA against an abundant or essential gene (for example UBB) or a cell-death siRNA [3][4]</td></tr><tr><td>Transfection reagent</td><td>Lipofectamine RNAiMAX (Thermo Fisher); 1 µL per 24-well well as the starting amount, range 0.5–1.5 µL [1]</td></tr><tr><td>Opti-MEM I reduced-serum medium</td><td>No serum, no antibiotics; 100 µL per 24-well well for complex formation [1]</td></tr><tr><td>Complete growth medium</td><td>Cell-line specific, serum included, without penicillin–streptomycin during transfection [1][4]</td></tr><tr><td>Cells</td><td>Healthy, low-passage, mycoplasma-free adherent cells, preferably below 80% confluent in the stock flask</td></tr><tr><td>Plates</td><td>Sterile 24-well tissue-culture plates (one well per condition, at least three replicate wells)</td></tr><tr><td>Trypsin–EDTA and PBS</td><td>For detaching and counting cells</td></tr><tr><td>Validation reagents</td><td>RNA isolation kit, reverse transcriptase and qPCR master mix with primers for the target and a reference gene; lysis buffer and antibodies for western blotting [4]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Biosafety cabinet</li>
+<li>CO₂ incubator (37 °C, 5% CO₂)</li>
+<li>Cell counter or hemocytometer</li>
+<li>Multichannel or single-channel micropipettes with filter tips</li>
+<li>Real-time PCR instrument</li>
+<li>Western blot equipment (optional)</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Thaw siRNA on ice, dilute to 20 µM stock if needed, and prepare a master mix for each siRNA with about 10% excess volume [2][4].  (15 min)</li>
+<li>Detach cells, count them, and dilute in complete medium without antibiotics: 500 µL should give 30–50% confluence at 24 h (start near 0.4–1.6 × 10⁵ cells per well) [1][2].  (15 min)</li>
+<li>Pipette 100 µL Opti-MEM I into each well, then add 6 pmol siRNA (0.3 µL of 20 µM stock) per well and mix gently [1].  (5 min)</li>
+<li>Add 1 µL Lipofectamine RNAiMAX to each well, mix gently by rocking the plate, and incubate 10–20 min at room temperature [1].  (10–20 min)</li>
+<li>Add 500 µL of the cell suspension to each well (final volume 600 µL, final siRNA 10 nM) and rock the plate gently to mix [1].  (5 min)</li>
+<li>Incubate at 37 °C, 5% CO₂ for 24–72 h without changing the medium unless the cells look stressed [1].  (24–72 h)</li>
+<li>Inspect cells at 24 h. Positive control wells should show the expected phenotype, such as rounding or death with a cell-death siRNA [1][3][4].  (10 min)</li>
+<li>Harvest cells at 24–72 h: lyse for RNA first, because mRNA falls earlier than protein; lyse a parallel set for protein at later time points [4].  (1–2 h)</li>
+<li>Measure knockdown by RT-qPCR normalized to a reference gene and to the negative control, and by western blot or another protein assay [4].  (4–6 h)</li>
+<li>Confirm that a phenotype is real by repeating with at least one more siRNA against a different region of the same mRNA [3][4].  (repeat)</li>
+<li>To optimize, titrate siRNA over 1–50 nM and RNAiMAX over 0.5–1.5 µL per well, and choose the lowest dose giving good knockdown with healthy cells [1][2][4].  (optimization)</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>Stock siRNA can be aliquoted and stored frozen at −20 °C or below; avoid more than five freeze–thaw cycles [4].</li>
+<li>After step 7 the cells can stay in the incubator for the chosen 24–72 h period.</li>
+<li>Cell lysates and purified RNA can be stored frozen (−80 °C) before qPCR or western blotting.</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>The negative control siRNA leaves target mRNA and protein at the level of mock and untransfected cells.</li>
+<li>The target siRNA lowers mRNA, commonly by 70–90% or more under good conditions; about one in four siRNAs reaches more than 80% knockdown, so several sequences are tested [4].</li>
+<li>The positive control shows clear knockdown or cell death, proving that delivery worked.</li>
+<li>Cells remain well attached and healthy in the negative control and mock wells.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Negative control siRNA (non-targeting) in every experiment [3][4]</li>
+<li>Positive control siRNA (validated target or cell-death siRNA) [3][4]</li>
+<li>Mock transfection: reagent only, no siRNA [3][4]</li>
+<li>Untransfected cells for baseline expression [3]</li>
+<li>A second, independent siRNA against the same target [3][4]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Weak knockdown</td><td>Wrong cell density, inactive siRNA or too little reagent</td><td>Check positive control; titrate siRNA 1–50 nM and RNAiMAX 0.5–1.5 µL; test 2–4 sequences [1][4]</td></tr><tr><td>Cell death or rounding in negative control</td><td>Too much reagent or siRNA, or cells too sparse</td><td>Lower siRNA and reagent; raise cell density; use the lowest effective dose [2]</td></tr><tr><td>mRNA down but protein unchanged</td><td>Long protein half-life or harvest too early</td><td>Extend to 72 h or longer; mRNA and protein levels do not always match [4]</td></tr><tr><td>Phenotype differs between siRNAs</td><td>Off-target effects</td><td>Confirm with a second siRNA, lower the dose, or pool siRNAs [2][3][4]</td></tr><tr><td>Poor transfection in serum-free cultures</td><td>Medium incompatible with the reagent</td><td>Test the medium; use complete medium without antibiotics for plating [1]</td></tr><tr><td>Results vary between plates</td><td>Cell passage, density or mix preparation differ</td><td>Use similar passage, count cells carefully, and prepare master mixes with 10% excess [2]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Wear gloves, a lab coat and eye protection; handle cell lines at the biosafety level your institution requires.</li>
+<li>Use RNase-free water and filter tips to keep siRNA intact; do not use antibiotics in transfection medium [1][4].</li>
+<li>Discard cell culture waste as biohazardous waste (autoclave or bleach); dispose of lysis reagents following institutional chemical waste rules.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Thermo Fisher Scientific. RNAiMAX Reverse Transfections (Lipofectamine RNAiMAX protocol page). <a href="https://www.thermofisher.com/us/en/home/references/protocols/cell-culture/transfection-protocol/rnaimax-reverse-transfections-lipofectamine" rel="noopener">https://www.thermofisher.com/us/en/home/references/protocols/cell-culture/transfection-protocol/rnaimax-reverse-transfections-lipofectamine</a></li><li>QIAGEN. Guidelines for transfection of siRNA (Transfection Bench Guide). <a href="https://www.qiagen.com/au/knowledge-and-support/knowledge-hub/bench-guide/transfection/guidelines-for-transfection/guidelines-for-transfection-of-sirna" rel="noopener">https://www.qiagen.com/au/knowledge-and-support/knowledge-hub/bench-guide/transfection/guidelines-for-transfection/guidelines-for-transfection-of-sirna</a></li><li>QIAGEN. Performing appropriate RNAi control experiments (Transfection Bench Guide). <a href="https://www.qiagen.com/au/knowledge-and-support/knowledge-hub/bench-guide/transfection/guidelines-for-transfection/performing-appropriate-rnai-control-experiments" rel="noopener">https://www.qiagen.com/au/knowledge-and-support/knowledge-hub/bench-guide/transfection/guidelines-for-transfection/performing-appropriate-rnai-control-experiments</a></li><li>Han H (2018). RNA interference to knock down gene expression. Methods Mol Biol 1706:293–302. doi:10.1007/978-1-4939-7471-9_16. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6743327/" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC6743327/</a></li></ol></main></body></html>

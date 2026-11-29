@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Co-Immunoprecipitation – Protocol | Protocol World</title>
+<meta name="description" content="Lyse mammalian cells in a non-denaturing NP-40 buffer with fresh inhibitors, capture a bait with antibody and Protein A/G magnetic beads, wash three times and detect a co-purifying partner by western blot with input, isotype IgG and beads-only controls.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/co-immunoprecipitation.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Co-Immunoprecipitation – Protocol World"><meta property="og:description" content="Lyse mammalian cells in a non-denaturing NP-40 buffer with fresh inhibitors, capture a bait with antibody and Protein A/G magnetic beads, wash three times and detect a co-purifying partner by western blot with input, isotype IgG and beads-only controls."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/co-immunoprecipitation.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Co-Immunoprecipitation", "description": "Lyse mammalian cells in a non-denaturing NP-40 buffer with fresh inhibitors, capture a bait with antibody and Protein A/G magnetic beads, wash three times and detect a co-purifying partner by western blot with input, isotype IgG and beads-only controls.", "datePublished": "2026-11-28", "keywords": "co-immunoprecipitation co-IP protein interaction Protein A/G magnetic beads NP-40 lysis western blot isotype IgG input HEK293T", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/co-immunoprecipitation.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["New England Biolabs. Immunoprecipitation using Protein A/G Magnetic Beads (protocol).", "Besson A. Immunoprecipitation and GST pull-down. Bio-protocol Preprint prep526; 2020.", "Miller A. Co-immunoprecipitation Protocol: Your Practical Guide to Co-IPs. Bitesize Bio; 2014 (updated 2026)."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Protein Analysis</span><span>General Lab Methods</span></p>
+<h1>Co-Immunoprecipitation</h1>
+<p class="meta">2 days (5 h + blot) · 2026-11-28</p>
+<p class="sum">Lyse mammalian cells in a non-denaturing NP-40 buffer with fresh inhibitors, capture a bait with antibody and Protein A/G magnetic beads, wash three times and detect a co-purifying partner by western blot with input, isotype IgG and beads-only controls.</p>
+<p class="dl"><a href="../uploads/co-immunoprecipitation.docx" download>⬇ Word (.docx)</a><a href="../uploads/co-immunoprecipitation.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To capture a bait protein from mammalian cell lysate with a specific antibody and test by immunoblot whether a putative partner co-purifies with it, which supports an interaction in cells.</p>
+<h2>Principle</h2>
+<p>A mild non-denaturing lysis buffer keeps native protein complexes intact. An antibody against the bait binds it, and Protein A/G beads capture the antibody–bait–partner complex. Washes remove unbound proteins; the complex is eluted with SDS sample buffer and resolved by SDS-PAGE and western blotting [1][2][3]. Isotype-matched IgG and input lanes separate specific from non-specific binding [3].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Cultured mammalian cells</td><td>For example HEK293T in a 10 cm dish at 80–90% confluence; one dish per IP condition [2]</td></tr><tr><td>IP lysis buffer</td><td>50 mM HEPES pH 7.5, 150 mM NaCl, 1 mM EDTA, 2.5 mM EGTA, 10% glycerol, 0.1% Tween-20, 1% NP-40 [2]; NEB uses 10 mM Tris pH 7.4, 1% Triton X-100, 0.5% NP-40 [1]</td></tr><tr><td>Inhibitors (add fresh)</td><td>1 mM DTT, 10 mM β-glycerophosphate, 10 mM NaF, 1 mM sodium orthovanadate, 10 µg/mL each leupeptin, aprotinin and pepstatin A, 1 mM PMSF [2]</td></tr><tr><td>Ice-cold PBS</td><td>For washing cells</td></tr><tr><td>Primary antibody to the bait</td><td>1–5 µg per IP [1][2]; plus the same amount of isotype-matched control IgG</td></tr><tr><td>Protein A/G magnetic beads</td><td>25 µL bead suspension per 200 µL lysate (200–500 µg protein) [1]; choose A, G or A/G by antibody species and subclass [3]</td></tr><tr><td>3× SDS loading buffer</td><td>187.5 mM Tris-HCl pH 6.8, 6% SDS, 30% glycerol, 150 mM DTT, 0.03% bromophenol blue [1]</td></tr><tr><td>Western blot reagents</td><td>PVDF or nitrocellulose, PBS with 0.1% Tween-20 (PBST), 10% milk for blocking, 5% milk for antibodies, ECL substrate [2]</td></tr><tr><td>Protein assay reagent</td><td>Bradford or BCA</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Refrigerated microcentrifuge (4 °C)</li>
+<li>Magnetic separation rack</li>
+<li>Tube rotator in a cold room or at 4 °C</li>
+<li>Probe or bath sonicator (optional)</li>
+<li>70 °C heat block</li>
+<li>SDS-PAGE and western transfer equipment, imager</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Grow cells to 80–90% confluence in a 10 cm dish; if the bait or partner is tagged and transfected, harvest 24–48 h after transfection.  (1–2 days)</li>
+<li>Prepare IP lysis buffer, add all inhibitors fresh and keep it on ice [2].  (10 min)</li>
+<li>Rinse the cells with ice-cold PBS and remove it completely.  (5 min)</li>
+<li>Add 800 µL ice-cold IP buffer per 10 cm dish [2], scrape the cells, and rotate the lysate for 30 min at 4 °C [1].  (35 min)</li>
+<li>Optional: sonicate on ice for 10 s at low power [2]; omit it if the complex is fragile [3].  (2 min)</li>
+<li>Clear the lysate at 14,000 rpm (about 16,000 × g) for 5 min at 4 °C and keep the supernatant [2].  (10 min)</li>
+<li>Measure protein and adjust to about 1–2 mg/mL with IP buffer [1][2]; use 500 µg–1 mg per IP [3]. Save 40–80 µg as input [2]; lysate can be frozen at −80 °C [2].  (20 min)</li>
+<li>Optional pre-clear: mix 25 µL beads per 200 µL lysate, rotate 1 h at 4 °C, magnetize 30 s and keep the supernatant [1]; this is often unnecessary for a western readout [3].  (1 h)</li>
+<li>Add 1–5 µg bait antibody to one tube and an equal amount of control IgG to another; rotate 1–3 h at 4 °C (overnight is possible) [1][2][3].  (1–3 h)</li>
+<li>For a monoclonal antibody, an extra 5 µg of rabbit anti-mouse IgG for 30 min can improve capture [1].  (30 min)</li>
+<li>Wash the beads twice in IP buffer, add 25 µL bead suspension per 200 µL lysate (about 60 µL for 500 µL), and rotate 1 h at 4 °C [1].  (1 h)</li>
+<li>Magnetize and save the unbound supernatant for diagnosis if the target is missing [3].</li>
+<li>Wash the beads 3 times with 500 µL cold IP buffer, inverting gently and avoiding vortexing; move beads to a fresh tube on the last wash [1][2][3].  (15 min)</li>
+<li>Elute the beads in 30 µL of 3× SDS loading buffer at 70 °C for 5 min (or boil for 5 min); magnetize and keep the supernatant [1][2].  (10 min)</li>
+<li>Load IP eluates, control IgG IP and input on SDS-PAGE, then transfer to PVDF or nitrocellulose [2].  (3 h)</li>
+<li>Block 1 h in PBST with 10% milk, incubate with the primary antibody overnight at 4 °C, wash 3 × 5 min in PBST, and add secondary for 2 h at room temperature [2].  (overnight + 3 h)</li>
+<li>Develop with ECL. Probe for the bait (IP success) and the partner; use a light-chain-specific or species-different secondary if 50 kDa and 25 kDa antibody bands mask the target [3].</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>Cleared lysate can be frozen at −80 °C before the IP [2].</li>
+<li>The antibody–lysate incubation can run overnight at 4 °C [3].</li>
+<li>The membrane stays in primary antibody overnight at 4 °C [2].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>The bait appears in the specific IP and the input but not in the control IgG IP.</li>
+<li>The partner band appears in the specific IP lane at the expected size and is absent or much weaker in the IgG lane.</li>
+<li>Input lane shows both proteins, confirming they are expressed and detectable.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Input lysate (positive control for detection) [2][3]</li>
+<li>Isotype-matched control IgG IP [3]</li>
+<li>Beads-only control [3]</li>
+<li>Knockout or knockdown lysate, where available, to prove antibody specificity</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Bait not precipitated</td><td>Antibody does not recognize the native protein</td><td>Use an antibody shown to work for IP; test unbound supernatant [3]</td></tr><tr><td>Partner missing</td><td>Lysis or washes too stringent</td><td>Lower detergent or salt; reduce washes; skip sonication [3]</td></tr><tr><td>High background</td><td>Non-specific binding to beads or IgG</td><td>Pre-clear; raise wash stringency; use isotype IgG [1][3]</td></tr><tr><td>Heavy and light chains mask bands</td><td>Eluted antibody co-migrates at 50 and 25 kDa</td><td>Cross-link antibody to beads or use light-chain-specific secondary [3]</td></tr><tr><td>Protein degraded</td><td>Protease or phosphatase activity</td><td>Add fresh inhibitors; keep everything at 4 °C [2][3]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Wear gloves and a lab coat; cell lines may carry pathogens, so follow the biosafety rules of your institution.</li>
+<li>DTT, β-mercaptoethanol, PMSF, sodium orthovanadate and NaF are toxic: handle in a fume hood and dispose of as chemical waste.</li>
+<li>SDS buffer and used beads go to chemical waste; discard cell-contaminated plastics as biohazard waste.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>New England Biolabs. Immunoprecipitation using Protein A/G Magnetic Beads (protocol). <a href="https://www.neb.com/protocols/immunoprecipitation-using-protein-ag-magnetic-beads" rel="noopener">https://www.neb.com/protocols/immunoprecipitation-using-protein-ag-magnetic-beads</a></li><li>Besson A. Immunoprecipitation and GST pull-down. Bio-protocol Preprint prep526; 2020. <a href="https://bio-protocol.org/prep526" rel="noopener">https://bio-protocol.org/prep526</a></li><li>Miller A. Co-immunoprecipitation Protocol: Your Practical Guide to Co-IPs. Bitesize Bio; 2014 (updated 2026). <a href="https://bitesizebio.com/29290/co-immunoprecipitation-protocol/" rel="noopener">https://bitesizebio.com/29290/co-immunoprecipitation-protocol/</a></li></ol></main></body></html>

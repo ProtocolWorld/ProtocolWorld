@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pull-Down with GST-Tagged Proteins – Protocol | Protocol World</title>
+<meta name="description" content="Capture a GST-tagged bait protein on glutathione Sepharose and test which prey proteins from a cell lysate bind it, using GST-only and bare-bead controls and SDS or glutathione elution.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/pull-down-with-gst-tagged-proteins.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Pull-Down with GST-Tagged Proteins – Protocol World"><meta property="og:description" content="Capture a GST-tagged bait protein on glutathione Sepharose and test which prey proteins from a cell lysate bind it, using GST-only and bare-bead controls and SDS or glutathione elution."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/pull-down-with-gst-tagged-proteins.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Pull-Down with GST-Tagged Proteins", "description": "Capture a GST-tagged bait protein on glutathione Sepharose and test which prey proteins from a cell lysate bind it, using GST-only and bare-bead controls and SDS or glutathione elution.", "datePublished": "2026-11-29", "keywords": "GST pull-down glutathione Sepharose GST fusion bait prey protein-protein interaction pGEX IPTG E. coli lysate elution reduced glutathione GST-only control western blot in vitro binding", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/pull-down-with-gst-tagged-proteins.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Jing L (2012). A general protocol for GST pull-down. Bio-protocol 2(2):e177.", "Mushtaq I, Band V, Band H (2021). GST fusion protein pulldown assays. Bio-protocol Preprint prep1297 (not peer reviewed).", "Bridges Lab, University of Michigan School of Public Health (2012). GST pulldown assay. Web protocol.", "Goodson ML, Farboud B, Privalsky ML (2007). An improved high throughput protein-protein interaction assay for nuclear hormone receptors. Nucl Recept Signal 5:e002.", "MilliporeSigma (Cytiva products). Pull-down assays (GST SpinTrap). Technical document.", "Harper S, Speicher DW (2011). Purification of proteins fused to glutathione S-transferase. Methods Mol Biol 681:259–280."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Protein Analysis</span><span>General Lab Methods</span></p>
+<h1>Pull-Down with GST-Tagged Proteins</h1>
+<p class="meta">2 days (about 6 hours hands-on) · 2026-11-29</p>
+<p class="sum">Capture a GST-tagged bait protein on glutathione Sepharose and test which prey proteins from a cell lysate bind it, using GST-only and bare-bead controls and SDS or glutathione elution.</p>
+<p class="dl"><a href="../uploads/pull-down-with-gst-tagged-proteins.docx" download>⬇ Word (.docx)</a><a href="../uploads/pull-down-with-gst-tagged-proteins.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To test whether a protein of interest (the prey) binds a bait protein fused to glutathione S-transferase (GST) by capturing the bait on glutathione resin, incubating it with a cell lysate or purified prey, and detecting what co-purifies by SDS-PAGE and western blotting.</p>
+<h2>Principle</h2>
+<p>GST binds reduced glutathione that is covalently coupled to Sepharose beads, so a GST-bait fusion expressed in E. coli can be immobilized and used as an affinity probe [1][2]. Prey proteins that bind the bait stay on the beads through several washes, while non-binders are removed; bound proteins are released by boiling in SDS sample buffer or competed off with 10 mM reduced glutathione at pH 8.0 [1][4][5]. Because GST itself can bind some proteins, a GST-only control processed in parallel is essential, and beads without any bait show resin background [2][3]. The assay shows in vitro binding only and should be confirmed by an independent method such as co-immunoprecipitation.</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>E. coli BL21 transformed with pGEX-bait and with empty pGEX</td><td>Grow on LB agar with 100 µg/mL ampicillin; the empty vector supplies the GST-only control [1][4]</td></tr><tr><td>LB medium + ampicillin</td><td>LB with 100 µg/mL ampicillin; IPTG stock 1 M, used at 1 mM final [4]</td></tr><tr><td>1× PBS, pH 7.4</td><td>Cold; used to wash cells and resin [1][5]</td></tr><tr><td>Bacterial lysis buffer</td><td>50 mM Tris-HCl pH 7.5, 150 mM NaCl, 0.5% Triton X-100, 1 mM PMSF added fresh; add protease inhibitors (1 mM DTT optional) [2][4]</td></tr><tr><td>Mammalian cell lysis buffer</td><td>50 mM Tris-HCl pH 7.5, 150 mM NaCl, 0.5% Triton X-100, 10 mM NaF, 1 mM sodium orthovanadate, 0.5 mM PMSF and protease inhibitors, ice cold [2]</td></tr><tr><td>Glutathione Sepharose 4B</td><td>50% slurry in PBS; wash out the 20% ethanol storage solution before use [1]</td></tr><tr><td>Elution buffer</td><td>10 mM reduced glutathione in 50 mM Tris-HCl pH 8.0 (0.154 g per 50 mL), made fresh [1][5][6]</td></tr><tr><td>2× SDS sample buffer</td><td>Laemmli buffer with a reducing agent for boil-off elution [1][2]</td></tr><tr><td>Prey source</td><td>One 10 cm dish of cultured cells (about 10⁶–10⁷ cells) in 1 mL lysis buffer, or purified prey protein [3][5]</td></tr><tr><td>Optional additives</td><td>DNase I at 10 µg/mL for viscous lysates; BSA at 100 µg/mL to lower nonspecific binding [1]</td></tr><tr><td>Antibodies and SDS-PAGE reagents</td><td>Anti-prey antibody; anti-GST antibody or Coomassie stain for the bait load</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Shaking incubator (37 °C) and spectrophotometer</li>
+<li>Refrigerated centrifuge (up to 30,000 × g) and microcentrifuge</li>
+<li>Sonicator with microtip</li>
+<li>End-over-end rotator (4 °C room)</li>
+<li>Heat block (95–100 °C)</li>
+<li>SDS-PAGE and western blot equipment</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Inoculate 5 mL LB + ampicillin with BL21 carrying pGEX-bait and, separately, empty pGEX; grow overnight at 37 °C with shaking [4].  (16 h)</li>
+<li>Dilute each culture 1:100 into 100 mL LB + ampicillin and grow at 37 °C to OD₆₀₀ 0.6–0.8 [4].  (2–3 h)</li>
+<li>Induce with 1 mM IPTG for 3 h at 37 °C; for poorly soluble baits use 16 °C for 16 h instead [4]. Reserve 100 µL before and after induction to check expression.  (3 h)</li>
+<li>Harvest at 4,000 × g for 15 min at 4 °C, wash the pellet once in cold PBS, and resuspend in 5 mL bacterial lysis buffer with protease inhibitors [2][4].</li>
+<li>Sonicate on ice in 3 bursts of 20–30 s with cooling between bursts; avoid frothing, which can denature protein [2][4][6].  (5 min)</li>
+<li>Clear the lysate at 20,000–30,000 × g for 20–30 min at 4 °C; keep the supernatant. If it is viscous, add DNase I to 10 µg/mL for 15 min on ice [1][2][4].</li>
+<li>Wash 50 µL of 50% glutathione Sepharose slurry per planned pull-down three times with 10 bed volumes of cold PBS (500 × g, 2–5 min) to remove the ethanol [1].</li>
+<li>Mix cleared bacterial lysate with the washed resin and rock for 1–2 h at 4 °C so that each pull-down receives about 10–20 µg of bait [1][2][3]. Use equimolar GST-only beads.  (1–2 h)</li>
+<li>Pellet at 500 × g for 2 min and wash the beads three times with 10 bed volumes of cold PBS [1]. Resuspend as a 50% slurry in lysis buffer.</li>
+<li>Boil 5 µL of beads in SDS buffer, run SDS-PAGE with Coomassie against BSA standards, and adjust volumes so bait and GST-only beads carry matched amounts [1][2].</li>
+<li>Store coupled beads at 4 °C for up to 2 weeks (add 0.02% sodium azide) or continue directly to the pull-down [2].  (Pause point)</li>
+<li>Wash a 10 cm dish of prey cells twice with ice-cold PBS, add 1 mL ice-cold lysis buffer, rock 15–30 min at 4 °C, scrape, and spin at 14,000 × g for 10 min at 4 °C [3].  (45 min)</li>
+<li>Save 50 µL of cleared lysate as input. Pre-clear the rest with 20–40 µL uncoupled or GST-only beads for 1–2 h at 4 °C, then spin and keep the supernatant [1][3].</li>
+<li>Set up three tubes with 0.5–1 mg of lysate protein each: GST-bait beads, GST-only beads, and uncoupled glutathione beads [2]. Adjust volumes to 1 mL with lysis buffer.</li>
+<li>Rock end over end for 2–3 h at 4 °C (use 30 min for transient interactions) [2][3].  (2–3 h)</li>
+<li>Pellet at 500 × g for 1–2 min at 4 °C and keep the supernatant as the unbound fraction. Wash five to six times with 1 mL ice-cold lysis buffer, rocking 2 min each time [2][3].</li>
+<li>Elute by boiling the beads in 30–40 µL of 2× SDS buffer per 50 µL beads for 5–10 min [1][3]; or elute twice with 50 µL elution buffer for 10 min at room temperature and pool [1][5].</li>
+<li>Run the eluates beside the input (0.5–5% of lysate) on SDS-PAGE, transfer, and probe for the prey; reprobe or stain for GST to confirm equal bait [3].</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>After coupling and washing the beads (step 11): store at 4 °C for up to 2 weeks in PBS with 0.02% sodium azide [2].</li>
+<li>After step 16: save the unbound supernatants at −20 °C to check prey depletion.</li>
+<li>After elution: keep eluates at −20 °C before gel loading.</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>The bait lane shows a prey band that is clearly stronger than in the GST-only and uncoupled-bead lanes.</li>
+<li>The Coomassie or anti-GST signal confirms that bait and GST control were loaded in comparable amounts.</li>
+<li>The input lane shows prey in the starting lysate, which allows a rough estimate of the percentage captured.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>GST-only beads loaded with equimolar GST to reveal binding to the tag</li>
+<li>Uncoupled glutathione beads to reveal binding to the resin</li>
+<li>Input lysate (0.5–5%) to confirm the prey is present</li>
+<li>Unbound fraction to confirm depletion of the prey</li>
+<li>Optional DNase or RNase treatment to rule out nucleic-acid bridging</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Bait is insoluble or degraded</td><td>Inclusion bodies, proteolysis, over-sonication</td><td>Induce at 16–25 °C, keep samples cold, add protease inhibitors, shorten sonication [4][6]</td></tr><tr><td>Little bait on the beads</td><td>Residual ethanol, short binding time, inaccessible tag</td><td>Wash resin well, bind longer, try the tag at the other terminus [1][5]</td></tr><tr><td>Prey band also in GST-only lane</td><td>Prey binds GST or the resin</td><td>Pre-clear lysate, add 100 µg/mL BSA, raise NaCl or detergent in washes [1][5]</td></tr><tr><td>No prey detected</td><td>Weak or transient interaction, washes too stringent, buffer incompatible</td><td>Shorten binding to 30 min, wash less harshly, test another lysis buffer [3][5]</td></tr><tr><td>Viscous lysate or smear</td><td>Released DNA</td><td>Add DNase I to 10 µg/mL [1]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Wear gloves and a lab coat; PMSF is toxic and unstable in water, so add it fresh from an isopropanol or ethanol stock.</li>
+<li>Sodium azide and sodium orthovanadate are toxic; collect solutions containing them as chemical waste.</li>
+<li>Autoclave or bleach E. coli cultures and bacterial lysates before disposal.</li>
+<li>Dispose of acrylamide gels and SDS buffers as chemical waste according to institutional rules.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Jing L (2012). A general protocol for GST pull-down. Bio-protocol 2(2):e177. <a href="https://bio-protocol.org/pdf/bio-protocol177.pdf" rel="noopener">https://bio-protocol.org/pdf/bio-protocol177.pdf</a></li><li>Mushtaq I, Band V, Band H (2021). GST fusion protein pulldown assays. Bio-protocol Preprint prep1297 (not peer reviewed). <a href="https://bio-protocol.org/prep1297" rel="noopener">https://bio-protocol.org/prep1297</a></li><li>Bridges Lab, University of Michigan School of Public Health (2012). GST pulldown assay. Web protocol. <a href="https://bridgeslab.sph.umich.edu/protocols/index.php/GST_Pulldown_Assay" rel="noopener">https://bridgeslab.sph.umich.edu/protocols/index.php/GST_Pulldown_Assay</a></li><li>Goodson ML, Farboud B, Privalsky ML (2007). An improved high throughput protein-protein interaction assay for nuclear hormone receptors. Nucl Recept Signal 5:e002. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1853068/" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC1853068/</a></li><li>MilliporeSigma (Cytiva products). Pull-down assays (GST SpinTrap). Technical document. <a href="https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/enzyme-activity-assays/pull-down-assays" rel="noopener">https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/enzyme-activity-assays/pull-down-assays</a></li><li>Harper S, Speicher DW (2011). Purification of proteins fused to glutathione S-transferase. Methods Mol Biol 681:259–280. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3584333" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC3584333</a></li></ol></main></body></html>

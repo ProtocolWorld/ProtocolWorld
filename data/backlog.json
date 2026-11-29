@@ -10,7 +10,7 @@
   {
    "title": "Transformation of Chemically Competent E. coli by Heat Shock",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
@@ -22,7 +22,7 @@
   {
    "title": "Immunofluorescence Staining of Adherent Mammalian Cells",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
@@ -304,7 +304,7 @@
   {
    "title": "Total RNA Extraction from Cultured Mammalian Cells with TRIzol Reagent",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
@@ -376,7 +376,7 @@
   {
    "title": "Western Blot Detection of Low-Abundance Proteins in Mammalian Cell Lysates",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
@@ -904,7 +904,7 @@
   {
    "title": "RT-qPCR Reaction Setup and Cycling with SYBR Green Detection",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
@@ -934,181 +934,181 @@
   {
    "title": "Bacterial Genomic DNA Isolation for Sequencing",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "C. elegans Thrashing and Locomotion Assay",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "CLIP-seq",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "DNase I Footprinting",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "T Cell Isolation and Activation",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Relative Quantification by the ΔΔCt Method",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Lambda Red Recombineering",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Immunoprecipitation",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Super-Resolution (SIM) Sample Preparation",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "siRNA Transfection",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "16S rRNA Gene PCR and Sequencing",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "C. elegans Chemotaxis Assay",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "Long-Read Sequencing DNA Preparation",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Filter Binding Assay",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "T Cell Proliferation by CFSE Dilution",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Primer Design and Validation for qPCR",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "BAC DNA Preparation",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Co-Immunoprecipitation",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Expansion Microscopy",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "shRNA Lentiviral Knockdown",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Anaerobic Culture Techniques",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "C. elegans Heat Shock Assay",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "Oxford Nanopore Library Preparation",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Kinase Assay with Radioactive ATP",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Regulatory T Cell Suppression Assay",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Digital Droplet PCR (ddPCR)",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Yeast Gap-Repair Cloning",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "Pull-Down with GST-Tagged Proteins",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "RNA FISH (Fluorescence In Situ Hybridization)",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Stable Cell Line Generation",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {

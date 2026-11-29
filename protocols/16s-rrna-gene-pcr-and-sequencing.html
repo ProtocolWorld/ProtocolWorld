@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16S rRNA Gene PCR and Sequencing – Protocol | Protocol World</title>
+<meta name="description" content="Two-step V3–V4 16S rRNA gene amplicon PCR, bead clean-up, dual indexing, pooling and MiSeq 2 × 300 sequencing, with blanks and a mock community.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/16s-rrna-gene-pcr-and-sequencing.html">
+<meta property="og:type" content="article"><meta property="og:title" content="16S rRNA Gene PCR and Sequencing – Protocol World"><meta property="og:description" content="Two-step V3–V4 16S rRNA gene amplicon PCR, bead clean-up, dual indexing, pooling and MiSeq 2 × 300 sequencing, with blanks and a mock community."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/16s-rrna-gene-pcr-and-sequencing.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "16S rRNA Gene PCR and Sequencing", "description": "Two-step V3–V4 16S rRNA gene amplicon PCR, bead clean-up, dual indexing, pooling and MiSeq 2 × 300 sequencing, with blanks and a mock community.", "datePublished": "2026-11-28", "keywords": ["16S rRNA", "V3–V4", "amplicon", "MiSeq", "microbiome", "library preparation"], "url": "https://protocolworld.github.io/ProtocolWorld/protocols/16s-rrna-gene-pcr-and-sequencing.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Illumina, Inc. 16S Metagenomic Sequencing Library Preparation: Preparing 16S Ribosomal RNA Gene Amplicons for the Illumina MiSeq System. Illumina Demonstrated Protocol, Part 15044223 Rev. B (PDF hosted by Harvard Medical School Biopolymers Facility).", "Emory Integrated Genomics Core. Amplicon (16S rRNA) sequencing service description (undated).", "Michigan State University Genomics Core (RTSF). Amplicon/Metagenomics Guide, April 19, 2021."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Microbiology</span><span>E. coli &amp; Bacteria</span></p>
+<h1>16S rRNA Gene PCR and Sequencing</h1>
+<p class="meta">About 2 days library preparation + MiSeq run (about 65 h) · 2026-11-28</p>
+<p class="sum">Two-step V3–V4 16S rRNA gene amplicon PCR, bead clean-up, dual indexing, pooling and MiSeq 2 × 300 sequencing, with blanks and a mock community.</p>
+<p class="dl"><a href="../uploads/16s-rrna-gene-pcr-and-sequencing.docx" download>⬇ Word (.docx)</a><a href="../uploads/16s-rrna-gene-pcr-and-sequencing.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To profile bacterial communities, or confirm bacterial identity in a sample, by amplifying the V3–V4 region of the 16S rRNA gene, adding dual indices and sequencing the pooled library on an Illumina MiSeq.</p>
+<h2>Principle</h2>
+<p>The 16S rRNA gene has conserved regions that bind universal primers and hypervariable regions that differ between taxa. A first PCR with primers for the V3–V4 region carrying Illumina overhang adapters produces a roughly 550 bp product; a second, limited-cycle PCR adds unique i7 and i5 index pairs and the flow cell adapters (final library about 630 bp). AMPure XP beads remove primers and primer dimers, libraries are quantified by fluorescence, normalized and pooled, and then sequenced as paired 2 × 300 bp reads [1][2][3]. Negative and mock-community controls reveal contamination and bias [3].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Template DNA</td><td>Bacterial genomic DNA or community DNA (for example from a DNeasy PowerSoil Pro kit), diluted to 5 ng/µL in 10 mM Tris-HCl pH 8.5 [1][2]</td></tr><tr><td>Amplicon PCR primers (V3–V4)</td><td>Forward: 5′-TCGTCGGCAGCGTCAGATGTGTATAAGAGACAG-CCTACGGGNGGCWGCAG-3′; reverse: 5′-GTCTCGTGGGCTCGGAGATGTGTATAAGAGACAG-GGACTACHVGGGTATCTAATCC-3′; 1 µM working stock each [1]</td></tr><tr><td>2× KAPA HiFi HotStart ReadyMix</td><td>High-fidelity polymerase master mix for both PCR steps [1]</td></tr><tr><td>AMPure XP beads</td><td>Beckman Coulter; bring to room temperature and mix well before use [1]</td></tr><tr><td>80% ethanol</td><td>Freshly prepared on the day from absolute ethanol and nuclease-free water [1]</td></tr><tr><td>10 mM Tris-HCl pH 8.5</td><td>Elution and dilution buffer [1]</td></tr><tr><td>Nextera XT Index Kit</td><td>N7xx and S5xx indices (96-sample kit FC-131–1002, or 24-sample kit FC-131–1001) [1]</td></tr><tr><td>Fluorometric dsDNA assay</td><td>For library quantification; optional Agilent Bioanalyzer DNA 1000 chip for size check [1]</td></tr><tr><td>MiSeq reagent kit v3 (600 cycles)</td><td>Paired-end 2 × 300 bp; with PhiX control v3 and HT1 hybridization buffer; 0.2 N NaOH made fresh [1]</td></tr><tr><td>Controls</td><td>No-template control (water), extraction blank, and a mock community such as ZymoBIOMICS Microbial Community DNA Standard [3]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Thermal cycler</li>
+<li>Magnetic stand for 96-well plates or tubes</li>
+<li>Fluorometer</li>
+<li>Bioanalyzer or similar fragment analyzer (optional)</li>
+<li>Illumina MiSeq</li>
+<li>Separate pre-PCR and post-PCR work areas with dedicated pipettes and filter tips</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Work in a clean pre-PCR area. Dilute each DNA sample to 5 ng/µL in 10 mM Tris-HCl pH 8.5 and include a water no-template control [1][3].  (20 min)</li>
+<li>Set up each 25 µL amplicon PCR: 2.5 µL DNA (12.5 ng), 5 µL forward primer (1 µM), 5 µL reverse primer (1 µM), 12.5 µL 2× KAPA HiFi ReadyMix [1].  (20 min)</li>
+<li>Run: 95 °C 3 min; 25 cycles of 95 °C 30 s, 55 °C 30 s, 72 °C 30 s; then 72 °C 5 min and hold at 4 °C [1].  (about 1.5 h)</li>
+<li>Check 1–2 µL of a few reactions on a 1–1.5% agarose gel or Bioanalyzer: expect a band of about 550 bp with primer overhangs, and none in the no-template control [1][3].  (45 min)</li>
+<li>Clean-up 1: add 20 µL AMPure XP beads to 25 µL PCR product (0.8×), mix, incubate 5 min at room temperature, and place on the magnet for 2 min [1].  (15 min)</li>
+<li>Discard the supernatant, wash twice with 200 µL fresh 80% ethanol for 30 s each, remove all ethanol, and air-dry about 10 min without over-drying [1].  (15 min)</li>
+<li>Remove from the magnet, elute in 52.5 µL 10 mM Tris-HCl pH 8.5 for 2 min, return to the magnet, and transfer 50 µL of supernatant to a new plate [1].  (10 min)</li>
+<li>Index PCR (50 µL): 5 µL cleaned amplicon, 5 µL Nextera XT N7xx index, 5 µL S5xx index, 25 µL 2× KAPA HiFi ReadyMix, 10 µL PCR-grade water [1].  (20 min)</li>
+<li>Cycle: 95 °C 3 min; 8 cycles of 95 °C 30 s, 55 °C 30 s, 72 °C 30 s; then 72 °C 5 min and hold at 4 °C. Use a unique index pair per sample [1].  (about 1 h)</li>
+<li>Clean-up 2: add 56 µL AMPure XP beads to 50 µL index PCR (1.12×); incubate 5 min, magnet 2 min, wash twice with 200 µL 80% ethanol, air-dry about 10 min [1].  (30 min)</li>
+<li>Elute in 27.5 µL 10 mM Tris-HCl pH 8.5 for 2 min and transfer 25 µL of the final library to a new tube; expect about 630 bp [1][2].  (10 min)</li>
+<li>Optional: run 1 µL of a 1:50 dilution on a Bioanalyzer DNA 1000 chip to confirm the library size and the absence of primer dimers [1].  (45 min)</li>
+<li>Quantify each library by fluorometry and convert to nM: (ng/µL) ÷ (660 g/mol × average bp) × 10⁶. Example: 15 ng/µL at 500 bp = 45 nM [1].  (30 min)</li>
+<li>Dilute each library to 4 nM in 10 mM Tris-HCl pH 8.5 and pool 5 µL of each into one tube. Aim for more than 100,000 reads per sample [1][2].  (20 min)</li>
+<li>Denature: mix 5 µL of the 4 nM pool with 5 µL of fresh 0.2 N NaOH, incubate 5 min, add 990 µL cold HT1 to 10 µL of this to give 20 pM [1].  (15 min)</li>
+<li>Dilute to a 4 pM loading concentration (120 µL of 20 pM + 480 µL HT1); core facilities often load 6–8 pM, so follow your sequencing facility [1][2].  (10 min)</li>
+<li>Prepare PhiX in the same way, mix 30 µL of denatured PhiX with 570 µL of library (5%), heat at 96 °C for 2 min, and chill on ice-water for 5 min [1].  (20 min)</li>
+<li>Load onto a MiSeq v3 (600-cycle) cartridge and run paired-end 2 × 300 bp. Because 16S amplicons have low diversity, facilities often use 20% PhiX [1][2][3].  (about 65 h)</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>After the first clean-up (step 7) the cleaned amplicon can be stored at −20 °C for up to one week [1].</li>
+<li>The final libraries (step 11) can be stored at −20 °C before quantification and pooling.</li>
+<li>Diluted, denatured libraries should be loaded immediately and not stored.</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>Amplicon PCR gives a single band of about 550 bp (with overhangs); the no-template control shows no band [1].</li>
+<li>Final indexed libraries are about 630 bp on a Bioanalyzer trace with little or no peak below 200 bp [1][2].</li>
+<li>A good MiSeq run gives more than 20 million reads, so more than 100,000 reads per sample when 96 libraries are pooled [1][2].</li>
+<li>The mock community returns the expected taxa; blanks and no-template controls yield very few reads.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>No-template control (water) at the amplicon PCR step [3]</li>
+<li>Extraction blank carried through all steps</li>
+<li>Mock community DNA standard as positive control [3]</li>
+<li>Unique index pairs per sample [1]</li>
+<li>PhiX spike-in for run quality and diversity balance [1][2]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>No band after amplicon PCR</td><td>Inhibitors or too little DNA</td><td>Use cleaner or more concentrated DNA, dilute out inhibitors, or optimize the primary PCR; run a gel to check [1][3]</td></tr><tr><td>Band in the no-template control</td><td>Reagent or carry-over contamination</td><td>Clean surfaces with 10% bleach, use fresh reagents and keep pre- and post-PCR areas separate [1]</td></tr><tr><td>Primer dimers after clean-up</td><td>Bead ratio too high or carry-over primers</td><td>Repeat the bead clean-up at the stated ratio; do not reuse beads [1]</td></tr><tr><td>Low library yield</td><td>Over-dried beads or ethanol carry-over</td><td>Air-dry only until the pellet loses its shine; remove all ethanol [1]</td></tr><tr><td>Low cluster density or poor run quality</td><td>Wrong loading concentration or low diversity</td><td>Re-quantify; adjust loading (4–8 pM) and raise PhiX to 20% [1][2][3]</td></tr><tr><td>Reads in blanks match skin or reagent taxa</td><td>Kit or environmental contamination</td><td>Subtract blank taxa in analysis; use clean-room habits, dedicated pipettes and filter tips</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Wear gloves, lab coat and eye protection; handle environmental or clinical samples at the biosafety level your institution requires.</li>
+<li>Sodium hydroxide (0.2 N) is corrosive; avoid skin and eye contact and make it fresh [1].</li>
+<li>Ethidium bromide or other gel stains require appropriate handling and disposal; dispose of used MiSeq reagent cartridges and waste following Illumina and institutional rules.</li>
+<li>Collect bleach-cleaning waste and chemical waste according to local regulations.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Illumina, Inc. 16S Metagenomic Sequencing Library Preparation: Preparing 16S Ribosomal RNA Gene Amplicons for the Illumina MiSeq System. Illumina Demonstrated Protocol, Part 15044223 Rev. B (PDF hosted by Harvard Medical School Biopolymers Facility). <a href="https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf" rel="noopener">https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf</a></li><li>Emory Integrated Genomics Core. Amplicon (16S rRNA) sequencing service description (undated). <a href="https://www.cores.emory.edu/ecgc/_includes/documents/sections/resources/amplicon-16s-metagenomics.pdf" rel="noopener">https://www.cores.emory.edu/ecgc/_includes/documents/sections/resources/amplicon-16s-metagenomics.pdf</a></li><li>Michigan State University Genomics Core (RTSF). Amplicon/Metagenomics Guide, April 19, 2021. <a href="https://rtsf.natsci.msu.edu/sites/_rtsf/assets/File/amplicon_guide_website_20210416.pdf" rel="noopener">https://rtsf.natsci.msu.edu/sites/_rtsf/assets/File/amplicon_guide_website_20210416.pdf</a></li></ol></main></body></html>

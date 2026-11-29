@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relative Quantification by the ΔΔCt Method – Protocol | Protocol World</title>
+<meta name="description" content="Quantify gene expression changes by real-time RT-qPCR: check RNA quality, validate primer efficiency and reference genes, then compute ΔCt, ΔΔCt and 2^(−ΔΔCt) fold change with error propagation, following MIQE reporting, with a worked example from the original paper.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/relative-quantification-by-the-ddct-method.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Relative Quantification by the ΔΔCt Method – Protocol World"><meta property="og:description" content="Quantify gene expression changes by real-time RT-qPCR: check RNA quality, validate primer efficiency and reference genes, then compute ΔCt, ΔΔCt and 2^(−ΔΔCt) fold change with error propagation, following MIQE reporting, with a worked example from the original paper."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/relative-quantification-by-the-ddct-method.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Relative Quantification by the ΔΔCt Method", "description": "Quantify gene expression changes by real-time RT-qPCR: check RNA quality, validate primer efficiency and reference genes, then compute ΔCt, ΔΔCt and 2^(−ΔΔCt) fold change with error propagation, following MIQE reporting, with a worked example from the original paper.", "datePublished": "2026-11-28", "keywords": "ddCt delta delta Ct 2^-ddCt relative quantification qPCR RT-qPCR reference gene normalization primer efficiency MIQE gene expression fold change Livak", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/relative-quantification-by-the-ddct-method.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Livak KJ, Schmittgen TD. Analysis of relative gene expression data using real-time quantitative PCR and the 2^(−ΔΔCT) method. Methods. 2001;25(4):402–408. doi:10.1006/meth.2001.1262.", "Bustin SA, Benes V, Garson JA, et al. The MIQE guidelines: minimum information for publication of quantitative real-time PCR experiments. Clin Chem. 2009;55(4):611–622. doi:10.1373/clinchem.2008.112797.", "Taylor SC, Mrkusich EM. The state of RT-quantitative PCR: firsthand observations of implementation of minimum information for the publication of quantitative real-time PCR experiments (MIQE). J Mol Microbiol Biotechnol. 2014;24:46–52. doi:10.1159/000356189."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Molecular Biology</span><span>General Lab Methods</span></p>
+<h1>Relative Quantification by the ΔΔCt Method</h1>
+<p class="meta">1 day (plus 1 day for primer validation) · 2026-11-28</p>
+<p class="sum">Quantify gene expression changes by real-time RT-qPCR: check RNA quality, validate primer efficiency and reference genes, then compute ΔCt, ΔΔCt and 2^(−ΔΔCt) fold change with error propagation, following MIQE reporting, with a worked example from the original paper.</p>
+<p class="dl"><a href="../uploads/relative-quantification-by-the-ddct-method.docx" download>⬇ Word (.docx)</a><a href="../uploads/relative-quantification-by-the-ddct-method.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To measure how much the expression of a target gene changes between treated and control samples by real-time RT-qPCR, normalized to a validated reference gene, and to report the fold change with its error.</p>
+<h2>Principle</h2>
+<p>During the exponential phase of PCR, the cycle at which fluorescence crosses a fixed threshold (Ct) falls by about one cycle for every doubling of starting template. If target and reference amplify with similar efficiency, the difference between their Ct values (ΔCt) is a normalized measure of target amount. Comparing ΔCt in a treated sample with ΔCt in a calibrator gives ΔΔCt, and fold change is 2^(−ΔΔCt) [1]. The equation holds only when efficiencies are close to each other, the reference gene is not affected by the treatment, and the RNA and reaction are of good quality [1][2][3].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Total RNA</td><td>A260/A280 of at least 1.8, A260/A230 of at least 2.0, RQI or RIN of at least 7; DNase-treated [3]</td></tr><tr><td>Reverse transcription kit</td><td>Random hexamers plus oligo(dT) and an RNase H-containing enzyme; same RNA amount and volume in every reaction [3]</td></tr><tr><td>Pooled cDNA</td><td>Equal portions of every treatment, for the dilution series [3]</td></tr><tr><td>Primer pairs</td><td>Target and 2–3 reference genes; amplicons 80–200 bp, designed for annealing at 60 °C [3]</td></tr><tr><td>qPCR master mix</td><td>SYBR Green or probe chemistry, at the reaction volume in the kit manual</td></tr><tr><td>Nuclease-free water</td><td>For dilutions and no-template controls</td></tr><tr><td>Optical plates and seals</td><td>Compatible with the instrument</td></tr><tr><td>RNase-free filter tips</td><td>Avoid tips and tubes exposed to the lab bench [3]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Real-time PCR instrument with analysis software</li>
+<li>Microcentrifuge and plate spinner</li>
+<li>Spectrophotometer and RNA integrity analyzer</li>
+<li>Calibrated pipettes</li>
+<li>Spreadsheet or statistics software</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Freeze tissue immediately or lyse cultured cells directly in the plate. Keep samples frozen until homogenized, because thawing degrades RNA unevenly [3].</li>
+<li>Check RNA purity (A260/A280 of at least 1.8, A260/A230 of at least 2.0) and integrity (RQI or RIN of at least 7). DNase-treat the RNA [3].  (1 h)</li>
+<li>Reverse transcribe the same amount of RNA, in the same volume, for every sample. Prepare a no-RT control for each RNA until it is shown to be DNA-free [2][3].  (1.5 h)</li>
+<li>Design primers with an amplicon of 80–200 bp and annealing near 60 °C. Verify specificity by gel or sequencing, since a single melt peak does not prove the right product [3].</li>
+<li>Choose 6–10 candidate reference genes from the literature for your organism and tissue. Do not assume GAPDH, β-actin, tubulin or 18S rRNA are stable [1][3].</li>
+<li>Run the candidates on cDNA from every treatment group and rank them with geNorm, NormFinder or BestKeeper. Keep the 2–3 most stable genes [3].  (2 h)</li>
+<li>Pool cDNA from all treatments. Make an 8-point dilution series with 8-fold steps for strong targets, 4-fold for medium and 2-fold for weak ones [3].</li>
+<li>Run every primer pair on the dilution series in triplicate, with a no-template control on each plate [2].  (2 h)</li>
+<li>Plot Ct against log10 input. Efficiency = 10^(−1/slope) − 1; report slope, y-intercept, r² and the linear range [2]. A slope near −3.32 means about 100% efficiency.</li>
+<li>Validate the ΔΔCt assumption: for the target and reference, plot ΔCt against log10 template amount. A slope near zero means similar efficiencies (0.0471 in the original paper) [1].</li>
+<li>If the efficiencies differ, redesign the primers or switch to a standard-curve or efficiency-corrected method instead of ΔΔCt [1][2].</li>
+<li>Dilute test cDNA so every sample falls inside the validated linear range. Test for inhibition with a dilution series or a spike-in [2][3].</li>
+<li>Plate each sample&#x27;s target and reference genes on the same plate, with at least three technical replicates (the paper used six) and a no-template control [1][2].  (30 min)</li>
+<li>Run the plate. Set one threshold in the exponential phase for all samples and genes, and note the Cq-determination method. Treat Ct values above 40 with suspicion [2].  (1.5 h)</li>
+<li>Check melt curves (SYBR Green) and the no-template and no-RT wells. Remove outliers by a rule set before the run and report them [2].</li>
+<li>Average the technical-replicate Ct values and record each standard deviation [1].</li>
+<li>Compute ΔCt = Ct(target) − Ct(reference) for every sample [1].</li>
+<li>Choose the calibrator (the untreated control, or time zero in a time course). Compute ΔΔCt = ΔCt(sample) − ΔCt(calibrator) [1].</li>
+<li>Fold change = 2^(−ΔΔCt). The calibrator gives 1 by definition [1].</li>
+<li>Propagate error: s = √(s₁² + s₂²) for each difference. Report the range as 2^−(ΔΔCt + s) to 2^−(ΔΔCt − s); it is asymmetric because the scale is exponential [1].</li>
+<li>Run statistics on linear-scale values (2^(−Ct) or fold change), not raw Ct means. Use several biological replicates; technical replicates cannot replace them [1][3].</li>
+<li>Report the MIQE items: RNA quality, RT and qPCR conditions, primer sequences, efficiency data, reference genes, replicates, Cq method and analysis software [2].</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>After RNA extraction (step 2): store RNA at −80 °C [3].</li>
+<li>After reverse transcription (step 3): store cDNA at −20 °C until the qPCR run [3].</li>
+<li>After the run (step 14): save the raw fluorescence file and the analysis settings together [2].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>A standard curve for each primer pair with a slope near −3.32, high r² and a stated linear range [2].</li>
+<li>No amplification (or a Ct far above the samples) in no-template and no-RT wells [2].</li>
+<li>A worked example from the original paper: c-myc against GAPDH, kidney against brain. Brain ΔCt = 30.49 − 23.63 = 6.86 ± 0.17 and kidney ΔCt = 27.03 − 22.66 = 4.37 ± 0.10 [1].</li>
+<li>ΔΔCt = 4.37 − 6.86 = −2.49, so fold change = 2^2.49 ≈ 5.6; with the calibrator&#x27;s own error included (s = √(0.10² + 0.17²) ≈ 0.20) the range is 2^2.30 to 2^2.70, or about 4.9–6.5 [1].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>No-template control on every plate [2]</li>
+<li>No-RT control for each RNA when DNA contamination has not been excluded [2]</li>
+<li>A calibrator sample and a validated reference gene (two or three preferred) [3]</li>
+<li>Dilution series for every primer pair, with inhibition testing [2][3]</li>
+<li>Technical replicates of each reaction, and several biological replicates [1][2]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Efficiency far from 100% or r² low</td><td>Poor primers, inhibitors or pipetting errors</td><td>Redesign primers, adjust annealing temperature using a gradient, clean the RNA and dilute the cDNA [2][3]</td></tr><tr><td>Target and reference slopes differ</td><td>Different efficiencies</td><td>Redesign primers or use an efficiency-corrected method instead of ΔΔCt [1]</td></tr><tr><td>Reference gene Ct shifts with treatment</td><td>Gene is regulated by the treatment</td><td>Test other candidates; the paper&#x27;s example found GAPDH unsuitable and β2-microglobulin stable in serum-stimulated cells [1][3]</td></tr><tr><td>Amplification in no-template wells</td><td>Contamination or primer dimers</td><td>Replace reagents, clean the bench, use filter tips and check melt curves [2]</td></tr><tr><td>Late or inconsistent Ct values</td><td>Low RNA purity, varying RNA input to RT</td><td>Normalize the RNA and RT volumes; check A260/A280 and A260/A230 and RNA integrity [3]</td></tr><tr><td>Very large error range</td><td>Too few replicates or exponentiation of noisy Ct values</td><td>Add biological replicates; compute statistics on linear values [1]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>SYBR Green and ethidium bromide are DNA-binding dyes; wear gloves and dispose of waste per institutional rules.</li>
+<li>Handle RNA with RNase-free technique and wear gloves to protect it.</li>
+<li>Dispose of used plates and tubes as chemical or biological waste according to the origin of the samples.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Livak KJ, Schmittgen TD. Analysis of relative gene expression data using real-time quantitative PCR and the 2^(−ΔΔCT) method. Methods. 2001;25(4):402–408. doi:10.1006/meth.2001.1262. <a href="https://www.ffclrp.usp.br/divulgacao/emu/real_time/referencias/Delta-Delata%20Ct%20Methods_Livak.pdf" rel="noopener">https://www.ffclrp.usp.br/divulgacao/emu/real_time/referencias/Delta-Delata%20Ct%20Methods_Livak.pdf</a></li><li>Bustin SA, Benes V, Garson JA, et al. The MIQE guidelines: minimum information for publication of quantitative real-time PCR experiments. Clin Chem. 2009;55(4):611–622. doi:10.1373/clinchem.2008.112797. <a href="https://www.chem.ucla.edu/dept/Faculty/merchant/pdf/MIQE%20paper.pdf" rel="noopener">https://www.chem.ucla.edu/dept/Faculty/merchant/pdf/MIQE%20paper.pdf</a></li><li>Taylor SC, Mrkusich EM. The state of RT-quantitative PCR: firsthand observations of implementation of minimum information for the publication of quantitative real-time PCR experiments (MIQE). J Mol Microbiol Biotechnol. 2014;24:46–52. doi:10.1159/000356189. <a href="https://gene-quantification.de/taylor-mrkusich-rt-qpcr-miqe-2014.pdf" rel="noopener">https://gene-quantification.de/taylor-mrkusich-rt-qpcr-miqe-2014.pdf</a></li></ol></main></body></html>

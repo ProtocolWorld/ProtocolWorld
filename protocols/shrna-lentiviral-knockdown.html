@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>shRNA Lentiviral Knockdown – Protocol | Protocol World</title>
+<meta name="description" content="Package pLKO.1 shRNA lentivirus in HEK293T cells by PEI transfection with psPAX2 and pMD2.G, harvest and filter at 48 and 72 h, transduce target cells with polybrene, select with puromycin by kill curve and validate knockdown by qPCR and western blot.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/shrna-lentiviral-knockdown.html">
+<meta property="og:type" content="article"><meta property="og:title" content="shRNA Lentiviral Knockdown – Protocol World"><meta property="og:description" content="Package pLKO.1 shRNA lentivirus in HEK293T cells by PEI transfection with psPAX2 and pMD2.G, harvest and filter at 48 and 72 h, transduce target cells with polybrene, select with puromycin by kill curve and validate knockdown by qPCR and western blot."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/shrna-lentiviral-knockdown.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "shRNA Lentiviral Knockdown", "description": "Package pLKO.1 shRNA lentivirus in HEK293T cells by PEI transfection with psPAX2 and pMD2.G, harvest and filter at 48 and 72 h, transduce target cells with polybrene, select with puromycin by kill curve and validate knockdown by qPCR and western blot.", "datePublished": "2026-11-28", "keywords": "shRNA lentivirus knockdown pLKO.1 HEK293T psPAX2 pMD2.G PEI polybrene puromycin kill curve transduction", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/shrna-lentiviral-knockdown.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Addgene. Lentivirus Production Protocol (PEI transfection of 293T cells). Last reviewed August 2, 2023.", "Addgene. pLKO.1 – TRC Cloning Vector protocol (Addgene plasmid 10878; version 1.0, December 2006).", "Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint prep1294; 2021.", "RNAi Core Facility, Academia Sinica. Lentivirus infection protocol, version 3 (2005).", "RNAi Core Facility, Academia Sinica. Puromycin kill curve (2014 hands-on workshop)."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Cell Culture</span><span>Mammalian Cells</span></p>
+<h1>shRNA Lentiviral Knockdown</h1>
+<p class="meta">about 10 days (about 6 h hands-on) · 2026-11-28</p>
+<p class="sum">Package pLKO.1 shRNA lentivirus in HEK293T cells by PEI transfection with psPAX2 and pMD2.G, harvest and filter at 48 and 72 h, transduce target cells with polybrene, select with puromycin by kill curve and validate knockdown by qPCR and western blot.</p>
+<p class="dl"><a href="../uploads/shrna-lentiviral-knockdown.docx" download>⬇ Word (.docx)</a><a href="../uploads/shrna-lentiviral-knockdown.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To produce replication-incompetent lentiviral particles carrying a pLKO.1 puromycin-selectable shRNA, transduce cultured mammalian cells, select stable pools and confirm reduced target expression.</p>
+<h2>Principle</h2>
+<p>An shRNA is expressed from the U6 promoter of the pLKO.1 vector. HEK293T cells are co-transfected with this transfer plasmid and the second-generation packaging plasmid psPAX2 and the envelope plasmid pMD2.G, so they release VSV-G–pseudotyped particles into the medium [1][2]. The particles integrate the shRNA and a puromycin resistance gene into target cells; polybrene improves infection, and puromycin removes untransduced cells. Knockdown is measured by RT-qPCR and western blot after the mRNA and protein have turned over [2][4].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Packaging cells</td><td>HEK293T below passage 15, in DMEM + 10% FBS without antibiotics [1]</td></tr><tr><td>Plasmids (endotoxin-free)</td><td>pLKO.1-puro carrying your shRNA (about 7.6 µg, 1.64 pmol), psPAX2 (Addgene 12260; 9.2 µg, 1.3 pmol), pMD2.G (Addgene 12259; 2.8 µg, 0.72 pmol) per 10 cm dish [1][2]</td></tr><tr><td>Control vectors</td><td>Non-targeting pLKO.1 scramble shRNA (Addgene 1864) and empty or control pLKO.1 (Addgene 10879) [2]</td></tr><tr><td>Transfection reagent</td><td>Linear PEI (MW 25,000), 1 mg/mL in water, neutralized and filtered; DNA:PEI = 1:3 by mass (about 59 µL for the DNA amounts above) [1]</td></tr><tr><td>Opti-MEM or OptiPro SFM</td><td>Serum-free medium for complexes: DNA in 500 µL, PEI in the remaining volume to 1 mL total per dish [1]</td></tr><tr><td>Polybrene</td><td>Stock 8 mg/mL in water; use 8 µg/mL final. Use protamine sulfate if cells are polybrene-sensitive [2][4]</td></tr><tr><td>Puromycin</td><td>Stock 50 mg/mL in water, 0.22 µm filtered, −20 °C aliquots; working dose from a kill curve (about 1–10 µg/mL, usually 2–5 µg/mL) [2][4][5]</td></tr><tr><td>Syringe filters and tubes</td><td>0.45 µm low-protein-binding PES filters (do not use 0.2 µm); polypropylene tubes [1][2]</td></tr><tr><td>Bleach</td><td>Fresh 10% bleach in a waste container for liquid waste [2]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Biosafety cabinet (BSL-2 practice)</li>
+<li>CO₂ incubator (37 °C, 5% CO₂)</li>
+<li>Centrifuge (swinging bucket with sealed buckets)</li>
+<li>10 cm dishes and 6 cm dishes</li>
+<li>−80 °C freezer</li>
+<li>qPCR instrument and western blot equipment for validation</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Day 0: seed 3.8 × 10⁶ HEK293T cells per 10 cm dish in 10 mL DMEM + 10% FBS without antibiotics. Incubate about 20 h to 70–80% confluence [1].  (20 h)</li>
+<li>Day 1: mix 7.6 µg pLKO.1-shRNA, 9.2 µg psPAX2 and 2.8 µg pMD2.G in Opti-MEM to 500 µL. Dilute about 59 µL of 1 mg/mL PEI in 441 µL Opti-MEM [1].  (15 min)</li>
+<li>Add the PEI mixture to the DNA, mix gently, and incubate 12–15 min at room temperature. Add the 1 mL complex dropwise to the dish and swirl [1].  (20 min)</li>
+<li>Day 2, about 18 h later: replace the medium with 10 mL fresh DMEM + 10% FBS. Treat all material as lentiviral biohazard from this point [1][2].  (18 h)</li>
+<li>Day 3, 48 h after transfection: collect the 10 mL supernatant into polypropylene tubes and store at 4 °C. Add 10 mL fresh medium to the dish [1].  (10 min)</li>
+<li>Day 4, 72 h: collect the second harvest and pool with the first. Spin 2,100 × g for 5 min to remove cells, then filter through 0.45 µm PES [1].  (20 min)</li>
+<li>Aliquot (0.5–1 mL) into labeled cryovials, snap-freeze, and store at −80 °C. Avoid repeated freeze–thaw cycles [1].  (15 min)</li>
+<li>Kill curve (in parallel): plate untransduced target cells and test puromycin from 0 to 8 µg/mL; choose the lowest dose that kills all cells in 3–5 days [2][5].  (3–5 days)</li>
+<li>Seed target cells in 6 cm dishes the day before so they are about 70% confluent at infection, in 6 mL medium [2][4].  (overnight)</li>
+<li>Thaw virus on ice. Add polybrene to 8 µg/mL and virus: 0.1 mL for low MOI, 0.5–1 mL for high MOI per 6 cm dish. Include non-targeting and uninfected dishes [2][4].  (15 min)</li>
+<li>Incubate overnight at 37 °C. If the cells look unhealthy, shorten exposure to 4–6 h. Change to fresh medium 24 h after infection [2][4].  (16–24 h)</li>
+<li>Start selection no earlier than 24 h after infection: add puromycin at the kill-curve dose and refresh it every 2–3 days. Keep an uninfected puromycin control [2][4].  (3–5 days)</li>
+<li>When the uninfected control is dead, expand the resistant pool in lower puromycin. Do not let pools grow past confluence [2].  (3–7 days)</li>
+<li>Validate: harvest for RT-qPCR at 3 days or more and western blot at 4 days or more after infection; compare with the non-targeting control [2][4].  (1–2 days)</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>After clarification and filtration: virus can be stored at 4 °C for a few days or at −80 °C long term [1][2].</li>
+<li>After selection: freeze stocks of the stable pool in liquid nitrogen before long-term culture.</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>Most untransduced cells die within 3–5 days of puromycin; the transduced pool reaches confluence within 1–2 weeks.</li>
+<li>At least one of two or three independent hairpins reduces target mRNA and protein compared with the non-targeting control.</li>
+<li>Functional titer, if measured, gives a clear dilution at which about 20–30% of cells survive selection (one integration per cell) [3].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Non-targeting shRNA (pLKO.1 scramble) and empty or control pLKO.1 vector transduced in parallel</li>
+<li>Two or three independent shRNAs per target, plus a rescue construct when possible</li>
+<li>Uninfected cells treated with puromycin, to confirm selection</li>
+<li>Polybrene-only well when titering</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Low viral titer</td><td>Unhealthy or high-passage HEK293T, poor transfection, or DNA ratio</td><td>Use cells below passage 15, a fresh PEI batch (test 1:1 to 1:6), and a healthy 70–80% culture [1]</td></tr><tr><td>Target cells die after infection</td><td>Polybrene or virus toxicity</td><td>Use protamine sulfate or shorten exposure to 4–6 h [2][4]</td></tr><tr><td>No puromycin-resistant cells</td><td>Too much puromycin or too little virus</td><td>Redo the kill curve; use 0.5–1 mL virus for high MOI and begin selection after 24 h [2]</td></tr><tr><td>Weak knockdown</td><td>Poor hairpin or measured too early</td><td>Test several hairpins; assess qPCR at 3 days or more and protein at 4 days or more [2][4]</td></tr><tr><td>Low titer after freezing</td><td>Repeated freeze–thaw or 0.2 µm filter</td><td>Aliquot, thaw once, and use 0.45 µm filters [1][2]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Lentiviral work requires BSL-2 practice and approval from your institutional biosafety committee; wear a lab coat, gloves and eye protection and use plastic pipettes only [2].</li>
+<li>Decontaminate liquid waste with at least 10% bleach and autoclave solid waste as biohazardous waste [2].</li>
+<li>Use sealed centrifuge buckets; do not use sharps when handling virus if avoidable.</li>
+<li>Puromycin is toxic and polybrene is irritating; handle with gloves and discard as chemical waste.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Addgene. Lentivirus Production Protocol (PEI transfection of 293T cells). Last reviewed August 2, 2023. <a href="https://www.addgene.org/protocols/lentivirus-production/" rel="noopener">https://www.addgene.org/protocols/lentivirus-production/</a></li><li>Addgene. pLKO.1 – TRC Cloning Vector protocol (Addgene plasmid 10878; version 1.0, December 2006). <a href="https://www.addgene.org/protocols/plko/" rel="noopener">https://www.addgene.org/protocols/plko/</a></li><li>Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint prep1294; 2021. <a href="https://bio-protocol.org/prep1294" rel="noopener">https://bio-protocol.org/prep1294</a></li><li>RNAi Core Facility, Academia Sinica. Lentivirus infection protocol, version 3 (2005). <a href="https://rnai.genmed.sinica.edu.tw/file/download_protocols/3_LentivirusInfectionV3.pdf" rel="noopener">https://rnai.genmed.sinica.edu.tw/file/download_protocols/3_LentivirusInfectionV3.pdf</a></li><li>RNAi Core Facility, Academia Sinica. Puromycin kill curve (2014 hands-on workshop). <a href="https://rnai.genmed.sinica.edu.tw/file/workshop/2014hands-on/3.Puromycin%20kill%20curve.pdf" rel="noopener">https://rnai.genmed.sinica.edu.tw/file/workshop/2014hands-on/3.Puromycin%20kill%20curve.pdf</a></li></ol></main></body></html>
