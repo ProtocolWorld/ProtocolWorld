@@ -1,3 +1,106 @@
 {
- "pending": []
+  "pending": [
+    {
+      "title": "Yeast Culture and Media Preparation",
+      "category": "Microbiology",
+      "organism": "Yeast",
+      "date": "2026-11-29",
+      "duration": "2 h media + 1–3 days growth",
+      "summary": "Prepare YPD, YPAD, SD, SC and drop-out media and grow Saccharomyces cerevisiae: autoclaving and plate pouring, streaking, starter and log-phase cultures, aeration, OD600 monitoring, freezer stocks, petite and ade2 checks.",
+      "keywords": "yeast culture media preparation YPD YPAD SC drop-out synthetic complete Saccharomyces cerevisiae plates glycerol stock log phase OD600 petite ade2 YNB agar",
+      "sources": [
+        {
+          "citation": "Sherman F. Getting started with yeast. Methods Enzymol. 2002;350:3–41 (copy dated 2003).",
+          "link": "https://urmcpublic-lb1.urmc.rochester.edu/MediaLibraries/URMCMedia/biochemistry-biophysics/documents/Getting-Started-With-Yeast.pdf"
+        },
+        {
+          "citation": "Yeast media recipes. Laboratory protocol page, normalesup.org (author not stated).",
+          "link": "https://www.normalesup.org/~vorgogoz/protocols/yeast-protocols/Yeast-Media_Recipes.htm"
+        },
+        {
+          "citation": "Growing yeast. Course protocol, Salisbury University (adapted from Gustavus Adolphus College; cites Kaiser, Michaelis, Mitchell. Methods in Yeast Genetics, CSHL Press, 1994).",
+          "link": "https://faculty.salisbury.edu/~flerickson/Growing%20yeast.htm"
+        },
+        {
+          "citation": "Tomko Laboratory, Florida State University. Yeast idiosyncrasies (handout).",
+          "link": "https://med.fsu.edu/sites/default/files/userFiles/file/Tomko/Yeast%20Idiosyncracies.pdf"
+        },
+        {
+          "citation": "MilliporeSigma. Yeast growth protocols (technical document).",
+          "link": "https://www.sigmaaldrich.com/technical-documents/protocols/biology/yeast-growth-protocols.html"
+        }
+      ],
+      "word_file": "uploads/yeast-culture-and-media-preparation.docx",
+      "pptx_file": "uploads/yeast-culture-and-media-preparation.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "C. elegans Starvation Survival Assay",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-11-29",
+      "duration": "1 day set-up + 2–4 weeks of sampling",
+      "summary": "Measure how long C. elegans L1 larvae survive without food: hypochlorite synchronization, hatching and arrest in S-basal or M9, time-course sampling, recovery on OP50 and scoring development to L3 or later.",
+      "keywords": "C. elegans starvation survival L1 arrest hypochlorite S-basal M9 daf-16 daf-2 synchronization OP50 recovery survival curve nutrient stress",
+      "sources": [
+        {
+          "citation": "Hibshman JD, Webster AK, Baugh LR. Liquid-culture protocols for synchronous starvation, growth, dauer formation, and dietary restriction of Caenorhabditis elegans. STAR Protoc. 2021;2(1):100276. (DOI 10.1016/j.xpro.2020.100276)",
+          "link": "https://dukespace.lib.duke.edu/items/4af50621-e4d8-4f7e-b303-33be23fc1f07"
+        },
+        {
+          "citation": "Baugh LR. To grow or not to grow: nutritional control of development during Caenorhabditis elegans L1 arrest. Genetics. 2013;194(3):539–555.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3697962"
+        },
+        {
+          "citation": "Cui M, Wang Y, Cavaleri J, Kelson T, Teng Y, Han M. Starvation-induced stress response is critically impacted by ceramide levels in Caenorhabditis elegans. Genetics. 2017;205(2):775–785.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5289851"
+        },
+        {
+          "citation": "Behra S, Dadsena S, Babu KR. Short-term L1 arrest duration does not significantly alter organismal phenotypes in synchronized Caenorhabditis elegans populations. microPublication Biology. 2026. DOI 10.17912/micropub.biology.002215.",
+          "link": "https://www.micropublication.org/static/jats/micropub-biology-002215.xml"
+        },
+        {
+          "citation": "Rodriguez Ayala F, Cogliati S, Bauman C, et al. Culturing bacteria from Caenorhabditis elegans gut to assess colonization proficiency. Bio-protocol. 2017;7(12):e2345.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8410375"
+        }
+      ],
+      "word_file": "uploads/c-elegans-starvation-survival-assay.docx",
+      "pptx_file": "uploads/c-elegans-starvation-survival-assay.pptx",
+      "staged_dir": "review/2026-11-29/"
+    },
+    {
+      "title": "PacBio HiFi Library Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-11-29",
+      "duration": "6–7 h (one working day)",
+      "summary": "Build a size-selected SMRTbell library from high-molecular-weight DNA with the SMRTbell prep kit 3.0: input QC, Megaruptor shearing, repair and A-tailing, adapter ligation, nuclease treatment, size selection and QC for HiFi long-read sequencing.",
+      "keywords": "PacBio HiFi library preparation SMRTbell prep kit 3.0 long-read sequencing Megaruptor shearing size selection AMPure PB Femto Pulse high molecular weight DNA Revio Sequel IIe",
+      "sources": [
+        {
+          "citation": "Pacific Biosciences. Procedure & checklist: preparing whole genome and metagenome libraries using SMRTbell prep kit 3.0. Document 102-166-600 REV02, March 2023 (copy hosted by the NCI Center for Cancer Research).",
+          "link": "https://crtp.ccr.cancer.gov/wp-content/uploads/2023/10/Procedure-checklist-Preparing-whole-genome-and-metagenome-libraries-using-SMRTbell-prep-kit-3.0.pdf"
+        },
+        {
+          "citation": "Natali C, Ciofi C. PacBio SMRTbell library preparation using kit 3.0. protocols.io; 2025–2026.",
+          "link": "https://www.protocols.io/view/pacbio-smrtbell-library-preparation-using-kit-3-0-hgvgb3w3x.pdf"
+        },
+        {
+          "citation": "Dhillon H, Lambert C, Fanslow C, Zhu L, Wenger A, Baybayan P, Korlach J. Simplified and robust library construction for high-throughput HiFi sequencing for human variant detection (poster). Pacific Biosciences; ASHG 2021.",
+          "link": "https://www.pacb.com/wp-content/uploads/Dhillon_ASHG_2021.pdf"
+        },
+        {
+          "citation": "Arizona Genomics Institute. Long reads are getting longer – again! University of Arizona; January 2023.",
+          "link": "https://genome.arizona.edu/news/2023/01/long-reads-are-getting-longer-%E2%80%93-again"
+        },
+        {
+          "citation": "Pacific Biosciences. Procedure & checklist: amplifying genomic DNA for SMRTbell library preparation and HiFi sequencing. Document 103-648-000 REV06.",
+          "link": "https://pacb.com/wp-content/uploads/Procedure-checklist-Amplifying-genomic-DNA-for-SMRTbell-library-preparation-and-HiFi-sequencing.pdf"
+        }
+      ],
+      "word_file": "uploads/pacbio-hifi-library-preparation.docx",
+      "pptx_file": "uploads/pacbio-hifi-library-preparation.pptx",
+      "staged_dir": "review/2026-11-29/"
+    }
+  ]
 }
