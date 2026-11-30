@@ -16,6 +16,29 @@ site = json.load(open("data/site.json"))
 BASE = site.get("site_url", "https://srshovon69-source.github.io/protocolworld").rstrip("/")
 protos = json.load(open("data/protocols.json"))["protocols"]
 esc = lambda s: html.escape(str(s or ""), quote=True)
+def short_desc(t, n=155):
+    t = re.sub(r"\s+", " ", str(t or "")).strip()
+    if len(t) <= n: return t
+    cut = t[:n]
+    k = max(cut.rfind(". "), cut.rfind("; "))
+    if k >= 80: return cut[:k + 1].rstrip(" ;")
+    return cut[:cut.rfind(" ")].rstrip(" ,;:–-") + "…"
+def page_title(t):
+    for fmt in ("{t} Protocol – Step-by-Step Method | Protocol World", "{t} – Protocol | Protocol World", "{t} | Protocol World"):
+        full = fmt.format(t=t)
+        if len(full) <= 62: return full
+    return t
+ICONS = ('<link rel="icon" type="image/png" sizes="48x48" href="{b}/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="{b}/assets/favicon-192.png">'
+         '<link rel="apple-touch-icon" href="{b}/assets/apple-touch-icon.png"><meta name="theme-color" content="#7d1428">'
+         '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">')
+def social(title, desc, url, typ="article"):
+    return (f'<meta property="og:type" content="{typ}"><meta property="og:site_name" content="Protocol World"><meta property="og:locale" content="en_US">'
+            f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
+            f'<meta property="og:image" content="{BASE}/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{BASE}/assets/og-image.png">')
+def crumbs(items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(items, 1)]}
 slug_of = lambda p: os.path.splitext(os.path.basename(p["word_file"]))[0] if p.get("word_file") else None
 
 def body_from_docx(path, title, keep_refs=False):
@@ -69,7 +92,7 @@ CSS = ("@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond
  ".dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}"
  ".tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}"
  "th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}"
- ".src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}")
+ ".crumb{font-size:.85rem;color:var(--muted)}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}")
 os.makedirs("protocols", exist_ok=True)
 urls = [(BASE + "/", datetime.date.today().isoformat()), (BASE + "/protocols/", datetime.date.today().isoformat())]
 items = []
@@ -79,20 +102,28 @@ for p in protos:
     url = f"{BASE}/protocols/{slug}.html"
     desc = p.get("summary", "")
     srcs = [s for s in p.get("sources", []) if s.get("citation")]
-    ld = {"@context": "https://schema.org", "@type": "TechArticle", "headline": p["title"], "description": desc,
-          "datePublished": p.get("date", ""), "keywords": p.get("keywords", ""), "url": url,
-          "totalTime": "", "publisher": {"@type": "Organization", "name": "Protocol World", "url": BASE + "/"},
+    pdesc = short_desc(desc)
+    org = {"@type": "Organization", "name": "Protocol World", "url": BASE + "/", "logo": {"@type": "ImageObject", "url": BASE + "/assets/favicon-192.png"}}
+    ld = {"@context": "https://schema.org", "@type": "TechArticle", "headline": p["title"][:110], "name": p["title"], "description": desc,
+          "abstract": desc, "datePublished": p.get("date", ""), "dateModified": p.get("date", ""), "keywords": p.get("keywords", ""), "url": url,
+          "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "inLanguage": "en", "isAccessibleForFree": True,
+          "image": BASE + "/assets/og-image.png", "articleSection": p.get("category", ""), "about": p.get("organism", ""),
+          "author": org, "publisher": org,
+          "encoding": [{"@type": "MediaObject", "contentUrl": f"{BASE}/{p['word_file']}", "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"},
+                       {"@type": "MediaObject", "contentUrl": f"{BASE}/{p['pptx_file']}", "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}],
           "citation": [s["citation"] for s in srcs]}
     ld = {k: v for k, v in ld.items() if v}
+    bc = crumbs([("Protocol World", BASE + "/"), ("All protocols", BASE + "/protocols/"), (p["title"], url)])
     refs = "".join(f"<li>{esc(s['citation'])}" + (f' <a href="{esc(s["link"])}" rel="noopener">{esc(s["link"])}</a>' if s.get("link") else "") + "</li>" for s in srcs)
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(p['title'])} – Protocol | Protocol World</title>
-<meta name="description" content="{esc(desc[:280])}">
+<title>{esc(page_title(p['title']))}</title>
+<meta name="description" content="{esc(pdesc)}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="article"><meta property="og:title" content="{esc(p['title'])} – Protocol World"><meta property="og:description" content="{esc(desc[:280])}"><meta property="og:url" content="{url}">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
+{ICONS.format(b=BASE)}
+{social(page_title(p['title']), pdesc, url)}
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(bc, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
 <div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
-<main><p class="tags"><span>{esc(p.get('category',''))}</span><span>{esc(p.get('organism',''))}</span></p>
+<main><nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Protocols</a> › {esc(p["title"])}</nav><p class="tags"><span>{esc(p.get('category',''))}</span><span>{esc(p.get('organism',''))}</span></p>
 <h1>{esc(p['title'])}</h1>
 <p class="meta">{esc(p.get('duration',''))} · {esc(p.get('date',''))}</p>
 <p class="sum">{esc(desc)}</p>
@@ -103,10 +134,21 @@ for p in protos:
     urls.append((url, p.get("date") or datetime.date.today().isoformat()))
     items.append((p["title"], slug, desc))
 
-li = "".join(f'<li><a href="{s}.html">{esc(t)}</a> – {esc(d)}</li>' for t, s, d in sorted(items))
-open("protocols/index.html", "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All experimental biology protocols | Protocol World</title>
-<meta name="description" content="Index of all Protocol World experimental biology protocols, each with Word and PowerPoint downloads and cited sources.">
-<link rel="canonical" href="{BASE}/protocols/"><style>{CSS}</style></head><body><div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a></div><main><h1>All protocols</h1><ul>{li}</ul></main></body></html>""")
+li = "".join(f'<li><a href="{s}.html">{esc(t)}</a> – {esc(short_desc(d, 140))}</li>' for t, s, d in sorted(items))
+idx_title = "All Experimental Biology Protocols | Protocol World"
+idx_desc = f"Browse {len(items)} fully cited experimental biology protocols with step-by-step methods and downloadable Word and PowerPoint files."
+idx_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "All protocols", "url": BASE + "/protocols/", "description": idx_desc,
+          "isPartOf": {"@type": "WebSite", "name": "Protocol World", "url": BASE + "/"},
+          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+              {"@type": "ListItem", "position": i, "url": f"{BASE}/protocols/{sl}.html", "name": t} for i, (t, sl, _) in enumerate(sorted(items), 1)]}}
+open("protocols/index.html", "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{idx_title}</title>
+<meta name="description" content="{esc(idx_desc)}">
+<link rel="canonical" href="{BASE}/protocols/">
+{ICONS.format(b=BASE)}
+{social(idx_title, idx_desc, BASE + "/protocols/", "website")}
+<script type="application/ld+json">{json.dumps(idx_ld, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(crumbs([("Protocol World", BASE + "/"), ("All protocols", BASE + "/protocols/")]), ensure_ascii=False)}</script><style>{CSS}</style></head><body><div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a></div><main><h1>All protocols</h1><p class="meta">{len(items)} protocols, each with Word and PowerPoint downloads and cited sources.</p><ul>{li}</ul></main></body></html>""")
+open("404.html", "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | Protocol World</title><meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="{BASE}/assets/favicon-48.png"><style>{CSS}</style></head><body><div class="top"><a href="{BASE}/">← Protocol World</a><a href="{BASE}/protocols/">All protocols</a></div><main><h1>Page not found</h1><p>That page does not exist. Try the <a href="{BASE}/protocols/">list of all protocols</a> or go back to the <a href="{BASE}/">home page</a>.</p></main></body></html>""")
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
