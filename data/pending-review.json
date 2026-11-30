@@ -1,406 +1,406 @@
 {
- "pending": [
-  {
-   "title": "C. elegans RNA Extraction",
-   "category": "Model Organisms",
-   "organism": "C. elegans",
-   "date": "2026-11-30",
-   "duration": "3–4 h",
-   "summary": "Total RNA isolation from C. elegans: M9 washing, TRIzol lysis with liquid-nitrogen freeze–thaw cycles, chloroform phase separation, isopropanol precipitation, 75% ethanol washes, TURBO DNase treatment, quality control, troubleshooting.",
-   "keywords": "C. elegans RNA extraction TRIzol freeze-thaw nematode total RNA worms M9 DNase RIN qPCR RNA-seq",
-   "sources": [
+  "pending": [
     {
-     "citation": "He F. Total RNA extraction from C. elegans. Bio-protocol. 2011;1(6):e47.",
-     "link": "https://bio-protocol.org/pdf/bio-protocol47.pdf"
+      "title": "C. elegans RNA Extraction",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-11-30",
+      "duration": "3–4 h",
+      "summary": "Total RNA isolation from C. elegans: M9 washing, TRIzol lysis with liquid-nitrogen freeze–thaw cycles, chloroform phase separation, isopropanol precipitation, 75% ethanol washes, TURBO DNase treatment, quality control, troubleshooting.",
+      "keywords": "C. elegans RNA extraction TRIzol freeze-thaw nematode total RNA worms M9 DNase RIN qPCR RNA-seq",
+      "sources": [
+        {
+          "citation": "He F. Total RNA extraction from C. elegans. Bio-protocol. 2011;1(6):e47.",
+          "link": "https://bio-protocol.org/pdf/bio-protocol47.pdf"
+        },
+        {
+          "citation": "Riccio C. Extracting total RNA from Caenorhabditis elegans using phase-lock gel separation tubes. protocols.io. 2019.",
+          "link": "https://www.protocols.io/view/extracting-total-rna-from-caenorhabditis-elegans-u-5sug6ew.pdf"
+        },
+        {
+          "citation": "Kieninger M. RNA extraction from nematodes using Trizol. protocols.io. 2025.",
+          "link": "https://www.protocols.io/view/rna-extraction-from-nematodes-using-trizol-g2jkbyckx.html"
+        },
+        {
+          "citation": "Jiang L, Li L, Kang P, Yu H, Nie SP, Xie MY, Gong J. Inappropriateness of RNAlater to preserve Caenorhabditis elegans for RNA extraction. MethodsX. 2019;6:2460–2467.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838534"
+        },
+        {
+          "citation": "Oxford Nanopore Technologies. Worm (Caenorhabditis elegans) RNA. Extraction method document, v1, 2019.",
+          "link": "https://nanoporetech.com/document/extraction-method/c-elegans-rna"
+        }
+      ],
+      "word_file": "uploads/c-elegans-rna-extraction.docx",
+      "pptx_file": "uploads/c-elegans-rna-extraction.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Riccio C. Extracting total RNA from Caenorhabditis elegans using phase-lock gel separation tubes. protocols.io. 2019.",
-     "link": "https://www.protocols.io/view/extracting-total-rna-from-caenorhabditis-elegans-u-5sug6ew.pdf"
+      "title": "Library Quantification by qPCR",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "2.5–3 h",
+      "summary": "KAPA SYBR FAST qPCR quantification of Illumina libraries: six-point 452 bp standard curve, library dilutions, 20 µL reactions, cycling, acceptance criteria, size correction and pooling.",
+      "keywords": "library quantification qPCR KAPA Illumina NGS sequencing standard curve fragment size nM pooling adapter dimers",
+      "sources": [
+        {
+          "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Kit Instructions for Use, version 14.",
+          "link": "https://n-genetics.com/files/co/Documents/manual/kapa_32125.pdf"
+        },
+        {
+          "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Technical Guide, v3.20, 2020.",
+          "link": "https://www.n-genetics.com/files/co/Documents/technicaldata/kapa_17225.pdf"
+        },
+        {
+          "citation": "Emory Integrated Genomics Core. EIGC.010: 7900HT System KAPA qPCR standard operating procedure, 2020.",
+          "link": "https://www.cores.emory.edu/ecgc/_includes/documents/sections/resources/eigc.010_-kapa-qpcr-7900ht-system.pdf"
+        }
+      ],
+      "word_file": "uploads/library-quantification-by-qpcr.docx",
+      "pptx_file": "uploads/library-quantification-by-qpcr.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Kieninger M. RNA extraction from nematodes using Trizol. protocols.io. 2025.",
-     "link": "https://www.protocols.io/view/rna-extraction-from-nematodes-using-trizol-g2jkbyckx.html"
+      "title": "GTPase Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "3–4 h",
+      "summary": "Malachite green GTPase assay: phosphate-free buffers, 120 µL reactions at 37 °C, EDTA-quenched time points, KH2PO4 standard curve, A650 readout, rate and Km/kcat calculation, controls and pitfalls.",
+      "keywords": "GTPase assay GTP hydrolysis malachite green phosphate release kinetics kcat Km EDTA standard curve",
+      "sources": [
+        {
+          "citation": "Clinton RW, Bauer BL, Mears JA. Affinity purification and functional characterization of dynamin-related protein 1. Methods Mol Biol. 2020;2159:41–53.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8018536"
+        },
+        {
+          "citation": "Abcam. GTPase Assay Kit (ab270553) protocol booklet, version 2d, 2020.",
+          "link": "https://content.abcam.com/content/dam/abcam/product/documents/270/ab270553/GTPase-assay-kit-protocol-book-v2d-ab270553%20(website).pdf"
+        },
+        {
+          "citation": "Updegrove TB, Ramamurthi KS. NTP hydrolysis (NTPase activity assay). Bio-protocol Preprint. 2021;prep1281.",
+          "link": "https://bio-protocol.org/prep1281"
+        },
+        {
+          "citation": "Cytoskeleton, Inc. ATPase/GTPase ELIPA Biochem Kit (BK051/BK052) manual, version 6.0.",
+          "link": "https://www.cytoskeleton.com/download/b2461f91f9512f064427d07333e29fa54397cd7b/datasheet-BK051-52-bk051.pdf"
+        }
+      ],
+      "word_file": "uploads/gtpase-assay.docx",
+      "pptx_file": "uploads/gtpase-assay.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Jiang L, Li L, Kang P, Yu H, Nie SP, Xie MY, Gong J. Inappropriateness of RNAlater to preserve Caenorhabditis elegans for RNA extraction. MethodsX. 2019;6:2460–2467.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838534"
+      "title": "Cytotoxicity Assay (Chromium Release)",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-30",
+      "duration": "1 day + overnight",
+      "summary": "Total release of 51Cr from pre-labeled target cells measures killing by cytotoxic T or NK cells: labeling, E:T titration, spontaneous and maximum release controls, LumaPlate counting, % specific lysis, radiation safety.",
+      "keywords": "chromium release assay 51Cr cytotoxicity CTL NK cells killing E:T ratio specific lysis spontaneous release LumaPlate immunology",
+      "sources": [
+        {
+          "citation": "Baumgaertner P, Speiser DE, Romero P, Rufer N, Hebeisen M. Chromium-51 (51Cr) release assay to assess human T cells for functional avidity and tumor cell recognition. Bio-protocol. 2016;6(16):e1906.",
+          "link": "https://bio-protocol.org/pdf/Bio-protocol1906.pdf"
+        },
+        {
+          "citation": "Williams E. Chromium release assay: the old school way of testing cytotoxic T cells. Bitesize Bio. 2017 (updated 2025).",
+          "link": "https://bitesizebio.com/28981/chromium-release-assay/"
+        },
+        {
+          "citation": "Yang Y, Liu D. Cr51 release assay to detect cytotoxic activity of CAR-T and CAR-NK cells. Dongfang Liu laboratory protocols, Rutgers New Jersey Medical School. 2019.",
+          "link": "https://njms.rutgers.edu/departments/labs/dongfang/lab_protocols.php"
+        }
+      ],
+      "word_file": "uploads/cytotoxicity-assay-chromium-release.docx",
+      "pptx_file": "uploads/cytotoxicity-assay-chromium-release.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Oxford Nanopore Technologies. Worm (Caenorhabditis elegans) RNA. Extraction method document, v1, 2019.",
-     "link": "https://nanoporetech.com/document/extraction-method/c-elegans-rna"
+      "title": "Denaturing Urea-PAGE of Nucleic Acids",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "4–5 h",
+      "summary": "Size separation of RNA and DNA on 8 M urea polyacrylamide gels: gel recipes by percentage, pre-run, formamide loading buffer, denaturation, running at 45–55 °C, dye migration, staining and troubleshooting.",
+      "keywords": "urea PAGE denaturing polyacrylamide gel RNA DNA oligonucleotide TBE formamide loading buffer single-nucleotide resolution xylene cyanol",
+      "sources": [
+        {
+          "citation": "Summer H, Grämer R, Dröge P. Denaturing urea polyacrylamide gel electrophoresis (urea PAGE). J Vis Exp. 2009;(32):1485.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329804"
+        },
+        {
+          "citation": "Adachi H, Yu Y-T. Purification of radiolabeled RNA products using denaturing gel electrophoresis. Curr Protoc Mol Biol. 2014;105:4.20.1–4.20.13.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3934013"
+        },
+        {
+          "citation": "Ganguly DR, Behle A. Denaturing PAGE for resolving RNA. protocols.io. 2020.",
+          "link": "https://www.protocols.io/view/denaturing-page-for-resolving-rna-bj8rkrv6.pdf"
+        },
+        {
+          "citation": "Cold Spring Harbor Protocols. Separation of RNA according to size: electrophoresis of RNA through denaturing urea polyacrylamide gels (abstract; Molecular Cloning collection). 2021.",
+          "link": "https://cshprotocols.cshlp.org/content/2021/1/pdb.prot101766.short"
+        }
+      ],
+      "word_file": "uploads/denaturing-urea-page-of-nucleic-acids.docx",
+      "pptx_file": "uploads/denaturing-urea-page-of-nucleic-acids.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Retroviral Production and Transduction",
+      "category": "Cloning & CRISPR",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-30",
+      "duration": "5–10 days",
+      "summary": "VSV-G pseudotyped retrovirus production in HEK293T cells (three-plasmid transfection), harvest and filtration, polybrene spinfection of target cells, antibiotic selection, titer estimate and BSL-2 safety.",
+      "keywords": "retrovirus production transduction HEK293T VSV-G MLV polybrene spinfection puromycin selection packaging plasmid BSL-2 gene delivery",
+      "sources": [
+        {
+          "citation": "Pear WS, Scott ML, Nolan GP. Rapid production of high titer, helper-free retroviruses using transient transfection. Nolan laboratory protocol, Stanford University.",
+          "link": "https://web.stanford.edu/group/nolan/_OldWebsite/protocols/pro_helper_free.html"
+        },
+        {
+          "citation": "Pear WS, Nolan GP, Scott ML, Baltimore D. Production of high-titer helper-free retroviruses by transient transfection. Proc Natl Acad Sci USA. 1993;90(18):8392–8396.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC47362"
+        },
+        {
+          "citation": "Ghoochani A, Abu-Remaileh M. Virus production and transduction protocol for retroviral plasmids. protocols.io. 2025 (last modified 2026).",
+          "link": "https://www.protocols.io/view/virus-production-and-transduction-protocol-for-ret-g43dbyyi7.pdf"
+        },
+        {
+          "citation": "McGee MC, August A, Huang W. High-efficiency retroviral transduction for type 1 regulatory T cell differentiation. Bio-protocol. 2022;12(17):e4499.",
+          "link": "https://www.bio-protocol.org/e4499"
+        },
+        {
+          "citation": "Nolan laboratory, Stanford University. Helper-dependent retrovirus protocol (Phoenix producer cell lines).",
+          "link": "https://web.stanford.edu/group/nolan/_OldWebsite/protocols/pro_helper_dep.html"
+        }
+      ],
+      "word_file": "uploads/retroviral-production-and-transduction.docx",
+      "pptx_file": "uploads/retroviral-production-and-transduction.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "FLAG Immunoprecipitation",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "4–5 h (plus optional overnight binding)",
+      "summary": "Capture of FLAG-tagged proteins from mammalian cell lysate on anti-FLAG M2 agarose: mild Triton lysis, bead binding, TBS washes, and native 3× FLAG peptide, acid or SDS elution, with controls and troubleshooting.",
+      "keywords": "FLAG immunoprecipitation M2 agarose 3xFLAG peptide pull-down epitope tag co-IP lysis elution western blot",
+      "sources": [
+        {
+          "citation": "MilliporeSigma. Immunoprecipitation of FLAG fusion proteins using monoclonal antibody affinity gels (web protocol, vendor mirror; accessed 2026-11-30).",
+          "link": "https://wwwqws.sigmaaldrich.com/technical-documents/protocol/protein-biology/protein-purification/flag-immuno-precipitation-protocol"
+        },
+        {
+          "citation": "Gerace E, Moazed D. Affinity pull-down of proteins using anti-FLAG M2 agarose beads. Methods Enzymol. 2015;559:99–110.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4794115"
+        },
+        {
+          "citation": "Sigma-Aldrich. ANTI-FLAG M2 Affinity Gel, Technical Bulletin MB-925 (product A2220; host: UTEP lab SOP page).",
+          "link": "https://utminers.utep.edu/rbernal/Resources/SOPs/Documents/FLAG_agarose_protocol.pdf"
+        },
+        {
+          "citation": "MilliporeSigma. EZview Red ANTI-FLAG M2 Affinity Gel (F2426), Technical Bulletin F2426bul, Rev. 12/21.",
+          "link": "https://perfqws.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/313/073/f2426bul-ms.pdf"
+        }
+      ],
+      "word_file": "uploads/flag-immunoprecipitation.docx",
+      "pptx_file": "uploads/flag-immunoprecipitation.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Immuno-FISH",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "2 days (about 9 h hands-on)",
+      "summary": "Combined immunofluorescence and DNA FISH on adherent cells: antibody staining, post-fixation, RNase, NaOH denaturation, probe hybridization, stringent SSC washes, detection, imaging and co-localization controls.",
+      "keywords": "immuno-FISH immunoFISH immunofluorescence DNA FISH probe hybridization denaturation formamide SSC co-localization",
+      "sources": [
+        {
+          "citation": "National Cancer Institute, Section of Cancer Genomics. Immunocytochemistry followed by FISH (Version 2). 2013.",
+          "link": "https://ccr.cancer.gov/sites/default/files/immunocytochemistry_followed_by_fish_version_2.pdf"
+        },
+        {
+          "citation": "Cesare AJ, Heaphy CM, O'Sullivan RJ. Visualization of telomere integrity and function in vitro and in vivo using immunofluorescence techniques. Curr Protoc Cytom. 2015;73:12.40.1–12.40.31. doi:10.1002/0471142956.cy1240s73.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4862373"
+        },
+        {
+          "citation": "Beh TT, MacKinnon RN, Kalitsis P. Active centromere and chromosome identification in fixed cell lines. Mol Cytogenet. 2016;9:28. doi:10.1186/s13039-016-0236-x.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4804480"
+        },
+        {
+          "citation": "Genet MD, Cartwright IM, Kato TA. Direct DNA and PNA probe binding to telomeric regions without classical in situ hybridization. Mol Cytogenet. 2013;6:42. doi:10.1186/1755-8166-6-42.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3852893"
+        },
+        {
+          "citation": "Rossiello F, Fumagalli M, d'Adda di Fagagna F. ImmunoFISH for adherent cultured mammalian cells. Bio-protocol. 2013;3(24):e999 (abstract consulted). doi:10.21769/BioProtoc.999.",
+          "link": "https://bio-protocol.org/e999"
+        }
+      ],
+      "word_file": "uploads/immuno-fish.docx",
+      "pptx_file": "uploads/immuno-fish.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Nocodazole Mitotic Arrest",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-30",
+      "duration": "1–2 days (12–18 h drug exposure)",
+      "summary": "Mitotic arrest of mammalian cells with nocodazole (50–100 ng/mL, 12–18 h), optional thymidine pre-block, mitotic shake-off, release, and pH3-Ser10 / DNA-content checks for HeLa and U2OS.",
+      "keywords": "nocodazole mitotic arrest synchronization shake-off prometaphase thymidine HeLa U2OS phospho-histone H3 release",
+      "sources": [
+        {
+          "citation": "Apraiz A, Mitxelena J, Zubiaga A. Studying cell cycle-regulated gene expression by two complementary cell synchronization protocols. J Vis Exp. 2017;(124):55745. doi:10.3791/55745.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5608252"
+        },
+        {
+          "citation": "Sherman J, Wang R. Rapid profiling of G2 phase to mitosis progression by flow cytometry in asynchronous cells. Cell Cycle. 2020;19(21):2897–2905. doi:10.1080/15384101.2020.1827510.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7714512"
+        },
+        {
+          "citation": "Paquola A, Eggert U. Synchronization protocol, Eggert lab (HeLa mitotic shake-off). protocols.io, 2026.",
+          "link": "https://www.protocols.io/view/synchronization-protocol-eggert-lab-hrxib57kf.html"
+        },
+        {
+          "citation": "Science Gateway. Nocodazole arrest of cells in mitosis (protocol page).",
+          "link": "https://www.sciencegateway.org/protocols/cellbio/cycle/noco.htm"
+        },
+        {
+          "citation": "Ma HT, Poon RYC. Synchronization of HeLa cells. Methods Mol Biol. 2011;761:151–161. doi:10.1007/978-1-61779-182-6_10 (abstract consulted).",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/21755447/"
+        }
+      ],
+      "word_file": "uploads/nocodazole-mitotic-arrest.docx",
+      "pptx_file": "uploads/nocodazole-mitotic-arrest.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Yeast Genomic DNA Extraction",
+      "category": "Microbiology",
+      "organism": "Yeast",
+      "date": "2026-11-30",
+      "duration": "About 2 h (after 20–24 h culture)",
+      "summary": "Glass-bead disruption and phenol–chloroform extraction of PCR-quality genomic DNA from Saccharomyces cerevisiae in about 2 h, with a rapid freeze–thaw (Bust n' Grab) variant, RNase treatment and troubleshooting.",
+      "keywords": "yeast genomic DNA extraction Saccharomyces cerevisiae glass beads phenol chloroform Triton SDS PCR template Bust n' Grab",
+      "sources": [
+        {
+          "citation": "Tenaglia E. Yeast DNA extraction (internal protocol page). EPFL Laboratory of Pharmaceutical Biotechnology (LPBS), September 2018.",
+          "link": "https://www.epfl.ch/labs/lpbs/internal/yeast/yeast-dna-extraction/"
+        },
+        {
+          "citation": "Harju S, Fedosyuk H, Peterson KR. Rapid isolation of yeast genomic DNA: Bust n' Grab. BMC Biotechnology. 2004;4:8. doi:10.1186/1472-6750-4-8.",
+          "link": "https://doi.org/10.1186/1472-6750-4-8"
+        },
+        {
+          "citation": "Odorizzi laboratory, University of Colorado Boulder. Preparation of genomic DNA for PCR (yeast; protocol PDF).",
+          "link": "https://www.colorado.edu/lab/odorizzi/media/44"
+        },
+        {
+          "citation": "Hoffman CS, Winston F. A ten-minute DNA preparation from yeast efficiently releases autonomous plasmids for transformation of Escherichia coli. Gene. 1987;57(2–3):267–272. doi:10.1016/0378-1119(87)90131-4 (original glass-bead method; abstract read).",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/3319781/"
+        }
+      ],
+      "word_file": "uploads/yeast-genomic-dna-extraction.docx",
+      "pptx_file": "uploads/yeast-genomic-dna-extraction.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Library Size Selection with SPRI Beads",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "About 45 min",
+      "summary": "Double-sided SPRI bead size selection of sequencing libraries: calculating right- and left-side bead ratios (for example 0.5× then 0.7×), ethanol washes, elution, calibration of homemade 18% PEG/NaCl beads and quality control.",
+      "keywords": "SPRI beads size selection double-sided AMPure SPRIselect library preparation NGS PEG NaCl bead ratio adapter dimers",
+      "sources": [
+        {
+          "citation": "Beckman Coulter. SPRIselect Bead Interactive Protocol for Size Selection (web page, © 2000–2026).",
+          "link": "https://www.beckman.com/reagents/genomic/cleanup-and-size-selection/size-selection/spriselect-protocol"
+        },
+        {
+          "citation": "Library Size Selection (course slides, Todos Santos NGS workshop 2019; no author listed on the slides).",
+          "link": "https://dbsloan.github.io/todos_santos_ngs2019/slides/SizeSelection.pdf"
+        },
+        {
+          "citation": "Rohland N. 18% SPRI reagent. protocols.io, 2025.",
+          "link": "https://www.protocols.io/view/18-spri-reagent-g4ntbyvep.pdf"
+        },
+        {
+          "citation": "Rohland N, Reich D. Cost-effective, high-throughput DNA sequencing libraries for multiplexed target capture. Genome Research. 2012;22(5):939–946. doi:10.1101/gr.128124.111 (abstract read).",
+          "link": "https://genome.cshlp.org/content/22/5/939"
+        }
+      ],
+      "word_file": "uploads/library-size-selection-with-spri-beads.docx",
+      "pptx_file": "uploads/library-size-selection-with-spri-beads.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Protease Activity Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "About 3.5 h (including reagent preparation)",
+      "summary": "A casein-based stop-rate assay that measures protease activity as the tyrosine equivalents released in 10 min at 37 °C and pH 7.5, quantified with Folin–Ciocalteu reagent at 660 nm. Includes a tyrosine standard curve, a PMSF inhibitor control and specific-activity calculation, with a fluorescent FITC-casein option for low-activity samples.",
+      "keywords": "protease activity assay casein trypsin trichloroacetic acid TCA Folin-Ciocalteu tyrosine standard curve specific activity PMSF inhibitor FITC-casein enzyme units biochemistry",
+      "sources": [
+        {
+          "citation": "Sigma-Aldrich. Enzymatic Assay of Protease Using Casein as a Substrate (Procedure SSCASE01.001; Folin–Ciocalteu, pH 7.5, 37 °C). Technical document, PDF.",
+          "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/318/512/p6141enz.pdf"
+        },
+        {
+          "citation": "Cupp-Enyard C. Use of the Protease Fluorescent Detection Kit to Determine Protease Activity. J Vis Exp. 2009;(30):1514. doi:10.3791/1514. PMC3149911.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149911"
+        },
+        {
+          "citation": "Sigma-Aldrich. Universal Protease Activity Assay Using Casein as a Substrate. Technical protocol (protein biology).",
+          "link": "https://wwwqws.sigmaaldrich.com/HU/en/technical-documents/protocol/protein-biology/elisa/protease-activity-assay"
+        },
+        {
+          "citation": "Sigma-Aldrich. Phenylmethanesulfonyl fluoride (PMSF), product P7626: working concentration, stock preparation, stability and hazards.",
+          "link": "https://sigmaaldrich.com/US/en/product/sigma/P7626"
+        }
+      ],
+      "word_file": "uploads/protease-activity-assay.docx",
+      "pptx_file": "uploads/protease-activity-assay.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Flow-Based Cytotoxicity Assay",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-30",
+      "duration": "About 6.5 h (plus 1 h flow cytometry)",
+      "summary": "A flow cytometry assay that measures how efficiently NK cells or cytotoxic T cells kill dye-labeled target cells during a 4 h co-culture, using a viability dye and spontaneous-death correction to calculate % specific lysis.",
+      "keywords": "cytotoxicity assay flow cytometry NK cell CTL CellTrace Violet CFSE 7-AAD annexin V effector target ratio specific lysis spontaneous death killing assay immunology",
+      "sources": [
+        {
+          "citation": "Noto A, Ngauv P, Trautmann L. Cell-based flow cytometry assay to measure cytotoxic activity. J Vis Exp. 2013;(82):51105. doi:10.3791/51105.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4111270"
+        },
+        {
+          "citation": "Wong P, Wagner JA, Berrien-Elliott MM, Schappe T, Fehniger TA. Flow cytometry-based ex vivo murine NK cell cytotoxicity assay. STAR Protoc. 2021;2(1):100262. doi:10.1016/j.xpro.2020.100262.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7806516"
+        },
+        {
+          "citation": "Marks KE, Adejoorin I, Sowerby J, Rao DA. Protocol for assessing T cell receptor-mediated human T cell cytotoxicity. STAR Protoc. 2025;6(1):103541. doi:10.1016/j.xpro.2024.103541.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11758416"
+        },
+        {
+          "citation": "STEMCELL Technologies. How to Measure NK Cell-Mediated Antibody-Dependent Cellular Cytotoxicity Using Flow Cytometry-Based Assays (technical protocol).",
+          "link": "https://www.stemcell.com/technical-resources/nk-cell-killing-assays-with-adcc-targets.html"
+        },
+        {
+          "citation": "STEMCELL Technologies. How to Measure NK Cell Killing Activity with a Standardized Potency Assay (technical protocol).",
+          "link": "https://www.stemcell.com/technical-resources/educational-materials/protocols/nk-cell-potency-assay.html"
+        }
+      ],
+      "word_file": "uploads/flow-based-cytotoxicity-assay.docx",
+      "pptx_file": "uploads/flow-based-cytotoxicity-assay.pptx",
+      "staged_dir": "review/2026-11-30/"
     }
-   ],
-   "word_file": "uploads/c-elegans-rna-extraction.docx",
-   "pptx_file": "uploads/c-elegans-rna-extraction.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Library Quantification by qPCR",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "2.5–3 h",
-   "summary": "KAPA SYBR FAST qPCR quantification of Illumina libraries: six-point 452 bp standard curve, library dilutions, 20 µL reactions, cycling, acceptance criteria, size correction and pooling.",
-   "keywords": "library quantification qPCR KAPA Illumina NGS sequencing standard curve fragment size nM pooling adapter dimers",
-   "sources": [
-    {
-     "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Kit Instructions for Use, version 14.",
-     "link": "https://n-genetics.com/files/co/Documents/manual/kapa_32125.pdf"
-    },
-    {
-     "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Technical Guide, v3.20, 2020.",
-     "link": "https://www.n-genetics.com/files/co/Documents/technicaldata/kapa_17225.pdf"
-    },
-    {
-     "citation": "Emory Integrated Genomics Core. EIGC.010: 7900HT System KAPA qPCR standard operating procedure, 2020.",
-     "link": "https://www.cores.emory.edu/ecgc/_includes/documents/sections/resources/eigc.010_-kapa-qpcr-7900ht-system.pdf"
-    }
-   ],
-   "word_file": "uploads/library-quantification-by-qpcr.docx",
-   "pptx_file": "uploads/library-quantification-by-qpcr.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "GTPase Assay",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "3–4 h",
-   "summary": "Malachite green GTPase assay: phosphate-free buffers, 120 µL reactions at 37 °C, EDTA-quenched time points, KH2PO4 standard curve, A650 readout, rate and Km/kcat calculation, controls and pitfalls.",
-   "keywords": "GTPase assay GTP hydrolysis malachite green phosphate release kinetics kcat Km EDTA standard curve",
-   "sources": [
-    {
-     "citation": "Clinton RW, Bauer BL, Mears JA. Affinity purification and functional characterization of dynamin-related protein 1. Methods Mol Biol. 2020;2159:41–53.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8018536"
-    },
-    {
-     "citation": "Abcam. GTPase Assay Kit (ab270553) protocol booklet, version 2d, 2020.",
-     "link": "https://content.abcam.com/content/dam/abcam/product/documents/270/ab270553/GTPase-assay-kit-protocol-book-v2d-ab270553%20(website).pdf"
-    },
-    {
-     "citation": "Updegrove TB, Ramamurthi KS. NTP hydrolysis (NTPase activity assay). Bio-protocol Preprint. 2021;prep1281.",
-     "link": "https://bio-protocol.org/prep1281"
-    },
-    {
-     "citation": "Cytoskeleton, Inc. ATPase/GTPase ELIPA Biochem Kit (BK051/BK052) manual, version 6.0.",
-     "link": "https://www.cytoskeleton.com/download/b2461f91f9512f064427d07333e29fa54397cd7b/datasheet-BK051-52-bk051.pdf"
-    }
-   ],
-   "word_file": "uploads/gtpase-assay.docx",
-   "pptx_file": "uploads/gtpase-assay.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Cytotoxicity Assay (Chromium Release)",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-11-30",
-   "duration": "1 day + overnight",
-   "summary": "Total release of 51Cr from pre-labeled target cells measures killing by cytotoxic T or NK cells: labeling, E:T titration, spontaneous and maximum release controls, LumaPlate counting, % specific lysis, radiation safety.",
-   "keywords": "chromium release assay 51Cr cytotoxicity CTL NK cells killing E:T ratio specific lysis spontaneous release LumaPlate immunology",
-   "sources": [
-    {
-     "citation": "Baumgaertner P, Speiser DE, Romero P, Rufer N, Hebeisen M. Chromium-51 (51Cr) release assay to assess human T cells for functional avidity and tumor cell recognition. Bio-protocol. 2016;6(16):e1906.",
-     "link": "https://bio-protocol.org/pdf/Bio-protocol1906.pdf"
-    },
-    {
-     "citation": "Williams E. Chromium release assay: the old school way of testing cytotoxic T cells. Bitesize Bio. 2017 (updated 2025).",
-     "link": "https://bitesizebio.com/28981/chromium-release-assay/"
-    },
-    {
-     "citation": "Yang Y, Liu D. Cr51 release assay to detect cytotoxic activity of CAR-T and CAR-NK cells. Dongfang Liu laboratory protocols, Rutgers New Jersey Medical School. 2019.",
-     "link": "https://njms.rutgers.edu/departments/labs/dongfang/lab_protocols.php"
-    }
-   ],
-   "word_file": "uploads/cytotoxicity-assay-chromium-release.docx",
-   "pptx_file": "uploads/cytotoxicity-assay-chromium-release.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Denaturing Urea-PAGE of Nucleic Acids",
-   "category": "Molecular Biology",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "4–5 h",
-   "summary": "Size separation of RNA and DNA on 8 M urea polyacrylamide gels: gel recipes by percentage, pre-run, formamide loading buffer, denaturation, running at 45–55 °C, dye migration, staining and troubleshooting.",
-   "keywords": "urea PAGE denaturing polyacrylamide gel RNA DNA oligonucleotide TBE formamide loading buffer single-nucleotide resolution xylene cyanol",
-   "sources": [
-    {
-     "citation": "Summer H, Grämer R, Dröge P. Denaturing urea polyacrylamide gel electrophoresis (urea PAGE). J Vis Exp. 2009;(32):1485.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329804"
-    },
-    {
-     "citation": "Adachi H, Yu Y-T. Purification of radiolabeled RNA products using denaturing gel electrophoresis. Curr Protoc Mol Biol. 2014;105:4.20.1–4.20.13.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3934013"
-    },
-    {
-     "citation": "Ganguly DR, Behle A. Denaturing PAGE for resolving RNA. protocols.io. 2020.",
-     "link": "https://www.protocols.io/view/denaturing-page-for-resolving-rna-bj8rkrv6.pdf"
-    },
-    {
-     "citation": "Cold Spring Harbor Protocols. Separation of RNA according to size: electrophoresis of RNA through denaturing urea polyacrylamide gels (abstract; Molecular Cloning collection). 2021.",
-     "link": "https://cshprotocols.cshlp.org/content/2021/1/pdb.prot101766.short"
-    }
-   ],
-   "word_file": "uploads/denaturing-urea-page-of-nucleic-acids.docx",
-   "pptx_file": "uploads/denaturing-urea-page-of-nucleic-acids.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Retroviral Production and Transduction",
-   "category": "Cloning & CRISPR",
-   "organism": "Mammalian Cells",
-   "date": "2026-11-30",
-   "duration": "5–10 days",
-   "summary": "VSV-G pseudotyped retrovirus production in HEK293T cells (three-plasmid transfection), harvest and filtration, polybrene spinfection of target cells, antibiotic selection, titer estimate and BSL-2 safety.",
-   "keywords": "retrovirus production transduction HEK293T VSV-G MLV polybrene spinfection puromycin selection packaging plasmid BSL-2 gene delivery",
-   "sources": [
-    {
-     "citation": "Pear WS, Scott ML, Nolan GP. Rapid production of high titer, helper-free retroviruses using transient transfection. Nolan laboratory protocol, Stanford University.",
-     "link": "https://web.stanford.edu/group/nolan/_OldWebsite/protocols/pro_helper_free.html"
-    },
-    {
-     "citation": "Pear WS, Nolan GP, Scott ML, Baltimore D. Production of high-titer helper-free retroviruses by transient transfection. Proc Natl Acad Sci USA. 1993;90(18):8392–8396.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC47362"
-    },
-    {
-     "citation": "Ghoochani A, Abu-Remaileh M. Virus production and transduction protocol for retroviral plasmids. protocols.io. 2025 (last modified 2026).",
-     "link": "https://www.protocols.io/view/virus-production-and-transduction-protocol-for-ret-g43dbyyi7.pdf"
-    },
-    {
-     "citation": "McGee MC, August A, Huang W. High-efficiency retroviral transduction for type 1 regulatory T cell differentiation. Bio-protocol. 2022;12(17):e4499.",
-     "link": "https://www.bio-protocol.org/e4499"
-    },
-    {
-     "citation": "Nolan laboratory, Stanford University. Helper-dependent retrovirus protocol (Phoenix producer cell lines).",
-     "link": "https://web.stanford.edu/group/nolan/_OldWebsite/protocols/pro_helper_dep.html"
-    }
-   ],
-   "word_file": "uploads/retroviral-production-and-transduction.docx",
-   "pptx_file": "uploads/retroviral-production-and-transduction.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "FLAG Immunoprecipitation",
-   "category": "Protein Analysis",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "4–5 h (plus optional overnight binding)",
-   "summary": "Capture of FLAG-tagged proteins from mammalian cell lysate on anti-FLAG M2 agarose: mild Triton lysis, bead binding, TBS washes, and native 3× FLAG peptide, acid or SDS elution, with controls and troubleshooting.",
-   "keywords": "FLAG immunoprecipitation M2 agarose 3xFLAG peptide pull-down epitope tag co-IP lysis elution western blot",
-   "sources": [
-    {
-     "citation": "MilliporeSigma. Immunoprecipitation of FLAG fusion proteins using monoclonal antibody affinity gels (web protocol, vendor mirror; accessed 2026-11-30).",
-     "link": "https://wwwqws.sigmaaldrich.com/technical-documents/protocol/protein-biology/protein-purification/flag-immuno-precipitation-protocol"
-    },
-    {
-     "citation": "Gerace E, Moazed D. Affinity pull-down of proteins using anti-FLAG M2 agarose beads. Methods Enzymol. 2015;559:99–110.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4794115"
-    },
-    {
-     "citation": "Sigma-Aldrich. ANTI-FLAG M2 Affinity Gel, Technical Bulletin MB-925 (product A2220; host: UTEP lab SOP page).",
-     "link": "https://utminers.utep.edu/rbernal/Resources/SOPs/Documents/FLAG_agarose_protocol.pdf"
-    },
-    {
-     "citation": "MilliporeSigma. EZview Red ANTI-FLAG M2 Affinity Gel (F2426), Technical Bulletin F2426bul, Rev. 12/21.",
-     "link": "https://perfqws.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/313/073/f2426bul-ms.pdf"
-    }
-   ],
-   "word_file": "uploads/flag-immunoprecipitation.docx",
-   "pptx_file": "uploads/flag-immunoprecipitation.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Immuno-FISH",
-   "category": "Imaging & Microscopy",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "2 days (about 9 h hands-on)",
-   "summary": "Combined immunofluorescence and DNA FISH on adherent cells: antibody staining, post-fixation, RNase, NaOH denaturation, probe hybridization, stringent SSC washes, detection, imaging and co-localization controls.",
-   "keywords": "immuno-FISH immunoFISH immunofluorescence DNA FISH probe hybridization denaturation formamide SSC co-localization",
-   "sources": [
-    {
-     "citation": "National Cancer Institute, Section of Cancer Genomics. Immunocytochemistry followed by FISH (Version 2). 2013.",
-     "link": "https://ccr.cancer.gov/sites/default/files/immunocytochemistry_followed_by_fish_version_2.pdf"
-    },
-    {
-     "citation": "Cesare AJ, Heaphy CM, O'Sullivan RJ. Visualization of telomere integrity and function in vitro and in vivo using immunofluorescence techniques. Curr Protoc Cytom. 2015;73:12.40.1–12.40.31. doi:10.1002/0471142956.cy1240s73.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4862373"
-    },
-    {
-     "citation": "Beh TT, MacKinnon RN, Kalitsis P. Active centromere and chromosome identification in fixed cell lines. Mol Cytogenet. 2016;9:28. doi:10.1186/s13039-016-0236-x.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4804480"
-    },
-    {
-     "citation": "Genet MD, Cartwright IM, Kato TA. Direct DNA and PNA probe binding to telomeric regions without classical in situ hybridization. Mol Cytogenet. 2013;6:42. doi:10.1186/1755-8166-6-42.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3852893"
-    },
-    {
-     "citation": "Rossiello F, Fumagalli M, d'Adda di Fagagna F. ImmunoFISH for adherent cultured mammalian cells. Bio-protocol. 2013;3(24):e999 (abstract consulted). doi:10.21769/BioProtoc.999.",
-     "link": "https://bio-protocol.org/e999"
-    }
-   ],
-   "word_file": "uploads/immuno-fish.docx",
-   "pptx_file": "uploads/immuno-fish.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Nocodazole Mitotic Arrest",
-   "category": "Cell Culture",
-   "organism": "Mammalian Cells",
-   "date": "2026-11-30",
-   "duration": "1–2 days (12–18 h drug exposure)",
-   "summary": "Mitotic arrest of mammalian cells with nocodazole (50–100 ng/mL, 12–18 h), optional thymidine pre-block, mitotic shake-off, release, and pH3-Ser10 / DNA-content checks for HeLa and U2OS.",
-   "keywords": "nocodazole mitotic arrest synchronization shake-off prometaphase thymidine HeLa U2OS phospho-histone H3 release",
-   "sources": [
-    {
-     "citation": "Apraiz A, Mitxelena J, Zubiaga A. Studying cell cycle-regulated gene expression by two complementary cell synchronization protocols. J Vis Exp. 2017;(124):55745. doi:10.3791/55745.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5608252"
-    },
-    {
-     "citation": "Sherman J, Wang R. Rapid profiling of G2 phase to mitosis progression by flow cytometry in asynchronous cells. Cell Cycle. 2020;19(21):2897–2905. doi:10.1080/15384101.2020.1827510.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7714512"
-    },
-    {
-     "citation": "Paquola A, Eggert U. Synchronization protocol, Eggert lab (HeLa mitotic shake-off). protocols.io, 2026.",
-     "link": "https://www.protocols.io/view/synchronization-protocol-eggert-lab-hrxib57kf.html"
-    },
-    {
-     "citation": "Science Gateway. Nocodazole arrest of cells in mitosis (protocol page).",
-     "link": "https://www.sciencegateway.org/protocols/cellbio/cycle/noco.htm"
-    },
-    {
-     "citation": "Ma HT, Poon RYC. Synchronization of HeLa cells. Methods Mol Biol. 2011;761:151–161. doi:10.1007/978-1-61779-182-6_10 (abstract consulted).",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/21755447/"
-    }
-   ],
-   "word_file": "uploads/nocodazole-mitotic-arrest.docx",
-   "pptx_file": "uploads/nocodazole-mitotic-arrest.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Yeast Genomic DNA Extraction",
-   "category": "Microbiology",
-   "organism": "Yeast",
-   "date": "2026-11-30",
-   "duration": "About 2 h (after 20–24 h culture)",
-   "summary": "Glass-bead disruption and phenol–chloroform extraction of PCR-quality genomic DNA from Saccharomyces cerevisiae in about 2 h, with a rapid freeze–thaw (Bust n' Grab) variant, RNase treatment and troubleshooting.",
-   "keywords": "yeast genomic DNA extraction Saccharomyces cerevisiae glass beads phenol chloroform Triton SDS PCR template Bust n' Grab",
-   "sources": [
-    {
-     "citation": "Tenaglia E. Yeast DNA extraction (internal protocol page). EPFL Laboratory of Pharmaceutical Biotechnology (LPBS), September 2018.",
-     "link": "https://www.epfl.ch/labs/lpbs/internal/yeast/yeast-dna-extraction/"
-    },
-    {
-     "citation": "Harju S, Fedosyuk H, Peterson KR. Rapid isolation of yeast genomic DNA: Bust n' Grab. BMC Biotechnology. 2004;4:8. doi:10.1186/1472-6750-4-8.",
-     "link": "https://doi.org/10.1186/1472-6750-4-8"
-    },
-    {
-     "citation": "Odorizzi laboratory, University of Colorado Boulder. Preparation of genomic DNA for PCR (yeast; protocol PDF).",
-     "link": "https://www.colorado.edu/lab/odorizzi/media/44"
-    },
-    {
-     "citation": "Hoffman CS, Winston F. A ten-minute DNA preparation from yeast efficiently releases autonomous plasmids for transformation of Escherichia coli. Gene. 1987;57(2–3):267–272. doi:10.1016/0378-1119(87)90131-4 (original glass-bead method; abstract read).",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/3319781/"
-    }
-   ],
-   "word_file": "uploads/yeast-genomic-dna-extraction.docx",
-   "pptx_file": "uploads/yeast-genomic-dna-extraction.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Library Size Selection with SPRI Beads",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "About 45 min",
-   "summary": "Double-sided SPRI bead size selection of sequencing libraries: calculating right- and left-side bead ratios (for example 0.5× then 0.7×), ethanol washes, elution, calibration of homemade 18% PEG/NaCl beads and quality control.",
-   "keywords": "SPRI beads size selection double-sided AMPure SPRIselect library preparation NGS PEG NaCl bead ratio adapter dimers",
-   "sources": [
-    {
-     "citation": "Beckman Coulter. SPRIselect Bead Interactive Protocol for Size Selection (web page, © 2000–2026).",
-     "link": "https://www.beckman.com/reagents/genomic/cleanup-and-size-selection/size-selection/spriselect-protocol"
-    },
-    {
-     "citation": "Library Size Selection (course slides, Todos Santos NGS workshop 2019; no author listed on the slides).",
-     "link": "https://dbsloan.github.io/todos_santos_ngs2019/slides/SizeSelection.pdf"
-    },
-    {
-     "citation": "Rohland N. 18% SPRI reagent. protocols.io, 2025.",
-     "link": "https://www.protocols.io/view/18-spri-reagent-g4ntbyvep.pdf"
-    },
-    {
-     "citation": "Rohland N, Reich D. Cost-effective, high-throughput DNA sequencing libraries for multiplexed target capture. Genome Research. 2012;22(5):939–946. doi:10.1101/gr.128124.111 (abstract read).",
-     "link": "https://genome.cshlp.org/content/22/5/939"
-    }
-   ],
-   "word_file": "uploads/library-size-selection-with-spri-beads.docx",
-   "pptx_file": "uploads/library-size-selection-with-spri-beads.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Protease Activity Assay",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "About 3.5 h (including reagent preparation)",
-   "summary": "A casein-based stop-rate assay that measures protease activity as the tyrosine equivalents released in 10 min at 37 °C and pH 7.5, quantified with Folin–Ciocalteu reagent at 660 nm. Includes a tyrosine standard curve, a PMSF inhibitor control and specific-activity calculation, with a fluorescent FITC-casein option for low-activity samples.",
-   "keywords": "protease activity assay casein trypsin trichloroacetic acid TCA Folin-Ciocalteu tyrosine standard curve specific activity PMSF inhibitor FITC-casein enzyme units biochemistry",
-   "sources": [
-    {
-     "citation": "Sigma-Aldrich. Enzymatic Assay of Protease Using Casein as a Substrate (Procedure SSCASE01.001; Folin–Ciocalteu, pH 7.5, 37 °C). Technical document, PDF.",
-     "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/318/512/p6141enz.pdf"
-    },
-    {
-     "citation": "Cupp-Enyard C. Use of the Protease Fluorescent Detection Kit to Determine Protease Activity. J Vis Exp. 2009;(30):1514. doi:10.3791/1514. PMC3149911.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149911"
-    },
-    {
-     "citation": "Sigma-Aldrich. Universal Protease Activity Assay Using Casein as a Substrate. Technical protocol (protein biology).",
-     "link": "https://wwwqws.sigmaaldrich.com/HU/en/technical-documents/protocol/protein-biology/elisa/protease-activity-assay"
-    },
-    {
-     "citation": "Sigma-Aldrich. Phenylmethanesulfonyl fluoride (PMSF), product P7626: working concentration, stock preparation, stability and hazards.",
-     "link": "https://sigmaaldrich.com/US/en/product/sigma/P7626"
-    }
-   ],
-   "word_file": "uploads/protease-activity-assay.docx",
-   "pptx_file": "uploads/protease-activity-assay.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Flow-Based Cytotoxicity Assay",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-11-30",
-   "duration": "About 6.5 h (plus 1 h flow cytometry)",
-   "summary": "A flow cytometry assay that measures how efficiently NK cells or cytotoxic T cells kill dye-labeled target cells during a 4 h co-culture, using a viability dye and spontaneous-death correction to calculate % specific lysis.",
-   "keywords": "cytotoxicity assay flow cytometry NK cell CTL CellTrace Violet CFSE 7-AAD annexin V effector target ratio specific lysis spontaneous death killing assay immunology",
-   "sources": [
-    {
-     "citation": "Noto A, Ngauv P, Trautmann L. Cell-based flow cytometry assay to measure cytotoxic activity. J Vis Exp. 2013;(82):51105. doi:10.3791/51105.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4111270"
-    },
-    {
-     "citation": "Wong P, Wagner JA, Berrien-Elliott MM, Schappe T, Fehniger TA. Flow cytometry-based ex vivo murine NK cell cytotoxicity assay. STAR Protoc. 2021;2(1):100262. doi:10.1016/j.xpro.2020.100262.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7806516"
-    },
-    {
-     "citation": "Marks KE, Adejoorin I, Sowerby J, Rao DA. Protocol for assessing T cell receptor-mediated human T cell cytotoxicity. STAR Protoc. 2025;6(1):103541. doi:10.1016/j.xpro.2024.103541.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11758416"
-    },
-    {
-     "citation": "STEMCELL Technologies. How to Measure NK Cell-Mediated Antibody-Dependent Cellular Cytotoxicity Using Flow Cytometry-Based Assays (technical protocol).",
-     "link": "https://www.stemcell.com/technical-resources/nk-cell-killing-assays-with-adcc-targets.html"
-    },
-    {
-     "citation": "STEMCELL Technologies. How to Measure NK Cell Killing Activity with a Standardized Potency Assay (technical protocol).",
-     "link": "https://www.stemcell.com/technical-resources/educational-materials/protocols/nk-cell-potency-assay.html"
-    }
-   ],
-   "word_file": "uploads/flow-based-cytotoxicity-assay.docx",
-   "pptx_file": "uploads/flow-based-cytotoxicity-assay.pptx",
-   "staged_dir": "review/2026-11-30/"
-  }
- ]
+  ]
 }
