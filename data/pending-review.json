@@ -1,576 +1,678 @@
 {
-  "pending": [
+ "pending": [
+  {
+   "title": "Yeast Culture and Media Preparation",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-11-29",
+   "duration": "2 h media + 1–3 days growth",
+   "summary": "Prepare YPD, YPAD, SD, SC and drop-out media and grow Saccharomyces cerevisiae: autoclaving and plate pouring, streaking, starter and log-phase cultures, aeration, OD600 monitoring, freezer stocks, petite and ade2 checks.",
+   "keywords": "yeast culture media preparation YPD YPAD SC drop-out synthetic complete Saccharomyces cerevisiae plates glycerol stock log phase OD600 petite ade2 YNB agar",
+   "sources": [
     {
-      "title": "Yeast Culture and Media Preparation",
-      "category": "Microbiology",
-      "organism": "Yeast",
-      "date": "2026-11-29",
-      "duration": "2 h media + 1–3 days growth",
-      "summary": "Prepare YPD, YPAD, SD, SC and drop-out media and grow Saccharomyces cerevisiae: autoclaving and plate pouring, streaking, starter and log-phase cultures, aeration, OD600 monitoring, freezer stocks, petite and ade2 checks.",
-      "keywords": "yeast culture media preparation YPD YPAD SC drop-out synthetic complete Saccharomyces cerevisiae plates glycerol stock log phase OD600 petite ade2 YNB agar",
-      "sources": [
-        {
-          "citation": "Sherman F. Getting started with yeast. Methods Enzymol. 2002;350:3–41 (copy dated 2003).",
-          "link": "https://urmcpublic-lb1.urmc.rochester.edu/MediaLibraries/URMCMedia/biochemistry-biophysics/documents/Getting-Started-With-Yeast.pdf"
-        },
-        {
-          "citation": "Yeast media recipes. Laboratory protocol page, normalesup.org (author not stated).",
-          "link": "https://www.normalesup.org/~vorgogoz/protocols/yeast-protocols/Yeast-Media_Recipes.htm"
-        },
-        {
-          "citation": "Growing yeast. Course protocol, Salisbury University (adapted from Gustavus Adolphus College; cites Kaiser, Michaelis, Mitchell. Methods in Yeast Genetics, CSHL Press, 1994).",
-          "link": "https://faculty.salisbury.edu/~flerickson/Growing%20yeast.htm"
-        },
-        {
-          "citation": "Tomko Laboratory, Florida State University. Yeast idiosyncrasies (handout).",
-          "link": "https://med.fsu.edu/sites/default/files/userFiles/file/Tomko/Yeast%20Idiosyncracies.pdf"
-        },
-        {
-          "citation": "MilliporeSigma. Yeast growth protocols (technical document).",
-          "link": "https://www.sigmaaldrich.com/technical-documents/protocols/biology/yeast-growth-protocols.html"
-        }
-      ],
-      "word_file": "uploads/yeast-culture-and-media-preparation.docx",
-      "pptx_file": "uploads/yeast-culture-and-media-preparation.pptx",
-      "staged_dir": "review/2026-11-29/"
+     "citation": "Sherman F. Getting started with yeast. Methods Enzymol. 2002;350:3–41 (copy dated 2003).",
+     "link": "https://urmcpublic-lb1.urmc.rochester.edu/MediaLibraries/URMCMedia/biochemistry-biophysics/documents/Getting-Started-With-Yeast.pdf"
     },
     {
-      "title": "C. elegans Starvation Survival Assay",
-      "category": "Model Organisms",
-      "organism": "C. elegans",
-      "date": "2026-11-29",
-      "duration": "1 day set-up + 2–4 weeks of sampling",
-      "summary": "Measure how long C. elegans L1 larvae survive without food: hypochlorite synchronization, hatching and arrest in S-basal or M9, time-course sampling, recovery on OP50 and scoring development to L3 or later.",
-      "keywords": "C. elegans starvation survival L1 arrest hypochlorite S-basal M9 daf-16 daf-2 synchronization OP50 recovery survival curve nutrient stress",
-      "sources": [
-        {
-          "citation": "Hibshman JD, Webster AK, Baugh LR. Liquid-culture protocols for synchronous starvation, growth, dauer formation, and dietary restriction of Caenorhabditis elegans. STAR Protoc. 2021;2(1):100276. (DOI 10.1016/j.xpro.2020.100276)",
-          "link": "https://dukespace.lib.duke.edu/items/4af50621-e4d8-4f7e-b303-33be23fc1f07"
-        },
-        {
-          "citation": "Baugh LR. To grow or not to grow: nutritional control of development during Caenorhabditis elegans L1 arrest. Genetics. 2013;194(3):539–555.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3697962"
-        },
-        {
-          "citation": "Cui M, Wang Y, Cavaleri J, Kelson T, Teng Y, Han M. Starvation-induced stress response is critically impacted by ceramide levels in Caenorhabditis elegans. Genetics. 2017;205(2):775–785.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5289851"
-        },
-        {
-          "citation": "Behra S, Dadsena S, Babu KR. Short-term L1 arrest duration does not significantly alter organismal phenotypes in synchronized Caenorhabditis elegans populations. microPublication Biology. 2026. DOI 10.17912/micropub.biology.002215.",
-          "link": "https://www.micropublication.org/static/jats/micropub-biology-002215.xml"
-        },
-        {
-          "citation": "Rodriguez Ayala F, Cogliati S, Bauman C, et al. Culturing bacteria from Caenorhabditis elegans gut to assess colonization proficiency. Bio-protocol. 2017;7(12):e2345.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8410375"
-        }
-      ],
-      "word_file": "uploads/c-elegans-starvation-survival-assay.docx",
-      "pptx_file": "uploads/c-elegans-starvation-survival-assay.pptx",
-      "staged_dir": "review/2026-11-29/"
+     "citation": "Yeast media recipes. Laboratory protocol page, normalesup.org (author not stated).",
+     "link": "https://www.normalesup.org/~vorgogoz/protocols/yeast-protocols/Yeast-Media_Recipes.htm"
     },
     {
-      "title": "PacBio HiFi Library Preparation",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "6–7 h (one working day)",
-      "summary": "Build a size-selected SMRTbell library from high-molecular-weight DNA with the SMRTbell prep kit 3.0: input QC, Megaruptor shearing, repair and A-tailing, adapter ligation, nuclease treatment, size selection and QC for HiFi long-read sequencing.",
-      "keywords": "PacBio HiFi library preparation SMRTbell prep kit 3.0 long-read sequencing Megaruptor shearing size selection AMPure PB Femto Pulse high molecular weight DNA Revio Sequel IIe",
-      "sources": [
-        {
-          "citation": "Pacific Biosciences. Procedure & checklist: preparing whole genome and metagenome libraries using SMRTbell prep kit 3.0. Document 102-166-600 REV02, March 2023 (copy hosted by the NCI Center for Cancer Research).",
-          "link": "https://crtp.ccr.cancer.gov/wp-content/uploads/2023/10/Procedure-checklist-Preparing-whole-genome-and-metagenome-libraries-using-SMRTbell-prep-kit-3.0.pdf"
-        },
-        {
-          "citation": "Natali C, Ciofi C. PacBio SMRTbell library preparation using kit 3.0. protocols.io; 2025–2026.",
-          "link": "https://www.protocols.io/view/pacbio-smrtbell-library-preparation-using-kit-3-0-hgvgb3w3x.pdf"
-        },
-        {
-          "citation": "Dhillon H, Lambert C, Fanslow C, Zhu L, Wenger A, Baybayan P, Korlach J. Simplified and robust library construction for high-throughput HiFi sequencing for human variant detection (poster). Pacific Biosciences; ASHG 2021.",
-          "link": "https://www.pacb.com/wp-content/uploads/Dhillon_ASHG_2021.pdf"
-        },
-        {
-          "citation": "Arizona Genomics Institute. Long reads are getting longer – again! University of Arizona; January 2023.",
-          "link": "https://genome.arizona.edu/news/2023/01/long-reads-are-getting-longer-%E2%80%93-again"
-        },
-        {
-          "citation": "Pacific Biosciences. Procedure & checklist: amplifying genomic DNA for SMRTbell library preparation and HiFi sequencing. Document 103-648-000 REV06.",
-          "link": "https://pacb.com/wp-content/uploads/Procedure-checklist-Amplifying-genomic-DNA-for-SMRTbell-library-preparation-and-HiFi-sequencing.pdf"
-        }
-      ],
-      "word_file": "uploads/pacbio-hifi-library-preparation.docx",
-      "pptx_file": "uploads/pacbio-hifi-library-preparation.pptx",
-      "staged_dir": "review/2026-11-29/"
+     "citation": "Growing yeast. Course protocol, Salisbury University (adapted from Gustavus Adolphus College; cites Kaiser, Michaelis, Mitchell. Methods in Yeast Genetics, CSHL Press, 1994).",
+     "link": "https://faculty.salisbury.edu/~flerickson/Growing%20yeast.htm"
     },
     {
-      "title": "Non-Radioactive Kinase Assay",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "About 3.5 h",
-      "summary": "luminescent ADP-Glo-format kinase assay in 384-well plates: reaction buffer, ATP/ADP standard curve, kinase and inhibitor titration, 1 h reaction, ADP-Glo and detection reagents, percent conversion, Z′ and luciferase counter-screen.",
-      "keywords": "non-radioactive kinase assay ADP-Glo luminescent ADP detection kinase inhibitor IC50 384-well standard curve Z prime luciferase",
-      "sources": [
-        {
-          "citation": "Promega Corporation. ADP-Glo™ Kinase Assay Technical Manual, TM313 (revised 7/23).",
-          "link": "https://www.promega.com/resources/protocols/technical-manuals/0/adp-glo-kinase-assay-protocol"
-        },
-        {
-          "citation": "Tanega C, Shen M, Mott BT, et al. Comparison of bioluminescent kinase assays using substrate depletion and product formation. Assay Drug Dev Technol. 2009;7(6):606–614.",
-          "link": "https://doi.org/10.1089/adt.2009.0230"
-        },
-        {
-          "citation": "Davis MI, Auld DS, Inglese J. Bioluminescence methods for assaying kinases in quantitative high-throughput screening (qHTS) format. Methods Mol Biol. 2016;1360:47–58.",
-          "link": "https://doi.org/10.1007/978-1-4939-3073-9_4"
-        },
-        {
-          "citation": "Zegzouti H, Alves J, Worzella T, et al. Screening and profiling kinase inhibitors with a luminescent ADP detection platform. Promega Notes. 2011.",
-          "link": "https://www.promega.com/resources/pubhub/screening-and-profiling-kinase-inhibitors-with-a-luminescent-adp-detection-platform"
-        },
-        {
-          "citation": "Chang C, Shi X, Jensen LE, et al. ADP-Glo kinase assay. Bio-protocol (Bio101 entry).",
-          "link": "https://bio-protocol.org/bio101/r10177426"
-        }
-      ],
-      "word_file": "uploads/non-radioactive-kinase-assay.docx",
-      "pptx_file": "uploads/non-radioactive-kinase-assay.pptx",
-      "staged_dir": "review/2026-11-29/"
+     "citation": "Tomko Laboratory, Florida State University. Yeast idiosyncrasies (handout).",
+     "link": "https://med.fsu.edu/sites/default/files/userFiles/file/Tomko/Yeast%20Idiosyncracies.pdf"
     },
     {
-      "title": "B Cell Isolation and Activation",
-      "category": "Immunology",
-      "organism": "Mammalian Cells",
-      "date": "2026-11-29",
-      "duration": "About 3 h isolation + 3–4 days culture",
-      "summary": "Isolate untouched mouse splenic B cells by anti-CD43 magnetic negative selection and activate them with LPS or anti-CD40 plus IL-4: ACK lysis, LS column, purity check, CFSE labeling, 4 × 10⁵ cells per well culture, proliferation and class switching readouts.",
-      "keywords": "B cell isolation activation mouse spleen CD43 MACS negative selection LPS anti-CD40 IL-4 CFSE class switch recombination B220",
-      "sources": [
-        {
-          "citation": "Zaheen A, Martin A. Induction and assessment of class switch recombination in purified murine B cells. J Vis Exp. 2010;(42):2130.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156022"
-        },
-        {
-          "citation": "Ramezani-Rad P, Rickert RC. Quick and easy purification of murine untouched naive B cells or germinal center B cells by MACS. STAR Protoc. 2021;2(1):100369.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7933803"
-        },
-        {
-          "citation": "Desikan SA, Chavan S, Ou P, Roman CAJ, Huan C. A MACS protocol for purification of untouched germinal center B cells from unimmunized or germinal center-induced mice. STAR Protoc. 2022;3(2):101388.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9117920"
-        }
-      ],
-      "word_file": "uploads/b-cell-isolation-and-activation.docx",
-      "pptx_file": "uploads/b-cell-isolation-and-activation.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Agarose Gel Electrophoresis of DNA",
-      "category": "Molecular Biology",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "About 1.5–2 h",
-      "summary": "Cast, load, run and image an agarose gel: percentage vs fragment size, TAE and TBE recipes, SYBR Safe or ethidium bromide, loading dye, voltage and run time, ladders, troubleshooting smears, smiling and faint bands.",
-      "keywords": "agarose gel electrophoresis DNA TAE TBE ethidium bromide SYBR Safe ladder loading dye voltage smear fragment size",
-      "sources": [
-        {
-          "citation": "Addgene. Protocol – How to run an agarose gel (last updated Feb. 20, 2018).",
-          "link": "https://www.addgene.org/protocols/gel-electrophoresis/"
-        },
-        {
-          "citation": "MIT OpenCourseWare. 7.15 Experimental Molecular Genetics, Spring 2015: Agarose gel electrophoresis (handout).",
-          "link": "https://ocw.mit.edu/courses/7-15-experimental-molecular-genetics-spring-2015/8cdeb8521c76bfd92e5575959fbe15af_MIT7_15S15_Agarose.pdf"
-        },
-        {
-          "citation": "Lawrence Berkeley National Laboratory, CAF group. Agarose gel electrophoresis of dsDNA (protocol).",
-          "link": "https://cafgroup.lbl.gov/protocols/general-molecular-biology/agarose-gel-electrophoresis-of-dsdna"
-        },
-        {
-          "citation": "MilliporeSigma. TAE and TBE running buffers recipe (2026).",
-          "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/gel-electrophoresis/tae-and-tbe-running-buffers-recipe"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. Nucleic acid gel electrophoresis troubleshooting (Invitrogen School of Molecular Biology).",
-          "link": "https://www.thermofisher.com/us/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/na-electrophoresis-education/na-electrophoresis-troubleshooting.html"
-        },
-        {
-          "citation": "Mello H. How to get a picture-perfect agarose gel. Bitesize Bio, 2020 (updated 2025).",
-          "link": "https://bitesizebio.com/50016/troubleshooting-agarose-gel/"
-        }
-      ],
-      "word_file": "uploads/agarose-gel-electrophoresis-of-dna.docx",
-      "pptx_file": "uploads/agarose-gel-electrophoresis-of-dna.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Lentiviral Particle Production",
-      "category": "Cloning & CRISPR",
-      "organism": "Mammalian Cells",
-      "date": "2026-11-29",
-      "duration": "5 days (about 6 h hands-on)",
-      "summary": "Produce VSV-G-pseudotyped lentivirus in HEK293T cells by PEI transfection of transfer, psPAX2 and pMD2.G plasmids, then harvest, filter, concentrate, freeze and titer the virus.",
-      "keywords": "lentivirus lentiviral particle production HEK293T PEI transfection psPAX2 pMD2.G VSV-G packaging concentration Lenti-X PEG titer polybrene transduction BSL-2",
-      "sources": [
-        {
-          "citation": "Addgene. Lentivirus Production Protocol (last reviewed August 2, 2023).",
-          "link": "https://www.addgene.org/protocols/lentivirus-production/"
-        },
-        {
-          "citation": "Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint (2021).",
-          "link": "https://bio-protocol.org/prep1294"
-        },
-        {
-          "citation": "Galloway Laboratory, MIT. Virus production in HEK293T cells. Galloway Lab Protocols documentation (2026).",
-          "link": "https://gallowaylabmit.github.io/protocols/en/latest/protocols/tc/virus/virus_production.html"
-        },
-        {
-          "citation": "University of Geneva Vector Lab. Lentivector production (PEI and PEG-it protocol).",
-          "link": "https://www.unige.ch/medecine/vectorlab/recipes/lentis-production"
-        }
-      ],
-      "word_file": "uploads/lentiviral-particle-production.docx",
-      "pptx_file": "uploads/lentiviral-particle-production.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "His-Tag Protein Purification by Ni-NTA",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "2 days (about 8 h hands-on)",
-      "summary": "Purify a polyhistidine-tagged recombinant protein from E. coli lysate on Ni-NTA agarose under native conditions: buffers, lysis, batch or gravity binding, imidazole washes and elution, SDS-PAGE and resin regeneration.",
-      "keywords": "His-tag Ni-NTA IMAC protein purification imidazole E. coli lysate native elution Bradford SDS-PAGE nickel resin regeneration",
-      "sources": [
-        {
-          "citation": "Laganowsky A. Native His-Tag Purification. Eisenberg Laboratory, UCLA-DOE Institute (2008; adapted from Protein Production and Purification, Nature Methods 5:135–146).",
-          "link": "https://www.doe-mbi.ucla.edu/LabProtocols/native_buffers_his_column.php"
-        },
-        {
-          "citation": "QB3-Berkeley. Protein Purification (His6-GFP, Ni-NTA spin purification). Lab Fundamentals Bootcamp manual.",
-          "link": "https://qb3.berkeley.edu/macrolab/protocols/protein-purification/"
-        },
-        {
-          "citation": "Lykke-Andersen Laboratory, UC San Diego. Purification of His-tagged protein.",
-          "link": "https://labs.biology.ucsd.edu/lykkeandersen/protocols/18.html"
-        }
-      ],
-      "word_file": "uploads/his-tag-protein-purification-by-ni-nta.docx",
-      "pptx_file": "uploads/his-tag-protein-purification-by-ni-nta.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Single-Molecule RNA FISH (smFISH)",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "2 days (about 6 h hands-on)",
-      "summary": "Detect and count single mRNA molecules in fixed adherent cells with fluorescent oligo probe sets: fixation, permeabilization, 37 °C hybridization, DAPI, mounting, widefield z-stack imaging and FISH-quant spot detection.",
-      "keywords": "smFISH single molecule RNA FISH fluorescence in situ hybridization mRNA counting Stellaris probes FISH-quant adherent cells formamide",
-      "sources": [
-        {
-          "citation": "Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells. Bio-protocol 8(21): e3070 (2018).",
-          "link": "https://bio-protocol.org/e3070"
-        },
-        {
-          "citation": "Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells (PubMed Central copy, PMC8342053).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8342053"
-        },
-        {
-          "citation": "Lee JY, Wing PAC, Castello A, McKeating JA, Davis I. Single-molecule fluorescence in situ hybridisation (smFISH). Bio-protocol Preprint prep1716 (2022).",
-          "link": "https://bio-protocol.org/prep1716"
-        },
-        {
-          "citation": "Parker DM, Parker R. Protocol for determining the contribution of protein and RNA to condensate organization by permeabilizing and enzyme-treating live U-2 OS cells. STAR Protocols (2025).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12013489"
-        }
-      ],
-      "word_file": "uploads/single-molecule-rna-fish-smfish.docx",
-      "pptx_file": "uploads/single-molecule-rna-fish-smfish.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Cell Synchronization by Double Thymidine Block",
-      "category": "Cell Culture",
-      "organism": "Mammalian Cells",
-      "date": "2026-11-29",
-      "duration": "About 2 days (45 h of incubation, about 3 h hands-on)",
-      "summary": "Arrest adherent mammalian cells at the G1/S boundary with two 2 mM thymidine blocks (18 h, 9 h release, 18 h), release them, and verify synchrony by PI flow cytometry and cyclin markers.",
-      "keywords": "double thymidine block cell synchronization G1/S cell cycle thymidine HeLa H1299 flow cytometry propidium iodide cyclin",
-      "sources": [
-        {
-          "citation": "Chen G, Deng X. Cell Synchronization by Double Thymidine Block. Bio-protocol 8(17): e2994 (2018).",
-          "link": "https://bio-protocol.org/e2994"
-        },
-        {
-          "citation": "Feldman M, Levy Lab. Double-Thymidine Block protocol. Bio-protocol Preprint 717 (2018; not peer reviewed).",
-          "link": "https://bio-protocol.org/exchange/preprintdetail?id=717&type=2"
-        },
-        {
-          "citation": "Synchronization of HeLa cells. Methods in Molecular Biology 761: 151–161 (2011); abstract only was read.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/21755447/"
-        },
-        {
-          "citation": "Protocol-Online forum thread: Double-Thymidine block of HeLa cells (2007); a user's experience, used only for troubleshooting context.",
-          "link": "https://www.protocol-online.org/biology-forums/posts/25134.html"
-        }
-      ],
-      "word_file": "uploads/cell-synchronization-by-double-thymidine-block.docx",
-      "pptx_file": "uploads/cell-synchronization-by-double-thymidine-block.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Yeast Transformation by Lithium Acetate",
-      "category": "Microbiology",
-      "organism": "Yeast",
-      "date": "2026-11-29",
-      "duration": "About 7 h hands-on over 2 days, plus 2–4 days for colonies",
-      "summary": "Transform Saccharomyces cerevisiae with plasmid DNA using the LiAc, single-stranded carrier DNA and PEG method: log-phase cells, 30 °C incubation, 42 °C heat shock, recovery and plating on selective medium.",
-      "keywords": "yeast transformation lithium acetate LiAc PEG carrier DNA salmon sperm Saccharomyces cerevisiae plasmid heat shock selective plates",
-      "sources": [
-        {
-          "citation": "High Efficiency Transformation (TRAFO, LiAc/ss-DNA/PEG protocol), Koshland lab web page, UC Berkeley; cites Agatep R, Kirkpatrick RD, Parchaliuk DL, Woods RA, Gietz RD, Technical Tips Online (1998).",
-          "link": "https://mcb.berkeley.edu/labs/koshland/Protocols/YEAST/LiAc.html"
-        },
-        {
-          "citation": "Springer Lab. Yeast transformation protocol (simplified version of Gietz). OpenWetWare (2011).",
-          "link": "https://openwetware.org/wiki/Springer_Lab:_TransformationYeast"
-        },
-        {
-          "citation": "McClean M. Yeast Transformation. OpenWetWare (lab version of the Gietz method, last edited 2018).",
-          "link": "https://openwetware.org/wiki/McClean:Yeast_Transformation"
-        },
-        {
-          "citation": "Lu Y. Making Yeast Competent Cells and Yeast Cell Transformation. Bio-protocol 1(14): e96 (2011).",
-          "link": "https://bio-protocol.org/pdf/bio-protocol96.pdf"
-        },
-        {
-          "citation": "Gietz RD, Schiestl RH. High-efficiency yeast transformation using the LiAc/SS carrier DNA/PEG method. Nature Protocols 2: 31–34 (2007); abstract and erratum note read (full text paywalled).",
-          "link": "https://www.nature.com/articles/nprot.2007.13"
-        }
-      ],
-      "word_file": "uploads/yeast-transformation-by-lithium-acetate.docx",
-      "pptx_file": "uploads/yeast-transformation-by-lithium-acetate.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "C. elegans Protein Extraction",
-      "category": "Model Organisms",
-      "organism": "C. elegans",
-      "date": "2026-11-29",
-      "duration": "About 3 h hands-on (after worm growth)",
-      "summary": "Prepare clarified whole-worm protein extracts from C. elegans: M9 washes, packed pellet, ice-cold lysis buffer with inhibitors, bead-mill or sonication disruption, clarification, quantification and SDS sample preparation.",
-      "keywords": "C. elegans protein extraction lysate worm lysis bead mill sonication Western blot M9 lysis buffer",
-      "sources": [
-        {
-          "citation": "Li L, Zinovyeva AY. Protein Extract Preparation and Co-immunoprecipitation from Caenorhabditis elegans. J Vis Exp (159): e61243 (2020).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7441831"
-        },
-        {
-          "citation": "Mata-Cabana A, Sin O, Seinstra RI, Nollen EAA. Nuclear/Cytoplasmic Fractionation of Proteins from Caenorhabditis elegans. Bio-protocol 8(20): e3053 (2018).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245569"
-        },
-        {
-          "citation": "Nayak S. Cytosolic extract using sonication (fast). Schedl Lab, Washington University in St. Louis (lab web page).",
-          "link": "https://sites.wustl.edu/tslab/protocols/protein-stuff/cytosolic-extract-using-sonication-fast/"
-        },
-        {
-          "citation": "Chan KK, Seetharaman A, Selman G, Roy PJ. Immunoprecipitation of Proteins in Caenorhabditis elegans. Bio-protocol 5(7): e1436 (2015).",
-          "link": "https://en.bio-protocol.org/pdf/Bio-protocol1436.pdf"
-        }
-      ],
-      "word_file": "uploads/c-elegans-protein-extraction.docx",
-      "pptx_file": "uploads/c-elegans-protein-extraction.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "ATPase Assay",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "About 4 h",
-      "summary": "Measure ATP hydrolysis by a purified ATPase with a malachite green–molybdate phosphate assay: Mg-ATP time course, snap-freeze sampling, 1:50 dilution, Pi standard curve, turnover and Km/kcat.",
-      "keywords": "ATPase assay malachite green phosphate ATP hydrolysis turnover kinetics Km kcat enzyme activity",
-      "sources": [
-        {
-          "citation": "Rule CS, Patrick M, Sandkvist M. Measuring in vitro ATPase activity for enzymatic characterization. J Vis Exp (114): 54305 (2016).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5091952"
-        },
-        {
-          "citation": "Monroy CA, Mackie DI, Roman DL. A high throughput screen for RGS proteins using steady state monitoring of free phosphate formation. PLoS ONE 8(4): e62247 (2013).",
-          "link": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0062247"
-        },
-        {
-          "citation": "R&D Systems (Bio-Techne). Malachite Green Phosphate Detection Kit, catalog DY996, package insert.",
-          "link": "https://resources.rndsystems.com/pdfs/datasheets/dy996.pdf"
-        },
-        {
-          "citation": "Updegrove TB, Ramamurthi KS. NTP hydrolysis. Bio-protocol Preprint prep1281 (2021).",
-          "link": "https://bio-protocol.org/prep1281"
-        }
-      ],
-      "word_file": "uploads/atpase-assay.docx",
-      "pptx_file": "uploads/atpase-assay.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "High Molecular Weight DNA Extraction",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "2.5 h + overnight",
-      "summary": "Extract long, intact genomic DNA from human blood or cultured cells with gentle salting-out lysis, wide-bore pipetting, isopropanol precipitation and overnight rehydration, then check size by pulsed-field or Femto Pulse.",
-      "keywords": "HMW DNA extraction high molecular weight genomic DNA long-read sequencing nanopore PacBio wide-bore Femto Pulse size selection",
-      "sources": [
-        {
-          "citation": "Promega Corporation. Wizard HMW DNA Extraction Kit, Technical Manual TM604 (revised 7/22).",
-          "link": "https://www.promega.com/-/media/files/resources/protocols/technical-manuals/500/wizard-hmw-dna-extraction-kit-protocol.pdf?rev=ee725be682a04f57a21438afa7debe51"
-        },
-        {
-          "citation": "Jones A, Torkel C, Stanley D, Nasim J, Borevitz J, Schwessinger B. High-molecular weight DNA extraction, clean-up and size selection for long-read sequencing. PLoS ONE 16(7): e0253830 (2021).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8282028"
-        },
-        {
-          "citation": "Automated phenol-chloroform extraction of high molecular weight genomic DNA for use in long-read single-molecule sequencing. bioRxiv preprint, doi 10.1101/2022.01.26.477939 (2022).",
-          "link": "https://www.biorxiv.org/content/10.1101/2022.01.26.477939.full.pdf"
-        }
-      ],
-      "word_file": "uploads/high-molecular-weight-dna-extraction.docx",
-      "pptx_file": "uploads/high-molecular-weight-dna-extraction.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Mixed Lymphocyte Reaction",
-      "category": "Immunology",
-      "organism": "Mammalian Cells",
-      "date": "2026-11-29",
-      "duration": "7 days + 7 h hands-on",
-      "summary": "One-way human mixed lymphocyte reaction: Ficoll PBMC isolation, mitomycin C–treated stimulators, CFSE-labeled responders, 7-day co-culture and flow cytometry of CD3+ T-cell proliferation with controls.",
-      "keywords": "mixed lymphocyte reaction MLR alloreactivity CFSE T cell proliferation mitomycin C PBMC flow cytometry",
-      "sources": [
-        {
-          "citation": "Pissas G, Eleftheriadis T. Assessment of humoral alloimmunity in mixed lymphocyte reaction. Bio-protocol 9(2): e3139 (2019).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854153"
-        },
-        {
-          "citation": "Xie L, Liu G, Liu Y, Yu Y. In vitro and in vivo CD8+ T cell suppression assays. Bio-protocol 11(10): e4020 (2021).",
-          "link": "https://bio-protocol.org/e4020"
-        },
-        {
-          "citation": "Galimov N, Asanova A, Altynova S, Bolatov A. Mixed lymphocyte reaction: functional immune profiling in transplantation and beyond. Diagnostics (Basel) 16(6): 929 (2026).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13024783/"
-        },
-        {
-          "citation": "Quah BJC, Parish CR. The use of carboxyfluorescein diacetate succinimidyl ester (CFSE) to monitor lymphocyte proliferation. J Vis Exp (44): 2259 (2010).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185625"
-        },
-        {
-          "citation": "BD Biosciences. Flow cytometric assessment of CD8+ cytotoxic T-cell activation in a mixed lymphocyte reaction (data sheet 23-20194-00, 2018).",
-          "link": "https://www.bdbiosciences.com/content/dam/bdb/marketing-documents/BD-FACSCelesta-Cytotoxic-T-cell-Activation-DS.pdf"
-        }
-      ],
-      "word_file": "uploads/mixed-lymphocyte-reaction.docx",
-      "pptx_file": "uploads/mixed-lymphocyte-reaction.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Formaldehyde Agarose Gel Electrophoresis of RNA",
-      "category": "Molecular Biology",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "About 4 h",
-      "summary": "Separate total RNA under denaturing conditions: 10× MOPS, 1% formaldehyde agarose gel casting, sample denaturation at 65–70 °C, running at 5 V/cm, staining and judging integrity by the 28S:18S ratio.",
-      "keywords": "RNA gel formaldehyde agarose MOPS denaturing electrophoresis RNA integrity 28S 18S rRNA Northern blot formamide load dye ethidium bromide RNase-free",
-      "sources": [
-        {
-          "citation": "Thermo Fisher Scientific. Agarose Gel Electrophoresis of RNA (protocol modified from Current Protocols in Molecular Biology, Section 4.9).",
-          "link": "https://thermofisher.com/hk/en/home/references/protocols/nucleic-acid-purification-and-analysis/rna-protocol/agarose-gel-electrophoresis-of-rna.html"
-        },
-        {
-          "citation": "Wendel Lab, Iowa State University. RNA Gels With Formaldehyde Electrophoresis (protocol updated May 2003).",
-          "link": "https://faculty.sites.iastate.edu/jfw/rna-gels-formaldehyde-electrophoresis"
-        },
-        {
-          "citation": "Murphy Lab, Emory University Department of Pharmacology and Chemical Biology. Making Northern Blots of Agarose Gels.",
-          "link": "https://med.emory.edu/departments/pharmacology-chemical-biology/murphy-lab/docs-images/agarose_northerns.pdf"
-        },
-        {
-          "citation": "Preparation and Examination of Formaldehyde-Agarose Gels (protocol page maintained by B. Faulkner-Jones, University of Melbourne; last modified 1995; copy hosted by National Taiwan University).",
-          "link": "https://homepage.ntu.edu.tw/~jmhu/hulab/protocols/RNA%20gel.pdf"
-        }
-      ],
-      "word_file": "uploads/formaldehyde-agarose-gel-electrophoresis-of-rna.docx",
-      "pptx_file": "uploads/formaldehyde-agarose-gel-electrophoresis-of-rna.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Lentiviral Transduction of Mammalian Cells",
-      "category": "Cloning & CRISPR",
-      "organism": "Mammalian Cells",
-      "date": "2026-11-29",
-      "duration": "4 h + 1–2 wk selection",
-      "summary": "Transduce adherent mammalian cells with lentivirus: polybrene medium, virus dilution series, 6-well format, optional spinoculation, puromycin kill curve and selection, controls, and BSL-2+ biosafety and decontamination.",
-      "keywords": "lentivirus lentiviral transduction polybrene puromycin selection MOI kill curve stable cell line spinoculation BSL-2 shRNA CRISPR mammalian cells bleach",
-      "sources": [
-        {
-          "citation": "Addgene. Generating Stable Cell Lines with Lentivirus (protocol, last reviewed September 9, 2023).",
-          "link": "https://www.addgene.org/protocols/generating-stable-cell-lines"
-        },
-        {
-          "citation": "MilliporeSigma (Sigma-Aldrich). General Adherent Cells: General protocol for creation of adherent stable cells using MISSION lentiviral particles.",
-          "link": "https://www.sigmaaldrich.com/ES/en/technical-documents/technical-article/genomics/gene-expression-and-silencing/general-adherent-cells"
-        },
-        {
-          "citation": "The RNAi Consortium. Section III: Lentiviral Infection (protocol, August 27, 2007; copy hosted by Academia Sinica).",
-          "link": "https://rnai.genmed.sinica.edu.tw/file/download_protocols/3_LentivirusInfectionV4.pdf"
-        },
-        {
-          "citation": "Emory University Environmental Health and Safety Office. Lentivirus and Lentiviral Vectors.",
-          "link": "https://ehso.emory.edu/sso/bars/lentivirus.html"
-        },
-        {
-          "citation": "Carnegie Mellon University EHS. Standard Operating Procedure: Working Safely with Lentiviral Vectors (revision 3, March 2025).",
-          "link": "https://www.cmu.edu/ehs/Laboratory-Safety/biological-safety/documents/ehs-standard-operating-procedures-for-lentiviral-vectors.pdf"
-        },
-        {
-          "citation": "Cornell University Environment, Health and Safety. Lentiviral Vectors (3rd Generation and above) Biological Agent Reference Sheet (revised January 17, 2024).",
-          "link": "https://bars.ehs.cornell.edu/node/1784"
-        }
-      ],
-      "word_file": "uploads/lentiviral-transduction-of-mammalian-cells.docx",
-      "pptx_file": "uploads/lentiviral-transduction-of-mammalian-cells.pptx",
-      "staged_dir": "review/2026-11-29/"
-    },
-    {
-      "title": "Strep-Tag Protein Purification",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-11-29",
-      "duration": "3–4 h",
-      "summary": "One-step purification of Strep-tag II fusion proteins from E. coli lysate on a gravity Strep-Tactin column: Buffers W, E and R, lysis, loading, washing, desthiobiotin elution, HABA regeneration, avidin and troubleshooting.",
-      "keywords": "Strep-tag II Strep-Tactin affinity purification desthiobiotin HABA biotin avidin gravity column E. coli lysate recombinant protein SDS-PAGE",
-      "sources": [
-        {
-          "citation": "IBA Lifesciences. Protein purification with Strep-Tactin resins: Affinity-based protein purification with gravity flow columns (PR03-0011, April 2022).",
-          "link": "https://www.iba-lifesciences.com/media/a8/ef/82/1689763557/Protocol%20Strep-Tactin_Column_Purification.pdf"
-        },
-        {
-          "citation": "IBA GmbH. Expression and purification of proteins using Strep-Tactin XT and Twin-Strep-tag: A comprehensive manual (PR86-0004, August 2017; copy hosted by Fisher Scientific).",
-          "link": "https://assets.fishersci.com/TFS-Assets/CCG/EU/IBA-Solutions-For-Life-Science/manuals/Manual_Strep-TactinXT-Purification_2-4030-002.pdf"
-        },
-        {
-          "citation": "MilliporeSigma. Strep-Tag II Fusion Tag Provides Rapid One-Step Affinity Purification (technical article).",
-          "link": "https://sigmaaldrich.com/technical-documents/articles/biology/streptag-ii-fusion-tag.html"
-        },
-        {
-          "citation": "Ivanov KI, Bašić M, Varjosalo M, Mäkinen K. One-step purification of twin-Strep-tagged proteins and their complexes on Strep-Tactin resin cross-linked with bis(sulfosuccinimidyl) suberate (BS3). J Vis Exp. 2014;(86):51536.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4174720"
-        },
-        {
-          "citation": "Schmidt TGM, Skerra A. The Strep-tag system for one-step purification and high-affinity detection or capturing of proteins. Nat Protoc. 2007;2:1528–1535.",
-          "link": "https://www.nature.com/articles/nprot.2007.209/"
-        }
-      ],
-      "word_file": "uploads/strep-tag-protein-purification.docx",
-      "pptx_file": "uploads/strep-tag-protein-purification.pptx",
-      "staged_dir": "review/2026-11-29/"
+     "citation": "MilliporeSigma. Yeast growth protocols (technical document).",
+     "link": "https://www.sigmaaldrich.com/technical-documents/protocols/biology/yeast-growth-protocols.html"
     }
-  ]
+   ],
+   "word_file": "uploads/yeast-culture-and-media-preparation.docx",
+   "pptx_file": "uploads/yeast-culture-and-media-preparation.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "C. elegans Starvation Survival Assay",
+   "category": "Model Organisms",
+   "organism": "C. elegans",
+   "date": "2026-11-29",
+   "duration": "1 day set-up + 2–4 weeks of sampling",
+   "summary": "Measure how long C. elegans L1 larvae survive without food: hypochlorite synchronization, hatching and arrest in S-basal or M9, time-course sampling, recovery on OP50 and scoring development to L3 or later.",
+   "keywords": "C. elegans starvation survival L1 arrest hypochlorite S-basal M9 daf-16 daf-2 synchronization OP50 recovery survival curve nutrient stress",
+   "sources": [
+    {
+     "citation": "Hibshman JD, Webster AK, Baugh LR. Liquid-culture protocols for synchronous starvation, growth, dauer formation, and dietary restriction of Caenorhabditis elegans. STAR Protoc. 2021;2(1):100276. (DOI 10.1016/j.xpro.2020.100276)",
+     "link": "https://dukespace.lib.duke.edu/items/4af50621-e4d8-4f7e-b303-33be23fc1f07"
+    },
+    {
+     "citation": "Baugh LR. To grow or not to grow: nutritional control of development during Caenorhabditis elegans L1 arrest. Genetics. 2013;194(3):539–555.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3697962"
+    },
+    {
+     "citation": "Cui M, Wang Y, Cavaleri J, Kelson T, Teng Y, Han M. Starvation-induced stress response is critically impacted by ceramide levels in Caenorhabditis elegans. Genetics. 2017;205(2):775–785.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5289851"
+    },
+    {
+     "citation": "Behra S, Dadsena S, Babu KR. Short-term L1 arrest duration does not significantly alter organismal phenotypes in synchronized Caenorhabditis elegans populations. microPublication Biology. 2026. DOI 10.17912/micropub.biology.002215.",
+     "link": "https://www.micropublication.org/static/jats/micropub-biology-002215.xml"
+    },
+    {
+     "citation": "Rodriguez Ayala F, Cogliati S, Bauman C, et al. Culturing bacteria from Caenorhabditis elegans gut to assess colonization proficiency. Bio-protocol. 2017;7(12):e2345.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8410375"
+    }
+   ],
+   "word_file": "uploads/c-elegans-starvation-survival-assay.docx",
+   "pptx_file": "uploads/c-elegans-starvation-survival-assay.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "PacBio HiFi Library Preparation",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "6–7 h (one working day)",
+   "summary": "Build a size-selected SMRTbell library from high-molecular-weight DNA with the SMRTbell prep kit 3.0: input QC, Megaruptor shearing, repair and A-tailing, adapter ligation, nuclease treatment, size selection and QC for HiFi long-read sequencing.",
+   "keywords": "PacBio HiFi library preparation SMRTbell prep kit 3.0 long-read sequencing Megaruptor shearing size selection AMPure PB Femto Pulse high molecular weight DNA Revio Sequel IIe",
+   "sources": [
+    {
+     "citation": "Pacific Biosciences. Procedure & checklist: preparing whole genome and metagenome libraries using SMRTbell prep kit 3.0. Document 102-166-600 REV02, March 2023 (copy hosted by the NCI Center for Cancer Research).",
+     "link": "https://crtp.ccr.cancer.gov/wp-content/uploads/2023/10/Procedure-checklist-Preparing-whole-genome-and-metagenome-libraries-using-SMRTbell-prep-kit-3.0.pdf"
+    },
+    {
+     "citation": "Natali C, Ciofi C. PacBio SMRTbell library preparation using kit 3.0. protocols.io; 2025–2026.",
+     "link": "https://www.protocols.io/view/pacbio-smrtbell-library-preparation-using-kit-3-0-hgvgb3w3x.pdf"
+    },
+    {
+     "citation": "Dhillon H, Lambert C, Fanslow C, Zhu L, Wenger A, Baybayan P, Korlach J. Simplified and robust library construction for high-throughput HiFi sequencing for human variant detection (poster). Pacific Biosciences; ASHG 2021.",
+     "link": "https://www.pacb.com/wp-content/uploads/Dhillon_ASHG_2021.pdf"
+    },
+    {
+     "citation": "Arizona Genomics Institute. Long reads are getting longer – again! University of Arizona; January 2023.",
+     "link": "https://genome.arizona.edu/news/2023/01/long-reads-are-getting-longer-%E2%80%93-again"
+    },
+    {
+     "citation": "Pacific Biosciences. Procedure & checklist: amplifying genomic DNA for SMRTbell library preparation and HiFi sequencing. Document 103-648-000 REV06.",
+     "link": "https://pacb.com/wp-content/uploads/Procedure-checklist-Amplifying-genomic-DNA-for-SMRTbell-library-preparation-and-HiFi-sequencing.pdf"
+    }
+   ],
+   "word_file": "uploads/pacbio-hifi-library-preparation.docx",
+   "pptx_file": "uploads/pacbio-hifi-library-preparation.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Non-Radioactive Kinase Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "About 3.5 h",
+   "summary": "luminescent ADP-Glo-format kinase assay in 384-well plates: reaction buffer, ATP/ADP standard curve, kinase and inhibitor titration, 1 h reaction, ADP-Glo and detection reagents, percent conversion, Z′ and luciferase counter-screen.",
+   "keywords": "non-radioactive kinase assay ADP-Glo luminescent ADP detection kinase inhibitor IC50 384-well standard curve Z prime luciferase",
+   "sources": [
+    {
+     "citation": "Promega Corporation. ADP-Glo™ Kinase Assay Technical Manual, TM313 (revised 7/23).",
+     "link": "https://www.promega.com/resources/protocols/technical-manuals/0/adp-glo-kinase-assay-protocol"
+    },
+    {
+     "citation": "Tanega C, Shen M, Mott BT, et al. Comparison of bioluminescent kinase assays using substrate depletion and product formation. Assay Drug Dev Technol. 2009;7(6):606–614.",
+     "link": "https://doi.org/10.1089/adt.2009.0230"
+    },
+    {
+     "citation": "Davis MI, Auld DS, Inglese J. Bioluminescence methods for assaying kinases in quantitative high-throughput screening (qHTS) format. Methods Mol Biol. 2016;1360:47–58.",
+     "link": "https://doi.org/10.1007/978-1-4939-3073-9_4"
+    },
+    {
+     "citation": "Zegzouti H, Alves J, Worzella T, et al. Screening and profiling kinase inhibitors with a luminescent ADP detection platform. Promega Notes. 2011.",
+     "link": "https://www.promega.com/resources/pubhub/screening-and-profiling-kinase-inhibitors-with-a-luminescent-adp-detection-platform"
+    },
+    {
+     "citation": "Chang C, Shi X, Jensen LE, et al. ADP-Glo kinase assay. Bio-protocol (Bio101 entry).",
+     "link": "https://bio-protocol.org/bio101/r10177426"
+    }
+   ],
+   "word_file": "uploads/non-radioactive-kinase-assay.docx",
+   "pptx_file": "uploads/non-radioactive-kinase-assay.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "B Cell Isolation and Activation",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-29",
+   "duration": "About 3 h isolation + 3–4 days culture",
+   "summary": "Isolate untouched mouse splenic B cells by anti-CD43 magnetic negative selection and activate them with LPS or anti-CD40 plus IL-4: ACK lysis, LS column, purity check, CFSE labeling, 4 × 10⁵ cells per well culture, proliferation and class switching readouts.",
+   "keywords": "B cell isolation activation mouse spleen CD43 MACS negative selection LPS anti-CD40 IL-4 CFSE class switch recombination B220",
+   "sources": [
+    {
+     "citation": "Zaheen A, Martin A. Induction and assessment of class switch recombination in purified murine B cells. J Vis Exp. 2010;(42):2130.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156022"
+    },
+    {
+     "citation": "Ramezani-Rad P, Rickert RC. Quick and easy purification of murine untouched naive B cells or germinal center B cells by MACS. STAR Protoc. 2021;2(1):100369.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7933803"
+    },
+    {
+     "citation": "Desikan SA, Chavan S, Ou P, Roman CAJ, Huan C. A MACS protocol for purification of untouched germinal center B cells from unimmunized or germinal center-induced mice. STAR Protoc. 2022;3(2):101388.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9117920"
+    }
+   ],
+   "word_file": "uploads/b-cell-isolation-and-activation.docx",
+   "pptx_file": "uploads/b-cell-isolation-and-activation.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Agarose Gel Electrophoresis of DNA",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "About 1.5–2 h",
+   "summary": "Cast, load, run and image an agarose gel: percentage vs fragment size, TAE and TBE recipes, SYBR Safe or ethidium bromide, loading dye, voltage and run time, ladders, troubleshooting smears, smiling and faint bands.",
+   "keywords": "agarose gel electrophoresis DNA TAE TBE ethidium bromide SYBR Safe ladder loading dye voltage smear fragment size",
+   "sources": [
+    {
+     "citation": "Addgene. Protocol – How to run an agarose gel (last updated Feb. 20, 2018).",
+     "link": "https://www.addgene.org/protocols/gel-electrophoresis/"
+    },
+    {
+     "citation": "MIT OpenCourseWare. 7.15 Experimental Molecular Genetics, Spring 2015: Agarose gel electrophoresis (handout).",
+     "link": "https://ocw.mit.edu/courses/7-15-experimental-molecular-genetics-spring-2015/8cdeb8521c76bfd92e5575959fbe15af_MIT7_15S15_Agarose.pdf"
+    },
+    {
+     "citation": "Lawrence Berkeley National Laboratory, CAF group. Agarose gel electrophoresis of dsDNA (protocol).",
+     "link": "https://cafgroup.lbl.gov/protocols/general-molecular-biology/agarose-gel-electrophoresis-of-dsdna"
+    },
+    {
+     "citation": "MilliporeSigma. TAE and TBE running buffers recipe (2026).",
+     "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/gel-electrophoresis/tae-and-tbe-running-buffers-recipe"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Nucleic acid gel electrophoresis troubleshooting (Invitrogen School of Molecular Biology).",
+     "link": "https://www.thermofisher.com/us/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/na-electrophoresis-education/na-electrophoresis-troubleshooting.html"
+    },
+    {
+     "citation": "Mello H. How to get a picture-perfect agarose gel. Bitesize Bio, 2020 (updated 2025).",
+     "link": "https://bitesizebio.com/50016/troubleshooting-agarose-gel/"
+    }
+   ],
+   "word_file": "uploads/agarose-gel-electrophoresis-of-dna.docx",
+   "pptx_file": "uploads/agarose-gel-electrophoresis-of-dna.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Lentiviral Particle Production",
+   "category": "Cloning & CRISPR",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-29",
+   "duration": "5 days (about 6 h hands-on)",
+   "summary": "Produce VSV-G-pseudotyped lentivirus in HEK293T cells by PEI transfection of transfer, psPAX2 and pMD2.G plasmids, then harvest, filter, concentrate, freeze and titer the virus.",
+   "keywords": "lentivirus lentiviral particle production HEK293T PEI transfection psPAX2 pMD2.G VSV-G packaging concentration Lenti-X PEG titer polybrene transduction BSL-2",
+   "sources": [
+    {
+     "citation": "Addgene. Lentivirus Production Protocol (last reviewed August 2, 2023).",
+     "link": "https://www.addgene.org/protocols/lentivirus-production/"
+    },
+    {
+     "citation": "Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint (2021).",
+     "link": "https://bio-protocol.org/prep1294"
+    },
+    {
+     "citation": "Galloway Laboratory, MIT. Virus production in HEK293T cells. Galloway Lab Protocols documentation (2026).",
+     "link": "https://gallowaylabmit.github.io/protocols/en/latest/protocols/tc/virus/virus_production.html"
+    },
+    {
+     "citation": "University of Geneva Vector Lab. Lentivector production (PEI and PEG-it protocol).",
+     "link": "https://www.unige.ch/medecine/vectorlab/recipes/lentis-production"
+    }
+   ],
+   "word_file": "uploads/lentiviral-particle-production.docx",
+   "pptx_file": "uploads/lentiviral-particle-production.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "His-Tag Protein Purification by Ni-NTA",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "2 days (about 8 h hands-on)",
+   "summary": "Purify a polyhistidine-tagged recombinant protein from E. coli lysate on Ni-NTA agarose under native conditions: buffers, lysis, batch or gravity binding, imidazole washes and elution, SDS-PAGE and resin regeneration.",
+   "keywords": "His-tag Ni-NTA IMAC protein purification imidazole E. coli lysate native elution Bradford SDS-PAGE nickel resin regeneration",
+   "sources": [
+    {
+     "citation": "Laganowsky A. Native His-Tag Purification. Eisenberg Laboratory, UCLA-DOE Institute (2008; adapted from Protein Production and Purification, Nature Methods 5:135–146).",
+     "link": "https://www.doe-mbi.ucla.edu/LabProtocols/native_buffers_his_column.php"
+    },
+    {
+     "citation": "QB3-Berkeley. Protein Purification (His6-GFP, Ni-NTA spin purification). Lab Fundamentals Bootcamp manual.",
+     "link": "https://qb3.berkeley.edu/macrolab/protocols/protein-purification/"
+    },
+    {
+     "citation": "Lykke-Andersen Laboratory, UC San Diego. Purification of His-tagged protein.",
+     "link": "https://labs.biology.ucsd.edu/lykkeandersen/protocols/18.html"
+    }
+   ],
+   "word_file": "uploads/his-tag-protein-purification-by-ni-nta.docx",
+   "pptx_file": "uploads/his-tag-protein-purification-by-ni-nta.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Single-Molecule RNA FISH (smFISH)",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "2 days (about 6 h hands-on)",
+   "summary": "Detect and count single mRNA molecules in fixed adherent cells with fluorescent oligo probe sets: fixation, permeabilization, 37 °C hybridization, DAPI, mounting, widefield z-stack imaging and FISH-quant spot detection.",
+   "keywords": "smFISH single molecule RNA FISH fluorescence in situ hybridization mRNA counting Stellaris probes FISH-quant adherent cells formamide",
+   "sources": [
+    {
+     "citation": "Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells. Bio-protocol 8(21): e3070 (2018).",
+     "link": "https://bio-protocol.org/e3070"
+    },
+    {
+     "citation": "Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells (PubMed Central copy, PMC8342053).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8342053"
+    },
+    {
+     "citation": "Lee JY, Wing PAC, Castello A, McKeating JA, Davis I. Single-molecule fluorescence in situ hybridisation (smFISH). Bio-protocol Preprint prep1716 (2022).",
+     "link": "https://bio-protocol.org/prep1716"
+    },
+    {
+     "citation": "Parker DM, Parker R. Protocol for determining the contribution of protein and RNA to condensate organization by permeabilizing and enzyme-treating live U-2 OS cells. STAR Protocols (2025).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12013489"
+    }
+   ],
+   "word_file": "uploads/single-molecule-rna-fish-smfish.docx",
+   "pptx_file": "uploads/single-molecule-rna-fish-smfish.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Cell Synchronization by Double Thymidine Block",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-29",
+   "duration": "About 2 days (45 h of incubation, about 3 h hands-on)",
+   "summary": "Arrest adherent mammalian cells at the G1/S boundary with two 2 mM thymidine blocks (18 h, 9 h release, 18 h), release them, and verify synchrony by PI flow cytometry and cyclin markers.",
+   "keywords": "double thymidine block cell synchronization G1/S cell cycle thymidine HeLa H1299 flow cytometry propidium iodide cyclin",
+   "sources": [
+    {
+     "citation": "Chen G, Deng X. Cell Synchronization by Double Thymidine Block. Bio-protocol 8(17): e2994 (2018).",
+     "link": "https://bio-protocol.org/e2994"
+    },
+    {
+     "citation": "Feldman M, Levy Lab. Double-Thymidine Block protocol. Bio-protocol Preprint 717 (2018; not peer reviewed).",
+     "link": "https://bio-protocol.org/exchange/preprintdetail?id=717&type=2"
+    },
+    {
+     "citation": "Synchronization of HeLa cells. Methods in Molecular Biology 761: 151–161 (2011); abstract only was read.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/21755447/"
+    },
+    {
+     "citation": "Protocol-Online forum thread: Double-Thymidine block of HeLa cells (2007); a user's experience, used only for troubleshooting context.",
+     "link": "https://www.protocol-online.org/biology-forums/posts/25134.html"
+    }
+   ],
+   "word_file": "uploads/cell-synchronization-by-double-thymidine-block.docx",
+   "pptx_file": "uploads/cell-synchronization-by-double-thymidine-block.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Yeast Transformation by Lithium Acetate",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-11-29",
+   "duration": "About 7 h hands-on over 2 days, plus 2–4 days for colonies",
+   "summary": "Transform Saccharomyces cerevisiae with plasmid DNA using the LiAc, single-stranded carrier DNA and PEG method: log-phase cells, 30 °C incubation, 42 °C heat shock, recovery and plating on selective medium.",
+   "keywords": "yeast transformation lithium acetate LiAc PEG carrier DNA salmon sperm Saccharomyces cerevisiae plasmid heat shock selective plates",
+   "sources": [
+    {
+     "citation": "High Efficiency Transformation (TRAFO, LiAc/ss-DNA/PEG protocol), Koshland lab web page, UC Berkeley; cites Agatep R, Kirkpatrick RD, Parchaliuk DL, Woods RA, Gietz RD, Technical Tips Online (1998).",
+     "link": "https://mcb.berkeley.edu/labs/koshland/Protocols/YEAST/LiAc.html"
+    },
+    {
+     "citation": "Springer Lab. Yeast transformation protocol (simplified version of Gietz). OpenWetWare (2011).",
+     "link": "https://openwetware.org/wiki/Springer_Lab:_TransformationYeast"
+    },
+    {
+     "citation": "McClean M. Yeast Transformation. OpenWetWare (lab version of the Gietz method, last edited 2018).",
+     "link": "https://openwetware.org/wiki/McClean:Yeast_Transformation"
+    },
+    {
+     "citation": "Lu Y. Making Yeast Competent Cells and Yeast Cell Transformation. Bio-protocol 1(14): e96 (2011).",
+     "link": "https://bio-protocol.org/pdf/bio-protocol96.pdf"
+    },
+    {
+     "citation": "Gietz RD, Schiestl RH. High-efficiency yeast transformation using the LiAc/SS carrier DNA/PEG method. Nature Protocols 2: 31–34 (2007); abstract and erratum note read (full text paywalled).",
+     "link": "https://www.nature.com/articles/nprot.2007.13"
+    }
+   ],
+   "word_file": "uploads/yeast-transformation-by-lithium-acetate.docx",
+   "pptx_file": "uploads/yeast-transformation-by-lithium-acetate.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "C. elegans Protein Extraction",
+   "category": "Model Organisms",
+   "organism": "C. elegans",
+   "date": "2026-11-29",
+   "duration": "About 3 h hands-on (after worm growth)",
+   "summary": "Prepare clarified whole-worm protein extracts from C. elegans: M9 washes, packed pellet, ice-cold lysis buffer with inhibitors, bead-mill or sonication disruption, clarification, quantification and SDS sample preparation.",
+   "keywords": "C. elegans protein extraction lysate worm lysis bead mill sonication Western blot M9 lysis buffer",
+   "sources": [
+    {
+     "citation": "Li L, Zinovyeva AY. Protein Extract Preparation and Co-immunoprecipitation from Caenorhabditis elegans. J Vis Exp (159): e61243 (2020).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7441831"
+    },
+    {
+     "citation": "Mata-Cabana A, Sin O, Seinstra RI, Nollen EAA. Nuclear/Cytoplasmic Fractionation of Proteins from Caenorhabditis elegans. Bio-protocol 8(20): e3053 (2018).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245569"
+    },
+    {
+     "citation": "Nayak S. Cytosolic extract using sonication (fast). Schedl Lab, Washington University in St. Louis (lab web page).",
+     "link": "https://sites.wustl.edu/tslab/protocols/protein-stuff/cytosolic-extract-using-sonication-fast/"
+    },
+    {
+     "citation": "Chan KK, Seetharaman A, Selman G, Roy PJ. Immunoprecipitation of Proteins in Caenorhabditis elegans. Bio-protocol 5(7): e1436 (2015).",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol1436.pdf"
+    }
+   ],
+   "word_file": "uploads/c-elegans-protein-extraction.docx",
+   "pptx_file": "uploads/c-elegans-protein-extraction.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "ATPase Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "About 4 h",
+   "summary": "Measure ATP hydrolysis by a purified ATPase with a malachite green–molybdate phosphate assay: Mg-ATP time course, snap-freeze sampling, 1:50 dilution, Pi standard curve, turnover and Km/kcat.",
+   "keywords": "ATPase assay malachite green phosphate ATP hydrolysis turnover kinetics Km kcat enzyme activity",
+   "sources": [
+    {
+     "citation": "Rule CS, Patrick M, Sandkvist M. Measuring in vitro ATPase activity for enzymatic characterization. J Vis Exp (114): 54305 (2016).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5091952"
+    },
+    {
+     "citation": "Monroy CA, Mackie DI, Roman DL. A high throughput screen for RGS proteins using steady state monitoring of free phosphate formation. PLoS ONE 8(4): e62247 (2013).",
+     "link": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0062247"
+    },
+    {
+     "citation": "R&D Systems (Bio-Techne). Malachite Green Phosphate Detection Kit, catalog DY996, package insert.",
+     "link": "https://resources.rndsystems.com/pdfs/datasheets/dy996.pdf"
+    },
+    {
+     "citation": "Updegrove TB, Ramamurthi KS. NTP hydrolysis. Bio-protocol Preprint prep1281 (2021).",
+     "link": "https://bio-protocol.org/prep1281"
+    }
+   ],
+   "word_file": "uploads/atpase-assay.docx",
+   "pptx_file": "uploads/atpase-assay.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "High Molecular Weight DNA Extraction",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "2.5 h + overnight",
+   "summary": "Extract long, intact genomic DNA from human blood or cultured cells with gentle salting-out lysis, wide-bore pipetting, isopropanol precipitation and overnight rehydration, then check size by pulsed-field or Femto Pulse.",
+   "keywords": "HMW DNA extraction high molecular weight genomic DNA long-read sequencing nanopore PacBio wide-bore Femto Pulse size selection",
+   "sources": [
+    {
+     "citation": "Promega Corporation. Wizard HMW DNA Extraction Kit, Technical Manual TM604 (revised 7/22).",
+     "link": "https://www.promega.com/-/media/files/resources/protocols/technical-manuals/500/wizard-hmw-dna-extraction-kit-protocol.pdf?rev=ee725be682a04f57a21438afa7debe51"
+    },
+    {
+     "citation": "Jones A, Torkel C, Stanley D, Nasim J, Borevitz J, Schwessinger B. High-molecular weight DNA extraction, clean-up and size selection for long-read sequencing. PLoS ONE 16(7): e0253830 (2021).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8282028"
+    },
+    {
+     "citation": "Automated phenol-chloroform extraction of high molecular weight genomic DNA for use in long-read single-molecule sequencing. bioRxiv preprint, doi 10.1101/2022.01.26.477939 (2022).",
+     "link": "https://www.biorxiv.org/content/10.1101/2022.01.26.477939.full.pdf"
+    }
+   ],
+   "word_file": "uploads/high-molecular-weight-dna-extraction.docx",
+   "pptx_file": "uploads/high-molecular-weight-dna-extraction.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Mixed Lymphocyte Reaction",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-29",
+   "duration": "7 days + 7 h hands-on",
+   "summary": "One-way human mixed lymphocyte reaction: Ficoll PBMC isolation, mitomycin C–treated stimulators, CFSE-labeled responders, 7-day co-culture and flow cytometry of CD3+ T-cell proliferation with controls.",
+   "keywords": "mixed lymphocyte reaction MLR alloreactivity CFSE T cell proliferation mitomycin C PBMC flow cytometry",
+   "sources": [
+    {
+     "citation": "Pissas G, Eleftheriadis T. Assessment of humoral alloimmunity in mixed lymphocyte reaction. Bio-protocol 9(2): e3139 (2019).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854153"
+    },
+    {
+     "citation": "Xie L, Liu G, Liu Y, Yu Y. In vitro and in vivo CD8+ T cell suppression assays. Bio-protocol 11(10): e4020 (2021).",
+     "link": "https://bio-protocol.org/e4020"
+    },
+    {
+     "citation": "Galimov N, Asanova A, Altynova S, Bolatov A. Mixed lymphocyte reaction: functional immune profiling in transplantation and beyond. Diagnostics (Basel) 16(6): 929 (2026).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13024783/"
+    },
+    {
+     "citation": "Quah BJC, Parish CR. The use of carboxyfluorescein diacetate succinimidyl ester (CFSE) to monitor lymphocyte proliferation. J Vis Exp (44): 2259 (2010).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185625"
+    },
+    {
+     "citation": "BD Biosciences. Flow cytometric assessment of CD8+ cytotoxic T-cell activation in a mixed lymphocyte reaction (data sheet 23-20194-00, 2018).",
+     "link": "https://www.bdbiosciences.com/content/dam/bdb/marketing-documents/BD-FACSCelesta-Cytotoxic-T-cell-Activation-DS.pdf"
+    }
+   ],
+   "word_file": "uploads/mixed-lymphocyte-reaction.docx",
+   "pptx_file": "uploads/mixed-lymphocyte-reaction.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Formaldehyde Agarose Gel Electrophoresis of RNA",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "About 4 h",
+   "summary": "Separate total RNA under denaturing conditions: 10× MOPS, 1% formaldehyde agarose gel casting, sample denaturation at 65–70 °C, running at 5 V/cm, staining and judging integrity by the 28S:18S ratio.",
+   "keywords": "RNA gel formaldehyde agarose MOPS denaturing electrophoresis RNA integrity 28S 18S rRNA Northern blot formamide load dye ethidium bromide RNase-free",
+   "sources": [
+    {
+     "citation": "Thermo Fisher Scientific. Agarose Gel Electrophoresis of RNA (protocol modified from Current Protocols in Molecular Biology, Section 4.9).",
+     "link": "https://thermofisher.com/hk/en/home/references/protocols/nucleic-acid-purification-and-analysis/rna-protocol/agarose-gel-electrophoresis-of-rna.html"
+    },
+    {
+     "citation": "Wendel Lab, Iowa State University. RNA Gels With Formaldehyde Electrophoresis (protocol updated May 2003).",
+     "link": "https://faculty.sites.iastate.edu/jfw/rna-gels-formaldehyde-electrophoresis"
+    },
+    {
+     "citation": "Murphy Lab, Emory University Department of Pharmacology and Chemical Biology. Making Northern Blots of Agarose Gels.",
+     "link": "https://med.emory.edu/departments/pharmacology-chemical-biology/murphy-lab/docs-images/agarose_northerns.pdf"
+    },
+    {
+     "citation": "Preparation and Examination of Formaldehyde-Agarose Gels (protocol page maintained by B. Faulkner-Jones, University of Melbourne; last modified 1995; copy hosted by National Taiwan University).",
+     "link": "https://homepage.ntu.edu.tw/~jmhu/hulab/protocols/RNA%20gel.pdf"
+    }
+   ],
+   "word_file": "uploads/formaldehyde-agarose-gel-electrophoresis-of-rna.docx",
+   "pptx_file": "uploads/formaldehyde-agarose-gel-electrophoresis-of-rna.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Lentiviral Transduction of Mammalian Cells",
+   "category": "Cloning & CRISPR",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-29",
+   "duration": "4 h + 1–2 wk selection",
+   "summary": "Transduce adherent mammalian cells with lentivirus: polybrene medium, virus dilution series, 6-well format, optional spinoculation, puromycin kill curve and selection, controls, and BSL-2+ biosafety and decontamination.",
+   "keywords": "lentivirus lentiviral transduction polybrene puromycin selection MOI kill curve stable cell line spinoculation BSL-2 shRNA CRISPR mammalian cells bleach",
+   "sources": [
+    {
+     "citation": "Addgene. Generating Stable Cell Lines with Lentivirus (protocol, last reviewed September 9, 2023).",
+     "link": "https://www.addgene.org/protocols/generating-stable-cell-lines"
+    },
+    {
+     "citation": "MilliporeSigma (Sigma-Aldrich). General Adherent Cells: General protocol for creation of adherent stable cells using MISSION lentiviral particles.",
+     "link": "https://www.sigmaaldrich.com/ES/en/technical-documents/technical-article/genomics/gene-expression-and-silencing/general-adherent-cells"
+    },
+    {
+     "citation": "The RNAi Consortium. Section III: Lentiviral Infection (protocol, August 27, 2007; copy hosted by Academia Sinica).",
+     "link": "https://rnai.genmed.sinica.edu.tw/file/download_protocols/3_LentivirusInfectionV4.pdf"
+    },
+    {
+     "citation": "Emory University Environmental Health and Safety Office. Lentivirus and Lentiviral Vectors.",
+     "link": "https://ehso.emory.edu/sso/bars/lentivirus.html"
+    },
+    {
+     "citation": "Carnegie Mellon University EHS. Standard Operating Procedure: Working Safely with Lentiviral Vectors (revision 3, March 2025).",
+     "link": "https://www.cmu.edu/ehs/Laboratory-Safety/biological-safety/documents/ehs-standard-operating-procedures-for-lentiviral-vectors.pdf"
+    },
+    {
+     "citation": "Cornell University Environment, Health and Safety. Lentiviral Vectors (3rd Generation and above) Biological Agent Reference Sheet (revised January 17, 2024).",
+     "link": "https://bars.ehs.cornell.edu/node/1784"
+    }
+   ],
+   "word_file": "uploads/lentiviral-transduction-of-mammalian-cells.docx",
+   "pptx_file": "uploads/lentiviral-transduction-of-mammalian-cells.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Strep-Tag Protein Purification",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "3–4 h",
+   "summary": "One-step purification of Strep-tag II fusion proteins from E. coli lysate on a gravity Strep-Tactin column: Buffers W, E and R, lysis, loading, washing, desthiobiotin elution, HABA regeneration, avidin and troubleshooting.",
+   "keywords": "Strep-tag II Strep-Tactin affinity purification desthiobiotin HABA biotin avidin gravity column E. coli lysate recombinant protein SDS-PAGE",
+   "sources": [
+    {
+     "citation": "IBA Lifesciences. Protein purification with Strep-Tactin resins: Affinity-based protein purification with gravity flow columns (PR03-0011, April 2022).",
+     "link": "https://www.iba-lifesciences.com/media/a8/ef/82/1689763557/Protocol%20Strep-Tactin_Column_Purification.pdf"
+    },
+    {
+     "citation": "IBA GmbH. Expression and purification of proteins using Strep-Tactin XT and Twin-Strep-tag: A comprehensive manual (PR86-0004, August 2017; copy hosted by Fisher Scientific).",
+     "link": "https://assets.fishersci.com/TFS-Assets/CCG/EU/IBA-Solutions-For-Life-Science/manuals/Manual_Strep-TactinXT-Purification_2-4030-002.pdf"
+    },
+    {
+     "citation": "MilliporeSigma. Strep-Tag II Fusion Tag Provides Rapid One-Step Affinity Purification (technical article).",
+     "link": "https://sigmaaldrich.com/technical-documents/articles/biology/streptag-ii-fusion-tag.html"
+    },
+    {
+     "citation": "Ivanov KI, Bašić M, Varjosalo M, Mäkinen K. One-step purification of twin-Strep-tagged proteins and their complexes on Strep-Tactin resin cross-linked with bis(sulfosuccinimidyl) suberate (BS3). J Vis Exp. 2014;(86):51536.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4174720"
+    },
+    {
+     "citation": "Schmidt TGM, Skerra A. The Strep-tag system for one-step purification and high-affinity detection or capturing of proteins. Nat Protoc. 2007;2:1528–1535.",
+     "link": "https://www.nature.com/articles/nprot.2007.209/"
+    }
+   ],
+   "word_file": "uploads/strep-tag-protein-purification.docx",
+   "pptx_file": "uploads/strep-tag-protein-purification.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "DNA FISH",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-11-29",
+   "duration": "2 days incl. overnight",
+   "summary": "DNA FISH on fixed cultured mammalian cells: colcemid arrest, KCl and methanol:acetic acid fixation, biotin nick-translated probe with Cot-1, formamide denaturation, overnight hybridization, 72 °C stringency wash, streptavidin–Texas Red detection, DAPI, scoring, controls and troubleshooting.",
+   "keywords": "DNA FISH fluorescence in situ hybridization metaphase spread interphase nuclei BAC probe nick translation biotin Cot-1 formamide stringency wash DAPI chromosome",
+   "sources": [
+    {
+     "citation": "Alamri A, Nam JY, Blancato JK. Fluorescence in situ hybridization of cells, chromosomes, and formalin-fixed paraffin-embedded tissues. Methods Mol Biol. 2017;1606:265–279.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5806521/"
+    },
+    {
+     "citation": "Sugden Laboratory, University of Wisconsin–Madison. Fluorescent in situ hybridization (based on the protocol of the Molecular Cytogenetics laboratory; revised 9 November 2005).",
+     "link": "https://oncology.wisc.edu/sugden/protocols/FISH%20ver1.pdf"
+    },
+    {
+     "citation": "Finn EH, Misteli T. A high-throughput DNA FISH protocol to visualize genome regions in human cells. STAR Protoc. 2021;2(3):100741.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8377592"
+    },
+    {
+     "citation": "NCI Center for Cancer Research. Fluorescence in situ hybridization to detect DNA sequences (laboratory handout).",
+     "link": "https://ccr.cancer.gov/sites/default/files/dna_fish.508.pdf"
+    }
+   ],
+   "word_file": "uploads/dna-fish.docx",
+   "pptx_file": "uploads/dna-fish.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Serum Starvation Synchronization",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-11-29",
+   "duration": "3–4 days",
+   "summary": "G0/G1 synchronization of adherent mammalian cells by serum withdrawal and release: seeding, 0.1–0.2% serum starvation, propidium iodide flow cytometry and marker checks, release time course, limits of the method and troubleshooting.",
+   "keywords": "serum starvation synchronization G0 G1 quiescence cell cycle fibroblast NIH 3T3 release propidium iodide flow cytometry p27 Rb",
+   "sources": [
+    {
+     "citation": "Davis PK, Ho A, Dowdy SF. Biological methods for cell-cycle synchronization of mammalian cells. BioTechniques. 2001;30(6):1322–1331.",
+     "link": "https://core.ac.uk/download/484091914.pdf"
+    },
+    {
+     "citation": "Mitra M, Ho LD, Coller HA. An in vitro model of cellular quiescence in primary human dermal fibroblasts. Methods Mol Biol. 2018;1686:27–47.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5718883"
+    },
+    {
+     "citation": "Cooper S, Gonzalez-Hernandez M. Experimental reconsideration of the utility of serum starvation as a method for synchronizing mammalian cells. Cell Biol Int. 2009;33(1).",
+     "link": "https://deepblue.lib.umich.edu/items/9a7b2257-9a6e-469a-ba81-1e550ee20dd8/full"
+    },
+    {
+     "citation": "Rashid M-u, Coombs KM. Serum-reduced media impacts on cell viability and protein expression in human lung epithelial cells. J Cell Physiol. 2019;234(6):7718–7724.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6519280"
+    },
+    {
+     "citation": "Shepherd C. How to perform cell synchronization in specific cell cycle phases. Bitesize Bio. Published 14 March 2017; updated 20 May 2025.",
+     "link": "https://bitesizebio.com/33861/perform-cell-synchronization-specific-cell-cycle-phases/"
+    },
+    {
+     "citation": "Langan TJ, Chou RC. Synchronization of mammalian cell cultures by serum deprivation. Methods Mol Biol. 2011;761:75–83 (abstract consulted).",
+     "link": "https://link.springer.com/protocol/10.1007/978-1-61779-182-6_5"
+    }
+   ],
+   "word_file": "uploads/serum-starvation-synchronization.docx",
+   "pptx_file": "uploads/serum-starvation-synchronization.pptx",
+   "staged_dir": "review/2026-11-29/"
+  },
+  {
+   "title": "Yeast Spot Assays",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-11-29",
+   "duration": "4–5 days",
+   "summary": "Serial-dilution spot assays for Saccharomyces cerevisiae: OD600 normalization, 96-well tenfold dilutions, 5 µL spotting on YPD plates with HU or MMS, optional H2O2 pretreatment, imaging, scoring and troubleshooting.",
+   "keywords": "yeast spot assay serial dilution Saccharomyces cerevisiae YPD hydroxyurea MMS hydrogen peroxide stress sensitivity growth plate OD600",
+   "sources": [
+    {
+     "citation": "Sahu SR, Utkalaja BG, Patel SK, Acharya N. Spot assay and colony forming unit (CFU) analyses–based sensitivity test for Candida albicans and Saccharomyces cerevisiae. Bio-protocol. 2023;13(21):e4872.",
+     "link": "https://en.bio-protocol.org/en/bpdetail?id=4872&type=0"
+    },
+    {
+     "citation": "Tran K, Green EM. Assessing yeast cell survival following hydrogen peroxide exposure. Bio-protocol. 2019;9(2):e3149.",
+     "link": "https://www.bio-protocol.org/e3149"
+    },
+    {
+     "citation": "Kearsey Laboratory, University of Oxford. Spot testing yeast strains (laboratory handout).",
+     "link": "https://users.ox.ac.uk/~kearsey/resources/protocolsmirror/Spot%20testing%20yeast.pdf"
+    },
+    {
+     "citation": "Young T. Method for spotting yeast cells for cell growth assay. Hahn Laboratory methods, Fred Hutchinson Cancer Center; 2009.",
+     "link": "https://research.fredhutch.org/content/dam/research/hahn/methods/Method%20for%20spotting%20yeast%20cells%20for%20cell%20growth%20assay.pdf"
+    },
+    {
+     "citation": "O'Connor CM. 4.5: Exercise 2 – Spot plates. In: Investigations in Molecular Cell Biology. Boston College; Biology LibreTexts.",
+     "link": "https://bio.libretexts.org/Bookshelves/Cell_and_Molecular_Biology/Investigations_in_Molecular_Cell_Biology_(O'Connor)/04%3A_Working_with_Yeast/4.05%3A_Exercise_2_-_Spot_plates"
+    }
+   ],
+   "word_file": "uploads/yeast-spot-assays.docx",
+   "pptx_file": "uploads/yeast-spot-assays.pptx",
+   "staged_dir": "review/2026-11-29/"
+  }
+ ]
 }
