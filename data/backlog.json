@@ -1294,7 +1294,7 @@
     {
       "title": "Yeast Genomic DNA Extraction",
       "category": "Microbiology",
-      "status": "pending",
+      "status": "staged",
       "organism": "Yeast"
     },
     {
@@ -1306,7 +1306,7 @@
     {
       "title": "Library Size Selection with SPRI Beads",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {

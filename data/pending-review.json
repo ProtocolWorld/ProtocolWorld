@@ -277,6 +277,66 @@
       "word_file": "uploads/nocodazole-mitotic-arrest.docx",
       "pptx_file": "uploads/nocodazole-mitotic-arrest.pptx",
       "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Yeast Genomic DNA Extraction",
+      "category": "Microbiology",
+      "organism": "Yeast",
+      "date": "2026-11-30",
+      "duration": "About 2 h (after 20–24 h culture)",
+      "summary": "Glass-bead disruption and phenol–chloroform extraction of PCR-quality genomic DNA from Saccharomyces cerevisiae in about 2 h, with a rapid freeze–thaw (Bust n' Grab) variant, RNase treatment and troubleshooting.",
+      "keywords": "yeast genomic DNA extraction Saccharomyces cerevisiae glass beads phenol chloroform Triton SDS PCR template Bust n' Grab",
+      "sources": [
+        {
+          "citation": "Tenaglia E. Yeast DNA extraction (internal protocol page). EPFL Laboratory of Pharmaceutical Biotechnology (LPBS), September 2018.",
+          "link": "https://www.epfl.ch/labs/lpbs/internal/yeast/yeast-dna-extraction/"
+        },
+        {
+          "citation": "Harju S, Fedosyuk H, Peterson KR. Rapid isolation of yeast genomic DNA: Bust n' Grab. BMC Biotechnology. 2004;4:8. doi:10.1186/1472-6750-4-8.",
+          "link": "https://doi.org/10.1186/1472-6750-4-8"
+        },
+        {
+          "citation": "Odorizzi laboratory, University of Colorado Boulder. Preparation of genomic DNA for PCR (yeast; protocol PDF).",
+          "link": "https://www.colorado.edu/lab/odorizzi/media/44"
+        },
+        {
+          "citation": "Hoffman CS, Winston F. A ten-minute DNA preparation from yeast efficiently releases autonomous plasmids for transformation of Escherichia coli. Gene. 1987;57(2–3):267–272. doi:10.1016/0378-1119(87)90131-4 (original glass-bead method; abstract read).",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/3319781/"
+        }
+      ],
+      "word_file": "uploads/yeast-genomic-dna-extraction.docx",
+      "pptx_file": "uploads/yeast-genomic-dna-extraction.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Library Size Selection with SPRI Beads",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "About 45 min",
+      "summary": "Double-sided SPRI bead size selection of sequencing libraries: calculating right- and left-side bead ratios (for example 0.5× then 0.7×), ethanol washes, elution, calibration of homemade 18% PEG/NaCl beads and quality control.",
+      "keywords": "SPRI beads size selection double-sided AMPure SPRIselect library preparation NGS PEG NaCl bead ratio adapter dimers",
+      "sources": [
+        {
+          "citation": "Beckman Coulter. SPRIselect Bead Interactive Protocol for Size Selection (web page, © 2000–2026).",
+          "link": "https://www.beckman.com/reagents/genomic/cleanup-and-size-selection/size-selection/spriselect-protocol"
+        },
+        {
+          "citation": "Library Size Selection (course slides, Todos Santos NGS workshop 2019; no author listed on the slides).",
+          "link": "https://dbsloan.github.io/todos_santos_ngs2019/slides/SizeSelection.pdf"
+        },
+        {
+          "citation": "Rohland N. 18% SPRI reagent. protocols.io, 2025.",
+          "link": "https://www.protocols.io/view/18-spri-reagent-g4ntbyvep.pdf"
+        },
+        {
+          "citation": "Rohland N, Reich D. Cost-effective, high-throughput DNA sequencing libraries for multiplexed target capture. Genome Research. 2012;22(5):939–946. doi:10.1101/gr.128124.111 (abstract read).",
+          "link": "https://genome.cshlp.org/content/22/5/939"
+        }
+      ],
+      "word_file": "uploads/library-size-selection-with-spri-beads.docx",
+      "pptx_file": "uploads/library-size-selection-with-spri-beads.pptx",
+      "staged_dir": "review/2026-11-30/"
     }
   ]
 }
