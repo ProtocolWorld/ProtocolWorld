@@ -1,94 +1,184 @@
 {
- "pending": [
-  {
-   "title": "C. elegans RNA Extraction",
-   "category": "Model Organisms",
-   "organism": "C. elegans",
-   "date": "2026-11-30",
-   "duration": "3–4 h",
-   "summary": "Total RNA isolation from C. elegans: M9 washing, TRIzol lysis with liquid-nitrogen freeze–thaw cycles, chloroform phase separation, isopropanol precipitation, 75% ethanol washes, TURBO DNase treatment, quality control, troubleshooting.",
-   "keywords": "C. elegans RNA extraction TRIzol freeze-thaw nematode total RNA worms M9 DNase RIN qPCR RNA-seq",
-   "sources": [
+  "pending": [
     {
-     "citation": "He F. Total RNA extraction from C. elegans. Bio-protocol. 2011;1(6):e47.",
-     "link": "https://bio-protocol.org/pdf/bio-protocol47.pdf"
+      "title": "C. elegans RNA Extraction",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-11-30",
+      "duration": "3–4 h",
+      "summary": "Total RNA isolation from C. elegans: M9 washing, TRIzol lysis with liquid-nitrogen freeze–thaw cycles, chloroform phase separation, isopropanol precipitation, 75% ethanol washes, TURBO DNase treatment, quality control, troubleshooting.",
+      "keywords": "C. elegans RNA extraction TRIzol freeze-thaw nematode total RNA worms M9 DNase RIN qPCR RNA-seq",
+      "sources": [
+        {
+          "citation": "He F. Total RNA extraction from C. elegans. Bio-protocol. 2011;1(6):e47.",
+          "link": "https://bio-protocol.org/pdf/bio-protocol47.pdf"
+        },
+        {
+          "citation": "Riccio C. Extracting total RNA from Caenorhabditis elegans using phase-lock gel separation tubes. protocols.io. 2019.",
+          "link": "https://www.protocols.io/view/extracting-total-rna-from-caenorhabditis-elegans-u-5sug6ew.pdf"
+        },
+        {
+          "citation": "Kieninger M. RNA extraction from nematodes using Trizol. protocols.io. 2025.",
+          "link": "https://www.protocols.io/view/rna-extraction-from-nematodes-using-trizol-g2jkbyckx.html"
+        },
+        {
+          "citation": "Jiang L, Li L, Kang P, Yu H, Nie SP, Xie MY, Gong J. Inappropriateness of RNAlater to preserve Caenorhabditis elegans for RNA extraction. MethodsX. 2019;6:2460–2467.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838534"
+        },
+        {
+          "citation": "Oxford Nanopore Technologies. Worm (Caenorhabditis elegans) RNA. Extraction method document, v1, 2019.",
+          "link": "https://nanoporetech.com/document/extraction-method/c-elegans-rna"
+        }
+      ],
+      "word_file": "uploads/c-elegans-rna-extraction.docx",
+      "pptx_file": "uploads/c-elegans-rna-extraction.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Riccio C. Extracting total RNA from Caenorhabditis elegans using phase-lock gel separation tubes. protocols.io. 2019.",
-     "link": "https://www.protocols.io/view/extracting-total-rna-from-caenorhabditis-elegans-u-5sug6ew.pdf"
+      "title": "Library Quantification by qPCR",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "2.5–3 h",
+      "summary": "KAPA SYBR FAST qPCR quantification of Illumina libraries: six-point 452 bp standard curve, library dilutions, 20 µL reactions, cycling, acceptance criteria, size correction and pooling.",
+      "keywords": "library quantification qPCR KAPA Illumina NGS sequencing standard curve fragment size nM pooling adapter dimers",
+      "sources": [
+        {
+          "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Kit Instructions for Use, version 14.",
+          "link": "https://n-genetics.com/files/co/Documents/manual/kapa_32125.pdf"
+        },
+        {
+          "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Technical Guide, v3.20, 2020.",
+          "link": "https://www.n-genetics.com/files/co/Documents/technicaldata/kapa_17225.pdf"
+        },
+        {
+          "citation": "Emory Integrated Genomics Core. EIGC.010: 7900HT System KAPA qPCR standard operating procedure, 2020.",
+          "link": "https://www.cores.emory.edu/ecgc/_includes/documents/sections/resources/eigc.010_-kapa-qpcr-7900ht-system.pdf"
+        }
+      ],
+      "word_file": "uploads/library-quantification-by-qpcr.docx",
+      "pptx_file": "uploads/library-quantification-by-qpcr.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Kieninger M. RNA extraction from nematodes using Trizol. protocols.io. 2025.",
-     "link": "https://www.protocols.io/view/rna-extraction-from-nematodes-using-trizol-g2jkbyckx.html"
+      "title": "GTPase Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "3–4 h",
+      "summary": "Malachite green GTPase assay: phosphate-free buffers, 120 µL reactions at 37 °C, EDTA-quenched time points, KH2PO4 standard curve, A650 readout, rate and Km/kcat calculation, controls and pitfalls.",
+      "keywords": "GTPase assay GTP hydrolysis malachite green phosphate release kinetics kcat Km EDTA standard curve",
+      "sources": [
+        {
+          "citation": "Clinton RW, Bauer BL, Mears JA. Affinity purification and functional characterization of dynamin-related protein 1. Methods Mol Biol. 2020;2159:41–53.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8018536"
+        },
+        {
+          "citation": "Abcam. GTPase Assay Kit (ab270553) protocol booklet, version 2d, 2020.",
+          "link": "https://content.abcam.com/content/dam/abcam/product/documents/270/ab270553/GTPase-assay-kit-protocol-book-v2d-ab270553%20(website).pdf"
+        },
+        {
+          "citation": "Updegrove TB, Ramamurthi KS. NTP hydrolysis (NTPase activity assay). Bio-protocol Preprint. 2021;prep1281.",
+          "link": "https://bio-protocol.org/prep1281"
+        },
+        {
+          "citation": "Cytoskeleton, Inc. ATPase/GTPase ELIPA Biochem Kit (BK051/BK052) manual, version 6.0.",
+          "link": "https://www.cytoskeleton.com/download/b2461f91f9512f064427d07333e29fa54397cd7b/datasheet-BK051-52-bk051.pdf"
+        }
+      ],
+      "word_file": "uploads/gtpase-assay.docx",
+      "pptx_file": "uploads/gtpase-assay.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Jiang L, Li L, Kang P, Yu H, Nie SP, Xie MY, Gong J. Inappropriateness of RNAlater to preserve Caenorhabditis elegans for RNA extraction. MethodsX. 2019;6:2460–2467.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838534"
+      "title": "Cytotoxicity Assay (Chromium Release)",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-30",
+      "duration": "1 day + overnight",
+      "summary": "Total release of 51Cr from pre-labeled target cells measures killing by cytotoxic T or NK cells: labeling, E:T titration, spontaneous and maximum release controls, LumaPlate counting, % specific lysis, radiation safety.",
+      "keywords": "chromium release assay 51Cr cytotoxicity CTL NK cells killing E:T ratio specific lysis spontaneous release LumaPlate immunology",
+      "sources": [
+        {
+          "citation": "Baumgaertner P, Speiser DE, Romero P, Rufer N, Hebeisen M. Chromium-51 (51Cr) release assay to assess human T cells for functional avidity and tumor cell recognition. Bio-protocol. 2016;6(16):e1906.",
+          "link": "https://bio-protocol.org/pdf/Bio-protocol1906.pdf"
+        },
+        {
+          "citation": "Williams E. Chromium release assay: the old school way of testing cytotoxic T cells. Bitesize Bio. 2017 (updated 2025).",
+          "link": "https://bitesizebio.com/28981/chromium-release-assay/"
+        },
+        {
+          "citation": "Yang Y, Liu D. Cr51 release assay to detect cytotoxic activity of CAR-T and CAR-NK cells. Dongfang Liu laboratory protocols, Rutgers New Jersey Medical School. 2019.",
+          "link": "https://njms.rutgers.edu/departments/labs/dongfang/lab_protocols.php"
+        }
+      ],
+      "word_file": "uploads/cytotoxicity-assay-chromium-release.docx",
+      "pptx_file": "uploads/cytotoxicity-assay-chromium-release.pptx",
+      "staged_dir": "review/2026-11-30/"
     },
     {
-     "citation": "Oxford Nanopore Technologies. Worm (Caenorhabditis elegans) RNA. Extraction method document, v1, 2019.",
-     "link": "https://nanoporetech.com/document/extraction-method/c-elegans-rna"
+      "title": "Denaturing Urea-PAGE of Nucleic Acids",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "4–5 h",
+      "summary": "Size separation of RNA and DNA on 8 M urea polyacrylamide gels: gel recipes by percentage, pre-run, formamide loading buffer, denaturation, running at 45–55 °C, dye migration, staining and troubleshooting.",
+      "keywords": "urea PAGE denaturing polyacrylamide gel RNA DNA oligonucleotide TBE formamide loading buffer single-nucleotide resolution xylene cyanol",
+      "sources": [
+        {
+          "citation": "Summer H, Grämer R, Dröge P. Denaturing urea polyacrylamide gel electrophoresis (urea PAGE). J Vis Exp. 2009;(32):1485.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329804"
+        },
+        {
+          "citation": "Adachi H, Yu Y-T. Purification of radiolabeled RNA products using denaturing gel electrophoresis. Curr Protoc Mol Biol. 2014;105:4.20.1–4.20.13.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3934013"
+        },
+        {
+          "citation": "Ganguly DR, Behle A. Denaturing PAGE for resolving RNA. protocols.io. 2020.",
+          "link": "https://www.protocols.io/view/denaturing-page-for-resolving-rna-bj8rkrv6.pdf"
+        },
+        {
+          "citation": "Cold Spring Harbor Protocols. Separation of RNA according to size: electrophoresis of RNA through denaturing urea polyacrylamide gels (abstract; Molecular Cloning collection). 2021.",
+          "link": "https://cshprotocols.cshlp.org/content/2021/1/pdb.prot101766.short"
+        }
+      ],
+      "word_file": "uploads/denaturing-urea-page-of-nucleic-acids.docx",
+      "pptx_file": "uploads/denaturing-urea-page-of-nucleic-acids.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Retroviral Production and Transduction",
+      "category": "Cloning & CRISPR",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-30",
+      "duration": "5–10 days",
+      "summary": "VSV-G pseudotyped retrovirus production in HEK293T cells (three-plasmid transfection), harvest and filtration, polybrene spinfection of target cells, antibiotic selection, titer estimate and BSL-2 safety.",
+      "keywords": "retrovirus production transduction HEK293T VSV-G MLV polybrene spinfection puromycin selection packaging plasmid BSL-2 gene delivery",
+      "sources": [
+        {
+          "citation": "Pear WS, Scott ML, Nolan GP. Rapid production of high titer, helper-free retroviruses using transient transfection. Nolan laboratory protocol, Stanford University.",
+          "link": "https://web.stanford.edu/group/nolan/_OldWebsite/protocols/pro_helper_free.html"
+        },
+        {
+          "citation": "Pear WS, Nolan GP, Scott ML, Baltimore D. Production of high-titer helper-free retroviruses by transient transfection. Proc Natl Acad Sci USA. 1993;90(18):8392–8396.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC47362"
+        },
+        {
+          "citation": "Ghoochani A, Abu-Remaileh M. Virus production and transduction protocol for retroviral plasmids. protocols.io. 2025 (last modified 2026).",
+          "link": "https://www.protocols.io/view/virus-production-and-transduction-protocol-for-ret-g43dbyyi7.pdf"
+        },
+        {
+          "citation": "McGee MC, August A, Huang W. High-efficiency retroviral transduction for type 1 regulatory T cell differentiation. Bio-protocol. 2022;12(17):e4499.",
+          "link": "https://www.bio-protocol.org/e4499"
+        },
+        {
+          "citation": "Nolan laboratory, Stanford University. Helper-dependent retrovirus protocol (Phoenix producer cell lines).",
+          "link": "https://web.stanford.edu/group/nolan/_OldWebsite/protocols/pro_helper_dep.html"
+        }
+      ],
+      "word_file": "uploads/retroviral-production-and-transduction.docx",
+      "pptx_file": "uploads/retroviral-production-and-transduction.pptx",
+      "staged_dir": "review/2026-11-30/"
     }
-   ],
-   "word_file": "uploads/c-elegans-rna-extraction.docx",
-   "pptx_file": "uploads/c-elegans-rna-extraction.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "Library Quantification by qPCR",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "2.5–3 h",
-   "summary": "KAPA SYBR FAST qPCR quantification of Illumina libraries: six-point 452 bp standard curve, library dilutions, 20 µL reactions, cycling, acceptance criteria, size correction and pooling.",
-   "keywords": "library quantification qPCR KAPA Illumina NGS sequencing standard curve fragment size nM pooling adapter dimers",
-   "sources": [
-    {
-     "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Kit Instructions for Use, version 14.",
-     "link": "https://n-genetics.com/files/co/Documents/manual/kapa_32125.pdf"
-    },
-    {
-     "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Technical Guide, v3.20, 2020.",
-     "link": "https://www.n-genetics.com/files/co/Documents/technicaldata/kapa_17225.pdf"
-    },
-    {
-     "citation": "Emory Integrated Genomics Core. EIGC.010: 7900HT System KAPA qPCR standard operating procedure, 2020.",
-     "link": "https://www.cores.emory.edu/ecgc/_includes/documents/sections/resources/eigc.010_-kapa-qpcr-7900ht-system.pdf"
-    }
-   ],
-   "word_file": "uploads/library-quantification-by-qpcr.docx",
-   "pptx_file": "uploads/library-quantification-by-qpcr.pptx",
-   "staged_dir": "review/2026-11-30/"
-  },
-  {
-   "title": "GTPase Assay",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-11-30",
-   "duration": "3–4 h",
-   "summary": "Malachite green GTPase assay: phosphate-free buffers, 120 µL reactions at 37 °C, EDTA-quenched time points, KH2PO4 standard curve, A650 readout, rate and Km/kcat calculation, controls and pitfalls.",
-   "keywords": "GTPase assay GTP hydrolysis malachite green phosphate release kinetics kcat Km EDTA standard curve",
-   "sources": [
-    {
-     "citation": "Clinton RW, Bauer BL, Mears JA. Affinity purification and functional characterization of dynamin-related protein 1. Methods Mol Biol. 2020;2159:41–53.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8018536"
-    },
-    {
-     "citation": "Abcam. GTPase Assay Kit (ab270553) protocol booklet, version 2d, 2020.",
-     "link": "https://content.abcam.com/content/dam/abcam/product/documents/270/ab270553/GTPase-assay-kit-protocol-book-v2d-ab270553%20(website).pdf"
-    },
-    {
-     "citation": "Updegrove TB, Ramamurthi KS. NTP hydrolysis (NTPase activity assay). Bio-protocol Preprint. 2021;prep1281.",
-     "link": "https://bio-protocol.org/prep1281"
-    },
-    {
-     "citation": "Cytoskeleton, Inc. ATPase/GTPase ELIPA Biochem Kit (BK051/BK052) manual, version 6.0.",
-     "link": "https://www.cytoskeleton.com/download/b2461f91f9512f064427d07333e29fa54397cd7b/datasheet-BK051-52-bk051.pdf"
-    }
-   ],
-   "word_file": "uploads/gtpase-assay.docx",
-   "pptx_file": "uploads/gtpase-assay.pptx",
-   "staged_dir": "review/2026-11-30/"
-  }
- ]
+  ]
 }
