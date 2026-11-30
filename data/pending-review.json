@@ -179,6 +179,104 @@
       "word_file": "uploads/retroviral-production-and-transduction.docx",
       "pptx_file": "uploads/retroviral-production-and-transduction.pptx",
       "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "FLAG Immunoprecipitation",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "4–5 h (plus optional overnight binding)",
+      "summary": "Capture of FLAG-tagged proteins from mammalian cell lysate on anti-FLAG M2 agarose: mild Triton lysis, bead binding, TBS washes, and native 3× FLAG peptide, acid or SDS elution, with controls and troubleshooting.",
+      "keywords": "FLAG immunoprecipitation M2 agarose 3xFLAG peptide pull-down epitope tag co-IP lysis elution western blot",
+      "sources": [
+        {
+          "citation": "MilliporeSigma. Immunoprecipitation of FLAG fusion proteins using monoclonal antibody affinity gels (web protocol, vendor mirror; accessed 2026-11-30).",
+          "link": "https://wwwqws.sigmaaldrich.com/technical-documents/protocol/protein-biology/protein-purification/flag-immuno-precipitation-protocol"
+        },
+        {
+          "citation": "Gerace E, Moazed D. Affinity pull-down of proteins using anti-FLAG M2 agarose beads. Methods Enzymol. 2015;559:99–110.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4794115"
+        },
+        {
+          "citation": "Sigma-Aldrich. ANTI-FLAG M2 Affinity Gel, Technical Bulletin MB-925 (product A2220; host: UTEP lab SOP page).",
+          "link": "https://utminers.utep.edu/rbernal/Resources/SOPs/Documents/FLAG_agarose_protocol.pdf"
+        },
+        {
+          "citation": "MilliporeSigma. EZview Red ANTI-FLAG M2 Affinity Gel (F2426), Technical Bulletin F2426bul, Rev. 12/21.",
+          "link": "https://perfqws.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/313/073/f2426bul-ms.pdf"
+        }
+      ],
+      "word_file": "uploads/flag-immunoprecipitation.docx",
+      "pptx_file": "uploads/flag-immunoprecipitation.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Immuno-FISH",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "2 days (about 9 h hands-on)",
+      "summary": "Combined immunofluorescence and DNA FISH on adherent cells: antibody staining, post-fixation, RNase, NaOH denaturation, probe hybridization, stringent SSC washes, detection, imaging and co-localization controls.",
+      "keywords": "immuno-FISH immunoFISH immunofluorescence DNA FISH probe hybridization denaturation formamide SSC co-localization",
+      "sources": [
+        {
+          "citation": "National Cancer Institute, Section of Cancer Genomics. Immunocytochemistry followed by FISH (Version 2). 2013.",
+          "link": "https://ccr.cancer.gov/sites/default/files/immunocytochemistry_followed_by_fish_version_2.pdf"
+        },
+        {
+          "citation": "Cesare AJ, Heaphy CM, O'Sullivan RJ. Visualization of telomere integrity and function in vitro and in vivo using immunofluorescence techniques. Curr Protoc Cytom. 2015;73:12.40.1–12.40.31. doi:10.1002/0471142956.cy1240s73.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4862373"
+        },
+        {
+          "citation": "Beh TT, MacKinnon RN, Kalitsis P. Active centromere and chromosome identification in fixed cell lines. Mol Cytogenet. 2016;9:28. doi:10.1186/s13039-016-0236-x.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4804480"
+        },
+        {
+          "citation": "Genet MD, Cartwright IM, Kato TA. Direct DNA and PNA probe binding to telomeric regions without classical in situ hybridization. Mol Cytogenet. 2013;6:42. doi:10.1186/1755-8166-6-42.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3852893"
+        },
+        {
+          "citation": "Rossiello F, Fumagalli M, d'Adda di Fagagna F. ImmunoFISH for adherent cultured mammalian cells. Bio-protocol. 2013;3(24):e999 (abstract consulted). doi:10.21769/BioProtoc.999.",
+          "link": "https://bio-protocol.org/e999"
+        }
+      ],
+      "word_file": "uploads/immuno-fish.docx",
+      "pptx_file": "uploads/immuno-fish.pptx",
+      "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Nocodazole Mitotic Arrest",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-11-30",
+      "duration": "1–2 days (12–18 h drug exposure)",
+      "summary": "Mitotic arrest of mammalian cells with nocodazole (50–100 ng/mL, 12–18 h), optional thymidine pre-block, mitotic shake-off, release, and pH3-Ser10 / DNA-content checks for HeLa and U2OS.",
+      "keywords": "nocodazole mitotic arrest synchronization shake-off prometaphase thymidine HeLa U2OS phospho-histone H3 release",
+      "sources": [
+        {
+          "citation": "Apraiz A, Mitxelena J, Zubiaga A. Studying cell cycle-regulated gene expression by two complementary cell synchronization protocols. J Vis Exp. 2017;(124):55745. doi:10.3791/55745.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5608252"
+        },
+        {
+          "citation": "Sherman J, Wang R. Rapid profiling of G2 phase to mitosis progression by flow cytometry in asynchronous cells. Cell Cycle. 2020;19(21):2897–2905. doi:10.1080/15384101.2020.1827510.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7714512"
+        },
+        {
+          "citation": "Paquola A, Eggert U. Synchronization protocol, Eggert lab (HeLa mitotic shake-off). protocols.io, 2026.",
+          "link": "https://www.protocols.io/view/synchronization-protocol-eggert-lab-hrxib57kf.html"
+        },
+        {
+          "citation": "Science Gateway. Nocodazole arrest of cells in mitosis (protocol page).",
+          "link": "https://www.sciencegateway.org/protocols/cellbio/cycle/noco.htm"
+        },
+        {
+          "citation": "Ma HT, Poon RYC. Synchronization of HeLa cells. Methods Mol Biol. 2011;761:151–161. doi:10.1007/978-1-61779-182-6_10 (abstract consulted).",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/21755447/"
+        }
+      ],
+      "word_file": "uploads/nocodazole-mitotic-arrest.docx",
+      "pptx_file": "uploads/nocodazole-mitotic-arrest.pptx",
+      "staged_dir": "review/2026-11-30/"
     }
   ]
 }
