@@ -1,3 +1,94 @@
 {
- "pending": []
+ "pending": [
+  {
+   "title": "C. elegans RNA Extraction",
+   "category": "Model Organisms",
+   "organism": "C. elegans",
+   "date": "2026-11-30",
+   "duration": "3–4 h",
+   "summary": "Total RNA isolation from C. elegans: M9 washing, TRIzol lysis with liquid-nitrogen freeze–thaw cycles, chloroform phase separation, isopropanol precipitation, 75% ethanol washes, TURBO DNase treatment, quality control, troubleshooting.",
+   "keywords": "C. elegans RNA extraction TRIzol freeze-thaw nematode total RNA worms M9 DNase RIN qPCR RNA-seq",
+   "sources": [
+    {
+     "citation": "He F. Total RNA extraction from C. elegans. Bio-protocol. 2011;1(6):e47.",
+     "link": "https://bio-protocol.org/pdf/bio-protocol47.pdf"
+    },
+    {
+     "citation": "Riccio C. Extracting total RNA from Caenorhabditis elegans using phase-lock gel separation tubes. protocols.io. 2019.",
+     "link": "https://www.protocols.io/view/extracting-total-rna-from-caenorhabditis-elegans-u-5sug6ew.pdf"
+    },
+    {
+     "citation": "Kieninger M. RNA extraction from nematodes using Trizol. protocols.io. 2025.",
+     "link": "https://www.protocols.io/view/rna-extraction-from-nematodes-using-trizol-g2jkbyckx.html"
+    },
+    {
+     "citation": "Jiang L, Li L, Kang P, Yu H, Nie SP, Xie MY, Gong J. Inappropriateness of RNAlater to preserve Caenorhabditis elegans for RNA extraction. MethodsX. 2019;6:2460–2467.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838534"
+    },
+    {
+     "citation": "Oxford Nanopore Technologies. Worm (Caenorhabditis elegans) RNA. Extraction method document, v1, 2019.",
+     "link": "https://nanoporetech.com/document/extraction-method/c-elegans-rna"
+    }
+   ],
+   "word_file": "uploads/c-elegans-rna-extraction.docx",
+   "pptx_file": "uploads/c-elegans-rna-extraction.pptx",
+   "staged_dir": "review/2026-11-30/"
+  },
+  {
+   "title": "Library Quantification by qPCR",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-11-30",
+   "duration": "2.5–3 h",
+   "summary": "KAPA SYBR FAST qPCR quantification of Illumina libraries: six-point 452 bp standard curve, library dilutions, 20 µL reactions, cycling, acceptance criteria, size correction and pooling.",
+   "keywords": "library quantification qPCR KAPA Illumina NGS sequencing standard curve fragment size nM pooling adapter dimers",
+   "sources": [
+    {
+     "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Kit Instructions for Use, version 14.",
+     "link": "https://n-genetics.com/files/co/Documents/manual/kapa_32125.pdf"
+    },
+    {
+     "citation": "Roche (KAPA Biosystems). KAPA Library Quantification Technical Guide, v3.20, 2020.",
+     "link": "https://www.n-genetics.com/files/co/Documents/technicaldata/kapa_17225.pdf"
+    },
+    {
+     "citation": "Emory Integrated Genomics Core. EIGC.010: 7900HT System KAPA qPCR standard operating procedure, 2020.",
+     "link": "https://www.cores.emory.edu/ecgc/_includes/documents/sections/resources/eigc.010_-kapa-qpcr-7900ht-system.pdf"
+    }
+   ],
+   "word_file": "uploads/library-quantification-by-qpcr.docx",
+   "pptx_file": "uploads/library-quantification-by-qpcr.pptx",
+   "staged_dir": "review/2026-11-30/"
+  },
+  {
+   "title": "GTPase Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-11-30",
+   "duration": "3–4 h",
+   "summary": "Malachite green GTPase assay: phosphate-free buffers, 120 µL reactions at 37 °C, EDTA-quenched time points, KH2PO4 standard curve, A650 readout, rate and Km/kcat calculation, controls and pitfalls.",
+   "keywords": "GTPase assay GTP hydrolysis malachite green phosphate release kinetics kcat Km EDTA standard curve",
+   "sources": [
+    {
+     "citation": "Clinton RW, Bauer BL, Mears JA. Affinity purification and functional characterization of dynamin-related protein 1. Methods Mol Biol. 2020;2159:41–53.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8018536"
+    },
+    {
+     "citation": "Abcam. GTPase Assay Kit (ab270553) protocol booklet, version 2d, 2020.",
+     "link": "https://content.abcam.com/content/dam/abcam/product/documents/270/ab270553/GTPase-assay-kit-protocol-book-v2d-ab270553%20(website).pdf"
+    },
+    {
+     "citation": "Updegrove TB, Ramamurthi KS. NTP hydrolysis (NTPase activity assay). Bio-protocol Preprint. 2021;prep1281.",
+     "link": "https://bio-protocol.org/prep1281"
+    },
+    {
+     "citation": "Cytoskeleton, Inc. ATPase/GTPase ELIPA Biochem Kit (BK051/BK052) manual, version 6.0.",
+     "link": "https://www.cytoskeleton.com/download/b2461f91f9512f064427d07333e29fa54397cd7b/datasheet-BK051-52-bk051.pdf"
+    }
+   ],
+   "word_file": "uploads/gtpase-assay.docx",
+   "pptx_file": "uploads/gtpase-assay.pptx",
+   "staged_dir": "review/2026-11-30/"
+  }
+ ]
 }
