@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Single-Molecule RNA FISH (smFISH) – Protocol | Protocol World</title>
+<meta name="description" content="Detect and count single mRNA molecules in fixed adherent cells with fluorescent oligo probe sets: fixation, permeabilization, 37 °C hybridization, DAPI, mounting, widefield z-stack imaging and FISH-quant spot detection.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/single-molecule-rna-fish-smfish.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Single-Molecule RNA FISH (smFISH) – Protocol World"><meta property="og:description" content="Detect and count single mRNA molecules in fixed adherent cells with fluorescent oligo probe sets: fixation, permeabilization, 37 °C hybridization, DAPI, mounting, widefield z-stack imaging and FISH-quant spot detection."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/single-molecule-rna-fish-smfish.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Single-Molecule RNA FISH (smFISH)", "description": "Detect and count single mRNA molecules in fixed adherent cells with fluorescent oligo probe sets: fixation, permeabilization, 37 °C hybridization, DAPI, mounting, widefield z-stack imaging and FISH-quant spot detection.", "datePublished": "2026-11-29", "keywords": "smFISH single molecule RNA FISH fluorescence in situ hybridization mRNA counting Stellaris probes FISH-quant adherent cells formamide", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/single-molecule-rna-fish-smfish.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells. Bio-protocol 8(21): e3070 (2018).", "Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells (PubMed Central copy, PMC8342053).", "Lee JY, Wing PAC, Castello A, McKeating JA, Davis I. Single-molecule fluorescence in situ hybridisation (smFISH). Bio-protocol Preprint prep1716 (2022).", "Parker DM, Parker R. Protocol for determining the contribution of protein and RNA to condensate organization by permeabilizing and enzyme-treating live U-2 OS cells. STAR Protocols (2025)."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Imaging &amp; Microscopy</span><span>General Lab Methods</span></p>
+<h1>Single-Molecule RNA FISH (smFISH)</h1>
+<p class="meta">2 days (about 6 h hands-on) · 2026-11-29</p>
+<p class="sum">Detect and count single mRNA molecules in fixed adherent cells with fluorescent oligo probe sets: fixation, permeabilization, 37 °C hybridization, DAPI, mounting, widefield z-stack imaging and FISH-quant spot detection.</p>
+<p class="dl"><a href="../uploads/single-molecule-rna-fish-smfish.docx" download>⬇ Word (.docx)</a><a href="../uploads/single-molecule-rna-fish-smfish.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To detect and count individual mRNA molecules in fixed adherent cells using sets of fluorescently labeled oligonucleotide probes, widefield z-stack imaging and spot-detection software.</p>
+<h2>Principle</h2>
+<p>A set of 25–48 short DNA oligonucleotides (18–22 nt), each carrying a fluorophore, tiles along a target transcript. Each oligo alone gives weak signal, but together they make a single mRNA appear as a diffraction-limited spot above background [1][3]. Formaldehyde fixes RNA in place, detergent opens the membrane, and hybridization in 10% formamide and 2× SSC at 37 °C favors specific binding [1][2][3]. Spots are localized in 3D by a Gaussian fit, and thresholds are set so the negative control gives almost no spots [1][2].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Adherent cells on coverslips</td><td>18 mm round #1 (or #1.5) coverslips in a 12-well plate, washed with 70% ethanol then sterile PBS; seed to be at most 80–90% confluent at fixation [1]</td></tr><tr><td>PBSM</td><td>1× PBS with 5 mM MgCl₂ (500 mL: 50 mL 10× PBS + 2.5 mL 1 M MgCl₂ + 475 mL nuclease-free water) [1]</td></tr><tr><td>Fixation buffer (fresh)</td><td>4% paraformaldehyde in PBSM (7 mL PBSM + 1 mL 32% PFA per 8 mL) [1]</td></tr><tr><td>Quenching buffer (fresh)</td><td>100 mM glycine in PBSM (9.5 mL PBSM + 0.5 mL 2 M glycine) [1]</td></tr><tr><td>Permeabilization buffer</td><td>1× PBS with 0.1% Triton X-100 (10 mL 10× PBS + 1 mL 10% Triton X-100 + 89 mL water) [1][3]; 70% ethanol at 4 °C is an alternative [3]</td></tr><tr><td>Pre-hybridization and wash buffer (fresh)</td><td>2× SSC, 10% formamide in nuclease-free water (1 mL 20× SSC + 1 mL formamide + 8 mL water per 10 mL) [1][2][3]</td></tr><tr><td>Hybridization buffer</td><td>2× SSC, 10% formamide, 10% dextran sulfate, 1 mg/mL E. coli tRNA; prepare stocks of 20% dextran sulfate and 10 mg/mL tRNA [1]; add probes fresh</td></tr><tr><td>smFISH probe set</td><td>25–48 oligos (18–22 nt, 5′ or 3′ dye, Quasar/CAL Fluor/Cy/Alexa/ATTO), 25 µM stock in nuclease-free water or TE, stored at −20 °C in the dark; use 250 nM final (0.45 µL per 45 µL) [1][3]</td></tr><tr><td>DAPI</td><td>0.5 µg/mL in 2× SSC [1]; 1 µg/mL with 40 min counterstain in wash buffer is an alternative [3]</td></tr><tr><td>Anti-fade mounting medium</td><td>ProLong (20 µL per coverslip) or VECTASHIELD (7 µL, hard-set) [1][3]</td></tr><tr><td>Humid chamber</td><td>Parafilm-lined dish, sealed, wrapped in foil, with a water-filled cap [1]</td></tr><tr><td>Nuclease-free water, RNase-free tips and tubes</td><td>Required for every solution; wipe benches with RNase decontamination solution</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Widefield epifluorescence microscope with 100× 1.4 NA oil objective (or 63× ≥ 1.35 NA) and sCMOS camera</li>
+<li>Filter sets for DAPI and the probe dyes (for example Cy3, Cy5)</li>
+<li>37 °C incubator or hybridization oven</li>
+<li>Fume hood for formamide and PFA</li>
+<li>Fine forceps and a needle to lift coverslips</li>
+<li>FISH-quant (MATLAB) or similar spot-detection software, and Fiji [1][2]</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Design the probe set with the Stellaris designer (about 48 oligos of 20 nt with 2 nt spacing, specificity level 5) or similar; target transcripts over about 500 nt [1].  (1 h)</li>
+<li>Seed cells on coverslips so confluence is at most 80–90% at fixation; keep PBS and medium at 37 °C. Include a negative-control cell line if available [1].  (1 day)</li>
+<li>Rinse three times quickly in PBSM, then fix with fresh 4% PFA in PBSM for exactly 10 min at room temperature in a fume hood [1].  (10 min)</li>
+<li>Quench in fresh 100 mM glycine in PBSM for 10 min at room temperature [1].  (10 min)</li>
+<li>Wash twice for 10 min in PBSM. Coverslips can be held overnight at 4 °C in PBSM at this point [1].</li>
+<li>Permeabilize in PBS with 0.1% Triton X-100 for 10 min at room temperature, then wash twice for 10 min in PBSM [1][3].  (30 min)</li>
+<li>Pre-hybridize in 2× SSC, 10% formamide for 30 min at room temperature (up to 60 min is fine) [1].</li>
+<li>Warm the hybridization buffer to 37 °C, then add probe to 250 nM and mix gently; protect from light [1][3].  (10 min)</li>
+<li>Place 45 µL of probe-containing hybridization buffer per coverslip on Parafilm in the humid chamber; lay each coverslip cell-side down [1].</li>
+<li>Seal the chamber and hybridize at 37 °C in the dark for 3 h to overnight (16 h is typical) [1][3].  (16 h)</li>
+<li>Return coverslips cell-side up to a plate containing pre-hybridization/wash buffer; wash 15 min at 37 °C, then repeat for another 15 min [1].  (30 min)</li>
+<li>Rinse three times quickly in 2× SSC at room temperature. Short post-hybridization washes raise background, so keep these timings [1].</li>
+<li>Stain nuclei with 0.5 µg/mL DAPI in 2× SSC for 1 min, then wash 5 min in 2× SSC [1].  (10 min)</li>
+<li>Mount: place 20 µL ProLong anti-fade on a slide, lay the coverslip cell-side down, and cure in the dark at room temperature for at least several hours (24 h is best) [1].</li>
+<li>Optionally seal edges with nail polish; store at room temperature for about a week or at −20 °C for months to years [1].</li>
+<li>Image on a widefield microscope: 100× oil objective, 0.2–0.3 µm z-steps, at least 30 planes (41 for thick cells such as HEK293T), all planes in one channel before changing [1].  (30 min per field)</li>
+<li>Acquire in order of decreasing wavelength (Cy5, Cy3, Alexa 488, then DAPI); use long exposures (1–3 s) at full lamp power for FISH channels and 20–40 ms for DAPI [1].</li>
+<li>Keep identical settings across samples and controls; confocal imaging bleaches the signal and is not recommended for this protocol [1].</li>
+<li>Keep identical settings across samples and controls; confocal imaging bleaches the signal and is not recommended here [1].  (1–2 h)</li>
+<li>Inspect spots visually, remove false positives, and export per-cell spot counts to a spreadsheet for statistics [1].</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>Fixed cells can be held in PBSM at 4 °C overnight after the post-fixation washes.</li>
+<li>Hybridization is normally overnight at 37 °C in the dark.</li>
+<li>Mounted slides can be stored at room temperature for about a week or at −20 °C for longer [1].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>Bright, discrete diffraction-limited spots in the cytoplasm, one per mRNA, with a few brighter foci at transcription sites in the nucleus for active genes.</li>
+<li>Spot counts per cell vary with expression level; the negative-control cells show almost no spots at the chosen threshold.</li>
+<li>DAPI marks nuclei and allows segmentation of cell boundaries or nuclear counts.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Negative-control cell line (knockout or a species with low target homology) to set detection thresholds [1]</li>
+<li>Probe set against a housekeeping or abundant transcript as a positive control</li>
+<li>No-probe hybridization (buffer only) to judge autofluorescence [4]</li>
+<li>RNase-treated sample to confirm signal depends on RNA [4]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>No or weak spots</td><td>Fewer than 25 probes, poorly labeled probes, short transcript or RNA loss</td><td>Redesign the set, check probe labeling and storage, keep fixation to 10 min and use fresh PFA [1]</td></tr><tr><td>High, diffuse background</td><td>Shortened post-hybridization washes or too much probe</td><td>Keep the two 15 min washes at 37 °C and reduce probe to about 100 nM [1]</td></tr><tr><td>Granular fluorescence in several channels</td><td>DAPI-induced autofluorescence (seen in MEFs and HEK293T)</td><td>Image FISH channels first, DAPI last; reduce DAPI power and exposure [1]</td></tr><tr><td>Cells lost or damaged</td><td>Coverslip handling or non-adherent cells</td><td>Use fibronectin or poly-lysine coating and handle coverslips gently [1]</td></tr><tr><td>Signal fades quickly</td><td>Photobleaching</td><td>Use fresh anti-fade, image soon after mounting and keep slides in the dark [1][3]</td></tr><tr><td>Over- or under-fixed morphology</td><td>Incorrect fixation or permeabilization time</td><td>Time fixation and permeabilization exactly (10 min each) [1]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Paraformaldehyde and formamide are toxic and teratogenic; use them in a fume hood with gloves and eye protection [1].</li>
+<li>Triton X-100 and dextran sulfate are low hazard but should be handled with gloves; DAPI is a suspected mutagen.</li>
+<li>Collect formamide- and PFA-containing waste in labeled hazardous waste containers; do not pour down the drain.</li>
+<li>Fluorophore-labeled oligos are low-hazard but should be disposed as chemical waste per institutional rules.</li>
+<li>Use only RNase-free materials and clean surfaces with RNase decontamination solution.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells. Bio-protocol 8(21): e3070 (2018). <a href="https://bio-protocol.org/e3070" rel="noopener">https://bio-protocol.org/e3070</a></li><li>Haimovich G, Gerst JE. Single-molecule Fluorescence in situ Hybridization (smFISH) for RNA Detection in Adherent Animal Cells (PubMed Central copy, PMC8342053). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8342053" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC8342053</a></li><li>Lee JY, Wing PAC, Castello A, McKeating JA, Davis I. Single-molecule fluorescence in situ hybridisation (smFISH). Bio-protocol Preprint prep1716 (2022). <a href="https://bio-protocol.org/prep1716" rel="noopener">https://bio-protocol.org/prep1716</a></li><li>Parker DM, Parker R. Protocol for determining the contribution of protein and RNA to condensate organization by permeabilizing and enzyme-treating live U-2 OS cells. STAR Protocols (2025). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12013489" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC12013489</a></li></ol></main></body></html>

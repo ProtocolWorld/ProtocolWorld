@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATPase Assay – Protocol | Protocol World</title>
+<meta name="description" content="Measure ATP hydrolysis by a purified ATPase with a malachite green–molybdate phosphate assay: Mg-ATP time course, snap-freeze sampling, 1:50 dilution, Pi standard curve, turnover and Km/kcat.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/atpase-assay.html">
+<meta property="og:type" content="article"><meta property="og:title" content="ATPase Assay – Protocol World"><meta property="og:description" content="Measure ATP hydrolysis by a purified ATPase with a malachite green–molybdate phosphate assay: Mg-ATP time course, snap-freeze sampling, 1:50 dilution, Pi standard curve, turnover and Km/kcat."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/atpase-assay.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ATPase Assay", "description": "Measure ATP hydrolysis by a purified ATPase with a malachite green–molybdate phosphate assay: Mg-ATP time course, snap-freeze sampling, 1:50 dilution, Pi standard curve, turnover and Km/kcat.", "datePublished": "2026-11-29", "keywords": "ATPase assay malachite green phosphate ATP hydrolysis turnover kinetics Km kcat enzyme activity", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/atpase-assay.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Rule CS, Patrick M, Sandkvist M. Measuring in vitro ATPase activity for enzymatic characterization. J Vis Exp (114): 54305 (2016).", "Monroy CA, Mackie DI, Roman DL. A high throughput screen for RGS proteins using steady state monitoring of free phosphate formation. PLoS ONE 8(4): e62247 (2013).", "R&D Systems (Bio-Techne). Malachite Green Phosphate Detection Kit, catalog DY996, package insert.", "Updegrove TB, Ramamurthi KS. NTP hydrolysis. Bio-protocol Preprint prep1281 (2021)."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Biochemistry</span><span>General Lab Methods</span></p>
+<h1>ATPase Assay</h1>
+<p class="meta">About 4 h · 2026-11-29</p>
+<p class="sum">Measure ATP hydrolysis by a purified ATPase with a malachite green–molybdate phosphate assay: Mg-ATP time course, snap-freeze sampling, 1:50 dilution, Pi standard curve, turnover and Km/kcat.</p>
+<p class="dl"><a href="../uploads/atpase-assay.docx" download>⬇ Word (.docx)</a><a href="../uploads/atpase-assay.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To measure the ATP-hydrolyzing activity of a purified ATPase by following release of inorganic phosphate (Pi) with a malachite green–molybdate endpoint assay, and to convert the signal into a turnover rate.</p>
+<h2>Principle</h2>
+<p>Hydrolysis of ATP releases Pi. Under acidic conditions Pi forms a phosphomolybdate complex that binds malachite green, producing a green product read at 620–650 nm [1][2][3]. Time-course samples are stopped by freezing, diluted, and compared with a Pi standard curve, so the slope of Pi versus time divided by enzyme concentration gives turnover [1]. Free phosphate in ATP stocks, buffers or detergents raises the blank, so controls without enzyme are essential [1][3].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Purified ATPase</td><td>Free of phosphate (size-exclusion or ion-exchange polished); 0.25–5 µM in the reaction, 0.5 µM for a typical time course [1]</td></tr><tr><td>1× reaction buffer (example)</td><td>20 mM HEPES pH 8.5, 13 mM NaCl, 1% glycerol (from a 5× stock: 100 mM HEPES, 65 mM NaCl, 5% glycerol) [1]. Use a buffer your enzyme tolerates; HEPES, Tris, MOPS and MES up to 100 mM did not interfere with a commercial reagent [3]</td></tr><tr><td>100 mM MgCl₂</td><td>In ultrapure water [1]</td></tr><tr><td>100 mM ATP</td><td>High-purity ATP made fresh in 200 mM Tris base (not pH-adjusted), aliquoted, −20 °C for a few weeks at most; avoid freeze–thaw [1]. Mix with MgCl₂ 1:1 just before use</td></tr><tr><td>Malachite green–molybdate reagent</td><td>Commercial ready-to-use reagent [1], or the R&amp;D Systems DY996 kit (Reagent A: ammonium molybdate in 3 M sulfuric acid; Reagent B: malachite green with polyvinyl alcohol) [3]. A homemade developer of malachite green oxalate, 7.5% ammonium molybdate and 11% Tween-20 mixed 50:12.5:1 is described in [2]</td></tr><tr><td>Phosphate standard</td><td>800 µM Pi stock diluted to 40 µM, then 1:1 serial dilutions to 0 µM in 1× buffer [1]. The kit standard is 1 M KH₂PO₄, diluted 1:100 first to avoid precipitation [3]</td></tr><tr><td>Negative-control protein</td><td>BSA, same concentration as the enzyme [1]</td></tr><tr><td>Ultrapure water and disposable plastic</td><td>Detergent-washed glassware leaves phosphate; rinse well or use new plastic [1][3]</td></tr><tr><td>Dry ice and 70–100% ethanol bath</td><td>For snap-freezing time points [1]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>37 °C heat block or water bath</li>
+<li>Clear 96-well plate and plate reader (620–650 nm)</li>
+<li>Multichannel pipette</li>
+<li>−80 °C freezer</li>
+<li>Microcentrifuge tubes, low-binding (new, phosphate-free)</li>
+<li>Reagent reservoir or clean dish</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Thaw enzyme on ice. Prepare 1× buffer, the 100 mM MgCl₂ stock, and a fresh 100 mM ATP stock in 200 mM Tris base. Label tubes for 0, 15, 30, 45 and 60 min [1].  (20 min)</li>
+<li>Premix MgCl₂ and ATP 1:1 immediately before use. Each 3 µL of this mix gives about 5 mM Mg²⁺ and 5 mM ATP in a 30 µL reaction [1].</li>
+<li>Set up each 30 µL reaction on ice: water, 6 µL 5× buffer, enzyme (0.5 µM final for a kinetic run). Add the same volume of buffer in place of enzyme for the no-enzyme control [1].</li>
+<li>Start the reaction by adding 3 µL of MgCl₂–ATP mix. Mix by gentle pipetting and place at 37 °C [1].  (1 h)</li>
+<li>At 0, 15, 30, 45 and 60 min, transfer 5 µL to a pre-labeled tube and freeze at once in the dry ice–ethanol bath [1].</li>
+<li>Dilute each 5 µL sample into 245 µL 1× buffer (1:50). This also lowers ATP to about 100 µM, which limits background in the dye step [1][3].</li>
+<li>Store at −80 °C if the assay is not run the same day [1].  (optional)</li>
+<li>Prepare the Pi standards: 0, 1.25, 2.5, 5, 10, 20 and 40 µM in 1× buffer, 50 µL per well. Include a buffer-only blank [1].  (15 min)</li>
+<li>Pipette 50 µL of each diluted sample and standard into a 96-well plate, in duplicate or triplicate. Pour the reagent into a clean dish rather than pipetting from the bottle [1].</li>
+<li>Add 100 µL malachite green reagent per well with a multichannel pipette. Mix briefly [1]. For the DY996 kit, add 10 µL Reagent A (10 min), then 10 µL Reagent B (20 min) [3].</li>
+<li>Develop at room temperature for 25 min, then read at 650 nm within the 20–30 min window. Use 620 nm if your reagent specifies it [1][3][4].  (25 min)</li>
+<li>Fit the standard curve (OD versus µM Pi). Convert each sample OD to µM Pi, subtract the no-enzyme control at the same time point, and multiply by 50 for the dilution [1].</li>
+<li>Plot Pi (µM) against time and fit a line; the slope is µM Pi per min. Divide by enzyme µM to obtain turnover (min⁻¹). Aim for R ≥ 0.99; adjust enzyme amount or time if not [1].</li>
+<li>For Km and kcat, repeat at 0, 0.125, 0.25, 0.5, 1, 2 and 4 mM ATP and fit a Michaelis–Menten curve [4]. Keep enzyme low so ATP is not depleted.</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>After step 6 the diluted time-point samples can be stored at −80 °C and read later [1].</li>
+<li>ATP and MgCl₂ stocks can be aliquoted and frozen; do not refreeze thawed ATP [1].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>The Pi standard curve is linear over 0–40 µM with R ≥ 0.99 [1].</li>
+<li>Active enzyme gives Pi that rises linearly with time in the 0–60 min window; the no-enzyme and BSA controls stay near background [1].</li>
+<li>Sensitivity of the method is on the order of 50 pmol Pi per 100 µL [1].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>No-enzyme (buffer only) reaction at every time point, to subtract spontaneous ATP hydrolysis and contaminating Pi [1]</li>
+<li>BSA at the same concentration as a negative protein control [1]</li>
+<li>Standard curve prepared in the same buffer and any additive (inhibitor, lipid), since additives change sensitivity [1][3]</li>
+<li>No-ATP control to measure Pi already in the enzyme prep</li>
+<li>Catalytically inactive mutant or a known inhibitor (for example, orthovanadate) where available</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>High blank</td><td>Free Pi in ATP stock, buffer or water; detergent residue on labware</td><td>Use high-purity fresh ATP, ultrapure water, new plastic; dilute samples to lower ATP [1][3]</td></tr><tr><td>Non-linear time course</td><td>Too much enzyme, ATP depleted, or enzyme unstable</td><td>Reduce enzyme or shorten time; keep substrate consumption low [1]</td></tr><tr><td>Low signal</td><td>Inactive enzyme, too little protein, or inhibitory additive</td><td>Increase enzyme (up to 5 µM) or time; check standards in the same additive [1][3]</td></tr><tr><td>Precipitate or cloudy wells</td><td>Detergent, high protein, or deoxycholate in the sample</td><td>Check the interference table: SDS or deoxycholate above 0.01% raised blanks; Tween-20 at 0.1% reduced sensitivity [3]</td></tr><tr><td>Color drifts between wells</td><td>Reading outside the development window</td><td>Add reagent with a multichannel pipette and read between 20 and 30 min [1]</td></tr><tr><td>Standard curve drops at high Pi</td><td>Pi precipitated with divalent cations</td><td>Prepare standards fresh; avoid excess Ca²⁺, Mg²⁺ or Mn²⁺ in standards [3]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Malachite green reagents are strongly acidic (up to 3 M sulfuric acid in some kits): wear gloves, eye protection and a lab coat [3].</li>
+<li>Dispose of dye-containing waste as hazardous chemical waste according to institutional rules; do not pour it down the drain.</li>
+<li>Dry ice and ethanol baths: handle with insulated gloves; keep ethanol away from flames.</li>
+<li>Orthovanadate, if used as an inhibitor, is toxic; follow the safety data sheet [3].</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Rule CS, Patrick M, Sandkvist M. Measuring in vitro ATPase activity for enzymatic characterization. J Vis Exp (114): 54305 (2016). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5091952" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC5091952</a></li><li>Monroy CA, Mackie DI, Roman DL. A high throughput screen for RGS proteins using steady state monitoring of free phosphate formation. PLoS ONE 8(4): e62247 (2013). <a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0062247" rel="noopener">https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0062247</a></li><li>R&amp;D Systems (Bio-Techne). Malachite Green Phosphate Detection Kit, catalog DY996, package insert. <a href="https://resources.rndsystems.com/pdfs/datasheets/dy996.pdf" rel="noopener">https://resources.rndsystems.com/pdfs/datasheets/dy996.pdf</a></li><li>Updegrove TB, Ramamurthi KS. NTP hydrolysis. Bio-protocol Preprint prep1281 (2021). <a href="https://bio-protocol.org/prep1281" rel="noopener">https://bio-protocol.org/prep1281</a></li></ol></main></body></html>

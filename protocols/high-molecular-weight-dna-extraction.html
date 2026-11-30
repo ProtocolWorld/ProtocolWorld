@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>High Molecular Weight DNA Extraction – Protocol | Protocol World</title>
+<meta name="description" content="Extract long, intact genomic DNA from human blood or cultured cells with gentle salting-out lysis, wide-bore pipetting, isopropanol precipitation and overnight rehydration, then check size by pulsed-field or Femto Pulse.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/high-molecular-weight-dna-extraction.html">
+<meta property="og:type" content="article"><meta property="og:title" content="High Molecular Weight DNA Extraction – Protocol World"><meta property="og:description" content="Extract long, intact genomic DNA from human blood or cultured cells with gentle salting-out lysis, wide-bore pipetting, isopropanol precipitation and overnight rehydration, then check size by pulsed-field or Femto Pulse."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/high-molecular-weight-dna-extraction.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "High Molecular Weight DNA Extraction", "description": "Extract long, intact genomic DNA from human blood or cultured cells with gentle salting-out lysis, wide-bore pipetting, isopropanol precipitation and overnight rehydration, then check size by pulsed-field or Femto Pulse.", "datePublished": "2026-11-29", "keywords": "HMW DNA extraction high molecular weight genomic DNA long-read sequencing nanopore PacBio wide-bore Femto Pulse size selection", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/high-molecular-weight-dna-extraction.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Promega Corporation. Wizard HMW DNA Extraction Kit, Technical Manual TM604 (revised 7/22).", "Jones A, Torkel C, Stanley D, Nasim J, Borevitz J, Schwessinger B. High-molecular weight DNA extraction, clean-up and size selection for long-read sequencing. PLoS ONE 16(7): e0253830 (2021).", "Automated phenol-chloroform extraction of high molecular weight genomic DNA for use in long-read single-molecule sequencing. bioRxiv preprint, doi 10.1101/2022.01.26.477939 (2022)."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Genomics &amp; Sequencing</span><span>General Lab Methods</span></p>
+<h1>High Molecular Weight DNA Extraction</h1>
+<p class="meta">2.5 h + overnight · 2026-11-29</p>
+<p class="sum">Extract long, intact genomic DNA from human blood or cultured cells with gentle salting-out lysis, wide-bore pipetting, isopropanol precipitation and overnight rehydration, then check size by pulsed-field or Femto Pulse.</p>
+<p class="dl"><a href="../uploads/high-molecular-weight-dna-extraction.docx" download>⬇ Word (.docx)</a><a href="../uploads/high-molecular-weight-dna-extraction.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To purify long, intact genomic DNA (typically tens to hundreds of kilobases) from human blood or cultured cells for long-read sequencing, optical mapping or other applications that need minimal shearing.</p>
+<h2>Principle</h2>
+<p>Long DNA breaks easily. Gentle lysis with Proteinase K and RNase A, salt-based protein precipitation, isopropanol precipitation and no vortexing or narrow pipette tips keep fragments long [1]. Short fragments and contaminants can be removed afterward by size selection, and fragment length must be checked by pulsed-field or capillary electrophoresis, not by concentration alone [2][3]. This protocol follows a commercial salting-out kit (the lysis and precipitation reagents are proprietary), and the general rules also apply to organic phenol–chloroform extraction [3].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Starting material</td><td>Fresh or properly frozen whole blood (300 µL) or cultured cells (1–3 × 10⁶; do not exceed 3 × 10⁶) [1]</td></tr><tr><td>Wizard HMW DNA Extraction Kit (Promega A2920)</td><td>HMW Blood Lysis Buffer, HMW Lysis Buffer A, Protein Precipitation Solution, DNA Rehydration Solution, RNase A and Proteinase K, supplied as listed in the manual [1]</td></tr><tr><td>1× PBS</td><td>Room temperature</td></tr><tr><td>Isopropanol</td><td>100%, room temperature, 600 µL per sample [1]</td></tr><tr><td>70% ethanol</td><td>Room temperature, 600 µL per sample [1]</td></tr><tr><td>Wide-bore 1,000 µL and 200 µL pipette tips</td><td>Needed for every mixing and transfer step after lysis [1]</td></tr><tr><td>Qubit-type dsDNA assay</td><td>Fluorometric quantification is preferred; RNA interferes with absorbance readings [1]</td></tr><tr><td>Optional size-selection reagents</td><td>Short Read Eliminator, PippinHT or SageELF to remove short fragments [2]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Heat blocks at 37 °C, 56 °C and 65 °C</li>
+<li>Microcentrifuge (13,000–16,000 × g)</li>
+<li>Wide-bore tips</li>
+<li>1.5 mL low-bind tubes</li>
+<li>Fluorometer (Qubit)</li>
+<li>Pulsed-field gel system, Femto Pulse or TapeStation for size [2][3]</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Blood only: mix 300 µL blood with 900 µL HMW Blood Lysis Buffer, incubate 10 min at room temperature, spin 13,000–16,000 × g for 20 s and discard the supernatant [1].  (15 min)</li>
+<li>Blood: resuspend the white-cell pellet in 100 µL PBS (kit text calls for vortexing 10–15 s). Cultured cells: pellet 1–3 × 10⁶ cells and resuspend in 100 µL PBS [1].</li>
+<li>Add 500 µL HMW Lysis Buffer A and mix five times with a 1,000 µL wide-bore tip. Avoid bubbles and do not vortex [1].</li>
+<li>Add 3 µL RNase A, mix gently, and incubate at 37 °C for 15 min [1].  (15 min)</li>
+<li>Add 20 µL Proteinase K, mix gently, and incubate at 56 °C for 15 min [1].  (15 min)</li>
+<li>Cool 5 min at room temperature (or 1 min on ice). For cultured cells, add 200 µL Protein Precipitation Solution and keep on ice for 5 min [1].  (5 min)</li>
+<li>Mix five times with a wide-bore tip. Spin 13,000–16,000 × g for 5 min (blood) or 10 min (cultured cells) to pellet protein [1].  (5–10 min)</li>
+<li>Pour or carefully decant the supernatant into 600 µL room-temperature isopropanol. Invert 8 times, wait 1 min and repeat, then spin 2 min [1].  (5 min)</li>
+<li>Discard the supernatant, add 600 µL room-temperature 70% ethanol, spin 2 min, and remove all ethanol [1].  (5 min)</li>
+<li>Air-dry the pellet for 10–15 min. Do not over-dry or the DNA will resist dissolving [1].  (10–15 min)</li>
+<li>Add 100 µL DNA Rehydration Solution. Leave overnight at room temperature, or 1 h at 65 °C, then mix with a 200 µL wide-bore tip [1].  (overnight)</li>
+<li>Measure concentration by fluorometer. Check size by pulsed-field gel or Femto Pulse; fragments above about 50 kb indicate good integrity [1][2][3].  (1 h)</li>
+<li>Optional: remove fragments below about 10 kb with Short Read Eliminator or a PippinHT 20 kb cutoff before long-read library preparation [2].</li>
+<li>Store DNA at 2–8 °C; avoid freeze–thaw and repeated pipetting [1].  (2 min)</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>Cell pellets can be frozen at −80 °C before step 2 if lysed later.</li>
+<li>The DNA can rest in rehydration solution at room temperature overnight [1].</li>
+<li>The finished DNA keeps at 2–8 °C [1].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>A viscous, clear-to-slightly-hazy DNA solution of about 100 µL with concentrations measurable by Qubit [1].</li>
+<li>Fragments mostly 50–200 kb, as seen with careful HMW protocols on Femto Pulse [2][3].</li>
+<li>Crude DNA from a plant example gave 260/280 about 1.48 and 260/230 about 0.72, improving to 1.91 and 2.38 after size selection, so purity values should be checked [2].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>A reagent-only blank carried through the protocol to detect contamination</li>
+<li>Known high-quality HMW DNA (or a prior prep) as a size reference on the same gel or run</li>
+<li>Qubit versus NanoDrop comparison to flag RNA or salt carry-over [1][2]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Short or smeared DNA</td><td>Vortexing, narrow tips, over-lysis or repeated freeze–thaw</td><td>Use wide-bore tips and gentle inversion only; avoid freezing the extracted DNA [1][3]</td></tr><tr><td>Low yield</td><td>Too few or too many cells, incomplete lysis</td><td>Stay within 1–3 × 10⁶ cells; ensure lysis buffer mixes fully and enzymes are fresh [1]</td></tr><tr><td>Clots or gelatinous lysate</td><td>Too many cells for the buffer volume</td><td>Reduce input; mix more with a wide-bore tip [1]</td></tr><tr><td>No protein pellet</td><td>Warm lysate or weak mixing</td><td>Chill the sample, vortex 20 s as the kit allows, spin 3 min [1]</td></tr><tr><td>DNA will not dissolve</td><td>Pellet over-dried</td><td>Incubate at 65 °C for 1 h, then room temperature overnight [1]</td></tr><tr><td>Low 260/230</td><td>Carry-over of salts, phenol or organic contaminants</td><td>Re-wash with 70% ethanol or use size selection or bead clean-up [2]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Treat human blood and cultured cells as potentially infectious; follow institutional biosafety rules [1].</li>
+<li>Isopropanol and ethanol are flammable; keep away from heat.</li>
+<li>Phenol and chloroform (organic route) are hazardous: use a fume hood, gloves and eye protection, and dispose as halogenated waste [3].</li>
+<li>Dispose of kit reagents and tips according to the safety data sheet.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Promega Corporation. Wizard HMW DNA Extraction Kit, Technical Manual TM604 (revised 7/22). <a href="https://www.promega.com/-/media/files/resources/protocols/technical-manuals/500/wizard-hmw-dna-extraction-kit-protocol.pdf?rev=ee725be682a04f57a21438afa7debe51" rel="noopener">https://www.promega.com/-/media/files/resources/protocols/technical-manuals/500/wizard-hmw-dna-extraction-kit-protocol.pdf?rev=ee725be682a04f57a21438afa7debe51</a></li><li>Jones A, Torkel C, Stanley D, Nasim J, Borevitz J, Schwessinger B. High-molecular weight DNA extraction, clean-up and size selection for long-read sequencing. PLoS ONE 16(7): e0253830 (2021). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8282028" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC8282028</a></li><li>Automated phenol-chloroform extraction of high molecular weight genomic DNA for use in long-read single-molecule sequencing. bioRxiv preprint, doi 10.1101/2022.01.26.477939 (2022). <a href="https://www.biorxiv.org/content/10.1101/2022.01.26.477939.full.pdf" rel="noopener">https://www.biorxiv.org/content/10.1101/2022.01.26.477939.full.pdf</a></li></ol></main></body></html>

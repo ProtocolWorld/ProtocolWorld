@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lentiviral Particle Production – Protocol | Protocol World</title>
+<meta name="description" content="Produce VSV-G-pseudotyped lentivirus in HEK293T cells by PEI transfection of transfer, psPAX2 and pMD2.G plasmids, then harvest, filter, concentrate, freeze and titer the virus.">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/lentiviral-particle-production.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Lentiviral Particle Production – Protocol World"><meta property="og:description" content="Produce VSV-G-pseudotyped lentivirus in HEK293T cells by PEI transfection of transfer, psPAX2 and pMD2.G plasmids, then harvest, filter, concentrate, freeze and titer the virus."><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/lentiviral-particle-production.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Lentiviral Particle Production", "description": "Produce VSV-G-pseudotyped lentivirus in HEK293T cells by PEI transfection of transfer, psPAX2 and pMD2.G plasmids, then harvest, filter, concentrate, freeze and titer the virus.", "datePublished": "2026-11-29", "keywords": "lentivirus lentiviral particle production HEK293T PEI transfection psPAX2 pMD2.G VSV-G packaging concentration Lenti-X PEG titer polybrene transduction BSL-2", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/lentiviral-particle-production.html", "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/"}, "citation": ["Addgene. Lentivirus Production Protocol (last reviewed August 2, 2023).", "Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint (2021).", "Galloway Laboratory, MIT. Virus production in HEK293T cells. Galloway Lab Protocols documentation (2026).", "University of Geneva Vector Lab. Lentivector production (PEI and PEG-it protocol)."]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><p class="tags"><span>Cloning &amp; CRISPR</span><span>Mammalian Cells</span></p>
+<h1>Lentiviral Particle Production</h1>
+<p class="meta">5 days (about 6 h hands-on) · 2026-11-29</p>
+<p class="sum">Produce VSV-G-pseudotyped lentivirus in HEK293T cells by PEI transfection of transfer, psPAX2 and pMD2.G plasmids, then harvest, filter, concentrate, freeze and titer the virus.</p>
+<p class="dl"><a href="../uploads/lentiviral-particle-production.docx" download>⬇ Word (.docx)</a><a href="../uploads/lentiviral-particle-production.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To produce replication-incompetent, VSV-G-pseudotyped lentiviral particles in HEK293T cells by PEI transfection, then harvest, filter, concentrate, store and titer them for transducing mammalian cells.</p>
+<h2>Principle</h2>
+<p>Lentiviral vectors are made by co-transfecting a transfer plasmid carrying the gene of interest between LTRs with a packaging plasmid (psPAX2, supplying Gag, Pol, Rev and Tat) and an envelope plasmid (pMD2.G, VSV-G). HEK293T cells assemble particles that bud into the medium over 2–4 days [1][2][3]. Linear PEI forms DNA complexes that enter cells by endocytosis, and a DNA:PEI mass ratio near 1:3 is a common starting point [1]. Harvested supernatant is clarified, filtered, optionally concentrated, and titered by transducing target cells with polybrene and counting antibiotic-resistant survivors [2][4].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>HEK293T cells</td><td>Low passage (below passage 15); healthy, 70–80% confluent on the day before seeding [1]</td></tr><tr><td>Complete medium (D10)</td><td>DMEM high glucose + 10% heat-inactivated FBS + 4 mM L-alanyl-L-glutamine; no penicillin–streptomycin during production [1][2]</td></tr><tr><td>Transfer plasmid</td><td>Endotoxin-free; 10 µg per 10 cm dish (example)</td></tr><tr><td>psPAX2 (Addgene #12260)</td><td>7.5 µg per 10 cm dish (4:3:1 mass ratio with the transfer and envelope plasmids) [2][3]</td></tr><tr><td>pMD2.G (Addgene #12259)</td><td>2.5 µg per 10 cm dish [2][3]</td></tr><tr><td>Linear PEI, 25 kDa</td><td>1 mg/mL in water, pH 7.0, filter-sterilized; aliquots at −20 °C; use DNA:PEI = 1:3 (µg:µg), so 60 µL for 20 µg DNA [1][4]</td></tr><tr><td>Opti-MEM or OptiPro SFM</td><td>1 mL per dish for the complex [1][2]</td></tr><tr><td>Chloroquine (optional)</td><td>25 mM stock; 25 µM final at transfection [1]</td></tr><tr><td>Concentration reagent (optional)</td><td>Lenti-X Concentrator (1 volume per 3 volumes of supernatant) or PEG-it solution (8 mL per 28 mL) [3][4]</td></tr><tr><td>Polybrene</td><td>4 µg/mL final in medium for titering [2]</td></tr><tr><td>Selection antibiotic</td><td>Puromycin or other; kill curve of the target cells determined beforehand</td></tr><tr><td>Filters and tubes</td><td>0.45 µm low-protein-binding PES syringe filters; polypropylene tubes (not polystyrene)</td></tr><tr><td>Decontamination</td><td>Freshly made bleach (about 10% final, at least 20 min) or another disinfectant approved at your institution [3][4]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Class II biosafety cabinet (BSL-2 practices)</li>
+<li>37 °C, 5% CO₂ incubator</li>
+<li>Swinging-bucket centrifuge with sealed bucket caps</li>
+<li>Syringes and 0.45 µm PES filters</li>
+<li>−80 °C freezer and cryovials with O-rings</li>
+<li>Cell counter or hemocytometer</li>
+<li>6-well and 10 cm tissue culture dishes</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Day 0: seed 3.8 × 10⁶ low-passage HEK293T cells in 10 mL D10 without antibiotics per 10 cm dish; mix well so cells are evenly spread [1].  (30 min)</li>
+<li>Incubate at 37 °C, 5% CO₂ for about 20 h; cells should be 70–80% confluent at transfection [1][2].  (20 h)</li>
+<li>Day 1: warm Opti-MEM to room temperature and thaw PEI. Use endotoxin-free plasmids at 1 µg/µL or higher.  (10 min)</li>
+<li>Mix 10 µg transfer, 7.5 µg psPAX2 and 2.5 µg pMD2.G (20 µg total) in 500 µL Opti-MEM in a polypropylene tube [2][3].</li>
+<li>In a second tube mix 60 µL of 1 mg/mL PEI with 440 µL Opti-MEM (DNA:PEI 1:3) [1].</li>
+<li>Add the PEI mix to the DNA mix dropwise while flicking the tube (never the reverse); incubate 12–15 min at room temperature [1][3].  (15 min)</li>
+<li>Optional: add chloroquine to the dish medium to 25 µM to boost transfection; this is toxic, so do not exceed 18 h exposure [1].</li>
+<li>Add the complexes dropwise around the dish, rock gently and return to the incubator [1][3].</li>
+<li>Replace the medium with 8–10 mL fresh D10 between 6 and 18 h after transfection (about 8 h limits cell death; 8 mL instead of 10 mL gives a more concentrated virus) [1][2][3].  (6–18 h)</li>
+<li>From this point wear a lab coat and disposable sleeves; work in the cabinet and treat everything as virus-containing [3].</li>
+<li>Day 3 (48 h): collect the supernatant with a serological pipette into a polypropylene tube and add 8–10 mL fresh D10; store the harvest at 4 °C [1][3].  (48 h)</li>
+<li>Day 4 (72 h): collect the second harvest and pool; a third harvest at 96 h can raise yield [1][3].  (72 h)</li>
+<li>Clarify by centrifuging at 1,000–2,100 × g for 5–10 min with capped buckets to pellet cells and debris [1][2].</li>
+<li>Filter the supernatant through a 0.45 µm PES filter; use 0.2 µm only if you accept some loss, since it can reduce titer [1][2].  (10 min)</li>
+<li>Optional concentration, method A: add Lenti-X Concentrator at 1/3 volume, invert, keep at 4 °C overnight, centrifuge 1,500 × g for 45 min at 4 °C [3].  (overnight + 1 h)</li>
+<li>Optional concentration, method B: add 8 mL PEG-it to 28 mL of filtered supernatant, mix gently, keep at 4 °C overnight (up to 4–5 days), centrifuge 1,500 × g for 30 min [4].</li>
+<li>Aspirate all liquid and resuspend the pellet in 200 µL cold PBS or medium by gentle pipetting (about 100–150× concentration) without bubbles [3][4].</li>
+<li>Keep a 50 µL aliquot for titering, then aliquot the rest (20–200 µL) into labeled screw-cap cryovials and freeze at −80 °C [1][3][4].</li>
+<li>Titer: seed target cells in two 6-well plates to reach 60–70% confluence; prepare medium with 4 µg/mL polybrene [2].</li>
+<li>Make 3-fold serial dilutions of virus (500 µL into 1 mL medium with 4 µg/mL polybrene); add 1 mL per well; include a polybrene-only control well [2].</li>
+<li>Change the medium 6–24 h later, then add selection antibiotic at 48 h; after the control well is cleared, count surviving colonies or cells [2].  (3–7 days)</li>
+<li>Choose the well with about 20–30% survival (roughly one integration per cell) and calculate titer in transducing units per mL from that dilution [2].</li>
+<li>Decontaminate all liquid waste and plasticware with bleach before disposal; wipe the cabinet with disinfectant afterwards [3][4].</li>
+</ol>
+<h2>Pause points</h2>
+<ul>
+<li>Plasmid DNA mixes can be prepared before the cells are ready but must be complexed with PEI immediately before use.</li>
+<li>Harvested supernatant is held at 4 °C between the 48 h and 72 h collections.</li>
+<li>After filtration, virus can be held at 4 °C for several hours, or for a few days if used unconcentrated; freeze at −80 °C as soon as possible for storage [1][3].</li>
+<li>Concentration steps include an overnight 4 °C hold.</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>Unconcentrated supernatant from a healthy 10 cm dish usually gives about 10⁵–10⁷ transducing units/mL, depending strongly on insert size and transfer plasmid; titer rises roughly 100-fold after concentration.</li>
+<li>Producer cells show syncytia and slight rounding at 48–72 h from VSV-G fusion; this is normal.</li>
+<li>Transduced cells show the reporter or become antibiotic resistant, with survival falling in proportion to dilution in the titer plate [2].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Polybrene-only, no-virus well in the titer plate to confirm complete antibiotic kill</li>
+<li>A GFP transfer plasmid in parallel to confirm &gt;80% transfection efficiency under fluorescence</li>
+<li>Mock transfection (PEI without DNA) to check producer cell health</li>
+<li>Non-transduced target cells under the same antibiotic dose</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Low titer</td><td>High-passage cells, wrong DNA:PEI ratio, large insert, or cells overgrown</td><td>Use cells below passage 15, titrate the PEI ratio, harvest at 48 and 72 h and concentrate [1][2][3]</td></tr><tr><td>Cells detach at transfection</td><td>Low seeding, PEI toxicity or prolonged chloroquine</td><td>Seed on gelatin-coated dishes, change the medium by 8 h, skip chloroquine [3]</td></tr><tr><td>No virus although cells look healthy</td><td>Penicillin–streptomycin in medium, poor DNA quality or incorrect plasmids</td><td>Omit antibiotics, use endotoxin-free DNA, verify plasmid maps by restriction digest [1][2]</td></tr><tr><td>Titer drops after storage</td><td>Repeated freeze–thaw or storage at −20 °C</td><td>Store single-use aliquots at −80 °C and avoid refreezing [1][3]</td></tr><tr><td>Low transduction of target cells</td><td>Insufficient polybrene or poorly dividing cells</td><td>Use 4–8 µg/mL polybrene and increase virus volume; check polybrene toxicity on your line [2]</td></tr><tr><td>Filter clogs</td><td>Debris or concentrated virus too viscous</td><td>Centrifuge longer before filtering; use a larger-surface PES filter [1]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Lentiviral particles can transduce human cells: work in BSL-2 facilities with institutional biosafety committee approval; oncogene-containing vectors need extra precautions [3].</li>
+<li>Wear a lab coat, gloves and eye protection; use sealed centrifuge buckets and open them only in the cabinet.</li>
+<li>Inactivate all virus-contaminated liquids and plastics with bleach (for example 10% final, at least 20 min) before disposal [3][4].</li>
+<li>Avoid sharps; use syringe filters and Luer-lock fittings carefully.</li>
+<li>Chloroquine and polybrene are hazardous; handle with gloves and dispose of as chemical waste.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Addgene. Lentivirus Production Protocol (last reviewed August 2, 2023). <a href="https://www.addgene.org/protocols/lentivirus-production/" rel="noopener">https://www.addgene.org/protocols/lentivirus-production/</a></li><li>Karpf AR. Production of lentiviral particles and lentiviral transductions. Bio-protocol Preprint (2021). <a href="https://bio-protocol.org/prep1294" rel="noopener">https://bio-protocol.org/prep1294</a></li><li>Galloway Laboratory, MIT. Virus production in HEK293T cells. Galloway Lab Protocols documentation (2026). <a href="https://gallowaylabmit.github.io/protocols/en/latest/protocols/tc/virus/virus_production.html" rel="noopener">https://gallowaylabmit.github.io/protocols/en/latest/protocols/tc/virus/virus_production.html</a></li><li>University of Geneva Vector Lab. Lentivector production (PEI and PEG-it protocol). <a href="https://www.unige.ch/medecine/vectorlab/recipes/lentis-production" rel="noopener">https://www.unige.ch/medecine/vectorlab/recipes/lentis-production</a></li></ol></main></body></html>

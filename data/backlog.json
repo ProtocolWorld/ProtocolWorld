@@ -1114,127 +1114,127 @@
   {
    "title": "Yeast Culture and Media Preparation",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "C. elegans Starvation Survival Assay",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "PacBio HiFi Library Preparation",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Non-Radioactive Kinase Assay",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "B Cell Isolation and Activation",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Agarose Gel Electrophoresis of DNA",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Lentiviral Particle Production",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "His-Tag Protein Purification by Ni-NTA",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Single-Molecule RNA FISH (smFISH)",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cell Synchronization by Double Thymidine Block",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Transformation by Lithium Acetate",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "C. elegans Protein Extraction",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "High Molecular Weight DNA Extraction",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "ATPase Assay",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Mixed Lymphocyte Reaction",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Formaldehyde Agarose Gel Electrophoresis of RNA",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Lentiviral Transduction of Mammalian Cells",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Strep-Tag Protein Purification",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "DNA FISH",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Serum Starvation Synchronization",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Spot Assays",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
