@@ -585,6 +585,96 @@
       "word_file": "uploads/mtt-cell-viability-assay.docx",
       "pptx_file": "uploads/mtt-cell-viability-assay.pptx",
       "staged_dir": "review/2026-12-01/"
+    },
+    {
+      "title": "Yeast Tetrad Dissection",
+      "category": "Microbiology",
+      "organism": "Yeast",
+      "date": "2026-12-01",
+      "duration": "About 1 week",
+      "summary": "Sporulate diploid S. cerevisiae on potassium acetate, digest asci with zymolyase, separate the four spores with a micromanipulator needle, grow colonies and score 2:2 marker segregation.",
+      "keywords": "yeast tetrad dissection Saccharomyces cerevisiae sporulation ascus zymolyase micromanipulator potassium acetate spore viability 2:2 segregation meiosis genetic analysis",
+      "sources": [
+        {
+          "citation": "Morin A, Moores AW, Sacher M. Dissection of Saccharomyces cerevisiae asci. J Vis Exp. 2009;(27):1146. doi:10.3791/1146.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762919"
+        },
+        {
+          "citation": "Tachibana C. Tetrad Dissection. Young Laboratory yeast protocols, University of Washington. 2006.",
+          "link": "https://depts.washington.edu/younglab/yeastprotocols(htm)/tetrads.htm"
+        },
+        {
+          "citation": "Warfield L. Sporulation and Dissection of Yeast a/alpha Diploids. Hahn Laboratory methods, Fred Hutchinson Cancer Center. 2001.",
+          "link": "https://research.fredhutch.org/content/dam/research/hahn/methods/Sporulation%20and%20Dissection%20of%20Yeast%20a.pdf"
+        },
+        {
+          "citation": "Yeast Sporulation Medium. Cold Spring Harb Protoc. 2015. doi:10.1101/pdb.rec088377.",
+          "link": "https://cshprotocols.cshlp.org/content/2015/10/pdb.rec088377.short"
+        },
+        {
+          "citation": "Yeast Presporulation Medium. Cold Spring Harb Protoc. 2015. doi:10.1101/pdb.rec088369.",
+          "link": "https://cshprotocols.cshlp.org/content/2015/10/pdb.rec088369.short"
+        }
+      ],
+      "word_file": "uploads/yeast-tetrad-dissection.docx",
+      "pptx_file": "uploads/yeast-tetrad-dissection.pptx",
+      "staged_dir": "review/2026-12-01/"
+    },
+    {
+      "title": "C. elegans Auxin-Inducible Degradation",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-01",
+      "duration": "1 week + 1–48 h",
+      "summary": "Deplete degron-tagged proteins in C. elegans with auxin: prepare IAA or K-NAA plates, treat TIR1-expressing worms, image or blot, and use vehicle, TIR1-only and AID-only controls.",
+      "keywords": "C. elegans auxin-inducible degradation AID degron TIR1 IAA K-NAA conditional protein depletion NGM auxin plates mNeonGreen GFP imaging",
+      "sources": [
+        {
+          "citation": "Zhang L, Ward JD, Cheng Z, Dernburg AF. The auxin-inducible degradation (AID) system enables versatile conditional protein depletion in C. elegans. Development. 2015;142(24):4374–4384. doi:10.1242/dev.129635.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4689222"
+        },
+        {
+          "citation": "Martinez MAQ, Matus DQ. Auxin-mediated protein degradation in Caenorhabditis elegans. Bio-protocol. 2020;10(8):e3589. doi:10.21769/BioProtoc.3589.",
+          "link": "https://bio-protocol.org/e3589"
+        },
+        {
+          "citation": "Sharma N, Marques F, Kratsios P. Protocol for auxin-inducible protein degradation in C. elegans using different auxins and TIR1-expressing strains. STAR Protocols. 2024;5:103133. doi:10.1016/j.xpro.2024.103133.",
+          "link": "https://knowledge.uchicago.edu/record/12703/files/Protocol-for-auxin-inducible-protein-degradation.pdf"
+        }
+      ],
+      "word_file": "uploads/c-elegans-auxin-inducible-degradation.docx",
+      "pptx_file": "uploads/c-elegans-auxin-inducible-degradation.pptx",
+      "staged_dir": "review/2026-12-01/"
+    },
+    {
+      "title": "Adapter Ligation and Barcoding",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-01",
+      "duration": "About 5–6 h",
+      "summary": "Convert fragmented DNA into an Illumina library: end repair, A-tailing, adapter ligation, SPRI bead cleanup, index PCR with unique dual indexes, QC and pooling.",
+      "keywords": "adapter ligation barcoding Illumina library preparation end repair A-tailing T4 DNA ligase index PCR unique dual indexes SPRI beads adapter dimers index swapping",
+      "sources": [
+        {
+          "citation": "New England Biolabs. Protocol for use with NEBNext DNA Library Prep Reagent Set for Illumina (E6000).",
+          "link": "https://www.neb.com/protocols/2014/05/27/protocol-for-use-with-nebnext-dna-library-prep-reagent-set-for-illumina-e60001"
+        },
+        {
+          "citation": "Bronner IF, Quail MA, Turner DJ, Swerdlow H. Improved protocols for Illumina sequencing. Curr Protoc Hum Genet. 2009;Unit 18.2. doi:10.1002/0471142905.hg1802s62.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849550"
+        },
+        {
+          "citation": "Costello M, Fleharty M, Abreu J, et al. Characterization and remediation of sample index swaps by non-redundant dual indexing on massively parallel sequencing platforms. BMC Genomics. 2018;19:332. doi:10.1186/s12864-018-4703-0.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5941783"
+        },
+        {
+          "citation": "New England Biolabs. Protocol for DNA (E7500): end repair and dA-tailing steps.",
+          "link": "https://neb.com/en/protocols/2012/09/12/starting-material-1-5-g-of-dna-fragmented-to-200-bp-end-repair-and-da-tailing-steps-perform-end-r"
+        }
+      ],
+      "word_file": "uploads/adapter-ligation-and-barcoding.docx",
+      "pptx_file": "uploads/adapter-ligation-and-barcoding.pptx",
+      "staged_dir": "review/2026-12-01/"
     }
   ]
 }

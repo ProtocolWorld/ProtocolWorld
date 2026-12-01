@@ -1354,19 +1354,19 @@
     {
       "title": "Yeast Tetrad Dissection",
       "category": "Microbiology",
-      "status": "pending",
+      "status": "staged",
       "organism": "Yeast"
     },
     {
       "title": "C. elegans Auxin-Inducible Degradation",
       "category": "Model Organisms",
-      "status": "pending",
+      "status": "staged",
       "organism": "C. elegans"
     },
     {
       "title": "Adapter Ligation and Barcoding",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
