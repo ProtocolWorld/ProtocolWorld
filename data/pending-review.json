@@ -879,6 +879,92 @@
    "word_file": "uploads/mounting-media-and-slide-preparation.docx",
    "pptx_file": "uploads/mounting-media-and-slide-preparation.pptx",
    "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "CCK-8 Proliferation Assay",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-01",
+   "duration": "2–3 days (1–4 h read)",
+   "summary": "Measure relative viable cell number in 96-well plates with the WST-8 based Cell Counting Kit-8: seed, treat, add 10 µL reagent, incubate 1–4 h and read A450 with blank correction.",
+   "keywords": "CCK-8 WST-8 cell viability proliferation cytotoxicity 96-well absorbance 450 nm IC50 mammalian cells",
+   "sources": [
+    {
+     "citation": "R&D Systems. Cell Proliferation and Cytotoxicity Assay with Cell Counting Kit-8 (Cat. No. 7368), protocol.",
+     "link": "https://resources.rndsystems.com/pdfs/protocols/cell-counting-kit-8-protocol.pdf"
+    },
+    {
+     "citation": "Abcam. CCK 8 assay: Cell viability and proliferation assessment (knowledge center).",
+     "link": "https://www.abcam.com/en-us/knowledge-center/cell-biology/cck8-assay"
+    },
+    {
+     "citation": "Proteintech Group. CCK8 protocol guide.",
+     "link": "https://www.ptglab.com/protocol/CCK8-protocol-guide.pdf"
+    },
+    {
+     "citation": "MedChemExpress. Detailed Protocol for CCK-8 Assay (kit HY-K0301).",
+     "link": "https://www.medchemexpress.com/literature/detailed-protocol-for-cck-8-assay.html"
+    }
+   ],
+   "word_file": "uploads/cck-8-proliferation-assay.docx",
+   "pptx_file": "uploads/cck-8-proliferation-assay.pptx",
+   "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "Yeast Two-Hybrid Screening",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-12-01",
+   "duration": "4–5 weeks",
+   "summary": "Screen a prey cDNA library for interactors of a bait by Gal4-based yeast mating (Y187 bait × AH109 library), with autoactivation and 3-AT titration, selection on TDO/QDO with X-α-Gal, plasmid rescue and retesting.",
+   "keywords": "yeast two-hybrid Y2H Gal4 AH109 Y187 pGBKT7 pGADT7 3-AT X-alpha-Gal library mating protein interaction",
+   "sources": [
+    {
+     "citation": "Uetz P. (2015). Mapping protein–protein interactions using yeast two-hybrid assays. Cold Spring Harb Protoc, 2015(5), pdb.prot086157.",
+     "link": "https://cshprotocols.cshlp.org/content/2015/5/pdb.prot086157.long"
+    },
+    {
+     "citation": "Clontech Laboratories. Matchmaker Library Construction & Screening Kits User Manual (PT3529-1), 2006.",
+     "link": "https://eagle.fish.washington.edu/trilobite/Sites_genefish_100112/Steven/Commercial%20Protocols/Clontech%20-%20Matchmaker%20Yeast%20Two-Hybrid%20Library%20Construction%20and%20Screening%20Manual.pdf"
+    },
+    {
+     "citation": "Clontech Laboratories. Matchmaker GAL4 Two-Hybrid System 3 & Libraries User Manual (PT3247-1), 2007.",
+     "link": "https://www.med.upenn.edu/robertsonlab/assets/user-content/documents/matchmaker-two-hybrid-system.pdf"
+    }
+   ],
+   "word_file": "uploads/yeast-two-hybrid-screening.docx",
+   "pptx_file": "uploads/yeast-two-hybrid-screening.pptx",
+   "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "Drosophila Stock Maintenance",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-01",
+   "duration": "30–60 min per flip",
+   "summary": "Keep Drosophila melanogaster stocks healthy by flipping to fresh food on a temperature-based schedule, labeling genotypes, controlling mites and mold, and keeping backups.",
+   "keywords": "Drosophila fly stock flipping 18 °C 25 °C balancer mites food vial husbandry",
+   "sources": [
+    {
+     "citation": "Bloomington Drosophila Stock Center, Indiana University. Fly Care: Working with Drosophila Stocks.",
+     "link": "https://bdsc.indiana.edu/information/fly-culture.html"
+    },
+    {
+     "citation": "The University of Sheffield Fly Facility. Caring for your Flies.",
+     "link": "https://sheffield.ac.uk/flyfacility/caring-your-flies"
+    },
+    {
+     "citation": "Bridges Lab, University of Michigan. Maintenance of 18C Fly Stocks (protocols wiki).",
+     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Maintenance_of_18C_Fly_Stocks"
+    },
+    {
+     "citation": "Dai W., Wahba J. (2015). Changing fly stocks. Denise Montell Lab, UC Santa Barbara.",
+     "link": "https://denisemontell.mcdb.ucsb.edu/sites/default/files/2021-10/changing-fly-stocks.pdf"
+    }
+   ],
+   "word_file": "uploads/drosophila-stock-maintenance.docx",
+   "pptx_file": "uploads/drosophila-stock-maintenance.pptx",
+   "staged_dir": "review/2026-12-01/"
   }
  ]
 }

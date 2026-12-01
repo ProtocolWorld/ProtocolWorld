@@ -1408,19 +1408,19 @@
   {
    "title": "CCK-8 Proliferation Assay",
    "category": "Cell Culture",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Two-Hybrid Screening",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Yeast"
   },
   {
    "title": "Drosophila Stock Maintenance",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Drosophila"
   },
   {
