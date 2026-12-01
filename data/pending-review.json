@@ -461,6 +461,36 @@
       "word_file": "uploads/small-scale-aav-production.docx",
       "pptx_file": "uploads/small-scale-aav-production.pptx",
       "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "Hybridization Chain Reaction (HCR) FISH",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-11-30",
+      "duration": "About 2.5 days (about 4 h hands-on)",
+      "summary": "Detect mRNA in fixed cultured mammalian cells with third-generation split-initiator HCR RNA-FISH: formaldehyde fixation, ethanol permeabilization, overnight probe hybridization, snap-cooled hairpin amplification, washes and mounting.",
+      "keywords": "HCR hybridization chain reaction RNA-FISH mRNA in situ split-initiator probes hairpins h1 h2 formamide SSCT amplification single-molecule smFISH Molecular Instruments fluorescence imaging cultured cells",
+      "sources": [
+        {
+          "citation": "Molecular Instruments. HCR RNA-FISH (v3.0) protocol for mammalian cells on a chambered slide, Revision 11 (2025-06-12).",
+          "link": "https://files.molecularinstruments.com/MI-Protocol-RNAFISH-MammalianCellSlide-Rev11.pdf"
+        },
+        {
+          "citation": "Molecular Instruments. HCR v3.0 protocol for mammalian cells on a chambered slide, Revision 6 (2020-07-06).",
+          "link": "https://files.molecularinstruments.com/MI-Protocol-HCRv3-MammalianCellSlide-Rev6.pdf"
+        },
+        {
+          "citation": "May-Zhang AA, Benthal JT, Southard-Smith EM. Hybridization chain reaction for localization of mRNA in single cells of mouse and human cryo-sections. Curr Protoc. 2022;2(5):e439. doi:10.1002/cpz1.439.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9202517"
+        },
+        {
+          "citation": "Choi HMT, Schwarzkopf M, Fornace ME, Acharya A, Artavanis G, Stegmaier J, Cunha A, Pierce NA. Third-generation in situ hybridization chain reaction: multiplexed, quantitative, sensitive, versatile, robust. Development. 2018;145(12):dev165753. doi:10.1242/dev.165753.",
+          "link": "https://authors.library.caltech.edu/records/ajq80-4k145"
+        }
+      ],
+      "word_file": "uploads/hybridization-chain-reaction-hcr-fish.docx",
+      "pptx_file": "uploads/hybridization-chain-reaction-hcr-fish.pptx",
+      "staged_dir": "review/2026-11-30/"
     }
   ]
 }
