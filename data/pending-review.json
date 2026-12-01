@@ -769,6 +769,116 @@
    "word_file": "uploads/pcr-product-cleanup-column-and-bead-based.docx",
    "pptx_file": "uploads/pcr-product-cleanup-column-and-bead-based.pptx",
    "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "Antibiotic Kill Curve for Selection",
+   "category": "Cloning & CRISPR",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-01",
+   "duration": "3 days (about 2 h hands-on)",
+   "summary": "Determine the lowest antibiotic concentration that fully blocks growth of plasmid-free E. coli, using a 96-well broth titration and a plate check, so selection of transformants is clean.",
+   "keywords": "kill curve antibiotic selection E. coli MIC ampicillin kanamycin chloramphenicol broth microdilution plasmid selection working concentration",
+   "sources": [
+    {
+     "citation": "Addgene. Pouring LB Agar Plates (protocol, last upload 2016).",
+     "link": "https://www.addgene.org/protocols/pouring-lb-agar-plates/"
+    },
+    {
+     "citation": "Addgene. Inoculating a Liquid Bacterial Culture (protocol).",
+     "link": "https://www.addgene.org/protocols/inoculate-bacterial-culture/"
+    },
+    {
+     "citation": "Berditsch M. et al., BioNMR Group, Karlsruhe Institute of Technology. Two-fold Broth Microdilution Method for Determination of MIC (2012).",
+     "link": "https://www.ibg.kit.edu/nmr/downloads/MICprotocoll_30_Jan2012.pdf"
+    },
+    {
+     "citation": "Wiegand I, Hilpert K, Hancock REW. Agar and broth dilution methods to determine the minimal inhibitory concentration (MIC) of antimicrobial substances. Nat Protoc 3, 163–175 (2008).",
+     "link": "https://doi.org/10.1038/nprot.2007.521"
+    },
+    {
+     "citation": "OpenWetWare. Endy:Preparing Antibiotic Stocks (revision of 2008).",
+     "link": "https://openwetware.org/wiki/Endy:Preparing_Antibiotic_Stocks"
+    },
+    {
+     "citation": "Cold Spring Harbor Protocols. Chloramphenicol Stock Solution (10 mg/mL). doi:10.1101/pdb.rec108110 (2023).",
+     "link": "https://cshprotocols.cshlp.org/content/2023/8/pdb.rec108110.short"
+    }
+   ],
+   "word_file": "uploads/antibiotic-kill-curve-for-selection.docx",
+   "pptx_file": "uploads/antibiotic-kill-curve-for-selection.pptx",
+   "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "Inclusion Body Solubilization and Refolding",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-01",
+   "duration": "2–3 days",
+   "summary": "Isolate and wash E. coli inclusion bodies, solubilize them in guanidine-HCl with a reductant, refold by dilution or dialysis with arginine and GSH/GSSG, then verify by SDS-PAGE and activity.",
+   "keywords": "inclusion bodies refolding solubilization guanidine urea arginine glutathione dilution dialysis E. coli recombinant protein SDS-PAGE",
+   "sources": [
+    {
+     "citation": "Palmer I, Wingfield PT. Preparation and extraction of insoluble (inclusion-body) proteins from Escherichia coli. Curr Protoc Protein Sci. 2004; Unit 6.3.",
+     "link": "https://doi.org/10.1002/0471140864.ps0603s38"
+    },
+    {
+     "citation": "University of Nottingham (author not stated). Protocol: Inclusion body preparation and manipulation.",
+     "link": "https://nottingham.ac.uk/%7Embzidk/Protocols/Inclusion%20body%20preparation.DOC"
+    },
+    {
+     "citation": "Vallejo LF, Rinas U. Strategies for the recovery of active proteins through refolding of bacterial inclusion body proteins. Microb Cell Fact. 2004;3:11.",
+     "link": "https://doi.org/10.1186/1475-2859-3-11"
+    },
+    {
+     "citation": "Lebendiker M. Protein refolding on IMAC resin: batch screening procedure. The Protein Purification Facility, Hebrew University of Jerusalem (2002).",
+     "link": "https://wolfson.huji.ac.il/purification/Protocols/Protein_Refolding_onIMAC_resin.html"
+    },
+    {
+     "citation": "Oyeleye AO, et al. Effective refolding of a cysteine rich glycoside hydrolase family 19 recombinant chitinase from Streptomyces griseus by reverse dilution and affinity chromatography. PLoS ONE. 2020;15:e0241074.",
+     "link": "https://doi.org/10.1371/journal.pone.0241074"
+    }
+   ],
+   "word_file": "uploads/inclusion-body-solubilization-and-refolding.docx",
+   "pptx_file": "uploads/inclusion-body-solubilization-and-refolding.pptx",
+   "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "Mounting Media and Slide Preparation",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-01",
+   "duration": "1.5 h hands-on + 24 h cure",
+   "summary": "Mount fixed fluorescence or brightfield specimens under #1.5H coverslips in homemade glycerol/PBS antifade, Mowiol/DABCO or a hardening commercial mountant, then seal, cure and store the slides.",
+   "keywords": "mounting medium antifade n-propyl gallate DABCO Mowiol ProLong coverslip #1.5H refractive index slide sealing fluorescence microscopy",
+   "sources": [
+    {
+     "citation": "Cold Spring Harbor Protocols (2006). Mowiol mounting medium (recipe, pdb.rec10255).",
+     "link": "https://cshprotocols.cshlp.org/content/2006/1/pdb.rec10255.full"
+    },
+    {
+     "citation": "NICHD Microscopy and Imaging Core. MOWIOL Mounting Media.",
+     "link": "https://www.nichd.nih.gov/about/org/dir/other-facilities/cores/microscopyandimaging/support/MOWIOL"
+    },
+    {
+     "citation": "Institute for Molecular Bioscience, University of Queensland. DABCO Mounting Medium Recipes (Johnson et al., 1982; Indig et al., 1997; Giloh and Sedat, 1982).",
+     "link": "https://imb.uq.edu.au/files/5306/DABCO%20Mounting%20Medium%20Recipes.pdf"
+    },
+    {
+     "citation": "Waters J. Fluorescence Mounting Media. Core for Imaging Technology & Education, Harvard Medical School.",
+     "link": "https://cite.hms.harvard.edu/resources/media/"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. ProLong Gold and SlowFade Gold Antifade Mountants manual (via Center for Advanced Bioimaging, Univ. of Copenhagen).",
+     "link": "https://cfim.ku.dk/equipment/consumables/MountingMedia.pdf"
+    },
+    {
+     "citation": "Nikon Imaging Center, UC San Diego. Notes on Imaging Chambers and Coverslips.",
+     "link": "https://nic.ucsd.edu/guides/coverslips.html"
+    }
+   ],
+   "word_file": "uploads/mounting-media-and-slide-preparation.docx",
+   "pptx_file": "uploads/mounting-media-and-slide-preparation.pptx",
+   "staged_dir": "review/2026-12-01/"
   }
  ]
 }
