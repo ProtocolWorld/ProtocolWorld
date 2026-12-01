@@ -491,6 +491,100 @@
       "word_file": "uploads/hybridization-chain-reaction-hcr-fish.docx",
       "pptx_file": "uploads/hybridization-chain-reaction-hcr-fish.pptx",
       "staged_dir": "review/2026-11-30/"
+    },
+    {
+      "title": "C. elegans Mounting and Live Imaging",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-01",
+      "duration": "About 3 h (setup + imaging)",
+      "summary": "Mount adult C. elegans on thin agarose pads for live imaging, using either levamisole paralysis or drug-free polystyrene nanobead immobilization, with sealing, time limits and recovery steps.",
+      "keywords": "C. elegans worm mounting live imaging agarose pad levamisole polystyrene nanobeads immobilization M9 VaLaP coverslip fluorescence microscopy anesthetic",
+      "sources": [
+        {
+          "citation": "Loseva E, van Krugten J, Mitra A, Peterman EJG, et al. Single-molecule fluorescence microscopy in sensory cilia of living Caenorhabditis elegans. Methods Mol Biol. 2024;2694:133–150. doi:10.1007/978-1-0716-3377-9_7.",
+          "link": "https://link.springer.com/protocol/10.1007/978-1-0716-3377-9_7"
+        },
+        {
+          "citation": "Fabig G, Löffler F, Götze C, Müller-Reichert T. Live-cell imaging and quantitative analysis of meiotic divisions in Caenorhabditis elegans males. Bio-protocol. 2020;10(20):e3785. doi:10.21769/BioProtoc.3785.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7842533"
+        },
+        {
+          "citation": "Kim E, Sun L, Gabel CV, Fang-Yen C. Long-term imaging of Caenorhabditis elegans using nanoparticle-mediated immobilization. PLoS ONE. 2013;8(1):e53419. doi:10.1371/journal.pone.0053419.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536676"
+        },
+        {
+          "citation": "Thendral SB, Roos N, Vertiz J, Wokasch AS, Maier P, Sherwood DR. Time-lapse imaging of C. elegans egg-laying with high spatiotemporal resolution. microPublication Biology. 2025. doi:10.17912/micropub.biology.001914.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714348"
+        }
+      ],
+      "word_file": "uploads/c-elegans-mounting-and-live-imaging.docx",
+      "pptx_file": "uploads/c-elegans-mounting-and-live-imaging.pptx",
+      "staged_dir": "review/2026-12-01/"
+    },
+    {
+      "title": "Recombinant Protein Expression in E. coli",
+      "category": "Protein Analysis",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-01",
+      "duration": "About 3 days",
+      "summary": "Express a T7-promoter protein in E. coli BL21(DE3): small-scale test across temperature and IPTG dose, solubility check by SDS-PAGE, then scale-up to a 400 mL culture, harvest and lysis.",
+      "keywords": "recombinant protein expression E. coli BL21(DE3) IPTG induction T7 promoter pET solubility SDS-PAGE small-scale test lysis sonication Lemo21 scale-up",
+      "sources": [
+        {
+          "citation": "New England Biolabs. Protein expression using BL21(DE3) (C2527). NEB Protocols.",
+          "link": "https://www.neb.com/protocols/0001/01/01/protein-expression-using-bl21de3-c2527"
+        },
+        {
+          "citation": "University of Nottingham. Protocol: Small and large-scale recombinant protein expression.",
+          "link": "https://nottingham.ac.uk/%7Embzidk/Protocols/Recombinant%20Protein%20Expression.DOC"
+        },
+        {
+          "citation": "Lederer A, Shrestha P. Small-scale test expression of recombinant protein in E. coli. protocols.io. 2025. doi:10.17504/protocols.io.j8nlkydkdg5r/v1.",
+          "link": "https://www.protocols.io/view/small-scale-test-expression-of-recombinant-protein-g9ehbz3b7.html"
+        },
+        {
+          "citation": "QIAGEN. Growing expression cultures. Bench Guide, Protein expression and purification. QIAGEN Knowledge Hub.",
+          "link": "https://www.qiagen.com/ht/knowledge-and-support/knowledge-hub/bench-guide/protein/protein-expression-and-purification/growing-expression-cultures"
+        },
+        {
+          "citation": "Arur S, Nayak S. IPTG induction and extraction of proteins from bacteria. Schedl Lab protocols, Washington University in St. Louis. 2010.",
+          "link": "https://sites.wustl.edu/tslab/?p=107"
+        }
+      ],
+      "word_file": "uploads/recombinant-protein-expression-in-e-coli.docx",
+      "pptx_file": "uploads/recombinant-protein-expression-in-e-coli.pptx",
+      "staged_dir": "review/2026-12-01/"
+    },
+    {
+      "title": "MTT Cell Viability Assay",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-01",
+      "duration": "About 3 days",
+      "summary": "Measure metabolic viability of mammalian cells in 96-well plates by MTT reduction: seeding, treatment, 0.45 mg/mL MTT, formazan solubilization, 570 nm reading, controls and IC50 analysis.",
+      "keywords": "MTT assay cell viability cytotoxicity formazan tetrazolium 96-well 570 nm DMSO IC50 metabolic activity proliferation mammalian cells",
+      "sources": [
+        {
+          "citation": "Riss TL, Moravec RA, Niles AL, Duellman S, Benink HA, Worzella TJ, Minor L. Cell viability assays. In: Sittampalam GS, Coussens NP, Brimacombe K, et al., editors. Assay Guidance Manual. Bethesda (MD): Eli Lilly & Company and the National Center for Advancing Translational Sciences; 2004–. Updated 2016.",
+          "link": "https://www.ncbi.nlm.nih.gov/books/NBK144065/"
+        },
+        {
+          "citation": "Abcam. MTT assay and its use in cell viability and proliferation analysis. Abcam Knowledge Center.",
+          "link": "https://www.abcam.com/en-us/knowledge-center/cell-biology/mtt-assay"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. CyQUANT MTT cell viability assay protocol (kit V-13154).",
+          "link": "https://commerce.thermofisher.com/ca/en/home/references/protocols/cell-and-tissue-analysis/protocols/vybrant-mtt-cell-proliferation-assay-protocol.html"
+        },
+        {
+          "citation": "Ainslie Lab, University of North Carolina at Chapel Hill. MTT assay of cell viability protocol.",
+          "link": "https://ainslielab.web.unc.edu/wp-content/uploads/sites/12416/2019/03/MTT.pdf"
+        }
+      ],
+      "word_file": "uploads/mtt-cell-viability-assay.docx",
+      "pptx_file": "uploads/mtt-cell-viability-assay.pptx",
+      "staged_dir": "review/2026-12-01/"
     }
   ]
 }

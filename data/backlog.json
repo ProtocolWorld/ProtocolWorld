@@ -1300,7 +1300,7 @@
     {
       "title": "C. elegans Mounting and Live Imaging",
       "category": "Model Organisms",
-      "status": "pending",
+      "status": "staged",
       "organism": "C. elegans"
     },
     {
@@ -1336,7 +1336,7 @@
     {
       "title": "Recombinant Protein Expression in E. coli",
       "category": "Protein Analysis",
-      "status": "pending",
+      "status": "staged",
       "organism": "E. coli & Bacteria"
     },
     {
@@ -1348,7 +1348,7 @@
     {
       "title": "MTT Cell Viability Assay",
       "category": "Cell Culture",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {
