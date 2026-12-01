@@ -965,6 +965,104 @@
    "word_file": "uploads/drosophila-stock-maintenance.docx",
    "pptx_file": "uploads/drosophila-stock-maintenance.pptx",
    "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "Quality Control of Sequencing Reads (FastQC)",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-01",
+   "duration": "30–60 min (plus run time)",
+   "summary": "Check raw sequencing reads with FastQC: verify FASTQ files, run the tool, read each module against its pass, warn and fail thresholds in light of the library type, and decide whether to trim or resequence.",
+   "keywords": "FastQC FASTQ quality control Phred sequencing reads adapters duplication MultiQC Illumina RNA-seq",
+   "sources": [
+    {
+     "citation": "Babraham Bioinformatics. FastQC help: Per Base Sequence Quality (analysis module documentation).",
+     "link": "https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/2%20Per%20Base%20Sequence%20Quality.html"
+    },
+    {
+     "citation": "Weill Cornell Medicine, RNA-seq course. FastQC Tutorial and FAQ (2017).",
+     "link": "https://chagall.weill.cornell.edu/RNASEQcourse/FastQC_TutorialAndFAQ_080717.pdf"
+    },
+    {
+     "citation": "Sheffield Bioinformatics Core. Data Carpentry Wrangling Genomics: Assessing Read Quality.",
+     "link": "https://sbc.shef.ac.uk/wrangling-genomics/02-quality-control/index.html"
+    },
+    {
+     "citation": "Harvard Chan Bioinformatics Core. Intro to bulk RNA-seq: Quality control with FastQC, assessment of results.",
+     "link": "https://hbctraining.github.io/Intro-to-bulk-RNAseq/lessons/07_qc_fastqc_assessment.html"
+    },
+    {
+     "citation": "FastQC manual: analysis module warning and failure criteria (copy hosted by the Durban Data Science for Biology workshop).",
+     "link": "https://elsherbini.github.io/durban-data-science-for-biology/materials/3-workshop3/3-sequence-files-quality-adapters/FastQC_Manual.pdf"
+    }
+   ],
+   "word_file": "uploads/quality-control-of-sequencing-reads-fastqc.docx",
+   "pptx_file": "uploads/quality-control-of-sequencing-reads-fastqc.pptx",
+   "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "In Vitro Translation in Rabbit Reticulocyte Lysate",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-01",
+   "duration": "2–3 h (setup 20 min, incubation 60–90 min, analysis)",
+   "summary": "Translate a purified mRNA in nuclease-treated rabbit reticulocyte lysate at 30 °C, with K⁺ and Mg²⁺ titration, ³⁵S-methionine or non-radioactive detection, and no-RNA and luciferase controls.",
+   "keywords": "in vitro translation rabbit reticulocyte lysate cell-free mRNA 35S methionine luciferase control 30 °C",
+   "sources": [
+    {
+     "citation": "Pelham H.R.B., Jackson R.J. (1976). An efficient mRNA-dependent translation system from reticulocyte lysates. Eur. J. Biochem. 67(1): 247–256.",
+     "link": "https://doi.org/10.1111/j.1432-1033.1976.tb10656.x"
+    },
+    {
+     "citation": "Dasso M.C., Jackson R.J. (1989). On the fidelity of mRNA translation in the nuclease-treated rabbit reticulocyte lysate system. Nucleic Acids Res. 17(8): 3129–3144.",
+     "link": "https://doi.org/10.1093/nar/17.8.3129"
+    },
+    {
+     "citation": "Promega. Rabbit Reticulocyte Lysate Technical Manual (TM232), product overview.",
+     "link": "https://www.promega.com/resources/protocols/technical-manuals/0/rabbit-reticulocyte-lysate-protocol"
+    },
+    {
+     "citation": "Promega. Flexi Rabbit Reticulocyte Lysate System (product page).",
+     "link": "https://ch.promega.com/products/protein-expression/cell-free-protein-expression/flexi-rabbit-reticulocyte-lysate-system/"
+    },
+    {
+     "citation": "Promega. TnT Coupled Reticulocyte Lysate Systems technical bulletin (30 °C incubation, controls).",
+     "link": "https://www.med.upenn.edu/robertsonlab/assets/user-content/documents/tnt-coupled-reticulocyte-lysate-systems.pdf"
+    },
+    {
+     "citation": "Science Gateway. In vitro translation – Rabbit Reticulocyte Lysate (protocol).",
+     "link": "https://sciencegateway.org/protocols/cellbio/protein/rrl.htm"
+    }
+   ],
+   "word_file": "uploads/in-vitro-translation-in-rabbit-reticulocyte-lysate.docx",
+   "pptx_file": "uploads/in-vitro-translation-in-rabbit-reticulocyte-lysate.pptx",
+   "staged_dir": "review/2026-12-01/"
+  },
+  {
+   "title": "Neutrophil Isolation",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-01",
+   "duration": "2–2.5 h",
+   "summary": "Isolate resting human neutrophils from fresh blood on a sodium metrizoate–dextran density medium, remove red cells, and check purity and viability within 2–4 h of collection.",
+   "keywords": "neutrophil isolation human blood density gradient Polymorphprep red cell lysis CD66b viability",
+   "sources": [
+    {
+     "citation": "Oh H., Siano B., Diamond S. (2008). Neutrophil isolation protocol. J. Vis. Exp. (17): 745.",
+     "link": "https://doi.org/10.3791/745"
+    },
+    {
+     "citation": "Kuang Y., Parthasarathy U., Martinelli R. (2023). Protocol for density gradient neutrophil isolation and flow cytometry-based characterization from human peripheral blood. STAR Protoc. 4(3): 102497.",
+     "link": "https://doi.org/10.1016/j.xpro.2023.102497"
+    },
+    {
+     "citation": "Anselmi N., Bynum K., Kay J.G., Visser M.B. (2023). Analysis of neutrophil responses to biological exposures. Curr. Protoc. 3(6): e827.",
+     "link": "https://doi.org/10.1002/cpz1.827"
+    }
+   ],
+   "word_file": "uploads/neutrophil-isolation.docx",
+   "pptx_file": "uploads/neutrophil-isolation.pptx",
+   "staged_dir": "review/2026-12-01/"
   }
  ]
 }
