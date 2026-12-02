@@ -1624,19 +1624,19 @@
     {
       "title": "Vector Dephosphorylation",
       "category": "Molecular Biology",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Cas9 RNP Delivery by Electroporation",
       "category": "Cloning & CRISPR",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Size-Exclusion Chromatography",
       "category": "Protein Analysis",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {

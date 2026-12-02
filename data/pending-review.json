@@ -367,6 +367,100 @@
       "word_file": "uploads/multiplex-cytokine-assay.docx",
       "pptx_file": "uploads/multiplex-cytokine-assay.pptx",
       "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Vector Dephosphorylation",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "About 1.5 h plus clean-up",
+      "summary": "Removal of 5′ phosphates from a cut plasmid vector with rSAP or CIP to prevent self-ligation: reaction setup, heat inactivation, clean-up and ligation controls.",
+      "keywords": "vector dephosphorylation rSAP CIP alkaline phosphatase cloning ligation background",
+      "sources": [
+        {
+          "citation": "New England Biolabs. Dephosphorylation of 5′ ends of DNA using rSAP (M0371), version 2. protocols.io, 2022.",
+          "link": "https://www.protocols.io/view/dephosphorylation-of-5-ends-of-dna-using-rsap-m037-bg9kjz4w.html"
+        },
+        {
+          "citation": "He F. Alkaline phosphatase. Bio-protocol. 2012;2(14):e237.",
+          "link": "https://bio-protocol.org/pdf/bio-protocol237.pdf"
+        },
+        {
+          "citation": "Heyer Lab, University of California, Davis. Dephosphorylation of vector DNA (laboratory protocol).",
+          "link": "https://heyerlab.ucdavis.edu/wp-content/uploads/2013/11/Dephosphoryl.pdf"
+        },
+        {
+          "citation": "Bitesize Bio. Using calf intestinal phosphatase (CIP) in plasmid cloning.",
+          "link": "https://bitesizebio.com/31399/using-calf-intestinal-phosphatase/"
+        },
+        {
+          "citation": "Cold Spring Harbor Protocols. Dephosphorylation of plasmid DNA. Molecular Cloning collection (eds. Green MR, Sambrook J). 2020;(11):pdb.prot101253.",
+          "link": "https://cshprotocols.cshlp.org/content/2020/11/pdb.prot101253.short"
+        }
+      ],
+      "word_file": "uploads/vector-dephosphorylation.docx",
+      "pptx_file": "uploads/vector-dephosphorylation.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Cas9 RNP Delivery by Electroporation",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "About 1.5 h hands-on, plus 48–72 h before analysis",
+      "summary": "Assembling Cas9–sgRNA ribonucleoprotein complexes and delivering them into cultured cells by 4D-Nucleofector electroporation, with recovery, controls and editing analysis.",
+      "keywords": "Cas9 RNP electroporation nucleofection sgRNA genome editing CRISPR knockout",
+      "sources": [
+        {
+          "citation": "New England Biolabs. Electroporation of EnGen SpyCas9 NLS ribonucleoprotein (RNP) into adherent cells using the Lonza 4D-Nucleofector System (protocol, 2019).",
+          "link": "https://www.neb.com/protocols/2019/01/15/protocol-of-electroporation-of-engen-cas9-nls-s-pyogenes-ribonucleoprotein-rnp-into-adherent-cells-using-the-lonza-4d-nucleofector-system"
+        },
+        {
+          "citation": "Aird E, Dewitt M, Wong J, Kobel L; version by Corn JE. Cas9 RNP electroporation (suspension and adherent cells), version 4. protocols.io, 2023.",
+          "link": "https://www.protocols.io/view/cas9-rnp-electroporation-suspension-and-adherent-c-cf4htqt6.html"
+        },
+        {
+          "citation": "Takara Bio USA. Guide-it Recombinant Cas9 (3 µg/µL) user manual, Cat. Nos. 632640 and 632641 (version 021121).",
+          "link": "https://www.takarabio.com/assets/a/117205"
+        },
+        {
+          "citation": "Revvity (Horizon Discovery). RNP-based editing of primary CD4+ T cells with Edit-R sgRNAs targeting TCR constant regions (protocol, April 2024).",
+          "link": "https://horizondiscovery.com/-/media/Files/Horizon/resources/Protocols/cas9-rnp-electroporation-protocol.pdf"
+        }
+      ],
+      "word_file": "uploads/cas9-rnp-delivery-by-electroporation.docx",
+      "pptx_file": "uploads/cas9-rnp-delivery-by-electroporation.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Size-Exclusion Chromatography",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "About 3–4 h (one run on a 24 mL column)",
+      "summary": "Gel-filtration separation of proteins by size on an FPLC: buffer preparation, equilibration, sample loading, fraction collection, Kav calibration and column care.",
+      "keywords": "size exclusion chromatography gel filtration Superdex FPLC Kav calibration protein purification",
+      "sources": [
+        {
+          "citation": "GE Healthcare Life Sciences. Size Exclusion Chromatography: Principles and Methods (handbook 18‑1022‑18 AL, 2014).",
+          "link": "https://research.fredhutch.org/content/dam/stripe/hahn/methods/biochem/Size_Exclusion_Chromatography_Handbook.pdf"
+        },
+        {
+          "citation": "Sigma-Aldrich (Merck). Performing a separation with Superdex (technical protocol).",
+          "link": "https://b2b.sigmaaldrich.com/technical-documents/protocol/protein-biology/protein-purification/performing-a-separation-with-superdex"
+        },
+        {
+          "citation": "Harvard Medical School, Center for Macromolecular Interactions. ÄKTA pure FPLC getting started guide (size-exclusion chromatography steps).",
+          "link": "https://cmi.hms.harvard.edu/resource/cmi-akta-pure-fplc-getting-started-guide"
+        },
+        {
+          "citation": "Bio-protocol Bio101. Protein size-exclusion chromatography (Superdex 200 10/300 GL, Kav calibration).",
+          "link": "https://bio-protocol.org/bio101/r8413966"
+        }
+      ],
+      "word_file": "uploads/size-exclusion-chromatography.docx",
+      "pptx_file": "uploads/size-exclusion-chromatography.pptx",
+      "staged_dir": "review/2026-12-02/"
     }
   ]
 }
