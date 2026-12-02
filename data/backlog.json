@@ -1606,19 +1606,19 @@
     {
       "title": "Peak Calling for ChIP-seq and ATAC-seq",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Histone Extraction by Acid Extraction",
       "category": "Biochemistry",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Multiplex Cytokine Assay",
       "category": "Immunology",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {

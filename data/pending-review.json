@@ -273,6 +273,100 @@
       "word_file": "uploads/drosophila-embryo-collection-and-fixation.docx",
       "pptx_file": "uploads/drosophila-embryo-collection-and-fixation.pptx",
       "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Peak Calling for ChIP-seq and ATAC-seq",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "2–4 h",
+      "summary": "Calling, filtering and validating ChIP-seq and ATAC-seq peaks with MACS2/MACS3, including Tn5 shifting, blacklist filtering, FRiP, TSS enrichment and replicate (IDR) checks.",
+      "keywords": "peak calling MACS2 ChIP-seq ATAC-seq narrowPeak blacklist FRiP IDR",
+      "sources": [
+        {
+          "citation": "Mistry M, Liu J, Khetani R, Piper M, Gammerdinger W. Peak calling with MACS2. Introduction to ChIP-seq (Harvard Chan Bioinformatics Core training materials).",
+          "link": "https://hbctraining.github.io/Intro-to-ChIPseq-flipped/lessons/06_peak_calling_macs.html"
+        },
+        {
+          "citation": "Cornell University Biotechnology Resource Center. ChIP-seq and ATAC-seq peak calling and QC (Epigenomics 2020, Exercise 2).",
+          "link": "https://biohpc.cornell.edu/doc/epigenomics_2020_exercise2.html"
+        },
+        {
+          "citation": "MACS3 documentation. macs3 callpeak manual page (Debian manpages).",
+          "link": "https://dyn.manpages.debian.org/testing/macs/macs3_callpeak.1"
+        },
+        {
+          "citation": "Yan F, Powell DR, Curtis DJ, Wong NC. From reads to insight: a hitchhiker's guide to ATAC-seq data analysis. Genome Biology. 2020;21:22.",
+          "link": "https://doi.org/10.1186/s13059-020-1929-3"
+        },
+        {
+          "citation": "ENCODE Project. ATAC-seq data standards and processing pipeline.",
+          "link": "https://encodeproject.org/data-standards/atac-seq/atac-encode4"
+        }
+      ],
+      "word_file": "uploads/peak-calling-for-chip-seq-and-atac-seq.docx",
+      "pptx_file": "uploads/peak-calling-for-chip-seq-and-atac-seq.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Histone Extraction by Acid Extraction",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "About 2 h",
+      "summary": "Isolating nuclei, extracting histones with cold 0.2 M HCl, TCA precipitation, acetone washes and checking purity by SDS-PAGE for blotting or mass spectrometry.",
+      "keywords": "histone extraction acid extraction HCl TCA precipitation nuclei histone modifications",
+      "sources": [
+        {
+          "citation": "Holt M, Wang T, Young NL. Expeditious extraction of histones from limited cells or tissue samples and quantitative top-down proteomic analysis. Current Protocols. 2021;1(2):e26.",
+          "link": "https://doi.org/10.1002/cpz1.26"
+        },
+        {
+          "citation": "Verhelst S, Corveleyn L. Direct acid extraction (0.4 N HCl, 33% TCA). protocols.io, 2024.",
+          "link": "https://www.protocols.io/view/direct-acid-extraction-c8gqztvw.html"
+        },
+        {
+          "citation": "Buchmuller BC and contributors. Acidic extraction of histone proteins, SOP0026.1. Lab Protocols collection, 2026.",
+          "link": "https://benjbuch.github.io/assets/protocols/pdf/sop_0026-v1-histone_extraction.pdf"
+        },
+        {
+          "citation": "Shechter D, Dormann HL, Allis CD, Hake SB. Extraction, purification and analysis of histones. Nature Protocols. 2007;2(6):1445–1457.",
+          "link": "https://doi.org/10.1038/nprot.2007.202"
+        }
+      ],
+      "word_file": "uploads/histone-extraction-by-acid-extraction.docx",
+      "pptx_file": "uploads/histone-extraction-by-acid-extraction.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Multiplex Cytokine Assay",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-02",
+      "duration": "5 h or overnight",
+      "summary": "Bead-based multiplex immunoassay of cytokines in serum, plasma or culture supernatant: standards, overnight capture, detection, Luminex reading and 5PL curve fitting.",
+      "keywords": "multiplex cytokine assay Luminex magnetic beads standard curve serum plasma supernatant",
+      "sources": [
+        {
+          "citation": "Thermo Fisher Scientific. Human Cytokine 25-Plex Panel (LHC0009) Luminex assay protocol.",
+          "link": "https://assets.fishersci.com/TFS-Assets/LSG/manuals/LHC0009_Protocol.pdf"
+        },
+        {
+          "citation": "Frye J (University of Arizona, Precision Aging Network). MILLIPLEX Human Cytokine/Chemokine/Growth Factor Panel A: Immunology multiplex assay. protocols.io, 2026.",
+          "link": "https://www.protocols.io/view/milliplex-human-cytokine-chemokine-growth-factor-p-cgt7twrn.html"
+        },
+        {
+          "citation": "Rosenberg-Hasson Y, Hansmann L, Liedtke M, Herschmann I, Maecker HT. Effects of serum and plasma matrices on multiplex immunoassays. Immunologic Research. 2014;58:224–233.",
+          "link": "https://doi.org/10.1007/s12026-014-8491-6"
+        },
+        {
+          "citation": "Lehmann JS, Zhao A, Sun B, Jiang W, Ji S. Multiplex cytokine profiling of stimulated mouse splenocytes using a cytometric bead-based immunoassay platform. Journal of Visualized Experiments. 2017;(129):56440.",
+          "link": "https://doi.org/10.3791/56440"
+        }
+      ],
+      "word_file": "uploads/multiplex-cytokine-assay.docx",
+      "pptx_file": "uploads/multiplex-cytokine-assay.pptx",
+      "staged_dir": "review/2026-12-02/"
     }
   ]
 }
