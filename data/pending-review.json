@@ -85,6 +85,100 @@
    "word_file": "uploads/restriction-enzyme-digestion.docx",
    "pptx_file": "uploads/restriction-enzyme-digestion.pptx",
    "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "CRISPR Knockout by Plasmid Transfection",
+   "category": "Cloning & CRISPR",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-02",
+   "duration": "5 days to pooled validation; 3–6 weeks for clones",
+   "summary": "Lipid transfection of a PX459 Cas9/sgRNA plasmid into mammalian cells, puromycin enrichment, T7E1 validation of indels, limiting-dilution cloning and genotyping of knockout clones.",
+   "keywords": "CRISPR Cas9 knockout plasmid transfection PX459 sgRNA Lipofectamine 3000 puromycin T7 endonuclease I indel single-cell clone HEK293",
+   "sources": [
+    {
+     "citation": "Ran FA, Hsu PD, Wright J, Agarwala V, Scott DA, Zhang F. Genome engineering using the CRISPR-Cas9 system. Nature Protocols. 2013;8:2281–2308.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3969860"
+    },
+    {
+     "citation": "Giuliano CJ, Lin A, Girish V, Sheltzer JM. Generating single cell–derived knockout clones in mammalian cells with CRISPR/Cas9. Current Protocols in Molecular Biology. 2019;128:e100.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741428"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Lipofectamine 3000 Reagent protocol (adherent cell DNA transfection).",
+     "link": "https://assets.thermofisher.cn/TFS-Assets/LSG/manuals/lipofectamine3000_protocol.pdf"
+    },
+    {
+     "citation": "New England Biolabs. Determining genome targeting efficiency using T7 Endonuclease I (M0302).",
+     "link": "https://international.neb.com/protocols/2014/08/11/determining-genome-targeting-efficiency-using-t7-endonuclease-i"
+    },
+    {
+     "citation": "Addgene. pSpCas9(BB)-2A-Puro (PX459) V2.0, plasmid #62988.",
+     "link": "https://www.addgene.org/62988/"
+    }
+   ],
+   "word_file": "uploads/crispr-knockout-by-plasmid-transfection.docx",
+   "pptx_file": "uploads/crispr-knockout-by-plasmid-transfection.pptx",
+   "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "Protein Concentration by Ultrafiltration",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-02",
+   "duration": "45–90 min",
+   "summary": "Concentrating and buffer-exchanging proteins in Amicon Ultra or Vivaspin centrifugal devices, with MWCO selection, spin limits, recovery and troubleshooting.",
+   "keywords": "ultrafiltration protein concentration Amicon Ultra Vivaspin MWCO centrifugal filter buffer exchange diafiltration",
+   "sources": [
+    {
+     "citation": "MilliporeSigma. Amicon Ultra-4 Centrifugal Filter Devices: user guide.",
+     "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/157/677/pr05034-rev1018.pdf"
+    },
+    {
+     "citation": "MilliporeSigma. Amicon Ultra-15 Centrifugal Filter Devices: user guide (PR05035w, Rev 10/23).",
+     "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/251/395/pr05035w-ug-ms.pdf"
+    },
+    {
+     "citation": "Sartorius. Vivaspin 6 and Vivaspin 20 instructions for use.",
+     "link": "https://www.funakoshi.co.jp/domestic/data/datasheet/SKK/VS0631.pdf"
+    },
+    {
+     "citation": "Cytiva. Vivaspin 500, 2, 6 and 20: instructions for use (AD 28933102, V:4, 10/2020).",
+     "link": "https://pdf.dutscher.com/doc/28-9322-48/28-9322-48_MEen.pdf"
+    }
+   ],
+   "word_file": "uploads/protein-concentration-by-ultrafiltration.docx",
+   "pptx_file": "uploads/protein-concentration-by-ultrafiltration.pptx",
+   "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "Tissue Embedding in Paraffin",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-02",
+   "duration": "About 2 days (fixation 24–48 h, processing 10 h, embedding 1 h)",
+   "summary": "Formalin fixation, graded-ethanol dehydration, clearing and 58–60 °C paraffin infiltration of tissue, then embedding in molds for 3–5 µm microtome sectioning.",
+   "keywords": "paraffin embedding tissue histology formalin fixation dehydration xylene infiltration FFPE block microtome",
+   "sources": [
+    {
+     "citation": "Bridges Lab, University of Michigan. Paraffin embedding of tissue samples (lab protocol).",
+     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Paraffin_Embedding_of_Tissue_Samples"
+    },
+    {
+     "citation": "Leica Biosystems. An introduction to specimen processing (Knowledge Pathway).",
+     "link": "https://www.leicabiosystems.com/knowledge-pathway/an-introduction-to-specimen-processing/"
+    },
+    {
+     "citation": "UC San Diego Mouse Phenotyping Core. Recommended protocols for preserving tissues for histopathologic examination.",
+     "link": "https://mousepheno.ucsd.edu/histo.shtml"
+    },
+    {
+     "citation": "Slaoui M, Fiette L. Histopathology procedures: from tissue sampling to histopathological evaluation. Methods in Molecular Biology. 2011;691:69–82.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/20972747/"
+    }
+   ],
+   "word_file": "uploads/tissue-embedding-in-paraffin.docx",
+   "pptx_file": "uploads/tissue-embedding-in-paraffin.pptx",
+   "staged_dir": "review/2026-12-02/"
   }
  ]
 }
