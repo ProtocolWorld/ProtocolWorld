@@ -1240,313 +1240,313 @@
   {
    "title": "C. elegans RNA Extraction",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "Library Quantification by qPCR",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "GTPase Assay",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cytotoxicity Assay (Chromium Release)",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Denaturing Urea-PAGE of Nucleic Acids",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Retroviral Production and Transduction",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "FLAG Immunoprecipitation",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Immuno-FISH",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Nocodazole Mitotic Arrest",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Genomic DNA Extraction",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "C. elegans Mounting and Live Imaging",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "Library Size Selection with SPRI Beads",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Protease Activity Assay",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Flow-Based Cytotoxicity Assay",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "DNA Gel Extraction and Purification",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Small-Scale AAV Production",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Recombinant Protein Expression in E. coli",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Hybridization Chain Reaction (HCR) FISH",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "MTT Cell Viability Assay",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Tetrad Dissection",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "C. elegans Auxin-Inducible Degradation",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "C. elegans"
   },
   {
    "title": "Adapter Ligation and Barcoding",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "In Vitro Transcription-Translation",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Phagocytosis Assay",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "PCR Product Cleanup (Column and Bead-Based)",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Antibiotic Kill Curve for Selection",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Inclusion Body Solubilization and Refolding",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Mounting Media and Slide Preparation",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "CCK-8 Proliferation Assay",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Two-Hybrid Screening",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "Drosophila Stock Maintenance",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Drosophila"
   },
   {
    "title": "Quality Control of Sequencing Reads (FastQC)",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "In Vitro Translation in Rabbit Reticulocyte Lysate",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Neutrophil Isolation",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Ethanol Precipitation of DNA and RNA",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "CRISPR-Cas9 Guide RNA Design",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Protein Expression in Insect Cells",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Coverslip Coating with Poly-L-Lysine",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "CellTiter-Glo Viability Assay",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Protein Extraction",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "Drosophila Fly Food Preparation",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Drosophila"
   },
   {
    "title": "Read Trimming and Alignment",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Nucleosome Reconstitution",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Macrophage Polarization",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "DNA and RNA Quantification (NanoDrop and Qubit)",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cloning gRNAs into pX330",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Dialysis and Buffer Exchange",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cell Seeding on Coverslips for Imaging",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Colony Formation Assay",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Yeast Mating and Sporulation",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Yeast"
   },
   {
    "title": "Drosophila Crosses and Virgin Collection",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Drosophila"
   },
   {
    "title": "Differential Expression Analysis with DESeq2",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
