@@ -1,184 +1,278 @@
 {
- "pending": [
-  {
-   "title": "Chromatin Assembly Assay",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-12-02",
-   "duration": "About 4 h (1.5 h assembly)",
-   "summary": "In vitro chromatin assembly from core histones, the dNLP chaperone, ISWI and ATP on a topoisomerase I-relaxed plasmid, with the DNA supercoiling assay and partial MNase digestion as readouts.",
-   "keywords": "chromatin assembly nucleosome array dNLP ISWI ACF NAP1 supercoiling assay topoisomerase I MNase histones ATP",
-   "sources": [
+  "pending": [
     {
-     "citation": "Khuong M.T., Fei J., Cruz-Becerra G., Kadonaga J.T. (2017). A simple and versatile system for the ATP-dependent assembly of chromatin. J. Biol. Chem. 292(47): 19478–19490.",
-     "link": "https://doi.org/10.1074/jbc.M117.815365"
+      "title": "Chromatin Assembly Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "About 4 h (1.5 h assembly)",
+      "summary": "In vitro chromatin assembly from core histones, the dNLP chaperone, ISWI and ATP on a topoisomerase I-relaxed plasmid, with the DNA supercoiling assay and partial MNase digestion as readouts.",
+      "keywords": "chromatin assembly nucleosome array dNLP ISWI ACF NAP1 supercoiling assay topoisomerase I MNase histones ATP",
+      "sources": [
+        {
+          "citation": "Khuong M.T., Fei J., Cruz-Becerra G., Kadonaga J.T. (2017). A simple and versatile system for the ATP-dependent assembly of chromatin. J. Biol. Chem. 292(47): 19478–19490.",
+          "link": "https://doi.org/10.1074/jbc.M117.815365"
+        },
+        {
+          "citation": "Torigoe S.E., Urwin D.L., Ishii H., Smith D.E., Kadonaga J.T. (2011). Identification of a rapidly formed nonnucleosomal histone–DNA intermediate that is converted into chromatin by ACF. Mol. Cell 43(4): 638–648.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3160715"
+        },
+        {
+          "citation": "Endo Y., Takemori N., Nagy S.K., et al. (2021). De novo reconstitution of chromatin using wheat germ cell-free protein synthesis. FEBS Open Bio 11(6): 1552–1564.",
+          "link": "https://escholarship.org/content/qt0767z0n0/qt0767z0n0.pdf"
+        },
+        {
+          "citation": "Bonte E., Becker P.B. (2009). Preparation of chromatin assembly extracts from preblastoderm Drosophila embryos. In: Chromatin Protocols, Methods Mol. Biol. 523. Humana Press.",
+          "link": "https://link.springer.com/doi/10.1007/978-1-59745-190-1_1"
+        }
+      ],
+      "word_file": "uploads/chromatin-assembly-assay.docx",
+      "pptx_file": "uploads/chromatin-assembly-assay.pptx",
+      "staged_dir": "review/2026-12-02/"
     },
     {
-     "citation": "Torigoe S.E., Urwin D.L., Ishii H., Smith D.E., Kadonaga J.T. (2011). Identification of a rapidly formed nonnucleosomal histone–DNA intermediate that is converted into chromatin by ACF. Mol. Cell 43(4): 638–648.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3160715"
+      "title": "Cytokine Bead Array",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-02",
+      "duration": "About 5 h (plus 48 h cell stimulation)",
+      "summary": "Multiplex measurement of secreted cytokines with antibody-coated capture beads, biotinylated detection antibodies and SA-PE read by flow cytometry, with standard curves and troubleshooting.",
+      "keywords": "cytokine bead array CBA multiplex immunoassay flow cytometry LEGENDplex standard curve SA-PE supernatant serum",
+      "sources": [
+        {
+          "citation": "Lehmann J.S., Zhao A., Sun B., Jiang W., Ji S. (2017). Multiplex cytokine profiling of stimulated mouse splenocytes using a cytometric bead-based immunoassay platform. J. Vis. Exp. (129): e56440.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755345"
+        },
+        {
+          "citation": "Varro R., Chen R., Sepulveda H., Apgar J. (2007). Bead-based multianalyte flow immunoassays: the cytometric bead array system. In: Monoclonal Antibodies, Methods Mol. Biol. 378. Humana Press.",
+          "link": "https://doi.org/10.1007/978-1-59745-323-3_9"
+        },
+        {
+          "citation": "BD Biosciences. BD CBA Mouse Inflammation Kit instruction manual (23-12720).",
+          "link": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/kitproduct/pdf_0/23-12720.pdf"
+        }
+      ],
+      "word_file": "uploads/cytokine-bead-array.docx",
+      "pptx_file": "uploads/cytokine-bead-array.pptx",
+      "staged_dir": "review/2026-12-02/"
     },
     {
-     "citation": "Endo Y., Takemori N., Nagy S.K., et al. (2021). De novo reconstitution of chromatin using wheat germ cell-free protein synthesis. FEBS Open Bio 11(6): 1552–1564.",
-     "link": "https://escholarship.org/content/qt0767z0n0/qt0767z0n0.pdf"
+      "title": "Restriction Enzyme Digestion",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "1–2 h",
+      "summary": "Standard 50 µL restriction digest of 1 µg DNA with 5–10 units of enzyme, with guidance on glycerol and star activity, double digests, stopping, cleanup and gel verification.",
+      "keywords": "restriction enzyme digestion restriction endonuclease star activity double digest NEBuffer heat inactivation plasmid cloning agarose gel",
+      "sources": [
+        {
+          "citation": "New England Biolabs. Restriction digest protocol (50 µL reaction).",
+          "link": "https://www.neb.com/en/protocols/restriction-digest-protocol"
+        },
+        {
+          "citation": "New England Biolabs. Optimizing restriction endonuclease reactions (usage guidelines).",
+          "link": "https://www.neb.com/en/tools-and-resources/usage-guidelines/optimizing-restriction-endonuclease-reactions"
+        },
+        {
+          "citation": "QIAGEN. Restriction endonuclease digestion of DNA (Bench Guide, Handling DNA).",
+          "link": "https://www.qiagen.com/yt/knowledge-and-support/knowledge-hub/bench-guide/dna/handling-dna/restriction-endonuclease-digestion-of-dna"
+        },
+        {
+          "citation": "Promega. What can I do to prevent star activity in my restriction enzyme digestions? (Enotes).",
+          "link": "https://promega.com/resources/pubhub/enotes/what-can-i-do-to-prevent-star-activity-in-my-restriction-enzyme-digestions"
+        }
+      ],
+      "word_file": "uploads/restriction-enzyme-digestion.docx",
+      "pptx_file": "uploads/restriction-enzyme-digestion.pptx",
+      "staged_dir": "review/2026-12-02/"
     },
     {
-     "citation": "Bonte E., Becker P.B. (2009). Preparation of chromatin assembly extracts from preblastoderm Drosophila embryos. In: Chromatin Protocols, Methods Mol. Biol. 523. Humana Press.",
-     "link": "https://link.springer.com/doi/10.1007/978-1-59745-190-1_1"
+      "title": "CRISPR Knockout by Plasmid Transfection",
+      "category": "Cloning & CRISPR",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-02",
+      "duration": "5 days to pooled validation; 3–6 weeks for clones",
+      "summary": "Lipid transfection of a PX459 Cas9/sgRNA plasmid into mammalian cells, puromycin enrichment, T7E1 validation of indels, limiting-dilution cloning and genotyping of knockout clones.",
+      "keywords": "CRISPR Cas9 knockout plasmid transfection PX459 sgRNA Lipofectamine 3000 puromycin T7 endonuclease I indel single-cell clone HEK293",
+      "sources": [
+        {
+          "citation": "Ran FA, Hsu PD, Wright J, Agarwala V, Scott DA, Zhang F. Genome engineering using the CRISPR-Cas9 system. Nature Protocols. 2013;8:2281–2308.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3969860"
+        },
+        {
+          "citation": "Giuliano CJ, Lin A, Girish V, Sheltzer JM. Generating single cell–derived knockout clones in mammalian cells with CRISPR/Cas9. Current Protocols in Molecular Biology. 2019;128:e100.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741428"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Lipofectamine 3000 Reagent protocol (adherent cell DNA transfection).",
+          "link": "https://assets.thermofisher.cn/TFS-Assets/LSG/manuals/lipofectamine3000_protocol.pdf"
+        },
+        {
+          "citation": "New England Biolabs. Determining genome targeting efficiency using T7 Endonuclease I (M0302).",
+          "link": "https://international.neb.com/protocols/2014/08/11/determining-genome-targeting-efficiency-using-t7-endonuclease-i"
+        },
+        {
+          "citation": "Addgene. pSpCas9(BB)-2A-Puro (PX459) V2.0, plasmid #62988.",
+          "link": "https://www.addgene.org/62988/"
+        }
+      ],
+      "word_file": "uploads/crispr-knockout-by-plasmid-transfection.docx",
+      "pptx_file": "uploads/crispr-knockout-by-plasmid-transfection.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Protein Concentration by Ultrafiltration",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "45–90 min",
+      "summary": "Concentrating and buffer-exchanging proteins in Amicon Ultra or Vivaspin centrifugal devices, with MWCO selection, spin limits, recovery and troubleshooting.",
+      "keywords": "ultrafiltration protein concentration Amicon Ultra Vivaspin MWCO centrifugal filter buffer exchange diafiltration",
+      "sources": [
+        {
+          "citation": "MilliporeSigma. Amicon Ultra-4 Centrifugal Filter Devices: user guide.",
+          "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/157/677/pr05034-rev1018.pdf"
+        },
+        {
+          "citation": "MilliporeSigma. Amicon Ultra-15 Centrifugal Filter Devices: user guide (PR05035w, Rev 10/23).",
+          "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/251/395/pr05035w-ug-ms.pdf"
+        },
+        {
+          "citation": "Sartorius. Vivaspin 6 and Vivaspin 20 instructions for use.",
+          "link": "https://www.funakoshi.co.jp/domestic/data/datasheet/SKK/VS0631.pdf"
+        },
+        {
+          "citation": "Cytiva. Vivaspin 500, 2, 6 and 20: instructions for use (AD 28933102, V:4, 10/2020).",
+          "link": "https://pdf.dutscher.com/doc/28-9322-48/28-9322-48_MEen.pdf"
+        }
+      ],
+      "word_file": "uploads/protein-concentration-by-ultrafiltration.docx",
+      "pptx_file": "uploads/protein-concentration-by-ultrafiltration.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Tissue Embedding in Paraffin",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "About 2 days (fixation 24–48 h, processing 10 h, embedding 1 h)",
+      "summary": "Formalin fixation, graded-ethanol dehydration, clearing and 58–60 °C paraffin infiltration of tissue, then embedding in molds for 3–5 µm microtome sectioning.",
+      "keywords": "paraffin embedding tissue histology formalin fixation dehydration xylene infiltration FFPE block microtome",
+      "sources": [
+        {
+          "citation": "Bridges Lab, University of Michigan. Paraffin embedding of tissue samples (lab protocol).",
+          "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Paraffin_Embedding_of_Tissue_Samples"
+        },
+        {
+          "citation": "Leica Biosystems. An introduction to specimen processing (Knowledge Pathway).",
+          "link": "https://www.leicabiosystems.com/knowledge-pathway/an-introduction-to-specimen-processing/"
+        },
+        {
+          "citation": "UC San Diego Mouse Phenotyping Core. Recommended protocols for preserving tissues for histopathologic examination.",
+          "link": "https://mousepheno.ucsd.edu/histo.shtml"
+        },
+        {
+          "citation": "Slaoui M, Fiette L. Histopathology procedures: from tissue sampling to histopathological evaluation. Methods in Molecular Biology. 2011;691:69–82.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/20972747/"
+        }
+      ],
+      "word_file": "uploads/tissue-embedding-in-paraffin.docx",
+      "pptx_file": "uploads/tissue-embedding-in-paraffin.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Scratch Wound Healing Assay",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-02",
+      "duration": "3–4 days (monolayer 2–3 days, assay 16–24 h, analysis 2 h)",
+      "summary": "Scratching a confluent monolayer with a 200 µL tip, imaging marked fields at 0 h and 16–24 h under low serum, and quantifying percent gap closure in ImageJ, with proliferation controls.",
+      "keywords": "scratch wound healing assay cell migration monolayer gap closure ImageJ mitomycin C serum starvation",
+      "sources": [
+        {
+          "citation": "Liang C-C, Park AY, Guan J-L. In vitro scratch assay: a convenient and inexpensive method for analysis of cell migration in vitro. Nature Protocols. 2007;2:329–333.",
+          "link": "https://www.nature.com/articles/nprot.2007.30"
+        },
+        {
+          "citation": "Liarte S, Bernabé-García Á, Armero-Barranco D, Nicolás FJ. Microscopy based methods for the assessment of epithelial cell migration during in vitro wound healing. Journal of Visualized Experiments. 2018;(131):56799.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908412"
+        },
+        {
+          "citation": "Jonkman JEN, et al. An introduction to the wound healing assay using live-cell microscopy. Cell Adhesion & Migration. 2014;8(5):440–451.",
+          "link": "https://www.tandfonline.com/doi/pdf/10.4161/cam.36224"
+        },
+        {
+          "citation": "Abcam. Wound healing assay (technical protocol).",
+          "link": "https://www.abcam.com/en-us/technical-resources/protocols/wound-healing-assay"
+        }
+      ],
+      "word_file": "uploads/scratch-wound-healing-assay.docx",
+      "pptx_file": "uploads/scratch-wound-healing-assay.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Fungal Culture and Spore Counting",
+      "category": "Microbiology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "4–7 days (culture 3–5 days, harvest and counting 1 h)",
+      "summary": "Growing filamentous fungi to sporulation, harvesting conidia in Tween 80, filtering, counting with a Neubauer hemocytometer, and adjusting or freezing stocks at a defined spores per mL.",
+      "keywords": "fungal culture conidia spore counting hemocytometer Neubauer Tween 80 Neurospora Aspergillus Trichoderma inoculum",
+      "sources": [
+        {
+          "citation": "Catcheside Laboratory, Flinders University. Neurospora Methods, Section D2 (growth and conidia harvest). Fungal Genetics Stock Center.",
+          "link": "https://fgsc.net/Neurospora/Section%20D2.htm"
+        },
+        {
+          "citation": "Kaminskyj SGW. Fundamentals of growth, storage, genetics and microscopy of Aspergillus nidulans. Fungal Genetics Newsletter 48.",
+          "link": "https://fgsc.net/fgn48/Kaminskyj.htm"
+        },
+        {
+          "citation": "Thermo Fisher Scientific (Gibco Cell Culture Basics). Counting cells in a hemacytometer.",
+          "link": "https://www.thermofisher.com/us/en/home/references/gibco-cell-culture-basics/cell-culture-protocols/counting-cells-in-a-hemacytometer"
+        },
+        {
+          "citation": "Henningson KW. Neurospora class experiments (harvest, washing and counting of conidia). Fungal Genetics Reports (New Prairie Press), University of Copenhagen.",
+          "link": "https://journals.newprairiepress.org/fgr/article/1310/galley/1302/download/"
+        },
+        {
+          "citation": "Olimpio S de O, Ogioni R. Staining spores for conidia counting. protocols.io. 2024.",
+          "link": "https://www.protocols.io/view/staining-spores-for-conidia-counting-ddnn25de.html"
+        },
+        {
+          "citation": "Schütz G, Haltrich D, Atanasova L. Influence of spore morphology on spectrophotometric quantification of Trichoderma inocula. BioTechniques. 2020;68(5):279–282.",
+          "link": "https://doaj.org/article/06445a6d91aa41f3b64124e14a2422d3"
+        }
+      ],
+      "word_file": "uploads/fungal-culture-and-spore-counting.docx",
+      "pptx_file": "uploads/fungal-culture-and-spore-counting.pptx",
+      "staged_dir": "review/2026-12-02/"
+    },
+    {
+      "title": "Drosophila Embryo Collection and Fixation",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-02",
+      "duration": "About 1 day (collection 2–16 h, fixation 2 h; storage at −20 °C for months)",
+      "summary": "Collecting staged embryos on apple juice plates, bleach dechorionation, formaldehyde/heptane fixation, methanol devitellinization and −20 °C storage for staining or in situ hybridization.",
+      "keywords": "Drosophila embryo collection dechorionation fixation formaldehyde heptane methanol devitellinization immunostaining",
+      "sources": [
+        {
+          "citation": "Müller H-AJ. Immunolabelling of embryos. Methods in Molecular Biology. 2008;420:207–218.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3513711"
+        },
+        {
+          "citation": "Vosshall L. Fixing embryos for in situ hybridization (laboratory protocol, 2001). The Rockefeller University.",
+          "link": "https://www.rockefeller.edu/research/uploads/www.rockefeller.edu/sites/8/2018/10/Fixing.pdf"
+        },
+        {
+          "citation": "Baker Laboratory Manual. Immunocytochemistry of Drosophila embryos (dechorionation, fixation, devitellinization). Albert Einstein College of Medicine.",
+          "link": "https://www.einsteinmed.edu/labs/bakerlab/labmanual/12.html"
+        }
+      ],
+      "word_file": "uploads/drosophila-embryo-collection-and-fixation.docx",
+      "pptx_file": "uploads/drosophila-embryo-collection-and-fixation.pptx",
+      "staged_dir": "review/2026-12-02/"
     }
-   ],
-   "word_file": "uploads/chromatin-assembly-assay.docx",
-   "pptx_file": "uploads/chromatin-assembly-assay.pptx",
-   "staged_dir": "review/2026-12-02/"
-  },
-  {
-   "title": "Cytokine Bead Array",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-02",
-   "duration": "About 5 h (plus 48 h cell stimulation)",
-   "summary": "Multiplex measurement of secreted cytokines with antibody-coated capture beads, biotinylated detection antibodies and SA-PE read by flow cytometry, with standard curves and troubleshooting.",
-   "keywords": "cytokine bead array CBA multiplex immunoassay flow cytometry LEGENDplex standard curve SA-PE supernatant serum",
-   "sources": [
-    {
-     "citation": "Lehmann J.S., Zhao A., Sun B., Jiang W., Ji S. (2017). Multiplex cytokine profiling of stimulated mouse splenocytes using a cytometric bead-based immunoassay platform. J. Vis. Exp. (129): e56440.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755345"
-    },
-    {
-     "citation": "Varro R., Chen R., Sepulveda H., Apgar J. (2007). Bead-based multianalyte flow immunoassays: the cytometric bead array system. In: Monoclonal Antibodies, Methods Mol. Biol. 378. Humana Press.",
-     "link": "https://doi.org/10.1007/978-1-59745-323-3_9"
-    },
-    {
-     "citation": "BD Biosciences. BD CBA Mouse Inflammation Kit instruction manual (23-12720).",
-     "link": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/kitproduct/pdf_0/23-12720.pdf"
-    }
-   ],
-   "word_file": "uploads/cytokine-bead-array.docx",
-   "pptx_file": "uploads/cytokine-bead-array.pptx",
-   "staged_dir": "review/2026-12-02/"
-  },
-  {
-   "title": "Restriction Enzyme Digestion",
-   "category": "Molecular Biology",
-   "organism": "General Lab Methods",
-   "date": "2026-12-02",
-   "duration": "1–2 h",
-   "summary": "Standard 50 µL restriction digest of 1 µg DNA with 5–10 units of enzyme, with guidance on glycerol and star activity, double digests, stopping, cleanup and gel verification.",
-   "keywords": "restriction enzyme digestion restriction endonuclease star activity double digest NEBuffer heat inactivation plasmid cloning agarose gel",
-   "sources": [
-    {
-     "citation": "New England Biolabs. Restriction digest protocol (50 µL reaction).",
-     "link": "https://www.neb.com/en/protocols/restriction-digest-protocol"
-    },
-    {
-     "citation": "New England Biolabs. Optimizing restriction endonuclease reactions (usage guidelines).",
-     "link": "https://www.neb.com/en/tools-and-resources/usage-guidelines/optimizing-restriction-endonuclease-reactions"
-    },
-    {
-     "citation": "QIAGEN. Restriction endonuclease digestion of DNA (Bench Guide, Handling DNA).",
-     "link": "https://www.qiagen.com/yt/knowledge-and-support/knowledge-hub/bench-guide/dna/handling-dna/restriction-endonuclease-digestion-of-dna"
-    },
-    {
-     "citation": "Promega. What can I do to prevent star activity in my restriction enzyme digestions? (Enotes).",
-     "link": "https://promega.com/resources/pubhub/enotes/what-can-i-do-to-prevent-star-activity-in-my-restriction-enzyme-digestions"
-    }
-   ],
-   "word_file": "uploads/restriction-enzyme-digestion.docx",
-   "pptx_file": "uploads/restriction-enzyme-digestion.pptx",
-   "staged_dir": "review/2026-12-02/"
-  },
-  {
-   "title": "CRISPR Knockout by Plasmid Transfection",
-   "category": "Cloning & CRISPR",
-   "organism": "E. coli & Bacteria",
-   "date": "2026-12-02",
-   "duration": "5 days to pooled validation; 3–6 weeks for clones",
-   "summary": "Lipid transfection of a PX459 Cas9/sgRNA plasmid into mammalian cells, puromycin enrichment, T7E1 validation of indels, limiting-dilution cloning and genotyping of knockout clones.",
-   "keywords": "CRISPR Cas9 knockout plasmid transfection PX459 sgRNA Lipofectamine 3000 puromycin T7 endonuclease I indel single-cell clone HEK293",
-   "sources": [
-    {
-     "citation": "Ran FA, Hsu PD, Wright J, Agarwala V, Scott DA, Zhang F. Genome engineering using the CRISPR-Cas9 system. Nature Protocols. 2013;8:2281–2308.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3969860"
-    },
-    {
-     "citation": "Giuliano CJ, Lin A, Girish V, Sheltzer JM. Generating single cell–derived knockout clones in mammalian cells with CRISPR/Cas9. Current Protocols in Molecular Biology. 2019;128:e100.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741428"
-    },
-    {
-     "citation": "Thermo Fisher Scientific. Lipofectamine 3000 Reagent protocol (adherent cell DNA transfection).",
-     "link": "https://assets.thermofisher.cn/TFS-Assets/LSG/manuals/lipofectamine3000_protocol.pdf"
-    },
-    {
-     "citation": "New England Biolabs. Determining genome targeting efficiency using T7 Endonuclease I (M0302).",
-     "link": "https://international.neb.com/protocols/2014/08/11/determining-genome-targeting-efficiency-using-t7-endonuclease-i"
-    },
-    {
-     "citation": "Addgene. pSpCas9(BB)-2A-Puro (PX459) V2.0, plasmid #62988.",
-     "link": "https://www.addgene.org/62988/"
-    }
-   ],
-   "word_file": "uploads/crispr-knockout-by-plasmid-transfection.docx",
-   "pptx_file": "uploads/crispr-knockout-by-plasmid-transfection.pptx",
-   "staged_dir": "review/2026-12-02/"
-  },
-  {
-   "title": "Protein Concentration by Ultrafiltration",
-   "category": "Protein Analysis",
-   "organism": "General Lab Methods",
-   "date": "2026-12-02",
-   "duration": "45–90 min",
-   "summary": "Concentrating and buffer-exchanging proteins in Amicon Ultra or Vivaspin centrifugal devices, with MWCO selection, spin limits, recovery and troubleshooting.",
-   "keywords": "ultrafiltration protein concentration Amicon Ultra Vivaspin MWCO centrifugal filter buffer exchange diafiltration",
-   "sources": [
-    {
-     "citation": "MilliporeSigma. Amicon Ultra-4 Centrifugal Filter Devices: user guide.",
-     "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/157/677/pr05034-rev1018.pdf"
-    },
-    {
-     "citation": "MilliporeSigma. Amicon Ultra-15 Centrifugal Filter Devices: user guide (PR05035w, Rev 10/23).",
-     "link": "https://sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/251/395/pr05035w-ug-ms.pdf"
-    },
-    {
-     "citation": "Sartorius. Vivaspin 6 and Vivaspin 20 instructions for use.",
-     "link": "https://www.funakoshi.co.jp/domestic/data/datasheet/SKK/VS0631.pdf"
-    },
-    {
-     "citation": "Cytiva. Vivaspin 500, 2, 6 and 20: instructions for use (AD 28933102, V:4, 10/2020).",
-     "link": "https://pdf.dutscher.com/doc/28-9322-48/28-9322-48_MEen.pdf"
-    }
-   ],
-   "word_file": "uploads/protein-concentration-by-ultrafiltration.docx",
-   "pptx_file": "uploads/protein-concentration-by-ultrafiltration.pptx",
-   "staged_dir": "review/2026-12-02/"
-  },
-  {
-   "title": "Tissue Embedding in Paraffin",
-   "category": "Imaging & Microscopy",
-   "organism": "General Lab Methods",
-   "date": "2026-12-02",
-   "duration": "About 2 days (fixation 24–48 h, processing 10 h, embedding 1 h)",
-   "summary": "Formalin fixation, graded-ethanol dehydration, clearing and 58–60 °C paraffin infiltration of tissue, then embedding in molds for 3–5 µm microtome sectioning.",
-   "keywords": "paraffin embedding tissue histology formalin fixation dehydration xylene infiltration FFPE block microtome",
-   "sources": [
-    {
-     "citation": "Bridges Lab, University of Michigan. Paraffin embedding of tissue samples (lab protocol).",
-     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Paraffin_Embedding_of_Tissue_Samples"
-    },
-    {
-     "citation": "Leica Biosystems. An introduction to specimen processing (Knowledge Pathway).",
-     "link": "https://www.leicabiosystems.com/knowledge-pathway/an-introduction-to-specimen-processing/"
-    },
-    {
-     "citation": "UC San Diego Mouse Phenotyping Core. Recommended protocols for preserving tissues for histopathologic examination.",
-     "link": "https://mousepheno.ucsd.edu/histo.shtml"
-    },
-    {
-     "citation": "Slaoui M, Fiette L. Histopathology procedures: from tissue sampling to histopathological evaluation. Methods in Molecular Biology. 2011;691:69–82.",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/20972747/"
-    }
-   ],
-   "word_file": "uploads/tissue-embedding-in-paraffin.docx",
-   "pptx_file": "uploads/tissue-embedding-in-paraffin.pptx",
-   "staged_dir": "review/2026-12-02/"
-  }
- ]
+  ]
 }
