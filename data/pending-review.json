@@ -1,3 +1,90 @@
 {
- "pending": []
+ "pending": [
+  {
+   "title": "Chromatin Assembly Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-02",
+   "duration": "About 4 h (1.5 h assembly)",
+   "summary": "In vitro chromatin assembly from core histones, the dNLP chaperone, ISWI and ATP on a topoisomerase I-relaxed plasmid, with the DNA supercoiling assay and partial MNase digestion as readouts.",
+   "keywords": "chromatin assembly nucleosome array dNLP ISWI ACF NAP1 supercoiling assay topoisomerase I MNase histones ATP",
+   "sources": [
+    {
+     "citation": "Khuong M.T., Fei J., Cruz-Becerra G., Kadonaga J.T. (2017). A simple and versatile system for the ATP-dependent assembly of chromatin. J. Biol. Chem. 292(47): 19478–19490.",
+     "link": "https://doi.org/10.1074/jbc.M117.815365"
+    },
+    {
+     "citation": "Torigoe S.E., Urwin D.L., Ishii H., Smith D.E., Kadonaga J.T. (2011). Identification of a rapidly formed nonnucleosomal histone–DNA intermediate that is converted into chromatin by ACF. Mol. Cell 43(4): 638–648.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3160715"
+    },
+    {
+     "citation": "Endo Y., Takemori N., Nagy S.K., et al. (2021). De novo reconstitution of chromatin using wheat germ cell-free protein synthesis. FEBS Open Bio 11(6): 1552–1564.",
+     "link": "https://escholarship.org/content/qt0767z0n0/qt0767z0n0.pdf"
+    },
+    {
+     "citation": "Bonte E., Becker P.B. (2009). Preparation of chromatin assembly extracts from preblastoderm Drosophila embryos. In: Chromatin Protocols, Methods Mol. Biol. 523. Humana Press.",
+     "link": "https://link.springer.com/doi/10.1007/978-1-59745-190-1_1"
+    }
+   ],
+   "word_file": "uploads/chromatin-assembly-assay.docx",
+   "pptx_file": "uploads/chromatin-assembly-assay.pptx",
+   "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "Cytokine Bead Array",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-02",
+   "duration": "About 5 h (plus 48 h cell stimulation)",
+   "summary": "Multiplex measurement of secreted cytokines with antibody-coated capture beads, biotinylated detection antibodies and SA-PE read by flow cytometry, with standard curves and troubleshooting.",
+   "keywords": "cytokine bead array CBA multiplex immunoassay flow cytometry LEGENDplex standard curve SA-PE supernatant serum",
+   "sources": [
+    {
+     "citation": "Lehmann J.S., Zhao A., Sun B., Jiang W., Ji S. (2017). Multiplex cytokine profiling of stimulated mouse splenocytes using a cytometric bead-based immunoassay platform. J. Vis. Exp. (129): e56440.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755345"
+    },
+    {
+     "citation": "Varro R., Chen R., Sepulveda H., Apgar J. (2007). Bead-based multianalyte flow immunoassays: the cytometric bead array system. In: Monoclonal Antibodies, Methods Mol. Biol. 378. Humana Press.",
+     "link": "https://doi.org/10.1007/978-1-59745-323-3_9"
+    },
+    {
+     "citation": "BD Biosciences. BD CBA Mouse Inflammation Kit instruction manual (23-12720).",
+     "link": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/kitproduct/pdf_0/23-12720.pdf"
+    }
+   ],
+   "word_file": "uploads/cytokine-bead-array.docx",
+   "pptx_file": "uploads/cytokine-bead-array.pptx",
+   "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "Restriction Enzyme Digestion",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-02",
+   "duration": "1–2 h",
+   "summary": "Standard 50 µL restriction digest of 1 µg DNA with 5–10 units of enzyme, with guidance on glycerol and star activity, double digests, stopping, cleanup and gel verification.",
+   "keywords": "restriction enzyme digestion restriction endonuclease star activity double digest NEBuffer heat inactivation plasmid cloning agarose gel",
+   "sources": [
+    {
+     "citation": "New England Biolabs. Restriction digest protocol (50 µL reaction).",
+     "link": "https://www.neb.com/en/protocols/restriction-digest-protocol"
+    },
+    {
+     "citation": "New England Biolabs. Optimizing restriction endonuclease reactions (usage guidelines).",
+     "link": "https://www.neb.com/en/tools-and-resources/usage-guidelines/optimizing-restriction-endonuclease-reactions"
+    },
+    {
+     "citation": "QIAGEN. Restriction endonuclease digestion of DNA (Bench Guide, Handling DNA).",
+     "link": "https://www.qiagen.com/yt/knowledge-and-support/knowledge-hub/bench-guide/dna/handling-dna/restriction-endonuclease-digestion-of-dna"
+    },
+    {
+     "citation": "Promega. What can I do to prevent star activity in my restriction enzyme digestions? (Enotes).",
+     "link": "https://promega.com/resources/pubhub/enotes/what-can-i-do-to-prevent-star-activity-in-my-restriction-enzyme-digestions"
+    }
+   ],
+   "word_file": "uploads/restriction-enzyme-digestion.docx",
+   "pptx_file": "uploads/restriction-enzyme-digestion.pptx",
+   "staged_dir": "review/2026-12-02/"
+  }
+ ]
 }
