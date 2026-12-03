@@ -1,3 +1,114 @@
 {
-  "pending": []
+ "pending": [
+  {
+   "title": "Paraffin Section Cutting and Deparaffinization",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-02",
+   "duration": "About 3–4 h",
+   "summary": "Workflow for cutting 4–5 µm paraffin ribbons on a rotary microtome, flotation, drying onto charged slides, and dewaxing and rehydration through xylene and graded ethanol, with troubleshooting.",
+   "keywords": "paraffin section cutting microtome deparaffinization dewaxing rehydration xylene ethanol histology FFPE slides",
+   "sources": [
+    {
+     "citation": "University of Auckland, Faculty of Medical and Health Sciences. Microtome sectioning of paraffin-embedded tissue block (histology guide).",
+     "link": "https://www.auckland.ac.nz/assets/fmhs/sms/anatomy/histology/Microtome-sectioning-of-paraffin-embedded-tissue-block.pdf"
+    },
+    {
+     "citation": "University of Basel, Biomedizin core facility. Histology guide: Paraffin methods.",
+     "link": "https://biomedizin.unibas.ch/fileadmin/user_upload/biomedizin/core_facilities/histology/Guides/Paraffin_methods.pdf"
+    },
+    {
+     "citation": "Leica Biosystems. Steps to better microtomy: flotation and section drying.",
+     "link": "https://www.leicabiosystems.com/knowledge-pathway/steps-to-better-microtomy-flotation-section-drying/"
+    },
+    {
+     "citation": "BD Biosciences. Protocol for paraffin sections (sectioning, deparaffinization and rehydration).",
+     "link": "https://www.bdbiosciences.com/en-us/resources/protocols/parafin-sections"
+    },
+    {
+     "citation": "University of St Andrews School of Medicine. SASoM Method 024: Dewaxing and rehydrating paraffin sections (v5).",
+     "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-024-Dewaxing-and-Rehydrating-Paraffin-Sections.pdf"
+    },
+    {
+     "citation": "Dowland S. Dewaxing and rehydration of paraffin sections for histology. protocols.io (2025).",
+     "link": "https://www.protocols.io/view/dewaxing-and-rehydration-of-paraffin-sections-for-d46f8zbn.html"
+    }
+   ],
+   "word_file": "uploads/paraffin-section-cutting-and-deparaffinization.docx",
+   "pptx_file": "uploads/paraffin-section-cutting-and-deparaffinization.pptx",
+   "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "Transwell Migration Assay",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-02",
+   "duration": "About 2 days",
+   "summary": "Boyden-chamber Transwell migration and Matrigel invasion assay for adherent mammalian cells: 8 µm inserts, serum gradient, fixation, crystal violet staining, counting or acetic acid elution, controls and troubleshooting.",
+   "keywords": "transwell migration invasion assay boyden chamber chemotaxis matrigel crystal violet 8 µm insert cell culture",
+   "sources": [
+    {
+     "citation": "Pijuan J, et al. In vitro cell migration, invasion, and adhesion assays: from cell imaging to data analysis. Front Cell Dev Biol. 2019;7:107. doi:10.3389/fcell.2019.00107.",
+     "link": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2019.00107/full"
+    },
+    {
+     "citation": "Xu X, Liu J. Cell migration and invasion quantification assay with acetic acid-dependent elution of crystal violet. Corning Application Note CLS-AN-432 (2020).",
+     "link": "https://www.corning.com/catalog/cls/documents/application-notes/CLS-AN-432_DL1.pdf"
+    },
+    {
+     "citation": "Sigma-Aldrich (PromoCell protocol). The endothelial cell Transwell migration and invasion assay.",
+     "link": "https://www.sigmaaldrich.com/GB/en/technical-documents/protocol/cell-culture-and-cell-culture-analysis/cell-based-assays/endothelial-migration-invasion-assays"
+    },
+    {
+     "citation": "Xu M. Cell migration and invasion assays (Transwell protocol, April 2019). University of California San Francisco.",
+     "link": "https://pharm.ucsf.edu/sites/pharm.ucsf.edu/files/xinchen/media-browser/Cell%20Migration%20and%20Invasion%20Assays.pdf"
+    },
+    {
+     "citation": "Corning Life Sciences. Corning Transwell cell migration assay ultimate guide: from setup to analysis.",
+     "link": "https://www.corning.com/au/en/products/life-sciences/resources/stories/at-the-bench/corning-transwell-migration-assay-ultimate-guide-from-setup-to-analysis.html"
+    },
+    {
+     "citation": "Corning Life Sciences. Permeable supports selection guide CLS-CC-027 (formats, growth areas, pore sizes).",
+     "link": "https://www.corning.com/content/dam/corning/media/worldwide/cls/documents/selection-guides/CLS-CC-027.pdf"
+    }
+   ],
+   "word_file": "uploads/transwell-migration-assay.docx",
+   "pptx_file": "uploads/transwell-migration-assay.pptx",
+   "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "Aspergillus Culture and Transformation",
+   "category": "Microbiology",
+   "organism": "Other Organisms",
+   "date": "2026-12-02",
+   "duration": "2 days + 3–4 days growth",
+   "summary": "Culture, storage and PEG-mediated protoplast transformation of Aspergillus nidulans: CM/MM media, conidia handling, enzyme protoplasting, sucrose cushion, PEG–CaCl₂ transformation and selection.",
+   "keywords": "Aspergillus nidulans culture conidia protoplast PEG transformation pyrG selection filamentous fungus",
+   "sources": [
+    {
+     "citation": "Kaminskyj S. Fundamentals of growth, storage, genetics and microscopy of Aspergillus nidulans. Fungal Genetics Newsletter 48 (2001).",
+     "link": "https://fgsc.net/fgn48/Kaminskyj.htm"
+    },
+    {
+     "citation": "Liu A, Denton J. Aspergillus nidulans protoplast isolation for transformation. protocols.io (2020), based on Szewczyk E, et al. Nat Protoc. 2006;1:3111–3120.",
+     "link": "https://www.protocols.io/view/aspergillus-nidulans-protoplast-isolation-for-tran-bhxrj7m6.html"
+    },
+    {
+     "citation": "Oakley B. Protoplasting Aspergillus with Vinoflow FCE. Posted to the Aspergillus community, Fungal Genetics Stock Center.",
+     "link": "https://www.fgsc.net/Aspergillus/Vinoflow_protoplasting.pdf"
+    },
+    {
+     "citation": "Fungal Genetics Stock Center, Aspergillus protocols. Aspergillus transformation for pyrG89 strains (May laboratory protocol).",
+     "link": "https://www.fgsc.net//Aspergillus/protocols/Transformation_for_PyrG89_Strains.pdf"
+    },
+    {
+     "citation": "Li D, et al. Methods for genetic transformation of filamentous fungi. Microb Cell Fact. 2017;16:168. doi:10.1186/s12934-017-0785-7.",
+     "link": "https://link.springer.com/article/10.1186/s12934-017-0785-7"
+    }
+   ],
+   "word_file": "uploads/aspergillus-culture-and-transformation.docx",
+   "pptx_file": "uploads/aspergillus-culture-and-transformation.pptx",
+   "staged_dir": "review/2026-12-02/"
+  }
+ ]
 }
