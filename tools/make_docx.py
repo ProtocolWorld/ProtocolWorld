@@ -74,4 +74,6 @@ for i, r in enumerate(S['references'], 1):
     if r.get('link'): add_link(p, r['link'], r['link'])
     else: p.add_run('(no stable link available)')
 fp = sec.footer.paragraphs[0]; fp.text = 'Protocol World'; fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+for z in d.settings.element.findall(qn('w:zoom')):
+    if z.get(qn('w:percent')) is None: z.set(qn('w:percent'), '100')
 d.save(sys.argv[2])
