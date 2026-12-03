@@ -203,6 +203,108 @@
    "word_file": "uploads/single-cell-cloning-by-limiting-dilution.docx",
    "pptx_file": "uploads/single-cell-cloning-by-limiting-dilution.pptx",
    "staged_dir": "review/2026-12-03/"
+  },
+  {
+   "title": "Drosophila Ovary Dissection and Staining",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-03",
+   "duration": "2 days + 2–3 days fly fattening",
+   "summary": "Dissection of adult Drosophila ovaries and whole-mount staining: yeast fattening, dissection in Grace’s medium, 4% paraformaldehyde fixation, PBST washes, blocking, primary and secondary antibodies, DAPI and phalloidin, mounting and imaging.",
+   "keywords": "Drosophila ovary dissection immunostaining germarium egg chamber oogenesis germline stem cell phalloidin DAPI confocal",
+   "sources": [
+    {
+     "citation": "König A, Shcherbata HR. Visualization of adult stem cells within their niches using the Drosophila germline as a model system. Methods Mol Biol. 2013;1035: chapter 3. doi:10.1007/978-1-62703-508-8_3.",
+     "link": "https://pure.mpg.de/pubman/item/item_1481524_8/component/file_1849346/1481524.pdf"
+    },
+    {
+     "citation": "Tastan ÖY, Liu JL. Visualizing cytoophidia expression in Drosophila follicle cells via immunohistochemistry. Methods Mol Biol. 2015;1328: chapter 13. doi:10.1007/978-1-4939-2851-4_13.",
+     "link": "https://ora.ox.ac.uk/objects/uuid:ea3f7bc1-0939-474b-840c-f0bc2384ed2f/files/m23a306b1ffc792ae60acd5f7b7aa02be"
+    },
+    {
+     "citation": "Correa I, Wang M, Lee EH, Ruiz-Whalen DM, O’Reilly AM, Singh T. Protocol for evaluating autophagy using LysoTracker staining in the epithelial follicle stem cells of the Drosophila ovary. STAR Protoc. 2021;2(2):100592. doi:10.1016/j.xpro.2021.100592.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8209645"
+    },
+    {
+     "citation": "Nystul Lab, University of California, San Francisco. Ovary dissection and staining protocol (updated July 2024).",
+     "link": "https://nystullab.ucsf.edu/sites/g/files/tkssra4821/f/wysiwyg/Updated2024_Ovary_Staining_and_Immunofluorescence.docx"
+    },
+    {
+     "citation": "Lu W, Gelfand VI. Drosophila ovary extraction, fixation and immunostaining protocol. Bio-protocol Preprint; 2024 (bio-protocol.org/prep2742).",
+     "link": "https://bio-protocol.org/prep2742"
+    }
+   ],
+   "word_file": "uploads/drosophila-ovary-dissection-and-staining.docx",
+   "pptx_file": "uploads/drosophila-ovary-dissection-and-staining.pptx",
+   "staged_dir": "review/2026-12-03/"
+  },
+  {
+   "title": "Variant Calling Pipeline",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-03",
+   "duration": "1–3 days compute per human genome",
+   "summary": "Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard filtering, annotation, and quality control, with a command reference.",
+   "keywords": "variant calling GATK HaplotypeCaller BWA-MEM VCF GVCF VQSR hard filtering SNP indel Ti/Tv whole genome exome bioinformatics",
+   "sources": [
+    {
+     "citation": "Van der Auwera GA, Carneiro MO, Hartl C, et al. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr Protoc Bioinformatics. 2013;43:11.10.1–11.10.33. doi:10.1002/0471250953.bi1110s43.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4243306"
+    },
+    {
+     "citation": "DePristo MA, Banks E, Poplin R, et al. A framework for variation discovery and genotyping using next-generation DNA sequencing data. Nat Genet. 2011;43(5):491–498. doi:10.1038/ng.806.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083463"
+    },
+    {
+     "citation": "New York University Gencore. Variant detection: whole genome sequencing (online tutorial).",
+     "link": "https://learn.gencore.bio.nyu.edu/variant_detection/wgs.html"
+    },
+    {
+     "citation": "NIH HPC (Biowulf). GATK germline short variant tutorial (online book).",
+     "link": "https://hpc.nih.gov/training/gatk_tutorial/workflow-overview.html"
+    },
+    {
+     "citation": "SIB Swiss Institute of Bioinformatics. NGS variant analysis training: filtering and evaluation.",
+     "link": "https://sib-swiss.github.io/NGS-variants-training/day2/filtering_evaluation"
+    },
+    {
+     "citation": "Carson AR, Smith EN, Matsui H, et al. Effective filtering strategies to improve data quality from population-based whole exome sequencing studies. BMC Bioinformatics. 2014;15:125. doi:10.1186/1471-2105-15-125.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4098776"
+    }
+   ],
+   "word_file": "uploads/variant-calling-pipeline.docx",
+   "pptx_file": "uploads/variant-calling-pipeline.pptx",
+   "staged_dir": "review/2026-12-03/"
+  },
+  {
+   "title": "Histone Methyltransferase Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-03",
+   "duration": "1 day + 12 h to several weeks film exposure",
+   "summary": "Radiometric in vitro histone methyltransferase assay with [³H]SAM: 20 µL reactions on peptides, histones, or nucleosomes, P81 filter binding and scintillation counting, and SDS-PAGE fluorography, with controls and troubleshooting.",
+   "keywords": "histone methyltransferase HMT assay SAM tritium P81 filter binding fluorography nucleosomes chromatin epigenetics",
+   "sources": [
+    {
+     "citation": "Fingerman IM, Du HN, Briggs SD. In vitro histone methyltransferase assay. CSH Protoc. 2008;2008:pdb.prot4939. doi:10.1101/pdb.prot4939.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2743421"
+    },
+    {
+     "citation": "Jacob Y, Voigt P. In vitro assays to measure histone methyltransferase activity using different chromatin substrates. Methods Mol Biol. 2017;1675:345–360. doi:10.1007/978-1-4939-7318-7_20.",
+     "link": "https://www.pure.ed.ac.uk/ws/files/57525194/In_vitro_assays_AAM_Jacob_Voigt_Final_incl_figures.pdf"
+    },
+    {
+     "citation": "Yun M, Ruan C, Huh JW, Li B. Reconstitution of modified chromatin templates for in vitro functional assays. Methods Mol Biol. 2012;833:237–253. doi:10.1007/978-1-61779-477-3_15.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3749000"
+    },
+    {
+     "citation": "Sui P, Yu Y, Dong A. Histone methyltransferase assay in vitro. Bio-protocol. 2012;2(24):e311.",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol311.pdf"
+    }
+   ],
+   "word_file": "uploads/histone-methyltransferase-assay.docx",
+   "pptx_file": "uploads/histone-methyltransferase-assay.pptx",
+   "staged_dir": "review/2026-12-03/"
   }
  ]
 }

@@ -28,6 +28,7 @@ def fix(t):
 def fix_par(p):
     changed=False
     for r in p.runs:
+        if r.font.name=='Consolas': continue  # leave command lines exactly as typed
         n=fix(r.text)
         if n!=r.text: r.text=n; changed=True
     return changed

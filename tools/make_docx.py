@@ -53,6 +53,15 @@ d.add_heading('Procedure', 1)
 for i, s in enumerate(S['steps'], 1):
     p = d.add_paragraph(style='List Number'); p.add_run(s['text'])
     if s.get('time'): rr = p.add_run(f"  ({s['time']})"); rr.italic = True; rr.font.color.rgb = RGBColor(0x6B, 0x6B, 0x6B)
+if S.get('commands'):
+    d.add_heading('Command reference', 1)
+    for c in S['commands']:
+        d.add_heading(c['title'], 2)
+        p = d.add_paragraph(); lines = c['code'].split('\n')
+        for k, line in enumerate(lines):
+            r = p.add_run(line); r.font.name = 'Consolas'; r.font.size = Pt(9)
+            r._element.rPr.rFonts.set(qn('w:eastAsia'), 'Consolas')
+            if k < len(lines) - 1: r.add_break()
 d.add_heading('Pause points', 1)
 bullets(S.get('pause') or [s['text'].split('.')[0] + ' (' + s['time'] + ').' for s in S['steps'] if re.search(r'overnight|day|-day', s.get('time', ''), re.I)] or ['The protocol can be paused after sterilization and labeling; store solutions as described.'])
 d.add_heading('Expected results', 1); bullets(S['results'])

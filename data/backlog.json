@@ -1660,19 +1660,19 @@
   {
    "title": "Drosophila Ovary Dissection and Staining",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Drosophila"
   },
   {
    "title": "Variant Calling Pipeline",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Histone Methyltransferase Assay",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
