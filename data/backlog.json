@@ -1678,19 +1678,19 @@
   {
    "title": "Complement Hemolysis Assay",
    "category": "Immunology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "DNA Ligation",
    "category": "Molecular Biology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Single-Cell Cloning by Limiting Dilution",
    "category": "Cloning & CRISPR",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {

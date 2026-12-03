@@ -109,6 +109,100 @@
    "word_file": "uploads/aspergillus-culture-and-transformation.docx",
    "pptx_file": "uploads/aspergillus-culture-and-transformation.pptx",
    "staged_dir": "review/2026-12-02/"
+  },
+  {
+   "title": "Complement Hemolysis Assay",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-03",
+   "duration": "About 5 h",
+   "summary": "Classical-pathway CH50 hemolytic assay with antibody-sensitized sheep red blood cells: VBS or HEPES buffer, SRBC sensitization, serum dilution series, absorbance reading, % lysis and CH50 calculation, controls and troubleshooting.",
+   "keywords": "complement CH50 hemolysis assay classical pathway sheep red blood cells hemolysin VBS HEPES serum lysis",
+   "sources": [
+    {
+     "citation": "Costabile M. Measuring the 50% haemolytic complement (CH50) activity of serum. J Vis Exp. 2010;(37):1923. doi:10.3791/1923.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3168207"
+    },
+    {
+     "citation": "Zelek WM. Measuring total classical pathway and activities of individual components of the mouse complement pathway. Bio-protocol. 2021;11(19):e4175. doi:10.21769/BioProtoc.4175.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8517650"
+    },
+    {
+     "citation": "Zelek WM, Harris CL, Morgan BP. Extracting the barbs from complement assays: identification and optimisation of a safe substitute for traditional buffers. Immunobiology. 2018;223(12):744–749. doi:10.1016/j.imbio.2018.07.016.",
+     "link": "https://orca.cardiff.ac.uk/113750/1/hepes%20paper%20TEXT_revised_06.07.18.pdf"
+    },
+    {
+     "citation": "University of California, Santa Barbara, Department of Molecular, Cellular, and Developmental Biology. Complement (C') assays: CH50 and AH50 (immunology methods).",
+     "link": "https://biosci.mcdb.ucsb.edu/immunology/Methods/Concept-complement-assays.htm"
+    }
+   ],
+   "word_file": "uploads/complement-hemolysis-assay.docx",
+   "pptx_file": "uploads/complement-hemolysis-assay.pptx",
+   "staged_dir": "review/2026-12-03/"
+  },
+  {
+   "title": "DNA Ligation",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-03",
+   "duration": "30 min + 10 min to overnight",
+   "summary": "Setting up a T4 DNA ligase reaction for cloning: vector:insert molar-ratio calculation, 20 µL reaction on ice, cohesive- and blunt-end incubation, heat inactivation, transformation and a full set of background controls.",
+   "keywords": "DNA ligation T4 DNA ligase vector insert molar ratio cohesive blunt end cloning self-ligation transformation controls",
+   "sources": [
+    {
+     "citation": "New England Biolabs. Ligation protocol with T4 DNA ligase (NEB #M0202).",
+     "link": "https://www.neb.com/protocols/dna-ligation-with-t4-dna-ligase-m0202?pdf=true"
+    },
+    {
+     "citation": "Addgene. DNA ligation (plasmid protocols).",
+     "link": "https://www.addgene.org/plasmid-protocols/DNA-ligation/"
+    },
+    {
+     "citation": "QIAGEN. Ligation of DNA (Bench Guide, Handling DNA).",
+     "link": "https://www.qiagen.com/us/knowledge-and-support/knowledge-hub/bench-guide/dna/handling-dna/ligation-of-dna"
+    },
+    {
+     "citation": "Wiedmann M. Cloning of DNA fragments (Cornell University laboratory protocol, rev. 2012).",
+     "link": "https://confluence.cornell.edu/download/attachments/146903797/8.5.2-Cloning%20of%20DNA%20Fragments.pdf?api=v2"
+    },
+    {
+     "citation": "Arispe laboratory. Molecular biology protocol: ligations and vector:insert ratio (Northwestern University).",
+     "link": "https://www.labs.feinberg.northwestern.edu/arispe/docs/molecular/prot_molbiol_ligations_vector_insert_ratio_final.pdf"
+    }
+   ],
+   "word_file": "uploads/dna-ligation.docx",
+   "pptx_file": "uploads/dna-ligation.pptx",
+   "staged_dir": "review/2026-12-03/"
+  },
+  {
+   "title": "Single-Cell Cloning by Limiting Dilution",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-03",
+   "duration": "3 h + 2–4 weeks growth",
+   "summary": "Deriving monoclonal lines from adherent mammalian cells by limiting dilution: dilution to 5 cells/mL, 96-well seeding, early imaging, 7–14 day growth, colony triage, expansion and clonality checks.",
+   "keywords": "limiting dilution single-cell cloning monoclonal cell line Poisson 96-well conditioned medium CRISPR stable pool",
+   "sources": [
+    {
+     "citation": "Addgene. Isolating a monoclonal cell population by limiting dilution (protocol).",
+     "link": "https://www.addgene.org/protocols/limiting-dilution"
+    },
+    {
+     "citation": "Ye M, Wilhelm M, Gentschev I, Szalay A. A modified limiting dilution method for monoclonal stable cell line selection using a real-time fluorescence imaging system. Methods Protoc. 2021;4(1):16. doi:10.3390/mps4010016.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7931037"
+    },
+    {
+     "citation": "Ammar AES. Single-cell cloning and its approaches. Front Cell Dev Biol. 2025;13:1678157. doi:10.3389/fcell.2025.1678157.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12738947"
+    },
+    {
+     "citation": "Integrated DNA Technologies. Isolating single-cell clones of CRISPR-Cas9-edited cells by limiting dilution (application note).",
+     "link": "https://sg.idtdna.com/page/?p=994"
+    }
+   ],
+   "word_file": "uploads/single-cell-cloning-by-limiting-dilution.docx",
+   "pptx_file": "uploads/single-cell-cloning-by-limiting-dilution.pptx",
+   "staged_dir": "review/2026-12-03/"
   }
  ]
 }
