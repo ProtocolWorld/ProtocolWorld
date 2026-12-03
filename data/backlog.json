@@ -1552,91 +1552,91 @@
     {
       "title": "Chromatin Assembly Assay",
       "category": "Biochemistry",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Cytokine Bead Array",
       "category": "Immunology",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Restriction Enzyme Digestion",
       "category": "Molecular Biology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "CRISPR Knockout by Plasmid Transfection",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Protein Concentration by Ultrafiltration",
       "category": "Protein Analysis",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Tissue Embedding in Paraffin",
       "category": "Imaging & Microscopy",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Scratch Wound Healing Assay",
       "category": "Cell Culture",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Fungal Culture and Spore Counting",
       "category": "Microbiology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Drosophila Embryo Collection and Fixation",
       "category": "Model Organisms",
-      "status": "staged",
+      "status": "done",
       "organism": "Drosophila"
     },
     {
       "title": "Peak Calling for ChIP-seq and ATAC-seq",
       "category": "Genomics & Sequencing",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Histone Extraction by Acid Extraction",
       "category": "Biochemistry",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Multiplex Cytokine Assay",
       "category": "Immunology",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Vector Dephosphorylation",
       "category": "Molecular Biology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Cas9 RNP Delivery by Electroporation",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Size-Exclusion Chromatography",
       "category": "Protein Analysis",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
