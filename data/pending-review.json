@@ -565,6 +565,70 @@
    "word_file": "uploads/affinity-chromatography-with-antibody-resins.docx",
    "pptx_file": "uploads/affinity-chromatography-with-antibody-resins.pptx",
    "staged_dir": "review/2026-12-03/"
+  },
+  {
+   "title": "Apoptosis Detection by Annexin V Staining",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-04",
+   "duration": "About 1.5 h (plus 4–6 h induction)",
+   "summary": "Quantify viable, early apoptotic and late apoptotic or necrotic mammalian cells by FITC annexin V and propidium iodide double staining and flow cytometry, with compensation and positive controls.",
+   "keywords": "apoptosis annexin V FITC propidium iodide phosphatidylserine flow cytometry cell death camptothecin",
+   "sources": [
+    {
+     "citation": "Vermes I, Haanen C, Steffens-Nakken H, Reutelingsperger C. A novel assay for apoptosis: flow cytometric detection of phosphatidylserine expression on early apoptotic cells using fluorescein labelled Annexin V. J Immunol Methods. 1995;184(1):39–51. doi:10.1016/0022-1759(95)00072-I (abstract record).",
+     "link": "https://research.utwente.nl/en/publications/a-novel-assay-for-apoptosis-flow-cytometric-detection-of-phosphat/"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Annexin V staining for flow cytometry (BestProtocols web page).",
+     "link": "https://www.thermofisher.com/tr/en/home/references/protocols/cell-and-tissue-analysis/protocols/annexin-v-staining-flow-cytometry.html"
+    },
+    {
+     "citation": "Institut Pasteur, CRT-TC cytometry platform. Apoptosis: annexin V protocol (PDF).",
+     "link": "https://research.pasteur.fr/wp-content/uploads/2021/06/research_pasteur-cytometry-protocols-apoptosis-annexinv-vf.pdf"
+    },
+    {
+     "citation": "R&D Systems. Protocol: annexin V and PI staining by flow cytometry (web page).",
+     "link": "https://www.rndsystems.com/resources/protocols/annexin-v-and-pi-staining-flow-cytometry"
+    },
+    {
+     "citation": "Abcam. Annexin V-FITC staining for detecting apoptosis (web protocol).",
+     "link": "https://www.abcam.com/en-us/technical-resources/protocols/annexin-v-for-apoptosis"
+    }
+   ],
+   "word_file": "uploads/apoptosis-detection-by-annexin-v-staining.docx",
+   "pptx_file": "uploads/apoptosis-detection-by-annexin-v-staining.pptx",
+   "staged_dir": "review/2026-12-04/"
+  },
+  {
+   "title": "Drosophila Salivary Gland Polytene Squash",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-04",
+   "duration": "About 1 h for orcein squashes (plus 5–7 days to raise larvae)",
+   "summary": "Dissect third instar larval salivary glands and squash polytene chromosomes, with lacto-aceto-orcein staining for banding or formaldehyde–acetic acid fixation and freeze-cracking for immunostaining.",
+   "keywords": "Drosophila polytene chromosomes salivary gland squash orcein immunostaining larvae puffs bands",
+   "sources": [
+    {
+     "citation": "Cai W, Jin Y, Girton J, Johansen J, Johansen KM. Preparation of Drosophila polytene chromosome squashes for antibody labeling. J Vis Exp. 2010;(36):1748. doi:10.3791/1748.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2818712"
+    },
+    {
+     "citation": "Kuhn TM, Little SC, Capelson M. Preparation of Drosophila polytene chromosomes, followed by immunofluorescence analysis of chromatin structure by multi-fluorescence correlations. Bio-protocol. 2020;10(13):e3673. doi:10.21769/BioProtoc.3673.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7842822"
+    },
+    {
+     "citation": "Johansen KM, Cai W, Deng H, Bao X, Zhang W, Girton J, Johansen J. Polytene chromosome squash methods for studying transcription and epigenetic chromatin modification in Drosophila using antibodies. Methods. 2009;48(4):387–397. doi:10.1016/j.ymeth.2009.02.019.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2821744"
+    },
+    {
+     "citation": "Polytene chromosomes and chromosome puffing (teaching laboratory protocol modified from J. Holden; University of California, Riverside).",
+     "link": "https://faculty.ucr.edu/~insects/pages/teachingresources/laboratory/roberts/polytene.html"
+    }
+   ],
+   "word_file": "uploads/drosophila-salivary-gland-polytene-squash.docx",
+   "pptx_file": "uploads/drosophila-salivary-gland-polytene-squash.pptx",
+   "staged_dir": "review/2026-12-04/"
   }
  ]
 }
