@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/genomic-dna-extraction-from-mammalian-cells.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/protein-extraction-from-mammalian-cells-ripa-lysis.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/thawing-cryopreserved-cells.html</loc><lastmod>2026-11-14</lastmod></url>
@@ -275,4 +275,26 @@
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/vector-dephosphorylation.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/cas9-rnp-delivery-by-electroporation.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/size-exclusion-chromatography.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/paraffin-section-cutting-and-deparaffinization.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/transwell-migration-assay.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/aspergillus-culture-and-transformation.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/complement-hemolysis-assay.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/dna-ligation.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/single-cell-cloning-by-limiting-dilution.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-ovary-dissection-and-staining.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/variant-calling-pipeline.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/histone-methyltransferase-assay.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/ion-exchange-chromatography.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/cryosectioning-of-tissue.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/matrigel-invasion-assay.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-larval-brain-dissection.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/genome-assembly-basics.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/site-directed-mutagenesis.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/t7-endonuclease-i-mismatch-assay.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/affinity-chromatography-with-antibody-resins.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/apoptosis-detection-by-annexin-v-staining.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-salivary-gland-polytene-squash.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/tide-and-ice-analysis-of-editing-efficiency.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/two-dimensional-gel-electrophoresis.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/immunohistochemistry-ihc.html</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>

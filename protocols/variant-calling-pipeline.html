@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variant Calling Pipeline – Protocol | Protocol World</title>
+<meta name="description" content="Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard…">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/variant-calling-pipeline.html">
+<link rel="icon" type="image/png" sizes="48x48" href="https://protocolworld.github.io/ProtocolWorld/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"><link rel="apple-touch-icon" href="https://protocolworld.github.io/ProtocolWorld/assets/apple-touch-icon.png"><meta name="theme-color" content="#7d1428"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Protocol World"><meta property="og:locale" content="en_US"><meta property="og:title" content="Variant Calling Pipeline – Protocol | Protocol World"><meta property="og:description" content="Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard…"><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/variant-calling-pipeline.html"><meta property="og:image" content="https://protocolworld.github.io/ProtocolWorld/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Variant Calling Pipeline – Protocol | Protocol World"><meta name="twitter:description" content="Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard…"><meta name="twitter:image" content="https://protocolworld.github.io/ProtocolWorld/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Variant Calling Pipeline", "name": "Variant Calling Pipeline", "description": "Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard filtering, annotation, and quality control, with a command reference.", "abstract": "Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard filtering, annotation, and quality control, with a command reference.", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "keywords": "variant calling GATK HaplotypeCaller BWA-MEM VCF GVCF VQSR hard filtering SNP indel Ti/Tv whole genome exome bioinformatics", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/variant-calling-pipeline.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://protocolworld.github.io/ProtocolWorld/protocols/variant-calling-pipeline.html"}, "inLanguage": "en", "isAccessibleForFree": true, "image": "https://protocolworld.github.io/ProtocolWorld/assets/og-image.png", "articleSection": "Genomics & Sequencing", "about": "General Lab Methods", "author": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/", "logo": {"@type": "ImageObject", "url": "https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"}}, "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/", "logo": {"@type": "ImageObject", "url": "https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"}}, "encoding": [{"@type": "MediaObject", "contentUrl": "https://protocolworld.github.io/ProtocolWorld/uploads/variant-calling-pipeline.docx", "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}, {"@type": "MediaObject", "contentUrl": "https://protocolworld.github.io/ProtocolWorld/uploads/variant-calling-pipeline.pptx", "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}], "citation": ["Van der Auwera GA, Carneiro MO, Hartl C, et al. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr Protoc Bioinformatics. 2013;43:11.10.1–11.10.33. doi:10.1002/0471250953.bi1110s43.", "DePristo MA, Banks E, Poplin R, et al. A framework for variation discovery and genotyping using next-generation DNA sequencing data. Nat Genet. 2011;43(5):491–498. doi:10.1038/ng.806.", "New York University Gencore. Variant detection: whole genome sequencing (online tutorial).", "NIH HPC (Biowulf). GATK germline short variant tutorial (online book).", "SIB Swiss Institute of Bioinformatics. NGS variant analysis training: filtering and evaluation.", "Carson AR, Smith EN, Matsui H, et al. Effective filtering strategies to improve data quality from population-based whole exome sequencing studies. BMC Bioinformatics. 2014;15:125. doi:10.1186/1471-2105-15-125."]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Protocol World", "item": "https://protocolworld.github.io/ProtocolWorld/"}, {"@type": "ListItem", "position": 2, "name": "All protocols", "item": "https://protocolworld.github.io/ProtocolWorld/protocols/"}, {"@type": "ListItem", "position": 3, "name": "Variant Calling Pipeline", "item": "https://protocolworld.github.io/ProtocolWorld/protocols/variant-calling-pipeline.html"}]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.crumb{font-size:.85rem;color:var(--muted)}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Protocols</a> › Variant Calling Pipeline</nav><p class="tags"><span>Genomics &amp; Sequencing</span><span>General Lab Methods</span></p>
+<h1>Variant Calling Pipeline</h1>
+<p class="meta">1–3 days compute per human genome · 2026-12-03</p>
+<p class="sum">Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard filtering, annotation, and quality control, with a command reference.</p>
+<p class="dl"><a href="../uploads/variant-calling-pipeline.docx" download>⬇ Word (.docx)</a><a href="../uploads/variant-calling-pipeline.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To call germline single-nucleotide variants (SNPs) and short insertions and deletions (indels) from paired-end Illumina reads with BWA-MEM and GATK4, filter the calls, annotate them, and check call-set quality. The example uses the human hg38 reference; the same steps apply to other diploid organisms with changes to the known-variant resources.</p>
+<h2>Principle</h2>
+<p>Reads are aligned to a reference genome, sorted and marked for PCR and optical duplicates, and base quality scores are recalibrated against known variant sites [1][4]. HaplotypeCaller reassembles active regions and writes a per-sample genomic VCF (GVCF). GVCFs are consolidated and genotyped jointly [4]. False positives are removed by variant quality score recalibration (VQSR), which models annotation values on trusted variant sets, or by fixed hard filters for small or non-model data sets [1][3]. Call sets are judged with metrics such as the transition/transversion (Ti/Tv) ratio and concordance with a truth set [2][5].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Input reads</td><td>Paired-end FASTQ files (sample_R1.fastq.gz, sample_R2.fastq.gz); check quality reports before use</td></tr><tr><td>Reference genome</td><td>FASTA, for example GRCh38/hg38; use the same build for every resource file [4]</td></tr><tr><td>BWA 0.7.17</td><td>Read alignment with BWA-MEM [3]</td></tr><tr><td>SAMtools</td><td>Indexing and alignment metrics [3]</td></tr><tr><td>GATK 4</td><td>Version 4.2.4.1 or 4.3.0.0, which include Picard tools [3][4]; needs Java</td></tr><tr><td>bcftools and SnpEff</td><td>Normalization, statistics, and annotation [3]</td></tr><tr><td>Known-sites VCFs</td><td>dbSNP, Mills and 1000G gold-standard indels, known indels (indexed) [4]</td></tr><tr><td>VQSR resources</td><td>HapMap, Omni 2.5, 1000 Genomes high-confidence SNPs, Mills indels, dbSNP [1][4]</td></tr><tr><td>Truth sample (recommended)</td><td>A benchmarked sample such as NA12878 with its truth VCF [5]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Linux computer or cluster; at least 20 GB RAM for HaplotypeCaller [4]</li>
+<li>Several hundred GB of fast scratch storage</li>
+<li>Container or environment manager (Apptainer, Docker, or conda)</li>
+<li>Genome browser for inspecting calls (for example, IGV)</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Record software versions and the reference build. Install tools in containers or a fixed environment so the run can be repeated [3].  (30 min)</li>
+<li>Review FASTQ quality reports and confirm that read pairs and sample names match the sample sheet.</li>
+<li>Index the reference once with bwa index, samtools faidx, and GATK CreateSequenceDictionary (Command block A in the Word file) [1][3].  (1–3 h)</li>
+<li>Align each sample with bwa mem -M and a read group containing ID, SM, LB, and PL; GATK requires read groups (Block B) [1][3].  (Hours)</li>
+<li>Sort by coordinate with GATK SortSam and save samtools flagstat output; investigate unexpectedly low mapping rates [3].</li>
+<li>Mark duplicates with GATK MarkDuplicates, keep the metrics file, and index the BAM (Block C) [1][3].</li>
+<li>Run BaseRecalibrator with dbSNP and known indel VCFs, then ApplyBQSR to write the recalibrated BAM (Block D) [1][4].  (Up to 1 day)</li>
+<li>Call each sample with HaplotypeCaller in GVCF mode (-ERC GVCF), using about 20 GB Java heap and 2 threads (Block E) [4].  (Longest step)</li>
+<li>Consolidate sample GVCFs with GenomicsDBImport, one chromosome or interval at a time. Back up the workspace before adding samples [4].</li>
+<li>Genotype each workspace with GenotypeGVCFs and merge the per-chromosome VCFs with GatherVcfs (Block F) [4].</li>
+<li>Large human data sets: build SNP and indel models with VariantRecalibrator and apply them with ApplyVQSR, for example at 99.9% truth sensitivity (Block G) [1][4].</li>
+<li>Small or non-model data sets: instead of VQSR, split SNPs and indels with SelectVariants and apply hard filters with VariantFiltration (Block H) [1][3].</li>
+<li>SNP hard filters (flag if): QD &lt; 2.0, FS &gt; 60.0, SOR &gt; 3.0, MQ &lt; 40.0, MQRankSum &lt; −12.5, or ReadPosRankSum &lt; −8.0 [3][5].</li>
+<li>Indel hard filters (flag if): QD &lt; 2.0, FS &gt; 200.0, ReadPosRankSum &lt; −20.0, or SOR &gt; 10.0 [3]. Tune thresholds to your data.</li>
+<li>Merge the filtered sets, keep PASS records, split multiallelic sites and left-align with bcftools norm, then annotate with SnpEff (Block I) [3][5].</li>
+<li>For population analyzes, consider genotype filters such as DP ≥ 8 and GQ ≥ 20, then filter sites on call rate and Hardy–Weinberg equilibrium [6].</li>
+<li>Run bcftools stats, compare variant counts and Ti/Tv with expectations, and measure recall and precision with GATK Concordance on a truth sample [2][3][5].</li>
+<li>Inspect important variants in IGV and archive commands, logs, versions, FASTQ files, and final VCFs [1].</li>
+</ol>
+<h2>Command reference</h2>
+<h3>A. Index the reference [3]</h3>
+<p>bwa index reference.fa
+samtools faidx reference.fa
+gatk CreateSequenceDictionary -R reference.fa</p>
+<h3>B. Align and sort [3]</h3>
+<p>bwa mem -M -t 8 \
+  -R &#x27;@RG\tID:sample1\tSM:sample1\tLB:lib1\tPL:ILLUMINA&#x27; \
+  reference.fa sample1_R1.fastq.gz sample1_R2.fastq.gz &gt; sample1.sam
+gatk SortSam -I sample1.sam -O sample1.sorted.bam -SO coordinate
+samtools flagstat sample1.sorted.bam &gt; sample1.flagstat.txt</p>
+<h3>C. Mark duplicates [3]</h3>
+<p>gatk MarkDuplicates -I sample1.sorted.bam -O sample1.dedup.bam -M sample1.dup_metrics.txt
+samtools index sample1.dedup.bam</p>
+<h3>D. Base quality score recalibration [4]</h3>
+<p>gatk BaseRecalibrator -R reference.fa -I sample1.dedup.bam \
+  --known-sites dbsnp.vcf.gz --known-sites known_indels.vcf.gz \
+  --known-sites mills_1000G_indels.vcf.gz -O sample1.recal.table
+gatk ApplyBQSR -R reference.fa -I sample1.dedup.bam \
+  --bqsr-recal-file sample1.recal.table -O sample1.recal.bam</p>
+<h3>E. Per-sample calling [4]</h3>
+<p>gatk --java-options &quot;-Xmx20G&quot; HaplotypeCaller \
+  -R reference.fa -I sample1.recal.bam -O sample1.g.vcf.gz -ERC GVCF</p>
+<h3>F. Joint genotyping (repeat per chromosome) [4]</h3>
+<p>gatk GenomicsDBImport -R reference.fa --intervals chr1 \
+  --genomicsdb-workspace-path chr1_gdb \
+  -V sample1.g.vcf.gz -V sample2.g.vcf.gz -V sample3.g.vcf.gz
+gatk GenotypeGVCFs -R reference.fa -V gendb://chr1_gdb -O chr1.vcf.gz
+gatk GatherVcfs -I chr1.vcf.gz -I chr2.vcf.gz -O merged.vcf.gz   # list all chromosomes in order
+gatk IndexFeatureFile -I merged.vcf.gz</p>
+<h3>G. VQSR [1][4]</h3>
+<p>gatk VariantRecalibrator -R reference.fa -V merged.vcf.gz \
+  --resource:hapmap,known=false,training=true,truth=true,prior=15.0 hapmap.vcf.gz \
+  --resource:omni,known=false,training=true,truth=false,prior=12.0 omni.vcf.gz \
+  --resource:1000G,known=false,training=true,truth=false,prior=10.0 1000G.snps.vcf.gz \
+  --resource:dbsnp,known=true,training=false,truth=false,prior=2.0 dbsnp.vcf.gz \
+  -an QD -an MQ -an MQRankSum -an ReadPosRankSum -an FS -an SOR \
+  -mode SNP -O snp.recal --tranches-file snp.tranches
+gatk ApplyVQSR -V merged.vcf.gz --recal-file snp.recal --tranches-file snp.tranches \
+  -mode SNP --truth-sensitivity-filter-level 99.9 -O snp_recal.vcf.gz
+gatk VariantRecalibrator -R reference.fa -V snp_recal.vcf.gz \
+  --resource:mills,known=false,training=true,truth=true,prior=12.0 mills.vcf.gz \
+  --resource:dbsnp,known=true,training=false,truth=false,prior=2.0 dbsnp.vcf.gz \
+  -an QD -an MQRankSum -an ReadPosRankSum -an FS -an SOR -an DP \
+  -mode INDEL -O indel.recal --tranches-file indel.tranches
+gatk ApplyVQSR -V snp_recal.vcf.gz --recal-file indel.recal --tranches-file indel.tranches \
+  -mode INDEL --truth-sensitivity-filter-level 99.9 -O vqsr.vcf.gz</p>
+<h3>H. Hard filtering [3]</h3>
+<p>gatk SelectVariants -R reference.fa -V merged.vcf.gz --select-type-to-include SNP -O snps.vcf.gz
+gatk SelectVariants -R reference.fa -V merged.vcf.gz --select-type-to-include INDEL -O indels.vcf.gz
+gatk VariantFiltration -R reference.fa -V snps.vcf.gz -O snps.filtered.vcf.gz \
+  --filter-expression &quot;QD &lt; 2.0&quot; --filter-name &quot;QD2&quot; \
+  --filter-expression &quot;FS &gt; 60.0&quot; --filter-name &quot;FS60&quot; \
+  --filter-expression &quot;SOR &gt; 3.0&quot; --filter-name &quot;SOR3&quot; \
+  --filter-expression &quot;MQ &lt; 40.0&quot; --filter-name &quot;MQ40&quot; \
+  --filter-expression &quot;MQRankSum &lt; -12.5&quot; --filter-name &quot;MQRankSum-12.5&quot; \
+  --filter-expression &quot;ReadPosRankSum &lt; -8.0&quot; --filter-name &quot;ReadPosRankSum-8&quot;
+gatk VariantFiltration -R reference.fa -V indels.vcf.gz -O indels.filtered.vcf.gz \
+  --filter-expression &quot;QD &lt; 2.0&quot; --filter-name &quot;QD2&quot; \
+  --filter-expression &quot;FS &gt; 200.0&quot; --filter-name &quot;FS200&quot; \
+  --filter-expression &quot;ReadPosRankSum &lt; -20.0&quot; --filter-name &quot;ReadPosRankSum-20&quot; \
+  --filter-expression &quot;SOR &gt; 10.0&quot; --filter-name &quot;SOR10&quot;</p>
+<h3>I. Merge, normalize, annotate, and summarize (hard-filter route) [3][5]</h3>
+<p># VQSR route: skip MergeVcfs and use vqsr.vcf.gz as input to bcftools view
+gatk MergeVcfs -I snps.filtered.vcf.gz -I indels.filtered.vcf.gz -O filtered.vcf.gz
+bcftools view -f PASS filtered.vcf.gz | \
+  bcftools norm -f reference.fa -m -both -O z -o pass.norm.vcf.gz
+bcftools index -t pass.norm.vcf.gz
+snpEff -v &lt;database_name&gt; pass.norm.vcf.gz &gt; pass.ann.vcf
+bcftools stats pass.norm.vcf.gz &gt; pass.stats.txt
+gatk Concordance --evaluation sample.pass.vcf.gz --truth truth.vcf.gz \
+  --intervals confident_regions.bed --summary concordance.txt</p>
+<h2>Pause points</h2>
+<ul>
+<li>After alignment and sorting: keep the sorted BAM and its metrics.</li>
+<li>After ApplyBQSR: the recalibrated BAM is a stable checkpoint.</li>
+<li>After HaplotypeCaller: GVCFs can be stored and joint genotyped later, including with new samples [4].</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>For one European-ancestry human genome, expect roughly 3.3 million known and about 330,000 novel non-reference sites [2].</li>
+<li>Whole-genome SNP Ti/Tv is about 2.0–2.1 (one benchmark: 2.15 known, 2.05 novel) [2].</li>
+<li>Exome Ti/Tv is higher: about 2.8–3.0 or more in high-quality data, and lower values suggest excess false positives [2][6].</li>
+<li>On a small trio training region, hard filtering kept SNP recall at 0.973 and raised precision from 0.979 to 0.985; indel precision was much lower (0.759) [5].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>A truth-set sample (such as NA12878) processed in the same batch [5]</li>
+<li>Mendelian inheritance checks when trios are available</li>
+<li>Sample identity checks: reported versus inferred sex and relatedness</li>
+<li>Duplication rate, mapping rate, and mean coverage reviewed for every sample</li>
+<li>Ti/Tv reported separately for known and novel variants [2]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>GATK rejects the BAM</td><td>Missing or incorrect read group</td><td>Add @RG at alignment; SM must name the sample [1]</td></tr><tr><td>Contig mismatch error</td><td>Different genome builds or chromosome names</td><td>Use matching builds; rename contigs with bcftools annotate [3]</td></tr><tr><td>BaseRecalibrator fails</td><td>No known-sites file or missing index</td><td>Supply indexed known VCFs; for non-model species bootstrap them from filtered calls [1][3]</td></tr><tr><td>VQSR model fails</td><td>Too few variants or no truth resources</td><td>Use hard filtering instead [1]</td></tr><tr><td>Low Ti/Tv or too many novel calls</td><td>False positives from artifacts or lenient filtering</td><td>Check duplicates and alignment; tighten filters [2][6]</td></tr><tr><td>Out-of-memory error</td><td>Java heap too small</td><td>Raise -Xmx; give HaplotypeCaller about 20 GB [4]</td></tr><tr><td>Missing or truncated joint calls</td><td>Job failed or temporary storage was cleared</td><td>Check job status and copy results off scratch [4]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>No chemical or biological hazards: this is a computational protocol.</li>
+<li>Human sequence data are identifiable personal data. Store them only on approved, access-controlled systems and follow consent, ethics, and data-sharing rules.</li>
+<li>Research pipelines are not validated for clinical use; confirm any medically relevant finding in an accredited laboratory.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Van der Auwera GA, Carneiro MO, Hartl C, et al. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr Protoc Bioinformatics. 2013;43:11.10.1–11.10.33. doi:10.1002/0471250953.bi1110s43. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4243306" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC4243306</a></li><li>DePristo MA, Banks E, Poplin R, et al. A framework for variation discovery and genotyping using next-generation DNA sequencing data. Nat Genet. 2011;43(5):491–498. doi:10.1038/ng.806. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3083463" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC3083463</a></li><li>New York University Gencore. Variant detection: whole genome sequencing (online tutorial). <a href="https://learn.gencore.bio.nyu.edu/variant_detection/wgs.html" rel="noopener">https://learn.gencore.bio.nyu.edu/variant_detection/wgs.html</a></li><li>NIH HPC (Biowulf). GATK germline short variant tutorial (online book). <a href="https://hpc.nih.gov/training/gatk_tutorial/workflow-overview.html" rel="noopener">https://hpc.nih.gov/training/gatk_tutorial/workflow-overview.html</a></li><li>SIB Swiss Institute of Bioinformatics. NGS variant analysis training: filtering and evaluation. <a href="https://sib-swiss.github.io/NGS-variants-training/day2/filtering_evaluation" rel="noopener">https://sib-swiss.github.io/NGS-variants-training/day2/filtering_evaluation</a></li><li>Carson AR, Smith EN, Matsui H, et al. Effective filtering strategies to improve data quality from population-based whole exome sequencing studies. BMC Bioinformatics. 2014;15:125. doi:10.1186/1471-2105-15-125. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4098776" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC4098776</a></li></ol></main></body></html>

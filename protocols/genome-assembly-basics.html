@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genome Assembly Basics – Protocol | Protocol World</title>
+<meta name="description" content="Workflow for de novo assembly of a small (bacterial) genome from short or long reads: read QC, SPAdes or Flye, polishing, and quality assessment with…">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/genome-assembly-basics.html">
+<link rel="icon" type="image/png" sizes="48x48" href="https://protocolworld.github.io/ProtocolWorld/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"><link rel="apple-touch-icon" href="https://protocolworld.github.io/ProtocolWorld/assets/apple-touch-icon.png"><meta name="theme-color" content="#7d1428"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Protocol World"><meta property="og:locale" content="en_US"><meta property="og:title" content="Genome Assembly Basics – Protocol | Protocol World"><meta property="og:description" content="Workflow for de novo assembly of a small (bacterial) genome from short or long reads: read QC, SPAdes or Flye, polishing, and quality assessment with…"><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/genome-assembly-basics.html"><meta property="og:image" content="https://protocolworld.github.io/ProtocolWorld/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Genome Assembly Basics – Protocol | Protocol World"><meta name="twitter:description" content="Workflow for de novo assembly of a small (bacterial) genome from short or long reads: read QC, SPAdes or Flye, polishing, and quality assessment with…"><meta name="twitter:image" content="https://protocolworld.github.io/ProtocolWorld/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Genome Assembly Basics", "name": "Genome Assembly Basics", "description": "Workflow for de novo assembly of a small (bacterial) genome from short or long reads: read QC, SPAdes or Flye, polishing, and quality assessment with QUAST and BUSCO.", "abstract": "Workflow for de novo assembly of a small (bacterial) genome from short or long reads: read QC, SPAdes or Flye, polishing, and quality assessment with QUAST and BUSCO.", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "keywords": "genome assembly de novo SPAdes Flye Nanopore Illumina fastp Filtlong Medaka Polypolish QUAST BUSCO N50", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/genome-assembly-basics.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://protocolworld.github.io/ProtocolWorld/protocols/genome-assembly-basics.html"}, "inLanguage": "en", "isAccessibleForFree": true, "image": "https://protocolworld.github.io/ProtocolWorld/assets/og-image.png", "articleSection": "Genomics & Sequencing", "about": "General Lab Methods", "author": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/", "logo": {"@type": "ImageObject", "url": "https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"}}, "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/", "logo": {"@type": "ImageObject", "url": "https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"}}, "encoding": [{"@type": "MediaObject", "contentUrl": "https://protocolworld.github.io/ProtocolWorld/uploads/genome-assembly-basics.docx", "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}, {"@type": "MediaObject", "contentUrl": "https://protocolworld.github.io/ProtocolWorld/uploads/genome-assembly-basics.pptx", "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}], "citation": ["Wick RR, Judd LM, Holt KE. Assembling the perfect bacterial genome using Oxford Nanopore and Illumina sequencing. PLoS Comput Biol. 2023;19(3):e1010905. doi:10.1371/journal.pcbi.1010905.", "Sanders B, Batut B. Genome assembly of a bacterial genome (MRSA) sequenced using Illumina MiSeq data. Galaxy Training Materials.", "SPAdes developers. SPAdes manual: running SPAdes.", "Flye developers. Flye 2.9 manual: usage.", "QUAST developers. QUAST 5.3.0 manual.", "BUSCO developers. BUSCO user guide (version 6)."]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Protocol World", "item": "https://protocolworld.github.io/ProtocolWorld/"}, {"@type": "ListItem", "position": 2, "name": "All protocols", "item": "https://protocolworld.github.io/ProtocolWorld/protocols/"}, {"@type": "ListItem", "position": 3, "name": "Genome Assembly Basics", "item": "https://protocolworld.github.io/ProtocolWorld/protocols/genome-assembly-basics.html"}]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.crumb{font-size:.85rem;color:var(--muted)}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Protocols</a> › Genome Assembly Basics</nav><p class="tags"><span>Genomics &amp; Sequencing</span><span>General Lab Methods</span></p>
+<h1>Genome Assembly Basics</h1>
+<p class="meta">About 1–2 days (mostly computing) · 2026-12-03</p>
+<p class="sum">Workflow for de novo assembly of a small (bacterial) genome from short or long reads: read QC, SPAdes or Flye, polishing, and quality assessment with QUAST and BUSCO.</p>
+<p class="dl"><a href="../uploads/genome-assembly-basics.docx" download>⬇ Word (.docx)</a><a href="../uploads/genome-assembly-basics.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To assemble a small genome, using a bacterial isolate as the worked case, from Illumina short reads or Oxford Nanopore long reads (with optional short-read polishing), and to judge the quality of the result before using it.</p>
+<h2>Principle</h2>
+<p>De novo assembly reconstructs a genome from overlapping reads without relying on a reference. Short reads are accurate but usually leave repeats unresolved, giving many contigs [2]. Long reads span repeats and can recover complete chromosomes and plasmids, while accurate short reads correct remaining small errors [1]. Assemblies are then judged by contiguity (for example N50), agreement with a reference, and the presence of expected single-copy genes [5][6].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Genomic DNA from one colony</td><td>Pure isolate; for long reads, extract gently to keep high molecular weight [1]</td></tr><tr><td>Illumina paired-end reads</td><td>About 100× depth; about 300× if Nextera XT libraries are used [1]</td></tr><tr><td>Nanopore reads (long-read route)</td><td>At least 100×, ideally 200×; read N50 around 20 kbp is a good target [1]</td></tr><tr><td>Read QC tools</td><td>Falco or FastQC, fastp (short reads), Filtlong (long reads) [1][2]</td></tr><tr><td>Assemblers</td><td>SPAdes for short reads [3]; Flye for long reads [4]</td></tr><tr><td>Polishers</td><td>Medaka (Nanopore) and Polypolish (short reads) [1]</td></tr><tr><td>Evaluation tools</td><td>QUAST [5] and BUSCO with a closely related lineage dataset [6]</td></tr><tr><td>Reference genome (optional)</td><td>FASTA of a close relative, plus feature file if available [5]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Linux workstation, server or Galaxy account</li>
+<li>Conda or container software for installing tools</li>
+<li>Multi-core CPU; RAM matched to genome size</li>
+<li>Disk space for reads and intermediate files</li>
+<li>Assembly graph viewer such as Bandage [2]</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Define the goal (draft or complete genome), estimate genome size and calculate depth = total read bases ÷ genome size [1].  (30 min)</li>
+<li>Record tool versions in a lab notebook, make one project folder per isolate, and keep the raw FASTQ files read-only. Verify file checksums.  (15 min)</li>
+<li>Inspect raw read quality with Falco or FastQC. Expect short-read quality to fall toward read ends; note adapters and unusual GC peaks [2].  (15–30 min)</li>
+<li>Trim paired reads with fastp: sliding window 4, mean quality 20 at both ends, discard reads shorter than 30 bp, and save the report [2].  (15–30 min)</li>
+<li>Long reads only: filter with Filtlong, keeping the best 90% (--keep_percent 90). Check that small plasmids are not being lost [1].  (30 min)</li>
+<li>Short-read route: run SPAdes with --isolate on high-coverage trimmed pairs. Set threads (-t) and the memory limit in GB (-m) to suit your computer [3].  (0.5–4 h)</li>
+<li>If using --careful to reduce small errors in a small genome, run it instead of --isolate; SPAdes does not allow both together [3].</li>
+<li>Long-read route: run Flye with --nano-hq for Guppy5+ or Q20 reads, --nano-raw for older reads, or --pacbio-hifi for HiFi [4].  (1–6 h)</li>
+<li>If memory is limiting, add --genome-size with --asm-coverage 40, so only the longest reads build the initial disjointigs [4].</li>
+<li>Read assembly_info.txt for contig length, coverage and circularity, and inspect the assembly graph for tangles or dead ends [2][4].  (30 min)</li>
+<li>Polish a Nanopore assembly with Medaka, choosing the model that matches the flow cell chemistry and basecaller [1].  (1–3 h)</li>
+<li>If Illumina reads exist, align each read file separately with all alignments reported, filter, and polish with Polypolish [1].  (1–2 h)</li>
+<li>Evaluate with QUAST: record contig number, total length, N50, L50 and GC content. By default, contigs under 500 bp are ignored [5].  (10 min)</li>
+<li>If a suitable reference exists, add -r to obtain NG50 and misassemblies; check flagged breakpoints because real structural differences also appear [5].  (10 min)</li>
+<li>Run BUSCO in genome mode with the closest lineage dataset and record complete, duplicated, fragmented and missing percentages [6].  (15–60 min)</li>
+<li>Map reads back and inspect suspicious regions in IGV. Screen for contamination: unexpected GC, coverage or duplicated genes [1][6].  (1–2 h)</li>
+<li>For a finished-grade genome, build a consensus of several long-read assemblies with Trycycler, then polish and curate manually [1].  (1 day)</li>
+<li>Archive the final FASTA, graph, QC reports, commands and versions. Report depth, tools, parameters and quality metrics with the genome.  (30 min)</li>
+</ol>
+<h2>Command reference</h2>
+<h3>Trim short reads (fastp; settings from [2])</h3>
+<p>fastp -i R1.fastq.gz -I R2.fastq.gz -o trim_R1.fastq.gz -O trim_R2.fastq.gz \
+  --cut_front --cut_tail --cut_window_size 4 --cut_mean_quality 20 \
+  --length_required 30 --html fastp.html --json fastp.json</p>
+<h3>Short-read assembly (SPAdes [3])</h3>
+<p>spades.py --isolate -1 trim_R1.fastq.gz -2 trim_R2.fastq.gz -t 16 -m 64 -o spades_out</p>
+<h3>Long-read filtering and assembly (Filtlong [1], Flye [4])</h3>
+<p>filtlong --keep_percent 90 ont.fastq.gz | gzip &gt; ont_filt.fastq.gz
+flye --nano-hq ont_filt.fastq.gz --out-dir flye_out --threads 16</p>
+<h3>Polishing (Medaka and Polypolish [1]; replace MODEL)</h3>
+<p># Medaka syntax: github.com/rrwick/Perfect-bacterial-genome-tutorial/wiki
+medaka_consensus -i ont_filt.fastq.gz -d flye_out/assembly.fasta -o medaka_out -t 16 -m MODEL
+
+# Polypolish syntax: github.com/rrwick/Polypolish/wiki/How-to-run-Polypolish
+cp medaka_out/consensus.fasta draft.fasta
+bwa index draft.fasta
+bwa mem -t 16 -a draft.fasta trim_R1.fastq.gz &gt; aln_1.sam
+bwa mem -t 16 -a draft.fasta trim_R2.fastq.gz &gt; aln_2.sam
+polypolish filter --in1 aln_1.sam --in2 aln_2.sam --out1 filt_1.sam --out2 filt_2.sam
+polypolish polish draft.fasta filt_1.sam filt_2.sam &gt; polished.fasta</p>
+<h3>Quality assessment (QUAST [5], BUSCO [6])</h3>
+<p>quast.py polished.fasta -r reference.fasta -o quast_out -t 16
+busco --list-datasets
+busco -i polished.fasta -m genome -l LINEAGE_DATASET -o busco_out -c 16
+# short-read route: use spades_out/contigs.fasta as input</p>
+<h2>Pause points</h2>
+<ul>
+<li>After read QC and trimming, the filtered FASTQ files can be stored and assembly run later.</li>
+<li>After assembly or each polishing round, save the FASTA file; every later step can restart from it.</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>A short-read bacterial assembly usually has tens of contigs or more. One MRSA training example gave 30 contigs totaling 2,911,349 bp against a 2,914,567 bp estimate [2].</li>
+<li>A deep long-read assembly can yield circular chromosome and plasmid contigs, but still needs checking for structural errors [1][4].</li>
+<li>Total length and GC content close to expectation, with high BUSCO completeness and low duplication for a pure isolate [2][6].</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Assemble a well-characterized strain or public dataset to test the pipeline [2]</li>
+<li>Include a sequencing negative control and check barcode leakage in multiplexed runs [1]</li>
+<li>Compare the unpolished and polished assemblies with the same metrics [1]</li>
+<li>Compare total length and GC content with a close reference [2]</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>Many short contigs</td><td>Low depth, poor quality or repeats</td><td>Check depth and trimming; add long reads [1][2]</td></tr><tr><td>Assembly much larger than expected</td><td>Contamination or mixed strains</td><td>Check GC, coverage and BUSCO duplication; re-streak isolate [6]</td></tr><tr><td>Small plasmid missing</td><td>Library prep or aggressive read filtering</td><td>Relax filtering; use short reads as a check [1]</td></tr><tr><td>Out of memory</td><td>Too much data for the computer</td><td>Subsample, use --asm-coverage in Flye, or use a larger server [3][4]</td></tr><tr><td>Many BUSCOs fragmented or missing</td><td>Base errors, gaps or distant lineage</td><td>Polish, and choose a closer lineage dataset [1][6]</td></tr><tr><td>High N50 but misassemblies</td><td>Wrongly joined repeats</td><td>Inspect read alignments; compare assemblers [1][5]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>Computational steps carry no chemical hazard; handle cultures and DNA extraction under the biosafety level assigned to the organism.</li>
+<li>Dispose of cultures, tips and extraction reagents as biohazard or chemical waste according to institutional rules.</li>
+<li>Remove human reads and follow data-use rules for any human-derived or restricted sequence data.</li>
+<li>Use ergonomic breaks during long curation sessions and back up data in two places.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Wick RR, Judd LM, Holt KE. Assembling the perfect bacterial genome using Oxford Nanopore and Illumina sequencing. PLoS Comput Biol. 2023;19(3):e1010905. doi:10.1371/journal.pcbi.1010905. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9980784" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC9980784</a></li><li>Sanders B, Batut B. Genome assembly of a bacterial genome (MRSA) sequenced using Illumina MiSeq data. Galaxy Training Materials. <a href="https://training.galaxyproject.org/topics/assembly/tutorials/mrsa-illumina/tutorial.html" rel="noopener">https://training.galaxyproject.org/topics/assembly/tutorials/mrsa-illumina/tutorial.html</a></li><li>SPAdes developers. SPAdes manual: running SPAdes. <a href="https://ablab.github.io/spades/running.html" rel="noopener">https://ablab.github.io/spades/running.html</a></li><li>Flye developers. Flye 2.9 manual: usage. <a href="https://gensoft.pasteur.fr/docs/Flye/2.9/USAGE.html" rel="noopener">https://gensoft.pasteur.fr/docs/Flye/2.9/USAGE.html</a></li><li>QUAST developers. QUAST 5.3.0 manual. <a href="https://quast.sourceforge.net/docs/manual.html" rel="noopener">https://quast.sourceforge.net/docs/manual.html</a></li><li>BUSCO developers. BUSCO user guide (version 6). <a href="https://busco.ezlab.org/busco_userguide" rel="noopener">https://busco.ezlab.org/busco_userguide</a></li></ol></main></body></html>

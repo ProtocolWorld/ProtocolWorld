@@ -8522,6 +8522,696 @@
       ],
       "word_file": "uploads/size-exclusion-chromatography.docx",
       "pptx_file": "uploads/size-exclusion-chromatography.pptx"
+    },
+    {
+      "title": "Paraffin Section Cutting and Deparaffinization",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-02",
+      "duration": "About 3–4 h",
+      "summary": "Workflow for cutting 4–5 µm paraffin ribbons on a rotary microtome, flotation, drying onto charged slides, and dewaxing and rehydration through xylene and graded ethanol, with troubleshooting.",
+      "keywords": "paraffin section cutting microtome deparaffinization dewaxing rehydration xylene ethanol histology FFPE slides",
+      "sources": [
+        {
+          "citation": "University of Auckland, Faculty of Medical and Health Sciences. Microtome sectioning of paraffin-embedded tissue block (histology guide).",
+          "link": "https://www.auckland.ac.nz/assets/fmhs/sms/anatomy/histology/Microtome-sectioning-of-paraffin-embedded-tissue-block.pdf"
+        },
+        {
+          "citation": "University of Basel, Biomedizin core facility. Histology guide: Paraffin methods.",
+          "link": "https://biomedizin.unibas.ch/fileadmin/user_upload/biomedizin/core_facilities/histology/Guides/Paraffin_methods.pdf"
+        },
+        {
+          "citation": "Leica Biosystems. Steps to better microtomy: flotation and section drying.",
+          "link": "https://www.leicabiosystems.com/knowledge-pathway/steps-to-better-microtomy-flotation-section-drying/"
+        },
+        {
+          "citation": "BD Biosciences. Protocol for paraffin sections (sectioning, deparaffinization and rehydration).",
+          "link": "https://www.bdbiosciences.com/en-us/resources/protocols/parafin-sections"
+        },
+        {
+          "citation": "University of St Andrews School of Medicine. SASoM Method 024: Dewaxing and rehydrating paraffin sections (v5).",
+          "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-024-Dewaxing-and-Rehydrating-Paraffin-Sections.pdf"
+        },
+        {
+          "citation": "Dowland S. Dewaxing and rehydration of paraffin sections for histology. protocols.io (2025).",
+          "link": "https://www.protocols.io/view/dewaxing-and-rehydration-of-paraffin-sections-for-d46f8zbn.html"
+        }
+      ],
+      "word_file": "uploads/paraffin-section-cutting-and-deparaffinization.docx",
+      "pptx_file": "uploads/paraffin-section-cutting-and-deparaffinization.pptx"
+    },
+    {
+      "title": "Transwell Migration Assay",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-02",
+      "duration": "About 2 days",
+      "summary": "Boyden-chamber Transwell migration and Matrigel invasion assay for adherent mammalian cells: 8 µm inserts, serum gradient, fixation, crystal violet staining, counting or acetic acid elution, controls and troubleshooting.",
+      "keywords": "transwell migration invasion assay boyden chamber chemotaxis matrigel crystal violet 8 µm insert cell culture",
+      "sources": [
+        {
+          "citation": "Pijuan J, et al. In vitro cell migration, invasion, and adhesion assays: from cell imaging to data analysis. Front Cell Dev Biol. 2019;7:107. doi:10.3389/fcell.2019.00107.",
+          "link": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2019.00107/full"
+        },
+        {
+          "citation": "Xu X, Liu J. Cell migration and invasion quantification assay with acetic acid-dependent elution of crystal violet. Corning Application Note CLS-AN-432 (2020).",
+          "link": "https://www.corning.com/catalog/cls/documents/application-notes/CLS-AN-432_DL1.pdf"
+        },
+        {
+          "citation": "Sigma-Aldrich (PromoCell protocol). The endothelial cell Transwell migration and invasion assay.",
+          "link": "https://www.sigmaaldrich.com/GB/en/technical-documents/protocol/cell-culture-and-cell-culture-analysis/cell-based-assays/endothelial-migration-invasion-assays"
+        },
+        {
+          "citation": "Xu M. Cell migration and invasion assays (Transwell protocol, April 2019). University of California San Francisco.",
+          "link": "https://pharm.ucsf.edu/sites/pharm.ucsf.edu/files/xinchen/media-browser/Cell%20Migration%20and%20Invasion%20Assays.pdf"
+        },
+        {
+          "citation": "Corning Life Sciences. Corning Transwell cell migration assay ultimate guide: from setup to analysis.",
+          "link": "https://www.corning.com/au/en/products/life-sciences/resources/stories/at-the-bench/corning-transwell-migration-assay-ultimate-guide-from-setup-to-analysis.html"
+        },
+        {
+          "citation": "Corning Life Sciences. Permeable supports selection guide CLS-CC-027 (formats, growth areas, pore sizes).",
+          "link": "https://www.corning.com/content/dam/corning/media/worldwide/cls/documents/selection-guides/CLS-CC-027.pdf"
+        }
+      ],
+      "word_file": "uploads/transwell-migration-assay.docx",
+      "pptx_file": "uploads/transwell-migration-assay.pptx"
+    },
+    {
+      "title": "Aspergillus Culture and Transformation",
+      "category": "Microbiology",
+      "organism": "Other Organisms",
+      "date": "2026-12-02",
+      "duration": "2 days + 3–4 days growth",
+      "summary": "Culture, storage and PEG-mediated protoplast transformation of Aspergillus nidulans: CM/MM media, conidia handling, enzyme protoplasting, sucrose cushion, PEG–CaCl₂ transformation and selection.",
+      "keywords": "Aspergillus nidulans culture conidia protoplast PEG transformation pyrG selection filamentous fungus",
+      "sources": [
+        {
+          "citation": "Kaminskyj S. Fundamentals of growth, storage, genetics and microscopy of Aspergillus nidulans. Fungal Genetics Newsletter 48 (2001).",
+          "link": "https://fgsc.net/fgn48/Kaminskyj.htm"
+        },
+        {
+          "citation": "Liu A, Denton J. Aspergillus nidulans protoplast isolation for transformation. protocols.io (2020), based on Szewczyk E, et al. Nat Protoc. 2006;1:3111–3120.",
+          "link": "https://www.protocols.io/view/aspergillus-nidulans-protoplast-isolation-for-tran-bhxrj7m6.html"
+        },
+        {
+          "citation": "Oakley B. Protoplasting Aspergillus with Vinoflow FCE. Posted to the Aspergillus community, Fungal Genetics Stock Center.",
+          "link": "https://www.fgsc.net/Aspergillus/Vinoflow_protoplasting.pdf"
+        },
+        {
+          "citation": "Fungal Genetics Stock Center, Aspergillus protocols. Aspergillus transformation for pyrG89 strains (May laboratory protocol).",
+          "link": "https://www.fgsc.net//Aspergillus/protocols/Transformation_for_PyrG89_Strains.pdf"
+        },
+        {
+          "citation": "Li D, et al. Methods for genetic transformation of filamentous fungi. Microb Cell Fact. 2017;16:168. doi:10.1186/s12934-017-0785-7.",
+          "link": "https://link.springer.com/article/10.1186/s12934-017-0785-7"
+        }
+      ],
+      "word_file": "uploads/aspergillus-culture-and-transformation.docx",
+      "pptx_file": "uploads/aspergillus-culture-and-transformation.pptx"
+    },
+    {
+      "title": "Complement Hemolysis Assay",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-03",
+      "duration": "About 5 h",
+      "summary": "Classical-pathway CH50 hemolytic assay with antibody-sensitized sheep red blood cells: VBS or HEPES buffer, SRBC sensitization, serum dilution series, absorbance reading, % lysis and CH50 calculation, controls and troubleshooting.",
+      "keywords": "complement CH50 hemolysis assay classical pathway sheep red blood cells hemolysin VBS HEPES serum lysis",
+      "sources": [
+        {
+          "citation": "Costabile M. Measuring the 50% haemolytic complement (CH50) activity of serum. J Vis Exp. 2010;(37):1923. doi:10.3791/1923.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3168207"
+        },
+        {
+          "citation": "Zelek WM. Measuring total classical pathway and activities of individual components of the mouse complement pathway. Bio-protocol. 2021;11(19):e4175. doi:10.21769/BioProtoc.4175.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8517650"
+        },
+        {
+          "citation": "Zelek WM, Harris CL, Morgan BP. Extracting the barbs from complement assays: identification and optimisation of a safe substitute for traditional buffers. Immunobiology. 2018;223(12):744–749. doi:10.1016/j.imbio.2018.07.016.",
+          "link": "https://orca.cardiff.ac.uk/113750/1/hepes%20paper%20TEXT_revised_06.07.18.pdf"
+        },
+        {
+          "citation": "University of California, Santa Barbara, Department of Molecular, Cellular, and Developmental Biology. Complement (C') assays: CH50 and AH50 (immunology methods).",
+          "link": "https://biosci.mcdb.ucsb.edu/immunology/Methods/Concept-complement-assays.htm"
+        }
+      ],
+      "word_file": "uploads/complement-hemolysis-assay.docx",
+      "pptx_file": "uploads/complement-hemolysis-assay.pptx"
+    },
+    {
+      "title": "DNA Ligation",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "30 min + 10 min to overnight",
+      "summary": "Setting up a T4 DNA ligase reaction for cloning: vector:insert molar-ratio calculation, 20 µL reaction on ice, cohesive- and blunt-end incubation, heat inactivation, transformation and a full set of background controls.",
+      "keywords": "DNA ligation T4 DNA ligase vector insert molar ratio cohesive blunt end cloning self-ligation transformation controls",
+      "sources": [
+        {
+          "citation": "New England Biolabs. Ligation protocol with T4 DNA ligase (NEB #M0202).",
+          "link": "https://www.neb.com/protocols/dna-ligation-with-t4-dna-ligase-m0202?pdf=true"
+        },
+        {
+          "citation": "Addgene. DNA ligation (plasmid protocols).",
+          "link": "https://www.addgene.org/plasmid-protocols/DNA-ligation/"
+        },
+        {
+          "citation": "QIAGEN. Ligation of DNA (Bench Guide, Handling DNA).",
+          "link": "https://www.qiagen.com/us/knowledge-and-support/knowledge-hub/bench-guide/dna/handling-dna/ligation-of-dna"
+        },
+        {
+          "citation": "Wiedmann M. Cloning of DNA fragments (Cornell University laboratory protocol, rev. 2012).",
+          "link": "https://confluence.cornell.edu/download/attachments/146903797/8.5.2-Cloning%20of%20DNA%20Fragments.pdf?api=v2"
+        },
+        {
+          "citation": "Arispe laboratory. Molecular biology protocol: ligations and vector:insert ratio (Northwestern University).",
+          "link": "https://www.labs.feinberg.northwestern.edu/arispe/docs/molecular/prot_molbiol_ligations_vector_insert_ratio_final.pdf"
+        }
+      ],
+      "word_file": "uploads/dna-ligation.docx",
+      "pptx_file": "uploads/dna-ligation.pptx"
+    },
+    {
+      "title": "Single-Cell Cloning by Limiting Dilution",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "3 h + 2–4 weeks growth",
+      "summary": "Deriving monoclonal lines from adherent mammalian cells by limiting dilution: dilution to 5 cells/mL, 96-well seeding, early imaging, 7–14 day growth, colony triage, expansion and clonality checks.",
+      "keywords": "limiting dilution single-cell cloning monoclonal cell line Poisson 96-well conditioned medium CRISPR stable pool",
+      "sources": [
+        {
+          "citation": "Addgene. Isolating a monoclonal cell population by limiting dilution (protocol).",
+          "link": "https://www.addgene.org/protocols/limiting-dilution"
+        },
+        {
+          "citation": "Ye M, Wilhelm M, Gentschev I, Szalay A. A modified limiting dilution method for monoclonal stable cell line selection using a real-time fluorescence imaging system. Methods Protoc. 2021;4(1):16. doi:10.3390/mps4010016.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7931037"
+        },
+        {
+          "citation": "Ammar AES. Single-cell cloning and its approaches. Front Cell Dev Biol. 2025;13:1678157. doi:10.3389/fcell.2025.1678157.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12738947"
+        },
+        {
+          "citation": "Integrated DNA Technologies. Isolating single-cell clones of CRISPR-Cas9-edited cells by limiting dilution (application note).",
+          "link": "https://sg.idtdna.com/page/?p=994"
+        }
+      ],
+      "word_file": "uploads/single-cell-cloning-by-limiting-dilution.docx",
+      "pptx_file": "uploads/single-cell-cloning-by-limiting-dilution.pptx"
+    },
+    {
+      "title": "Drosophila Ovary Dissection and Staining",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-03",
+      "duration": "2 days + 2–3 days fly fattening",
+      "summary": "Dissection of adult Drosophila ovaries and whole-mount staining: yeast fattening, dissection in Grace’s medium, 4% paraformaldehyde fixation, PBST washes, blocking, primary and secondary antibodies, DAPI and phalloidin, mounting and imaging.",
+      "keywords": "Drosophila ovary dissection immunostaining germarium egg chamber oogenesis germline stem cell phalloidin DAPI confocal",
+      "sources": [
+        {
+          "citation": "König A, Shcherbata HR. Visualization of adult stem cells within their niches using the Drosophila germline as a model system. Methods Mol Biol. 2013;1035: chapter 3. doi:10.1007/978-1-62703-508-8_3.",
+          "link": "https://pure.mpg.de/pubman/item/item_1481524_8/component/file_1849346/1481524.pdf"
+        },
+        {
+          "citation": "Tastan ÖY, Liu JL. Visualizing cytoophidia expression in Drosophila follicle cells via immunohistochemistry. Methods Mol Biol. 2015;1328: chapter 13. doi:10.1007/978-1-4939-2851-4_13.",
+          "link": "https://ora.ox.ac.uk/objects/uuid:ea3f7bc1-0939-474b-840c-f0bc2384ed2f/files/m23a306b1ffc792ae60acd5f7b7aa02be"
+        },
+        {
+          "citation": "Correa I, Wang M, Lee EH, Ruiz-Whalen DM, O’Reilly AM, Singh T. Protocol for evaluating autophagy using LysoTracker staining in the epithelial follicle stem cells of the Drosophila ovary. STAR Protoc. 2021;2(2):100592. doi:10.1016/j.xpro.2021.100592.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8209645"
+        },
+        {
+          "citation": "Nystul Lab, University of California, San Francisco. Ovary dissection and staining protocol (updated July 2024).",
+          "link": "https://nystullab.ucsf.edu/sites/g/files/tkssra4821/f/wysiwyg/Updated2024_Ovary_Staining_and_Immunofluorescence.docx"
+        },
+        {
+          "citation": "Lu W, Gelfand VI. Drosophila ovary extraction, fixation and immunostaining protocol. Bio-protocol Preprint; 2024 (bio-protocol.org/prep2742).",
+          "link": "https://bio-protocol.org/prep2742"
+        }
+      ],
+      "word_file": "uploads/drosophila-ovary-dissection-and-staining.docx",
+      "pptx_file": "uploads/drosophila-ovary-dissection-and-staining.pptx"
+    },
+    {
+      "title": "Variant Calling Pipeline",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "1–3 days compute per human genome",
+      "summary": "Germline SNP and indel calling with BWA-MEM and GATK4: alignment, duplicate marking, base recalibration, GVCF calling, joint genotyping, VQSR or hard filtering, annotation, and quality control, with a command reference.",
+      "keywords": "variant calling GATK HaplotypeCaller BWA-MEM VCF GVCF VQSR hard filtering SNP indel Ti/Tv whole genome exome bioinformatics",
+      "sources": [
+        {
+          "citation": "Van der Auwera GA, Carneiro MO, Hartl C, et al. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr Protoc Bioinformatics. 2013;43:11.10.1–11.10.33. doi:10.1002/0471250953.bi1110s43.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4243306"
+        },
+        {
+          "citation": "DePristo MA, Banks E, Poplin R, et al. A framework for variation discovery and genotyping using next-generation DNA sequencing data. Nat Genet. 2011;43(5):491–498. doi:10.1038/ng.806.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083463"
+        },
+        {
+          "citation": "New York University Gencore. Variant detection: whole genome sequencing (online tutorial).",
+          "link": "https://learn.gencore.bio.nyu.edu/variant_detection/wgs.html"
+        },
+        {
+          "citation": "NIH HPC (Biowulf). GATK germline short variant tutorial (online book).",
+          "link": "https://hpc.nih.gov/training/gatk_tutorial/workflow-overview.html"
+        },
+        {
+          "citation": "SIB Swiss Institute of Bioinformatics. NGS variant analysis training: filtering and evaluation.",
+          "link": "https://sib-swiss.github.io/NGS-variants-training/day2/filtering_evaluation"
+        },
+        {
+          "citation": "Carson AR, Smith EN, Matsui H, et al. Effective filtering strategies to improve data quality from population-based whole exome sequencing studies. BMC Bioinformatics. 2014;15:125. doi:10.1186/1471-2105-15-125.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4098776"
+        }
+      ],
+      "word_file": "uploads/variant-calling-pipeline.docx",
+      "pptx_file": "uploads/variant-calling-pipeline.pptx"
+    },
+    {
+      "title": "Histone Methyltransferase Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "1 day + 12 h to several weeks film exposure",
+      "summary": "Radiometric in vitro histone methyltransferase assay with [³H]SAM: 20 µL reactions on peptides, histones, or nucleosomes, P81 filter binding and scintillation counting, and SDS-PAGE fluorography, with controls and troubleshooting.",
+      "keywords": "histone methyltransferase HMT assay SAM tritium P81 filter binding fluorography nucleosomes chromatin epigenetics",
+      "sources": [
+        {
+          "citation": "Fingerman IM, Du HN, Briggs SD. In vitro histone methyltransferase assay. CSH Protoc. 2008;2008:pdb.prot4939. doi:10.1101/pdb.prot4939.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2743421"
+        },
+        {
+          "citation": "Jacob Y, Voigt P. In vitro assays to measure histone methyltransferase activity using different chromatin substrates. Methods Mol Biol. 2017;1675:345–360. doi:10.1007/978-1-4939-7318-7_20.",
+          "link": "https://www.pure.ed.ac.uk/ws/files/57525194/In_vitro_assays_AAM_Jacob_Voigt_Final_incl_figures.pdf"
+        },
+        {
+          "citation": "Yun M, Ruan C, Huh JW, Li B. Reconstitution of modified chromatin templates for in vitro functional assays. Methods Mol Biol. 2012;833:237–253. doi:10.1007/978-1-61779-477-3_15.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3749000"
+        },
+        {
+          "citation": "Sui P, Yu Y, Dong A. Histone methyltransferase assay in vitro. Bio-protocol. 2012;2(24):e311.",
+          "link": "https://en.bio-protocol.org/pdf/Bio-protocol311.pdf"
+        }
+      ],
+      "word_file": "uploads/histone-methyltransferase-assay.docx",
+      "pptx_file": "uploads/histone-methyltransferase-assay.pptx"
+    },
+    {
+      "title": "Ion-Exchange Chromatography",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "4–6 h (plus sample preparation)",
+      "summary": "Bind-and-elute anion-exchange purification of proteins on a 1 mL column: choosing exchanger and pH, buffer and sample preparation, loading, linear NaCl gradient, fraction analysis, cleaning and storage.",
+      "keywords": "ion exchange chromatography IEX anion cation Q SP DEAE CM salt gradient protein purification FPLC",
+      "sources": [
+        {
+          "citation": "Merck (Sigma-Aldrich). Ion exchange chromatography: separation. Protein purification technical article.",
+          "link": "https://www.sigmaaldrich.com/US/en/technical-documents/technical-article/protein-biology/protein-purification/iex-separation"
+        },
+        {
+          "citation": "Cytiva. HiTrap SP HP and Q HP, 1 mL and 5 mL: instructions.",
+          "link": "https://www.scientificlabs.co.uk/handlers/libraryFiles.ashx?filename=Manuals_1_17115101_A.pdf"
+        },
+        {
+          "citation": "Cytiva. Ion Exchange Sepharose Fast Flow ion exchange resins: data file.",
+          "link": "https://cdn.cytivalifesciences.com/api/public/content/digi-12944-original"
+        },
+        {
+          "citation": "Cummins PM, Dowling O, O'Connor BF. Ion-exchange chromatography: basic principles and application to the partial purification of soluble mammalian prolyl oligopeptidase. Methods Mol Biol. 2011;681:215–229.",
+          "link": "https://doras.dcu.ie/17809/1/IEC_Chapter%2711.pdf"
+        }
+      ],
+      "word_file": "uploads/ion-exchange-chromatography.docx",
+      "pptx_file": "uploads/ion-exchange-chromatography.pptx"
+    },
+    {
+      "title": "Cryosectioning of Tissue",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "1–4 days (fresh or fixed)",
+      "summary": "Freezing animal tissue in OCT (fresh or PFA-fixed and sucrose-protected) in chilled isopentane and cutting cryostat sections, with tissue-specific temperatures, mounting, storage and troubleshooting.",
+      "keywords": "cryosectioning cryostat frozen section OCT isopentane sucrose cryoprotection histology immunofluorescence",
+      "sources": [
+        {
+          "citation": "Sidney Kimmel Cancer Center, Thomas Jefferson University. Sample preparation: frozen embedding.",
+          "link": "https://www.jefferson.edu/content/dam/skcc/Sample%20prep-frozen%20embedding.pdf"
+        },
+        {
+          "citation": "NYU Langone Experimental Pathology Research Laboratory. Freezing and embedding tissue.",
+          "link": "https://med.nyu.edu/research/scientific-cores-shared-resources/sites/default/files/nyu-expath-freezing-and-embedding-tissue.pdf"
+        },
+        {
+          "citation": "Green TRF, Ortiz JB, Harrison JL, Lifshitz J, Rowe RK. Simultaneous cryosectioning of multiple rodent brains. J Vis Exp. 2018;(139):e58513. doi:10.3791/58513.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6235249"
+        },
+        {
+          "citation": "Unity Health Toronto. Methods and techniques for frozen tissue sections (modified from IHC World).",
+          "link": "https://research.unityhealth.to/wp-content/uploads/2017/05/Methods-and-Techniques-for-Frozen-Tissue-Sections.pdf"
+        },
+        {
+          "citation": "Peters S. A method for preparation of frozen sections. University of Basel histology core guide.",
+          "link": "https://biomedizin.unibas.ch/fileadmin/user_upload/biomedizin/core_facilities/histology/Guides/Frozen_Section_Methods.pdf"
+        },
+        {
+          "citation": "Northwestern University Mouse Histology and Phenotyping Laboratory. Tissue freezing methods for cryostat sectioning. 2011.",
+          "link": "https://www.feinberg.northwestern.edu/sites/mhpl/docs/tissue-freezing-presentation-5-26-20111.pdf"
+        }
+      ],
+      "word_file": "uploads/cryosectioning-of-tissue.docx",
+      "pptx_file": "uploads/cryosectioning-of-tissue.pptx"
+    },
+    {
+      "title": "Matrigel Invasion Assay",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-03",
+      "duration": "2–3 days",
+      "summary": "Matrigel-coated 24-well insert invasion assay for mammalian cells: coating, serum-free seeding, chemoattractant gradient, fixation and crystal violet staining, counting or dye elution, and percent invasion with uncoated controls.",
+      "keywords": "Matrigel invasion assay Transwell Boyden chamber 8 µm crystal violet metastasis percent invasion",
+      "sources": [
+        {
+          "citation": "Corning Life Sciences. Cell invasion assay protocol (DL 031).",
+          "link": "https://www.corning.com/catalog/cls/documents/protocols/protocol_DL_031_Cell_Invasion_Assay.pdf"
+        },
+        {
+          "citation": "Corning Life Sciences. Frequently asked questions: Corning BioCoat Matrigel invasion chambers (DL-AC-009).",
+          "link": "https://www.corning.com/catalog/cls/documents/faqs/faq_DL_AC_009_BioCoat_Matrigel__Invasion_Chambers.pdf"
+        },
+        {
+          "citation": "Xu M. Transwell assay protocol. University of California, San Francisco (X. Chen laboratory); 2019.",
+          "link": "https://pharm.ucsf.edu/sites/pharm.ucsf.edu/files/xinchen/media-browser/Cell%20Migration%20and%20Invasion%20Assays.pdf"
+        },
+        {
+          "citation": "Bissell Laboratory, Lawrence Berkeley National Laboratory. Invasion assay (Boyden chamber) protocol.",
+          "link": "https://www2.lbl.gov/LBL-Programs/lifesciences/BissellLab/labprotocols/invasionassay.htm"
+        },
+        {
+          "citation": "Xu X, Liu J. Cell migration and invasion quantification assay with acetic acid-dependent elution of crystal violet. Corning application note CLS-AN-432 REV1; 2020.",
+          "link": "https://www.corning.com/catalog/cls/documents/application-notes/CLS-AN-432_DL1.pdf"
+        },
+        {
+          "citation": "Corning Life Sciences. Corning Matrigel matrix coating of Transwell inserts protocol (CLS-AN-520); 2019.",
+          "link": "https://www.corning.com/content/dam/corning/catalog/cls/documents/application-notes/CLS-AN-520.pdf"
+        }
+      ],
+      "word_file": "uploads/matrigel-invasion-assay.docx",
+      "pptx_file": "uploads/matrigel-invasion-assay.pptx"
+    },
+    {
+      "title": "Drosophila Larval Brain Dissection",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-03",
+      "duration": "About 2 days (dissection 30–60 min)",
+      "summary": "Dissection of the third-instar larval central nervous system in cold PBS, PFA fixation, optional brief freeze, immunostaining and bridge mounting for confocal imaging.",
+      "keywords": "Drosophila larval brain dissection third instar CNS ventral nerve cord immunostaining PFA fixation mounting neuroblasts confocal",
+      "sources": [
+        {
+          "citation": "Janelia Research Campus, FlyLight Project Team. FlyLight protocol: dissection and 4% PFA fixation for larval Drosophila CNS (version 2019-08-12).",
+          "link": "https://www.janelia.org/sites/default/files/Project%20Teams/Fly%20Light/FL%20Protocol%20-%20Larval%20Dissection%20and%204%25%20PFA%20Fixation%2020190812.pdf"
+        },
+        {
+          "citation": "Morante J, Desplan C. Dissection and staining of Drosophila optic lobes at different stages of development. Cold Spring Harb Protoc. 2011;2011(6):652–656. doi:10.1101/pdb.prot5629.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3561469"
+        },
+        {
+          "citation": "Thapa A, Sullivan SM, Nguyen MQ, et al. Brief freezing steps lead to robust immunofluorescence in the Drosophila nervous system. BioTechniques. 2019;67(6):299–305. doi:10.2144/btn-2018-0067.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7031821/"
+        },
+        {
+          "citation": "Hafer N, Schedl P. Dissection of larval CNS in Drosophila melanogaster. J Vis Exp. 2006;(1):85. doi:10.3791/85.",
+          "link": "https://schedllab.scholar.princeton.edu/publications/dissection-larval-cns-drosophila-melanogaster"
+        }
+      ],
+      "word_file": "uploads/drosophila-larval-brain-dissection.docx",
+      "pptx_file": "uploads/drosophila-larval-brain-dissection.pptx"
+    },
+    {
+      "title": "Genome Assembly Basics",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "About 1–2 days (mostly computing)",
+      "summary": "Workflow for de novo assembly of a small (bacterial) genome from short or long reads: read QC, SPAdes or Flye, polishing, and quality assessment with QUAST and BUSCO.",
+      "keywords": "genome assembly de novo SPAdes Flye Nanopore Illumina fastp Filtlong Medaka Polypolish QUAST BUSCO N50",
+      "sources": [
+        {
+          "citation": "Wick RR, Judd LM, Holt KE. Assembling the perfect bacterial genome using Oxford Nanopore and Illumina sequencing. PLoS Comput Biol. 2023;19(3):e1010905. doi:10.1371/journal.pcbi.1010905.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9980784"
+        },
+        {
+          "citation": "Sanders B, Batut B. Genome assembly of a bacterial genome (MRSA) sequenced using Illumina MiSeq data. Galaxy Training Materials.",
+          "link": "https://training.galaxyproject.org/topics/assembly/tutorials/mrsa-illumina/tutorial.html"
+        },
+        {
+          "citation": "SPAdes developers. SPAdes manual: running SPAdes.",
+          "link": "https://ablab.github.io/spades/running.html"
+        },
+        {
+          "citation": "Flye developers. Flye 2.9 manual: usage.",
+          "link": "https://gensoft.pasteur.fr/docs/Flye/2.9/USAGE.html"
+        },
+        {
+          "citation": "QUAST developers. QUAST 5.3.0 manual.",
+          "link": "https://quast.sourceforge.net/docs/manual.html"
+        },
+        {
+          "citation": "BUSCO developers. BUSCO user guide (version 6).",
+          "link": "https://busco.ezlab.org/busco_userguide"
+        }
+      ],
+      "word_file": "uploads/genome-assembly-basics.docx",
+      "pptx_file": "uploads/genome-assembly-basics.pptx"
+    },
+    {
+      "title": "Site-Directed Mutagenesis",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "About 1.5 days (≈ 5 h hands-on, overnight growth)",
+      "summary": "Introduce a point mutation, insertion or deletion into a plasmid by whole-plasmid PCR with mutagenic primers, DpnI removal of the methylated template, transformation and sequence confirmation.",
+      "keywords": "site-directed mutagenesis QuikChange PfuUltra DpnI mutagenic primers plasmid PCR point mutation transformation sequencing",
+      "sources": [
+        {
+          "citation": "Agilent Technologies. QuikChange II XL Site-Directed Mutagenesis Kit instruction manual (rev. B).",
+          "link": "https://www.agilent.com/Library/usermanuals/Public/200521.pdf"
+        },
+        {
+          "citation": "Zheng L, Baumann U, Reymond JL. An efficient one-step site-directed and site-saturation mutagenesis protocol. Nucleic Acids Res. 2004;32(14):e115. doi:10.1093/nar/gnh110.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC514394"
+        },
+        {
+          "citation": "Stanford University (Loening laboratory web page). Site-directed mutagenesis protocol (PDF).",
+          "link": "https://web.stanford.edu/%7Eloening/protocols/Site_Directed_Mutagenesis.pdf"
+        },
+        {
+          "citation": "Varela-Castillo P, Razavi A, Zhao C, Geng MM, Nour A, Yang XJ. Efficient and fast site-directed mutagenesis via partially or completely overlapping primer pairs. Bio-protocol. 2026;16(16):e5792. doi:10.21769/BioProtoc.5792.",
+          "link": "https://bio-protocol.org/e5792"
+        }
+      ],
+      "word_file": "uploads/site-directed-mutagenesis.docx",
+      "pptx_file": "uploads/site-directed-mutagenesis.pptx"
+    },
+    {
+      "title": "T7 Endonuclease I Mismatch Assay",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "About 5 h (PCR 1.5 h, annealing 1 h, digestion and gel 1.5 h)",
+      "summary": "Estimate genome-editing indel frequency by PCR of the target site, heteroduplex formation, T7 endonuclease I digestion and gel quantification, with the assay's limits.",
+      "keywords": "T7 endonuclease I T7E1 mismatch assay CRISPR indel detection heteroduplex genome editing efficiency gel densitometry",
+      "sources": [
+        {
+          "citation": "New England Biolabs. T7 Endonuclease I-based mutation detection with the EnGen Mutation Detection Kit (NEB #E3321). Protocol, 2016.",
+          "link": "https://www.neb.com/protocols/2016/03/17/t7-endonuclease-i-mutation-detection-with-the-engen-mutation-detection-kit-e3321"
+        },
+        {
+          "citation": "Sentmanat MF, Peters ST, Florian CP, Connelly JP, Pruett-Miller SM. A survey of validation strategies for CRISPR-Cas9 editing. Sci Rep. 2018. doi:10.1038/s41598-018-19441-8.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772360"
+        },
+        {
+          "citation": "Vouillot L, Thélie A, Pollet N. Comparison of T7E1 and Surveyor mismatch cleavage assays to detect mutations triggered by engineered nucleases. G3 (Bethesda). 2015;5(3):407–415. doi:10.1534/g3.114.015834.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4349094"
+        },
+        {
+          "citation": "STEMCELL Technologies. Evaluation of genome editing (technical bulletin TB27126).",
+          "link": "https://www.stemcell.com/media/files/techbulletin/TB27126-Evaluation_of_Genome_Editing.pdf"
+        }
+      ],
+      "word_file": "uploads/t7-endonuclease-i-mismatch-assay.docx",
+      "pptx_file": "uploads/t7-endonuclease-i-mismatch-assay.pptx"
+    },
+    {
+      "title": "Affinity Chromatography with Antibody Resins",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-03",
+      "duration": "About 1 day (≈ 4 h column work, then buffer exchange)",
+      "summary": "Purify IgG from serum, ascites or culture supernatant on Protein A or Protein G resin: bind, wash, low-pH elution, neutralization, buffer exchange and column storage.",
+      "keywords": "affinity chromatography Protein A Protein G antibody purification IgG resin elution neutralization dialysis",
+      "sources": [
+        {
+          "citation": "Protein A and Protein G purification of antibodies. Cold Spring Harb Protoc. 2019;2019(1):pdb.prot099143 (Antibodies collection, ed. Greenfield EA).",
+          "link": "https://cshprotocols.cshlp.org/content/2019/1/pdb.prot099143.long"
+        },
+        {
+          "citation": "Addgene. Affinity purification of recombinant antibodies with Protein A or Protein G (protocol, updated February 7, 2022).",
+          "link": "https://www.addgene.org/protocols/affinity-purification-recombinant-antibodies"
+        },
+        {
+          "citation": "Sigma-Aldrich (Merck). Antibody purification: Protein A, G and L affinity chromatography (technical protocol).",
+          "link": "https://b2b.sigmaaldrich.com/technical-documents/protocol/protein-biology/protein-pulldown/antibody-purification"
+        }
+      ],
+      "word_file": "uploads/affinity-chromatography-with-antibody-resins.docx",
+      "pptx_file": "uploads/affinity-chromatography-with-antibody-resins.pptx"
+    },
+    {
+      "title": "Apoptosis Detection by Annexin V Staining",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-04",
+      "duration": "About 1.5 h (plus 4–6 h induction)",
+      "summary": "Quantify viable, early apoptotic and late apoptotic or necrotic mammalian cells by FITC annexin V and propidium iodide double staining and flow cytometry, with compensation and positive controls.",
+      "keywords": "apoptosis annexin V FITC propidium iodide phosphatidylserine flow cytometry cell death camptothecin",
+      "sources": [
+        {
+          "citation": "Vermes I, Haanen C, Steffens-Nakken H, Reutelingsperger C. A novel assay for apoptosis: flow cytometric detection of phosphatidylserine expression on early apoptotic cells using fluorescein labelled Annexin V. J Immunol Methods. 1995;184(1):39–51. doi:10.1016/0022-1759(95)00072-I (abstract record).",
+          "link": "https://research.utwente.nl/en/publications/a-novel-assay-for-apoptosis-flow-cytometric-detection-of-phosphat/"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Annexin V staining for flow cytometry (BestProtocols web page).",
+          "link": "https://www.thermofisher.com/tr/en/home/references/protocols/cell-and-tissue-analysis/protocols/annexin-v-staining-flow-cytometry.html"
+        },
+        {
+          "citation": "Institut Pasteur, CRT-TC cytometry platform. Apoptosis: annexin V protocol (PDF).",
+          "link": "https://research.pasteur.fr/wp-content/uploads/2021/06/research_pasteur-cytometry-protocols-apoptosis-annexinv-vf.pdf"
+        },
+        {
+          "citation": "R&D Systems. Protocol: annexin V and PI staining by flow cytometry (web page).",
+          "link": "https://www.rndsystems.com/resources/protocols/annexin-v-and-pi-staining-flow-cytometry"
+        },
+        {
+          "citation": "Abcam. Annexin V-FITC staining for detecting apoptosis (web protocol).",
+          "link": "https://www.abcam.com/en-us/technical-resources/protocols/annexin-v-for-apoptosis"
+        }
+      ],
+      "word_file": "uploads/apoptosis-detection-by-annexin-v-staining.docx",
+      "pptx_file": "uploads/apoptosis-detection-by-annexin-v-staining.pptx"
+    },
+    {
+      "title": "Drosophila Salivary Gland Polytene Squash",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-04",
+      "duration": "About 1 h for orcein squashes (plus 5–7 days to raise larvae)",
+      "summary": "Dissect third instar larval salivary glands and squash polytene chromosomes, with lacto-aceto-orcein staining for banding or formaldehyde–acetic acid fixation and freeze-cracking for immunostaining.",
+      "keywords": "Drosophila polytene chromosomes salivary gland squash orcein immunostaining larvae puffs bands",
+      "sources": [
+        {
+          "citation": "Cai W, Jin Y, Girton J, Johansen J, Johansen KM. Preparation of Drosophila polytene chromosome squashes for antibody labeling. J Vis Exp. 2010;(36):1748. doi:10.3791/1748.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2818712"
+        },
+        {
+          "citation": "Kuhn TM, Little SC, Capelson M. Preparation of Drosophila polytene chromosomes, followed by immunofluorescence analysis of chromatin structure by multi-fluorescence correlations. Bio-protocol. 2020;10(13):e3673. doi:10.21769/BioProtoc.3673.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7842822"
+        },
+        {
+          "citation": "Johansen KM, Cai W, Deng H, Bao X, Zhang W, Girton J, Johansen J. Polytene chromosome squash methods for studying transcription and epigenetic chromatin modification in Drosophila using antibodies. Methods. 2009;48(4):387–397. doi:10.1016/j.ymeth.2009.02.019.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2821744"
+        },
+        {
+          "citation": "Polytene chromosomes and chromosome puffing (teaching laboratory protocol modified from J. Holden; University of California, Riverside).",
+          "link": "https://faculty.ucr.edu/~insects/pages/teachingresources/laboratory/roberts/polytene.html"
+        }
+      ],
+      "word_file": "uploads/drosophila-salivary-gland-polytene-squash.docx",
+      "pptx_file": "uploads/drosophila-salivary-gland-polytene-squash.pptx"
+    },
+    {
+      "title": "TIDE and ICE Analysis of Editing Efficiency",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-04",
+      "duration": "About 6 h hands-on, plus 1–2 days for Sanger sequencing",
+      "summary": "Estimate CRISPR-Cas9 indel frequency and spectrum from Sanger traces of an edited pool and a control, using the TIDE and ICE web tools, with amplicon design, PCR, sequencing and quality thresholds.",
+      "keywords": "TIDE ICE CRISPR Cas9 indel editing efficiency Sanger sequencing trace decomposition knockout score",
+      "sources": [
+        {
+          "citation": "Brinkman EK, Chen T, Amendola M, van Steensel B. Easy quantitative assessment of genome editing by sequence trace decomposition. Nucleic Acids Res. 2014;42(22):e168. doi:10.1093/nar/gku936.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267669"
+        },
+        {
+          "citation": "Conant D, Hsiau T, Rossi N, et al. Inference of CRISPR edits from Sanger trace data. CRISPR J. 2022;5(1):123–130. doi:10.1089/crispr.2021.0113. (Method details read in the bioRxiv preprint, doi:10.1101/251082.)",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/35119294/"
+        },
+        {
+          "citation": "Brinkman EK, van Steensel B. Rapid quantitative evaluation of CRISPR genome editing by TIDE and TIDER. In: Luo Y, editor. CRISPR Gene Editing. Methods in Molecular Biology, vol 1961. New York: Humana Press; 2019. p. 29–44. doi:10.1007/978-1-4939-9170-9_3.",
+          "link": "https://link.springer.com/protocol/10.1007/978-1-4939-9170-9_3"
+        },
+        {
+          "citation": "Roginsky J. Analyzing CRISPR editing results with ICE from Synthego. Addgene Blog. May 8, 2018.",
+          "link": "https://blog.addgene.org/analyzing-crispr-editing-results-with-ice-from-synthego"
+        }
+      ],
+      "word_file": "uploads/tide-and-ice-analysis-of-editing-efficiency.docx",
+      "pptx_file": "uploads/tide-and-ice-analysis-of-editing-efficiency.pptx"
+    },
+    {
+      "title": "Two-Dimensional Gel Electrophoresis",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-04",
+      "duration": "About 2–3 days",
+      "summary": "Separate a complex protein lysate by isoelectric point on IPG strips and then by size on SDS-PAGE, including lysis, rehydration, focusing program, equilibration, second dimension and staining.",
+      "keywords": "2D-PAGE two-dimensional gel electrophoresis isoelectric focusing IPG strip proteomics SDS-PAGE equilibration",
+      "sources": [
+        {
+          "citation": "Harper S, Mozdzanowski J, Speicher D. Comparing complex protein samples using two-dimensional polyacrylamide gels. Curr Protoc Protein Sci. 2019;96(1):e87. doi:10.1002/cpps.87.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6579672"
+        },
+        {
+          "citation": "Görg A, Klaus A, Lück C, Weiland F, Weiss W. Two-dimensional electrophoresis with immobilized pH gradients for proteome analysis: a laboratory manual. Technische Universität München; 2007.",
+          "link": "https://webarchiv.it.ls.tum.de/proteomik.wzw.tum.de/fileadmin/documents/2D_Manual-Gorg_2007-short.pdf"
+        },
+        {
+          "citation": "GE Healthcare. 2-D Electrophoresis: Principles and Methods. Handbook 80-6429-60AC. 2004.",
+          "link": "https://www.birmingham.ac.uk/Documents/college-les/biosciences/genomics-lab/2DElectrophoresis.pdf"
+        }
+      ],
+      "word_file": "uploads/two-dimensional-gel-electrophoresis.docx",
+      "pptx_file": "uploads/two-dimensional-gel-electrophoresis.pptx"
+    },
+    {
+      "title": "Immunohistochemistry (IHC)",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-04",
+      "duration": "About 1.5 days",
+      "summary": "Detect a protein in formalin-fixed paraffin-embedded tissue sections with antigen retrieval, peroxidase and serum blocking, primary and biotinylated secondary antibodies, ABC reagent, DAB development and hematoxylin counterstain.",
+      "keywords": "immunohistochemistry IHC FFPE DAB antigen retrieval paraffin sections ABC hematoxylin antibody staining",
+      "sources": [
+        {
+          "citation": "eBioscience (Thermo Fisher Scientific). IHC/ICC BestProtocols: Immunohistochemical staining of formalin-fixed paraffin-embedded tissues. Revised October 5, 2010.",
+          "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/ihc-staining-of-formalin-fixed-paraffin-embedded-tissues.pdf"
+        },
+        {
+          "citation": "Center for Organogenesis, Regeneration and Trauma (CORT), UT Southwestern Medical Center. Immunohistochemistry (laboratory protocol).",
+          "link": "https://www.utsouthwestern.edu/research/cort/research-projects-support/protocols/immunohistochemistry.html"
+        },
+        {
+          "citation": "Chi V, Chandy George K. Immunohistochemistry: paraffin sections using the Vectastain ABC kit from Vector Labs. J Vis Exp. 2007;(8):308. doi:10.3791/308.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2562491"
+        }
+      ],
+      "word_file": "uploads/immunohistochemistry-ihc.docx",
+      "pptx_file": "uploads/immunohistochemistry-ihc.pptx"
     }
   ]
 }
