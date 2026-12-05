@@ -1864,13 +1864,13 @@
   {
    "title": "Inverse PCR",
    "category": "Molecular Biology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Genotyping PCR of Edited Clones",
    "category": "Cloning & CRISPR",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
@@ -1894,7 +1894,7 @@
   {
    "title": "Bacterial Growth Under Stress Conditions",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "staged",
    "organism": "E. coli & Bacteria"
   },
   {

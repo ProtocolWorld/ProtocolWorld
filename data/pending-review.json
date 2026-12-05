@@ -467,6 +467,104 @@
       "word_file": "uploads/antibody-purification-with-protein-a-g.docx",
       "pptx_file": "uploads/antibody-purification-with-protein-a-g.pptx",
       "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Inverse PCR",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 1.5 days",
+      "summary": "Amplify unknown DNA flanking a known sequence: restriction digest, dilute self-ligation into circles, outward-facing primers, PCR and sequencing of the junction.",
+      "keywords": "inverse PCR flanking sequence restriction digest self-ligation circularization insertion site mapping outward primers",
+      "sources": [
+        {
+          "citation": "Ochman H, Gerber AS, Hartl DL. Genetic applications of an inverse polymerase chain reaction. Genetics. 1988;120(3):621–623. doi:10.1093/genetics/120.3.621.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1203539"
+        },
+        {
+          "citation": "Triglia T, Peterson MG, Kemp DJ. A procedure for in vitro amplification of DNA segments that lie outside the boundaries of known sequences. Nucleic Acids Res. 1988;16(16):8186. doi:10.1093/nar/16.16.8186.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC338531"
+        },
+        {
+          "citation": "Berkeley Drosophila Genome Project. Inverse PCR protocol (quick genomic DNA prep, digestion, ligation and PCR).",
+          "link": "https://fruitfly.org/about/methods/inverse.pcr.html"
+        },
+        {
+          "citation": "Roth Laboratory, UC Davis. DNA reaction: inverse PCR (protocol R14).",
+          "link": "https://rothlab.ucdavis.edu/protocols/R14.shtml"
+        },
+        {
+          "citation": "Potter CJ, Luo L. Splinkerette PCR for mapping transposable elements in Drosophila. PLoS ONE. 2010;5(4):e10168. doi:10.1371/journal.pone.0010168.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2854151"
+        }
+      ],
+      "word_file": "uploads/inverse-pcr.docx",
+      "pptx_file": "uploads/inverse-pcr.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Genotyping PCR of Edited Clones",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 1 day",
+      "summary": "Genotype CRISPR-edited clones: lysate PCR across the target site, gel classification, Sanger sequencing and trace decomposition to call homozygous, heterozygous and mixed clones.",
+      "keywords": "genotyping PCR CRISPR edited clones lysate PCR Sanger TIDE homozygous heterozygous deletion knock-in",
+      "sources": [
+        {
+          "citation": "Skarnes WC, Pellegrino E, Kendra A. JAX_DPC: Genotyping and selection of whole-gene knockout (KO) and critical exon (CE) deletion edited clones. protocols.io. 2025.",
+          "link": "https://www.protocols.io/view/jax-dpc-genotyping-and-selection-of-whole-gene-kno-dyt97wr6.html"
+        },
+        {
+          "citation": "Brinkman EK, van Steensel B. Rapid quantitative evaluation of CRISPR genome editing by TIDE and TIDER. In: Luo Y, ed. CRISPR Gene Editing: Methods and Protocols. Methods Mol Biol. 2019;1961:29–44.",
+          "link": "https://link.springer.com/content/pdf/10.1007/978-1-4939-9170-9_3.pdf"
+        },
+        {
+          "citation": "Narina S, Connelly JP, Pruett-Miller SM. High-throughput analysis of CRISPR-Cas9 editing outcomes in cell and animal models. Methods Mol Biol. 2023;2631:155–182. doi:10.1007/978-1-0716-2990-1_6.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10427880"
+        },
+        {
+          "citation": "Addgene. CRISPR 101: Validating your genome edit.",
+          "link": "https://blog.addgene.org/crispr-101-validating-your-genome-edit"
+        },
+        {
+          "citation": "STEMCELL Technologies. Evaluation of genome editing (technical bulletin).",
+          "link": "https://www.stemcell.com/technical-resources/educational-materials/mini-reviews-and-technical-bulletins/evaluation-of-genome-editing.html"
+        }
+      ],
+      "word_file": "uploads/genotyping-pcr-of-edited-clones.docx",
+      "pptx_file": "uploads/genotyping-pcr-of-edited-clones.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Bacterial Growth Under Stress Conditions",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-05",
+      "duration": "About 2 days",
+      "summary": "Measure E. coli growth curves under osmotic, oxidative, pH or temperature stress in a 96-well plate reader, with well-specific blanking and growth rate and lag analysis.",
+      "keywords": "bacterial growth stress E. coli plate reader NaCl hydrogen peroxide growth rate lag OD600",
+      "sources": [
+        {
+          "citation": "Atolia E, Cesar S, Arjes HA, et al. Environmental and physiological factors affecting high-throughput measurements of bacterial growth. mBio. 2020;11(5):e01378-20. doi:10.1128/mBio.01378-20.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587430"
+        },
+        {
+          "citation": "Zhu M, Dai X. High salt cross-protects Escherichia coli from antibiotic treatment through increasing efflux pump expression. mSphere. 2018;3(2):e00095-18. doi:10.1128/mSphere.00095-18.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5909119"
+        },
+        {
+          "citation": "Li X, Imlay JA. Improved measurements of scant hydrogen peroxide enable experiments that define its threshold of toxicity for Escherichia coli. Free Radic Biol Med. 2018;120:217–227. doi:10.1016/j.freeradbiomed.2018.03.025.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940505"
+        },
+        {
+          "citation": "Zurbruegg M. Understanding and utilising bacterial growth rate changes at high external osmolarities. PhD thesis, University of Edinburgh; 2024.",
+          "link": "https://era.ed.ac.uk/bitstreams/3e04a087-c860-4ba7-8329-066947d4255b/download"
+        }
+      ],
+      "word_file": "uploads/bacterial-growth-under-stress-conditions.docx",
+      "pptx_file": "uploads/bacterial-growth-under-stress-conditions.pptx",
+      "staged_dir": "review/2026-12-05/"
     }
   ]
 }
