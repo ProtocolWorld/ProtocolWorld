@@ -1,378 +1,472 @@
 {
- "pending": [
-  {
-   "title": "In-Gel Digestion for Mass Spectrometry",
-   "category": "Protein Analysis",
-   "organism": "General Lab Methods",
-   "date": "2026-12-05",
-   "duration": "About 4–6 h plus overnight digestion",
-   "summary": "Prepare tryptic peptides from stained polyacrylamide gel bands: destaining, DTT reduction, iodoacetamide alkylation, cold trypsin uptake, overnight digestion and peptide extraction for MALDI or LC-MS/MS.",
-   "keywords": "in-gel digestion trypsin mass spectrometry proteomics LC-MS/MS MALDI destaining alkylation peptide extraction",
-   "sources": [
+  "pending": [
     {
-     "citation": "Shevchenko A, Tomas H, Havliš J, Olsen JV, Mann M. In-gel digestion for mass spectrometric characterization of proteins and proteomes. Nat Protoc. 2006;1(6):2856–2860. doi:10.1038/nprot.2006.468.",
-     "link": "https://www.doi.org/10.1038/NPROT.2006.468"
+      "title": "In-Gel Digestion for Mass Spectrometry",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 4–6 h plus overnight digestion",
+      "summary": "Prepare tryptic peptides from stained polyacrylamide gel bands: destaining, DTT reduction, iodoacetamide alkylation, cold trypsin uptake, overnight digestion and peptide extraction for MALDI or LC-MS/MS.",
+      "keywords": "in-gel digestion trypsin mass spectrometry proteomics LC-MS/MS MALDI destaining alkylation peptide extraction",
+      "sources": [
+        {
+          "citation": "Shevchenko A, Tomas H, Havliš J, Olsen JV, Mann M. In-gel digestion for mass spectrometric characterization of proteins and proteomes. Nat Protoc. 2006;1(6):2856–2860. doi:10.1038/nprot.2006.468.",
+          "link": "https://www.doi.org/10.1038/NPROT.2006.468"
+        },
+        {
+          "citation": "University of Washington Proteomics Resource (UWPR). In-gel digestion protocol.",
+          "link": "https://proteomicsresource.washington.edu/resources/protocols/ingeldigestion/"
+        },
+        {
+          "citation": "University of Guelph Advanced Analysis Centre. In-gel digestion protocol (PDF).",
+          "link": "https://www.uoguelph.ca/aac/system/files/Protocol_In-Gel%20Digest.pdf"
+        }
+      ],
+      "word_file": "uploads/in-gel-digestion-for-mass-spectrometry.docx",
+      "pptx_file": "uploads/in-gel-digestion-for-mass-spectrometry.pptx",
+      "staged_dir": "review/2026-12-05/"
     },
     {
-     "citation": "University of Washington Proteomics Resource (UWPR). In-gel digestion protocol.",
-     "link": "https://proteomicsresource.washington.edu/resources/protocols/ingeldigestion/"
+      "title": "TUNEL Assay for Apoptosis",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 4 h (cultured cells) to 5–6 h (paraffin sections)",
+      "summary": "Detect apoptosis-associated DNA breaks in cultured cells and paraffin sections by fluorescent TUNEL labeling, with DNase I and no-TdT controls, counterstaining and a flow cytometry variant.",
+      "keywords": "TUNEL apoptosis TdT dUTP DNA fragmentation fluorescence microscopy paraffin sections DNase I control",
+      "sources": [
+        {
+          "citation": "Promega Corporation. DeadEnd Fluorometric TUNEL System technical bulletin.",
+          "link": "https://www.promega.com/~/media/files/resources/protocols/technical%20bulletins/0/deadend%20fluorometric%20tunel%20system%20protocol.pdf"
+        },
+        {
+          "citation": "Roche Applied Science. In Situ Cell Death Detection Kit, TMR red (Cat. No. 12 156 792 910), instruction manual.",
+          "link": "https://elabdoc-prod.roche.com/LifeScience/Document/6ce618d6-abf3-e311-98a1-00215a9b0ba8"
+        },
+        {
+          "citation": "Darzynkiewicz Z, Galkowski D, Zhao H. Analysis of apoptosis by cytometry using TUNEL assay. Methods. 2008;44(3):250–254. doi:10.1016/j.ymeth.2007.11.008.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2295206"
+        }
+      ],
+      "word_file": "uploads/tunel-assay-for-apoptosis.docx",
+      "pptx_file": "uploads/tunel-assay-for-apoptosis.pptx",
+      "staged_dir": "review/2026-12-05/"
     },
     {
-     "citation": "University of Guelph Advanced Analysis Centre. In-gel digestion protocol (PDF).",
-     "link": "https://www.uoguelph.ca/aac/system/files/Protocol_In-Gel%20Digest.pdf"
+      "title": "Cell Cycle Analysis by Flow Cytometry",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-05",
+      "duration": "About 4–5 h, including at least 2 h fixation",
+      "summary": "Measure G0/G1, S and G2/M fractions of mammalian cells by ethanol fixation, propidium iodide/RNase A staining, doublet exclusion and DNA-content modeling.",
+      "keywords": "cell cycle flow cytometry propidium iodide RNase A ethanol fixation DNA content G1 S G2/M doublet discrimination",
+      "sources": [
+        {
+          "citation": "Kim KH, Sederstrom JM. Assaying cell cycle status using flow cytometry. Curr Protoc Mol Biol. 2015;111:28.6.1–28.6.11. doi:10.1002/0471142727.mb2806s111.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4516267"
+        },
+        {
+          "citation": "Rutgers EOHSI Flow Cytometry/Cell Sorting and Confocal Microscopy Core Facility. Cell cycle analysis using ethanol fixation (PDF).",
+          "link": "https://flowcyt.rutgers.edu/wp-content/uploads/2017/10/cellcycle-using-ethanol.pdf"
+        },
+        {
+          "citation": "University of Wisconsin Carbone Cancer Center Flow Cytometry Laboratory. Cell cycle analysis (technical notes, PDF).",
+          "link": "https://cancer.wisc.edu/research/wp-content/uploads/2017/08/Cell-cycle-analysis.pdf"
+        },
+        {
+          "citation": "Cornell University. 10.7.1 Protocol for DNA content analysis using flow cytometry (PDF), 2017.",
+          "link": "https://confluence.cornell.edu/download/attachments/146904761/10.7.1-Protocol%20for%20DNA%20Content%20Analysis%20Using%20Flow%20Cytometry_14JUN17.pdf?api=v2"
+        },
+        {
+          "citation": "Cecchini MJ, Amiri M, Dick FA. Analysis of cell cycle position in mammalian cells. J Vis Exp. 2012;(59):3491. doi:10.3791/3491.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3462567"
+        }
+      ],
+      "word_file": "uploads/cell-cycle-analysis-by-flow-cytometry.docx",
+      "pptx_file": "uploads/cell-cycle-analysis-by-flow-cytometry.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Candida Culture and Biofilm Assay",
+      "category": "Microbiology",
+      "organism": "Other Organisms",
+      "date": "2026-12-05",
+      "duration": "About 4 days (about 8 h hands-on)",
+      "summary": "Grow Candida albicans, form 24 h biofilms in 96-well plates, challenge with antifungals and quantify activity by XTT/menadione reduction and biomass by crystal violet.",
+      "keywords": "candida albicans biofilm 96-well XTT menadione antifungal susceptibility SMIC crystal violet RPMI-1640 YPD",
+      "sources": [
+        {
+          "citation": "Pierce CG, Uppuluri P, Tristan AR, Wormley FL Jr, Mowat E, Ramage G, Lopez-Ribot JL. A simple and reproducible 96-well plate-based method for the formation of fungal biofilms and its application to antifungal susceptibility testing. Nat Protoc. 2008;3(9):1494–1500. doi:10.1038/nprot.2008.141.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2741160"
+        },
+        {
+          "citation": "Nett JE, Cain MT, Crawford K, Andes DR. Optimizing a Candida biofilm microtiter plate model for measurement of antifungal susceptibility by tetrazolium salt assay. J Clin Microbiol. 2011;49(4):1426–1433. doi:10.1128/JCM.02273-10.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3122839"
+        },
+        {
+          "citation": "Gulati M, Lohse MB, Ennis CL, Gonzalez RE, Perry AM, Bapat P, Arevalo AV, Rodriguez DL, Nobile CJ. In vitro culturing and screening of Candida albicans biofilms. Curr Protoc Microbiol. 2018;50(1):e60. doi:10.1002/cpmc.60.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6105388"
+        }
+      ],
+      "word_file": "uploads/candida-culture-and-biofilm-assay.docx",
+      "pptx_file": "uploads/candida-culture-and-biofilm-assay.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Histone Deacetylase Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 2 h plus plate and reagent preparation",
+      "summary": "Measure HDAC activity in nuclear extracts or purified enzyme with a two-step fluorogenic AMC-peptide assay, trypsin developer, TSA controls and a standard curve.",
+      "keywords": "HDAC histone deacetylase fluorometric assay AMC substrate trichostatin A nuclear extract developer trypsin",
+      "sources": [
+        {
+          "citation": "Cayman Chemical. HDAC Fluorometric Activity Assay Kit, Item No. 10011563 (product insert).",
+          "link": "https://cdn.caymanchem.com/cdn/insert/10011563.pdf"
+        },
+        {
+          "citation": "Reddy DS, Wu X, Golub VM, Dashwood WM, Dashwood RH. Measuring histone deacetylase inhibition in the brain. Curr Protoc Pharmacol. 2018;81(1):e41. doi:10.1002/cpph.41.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6019607"
+        },
+        {
+          "citation": "Abcam. HDAC Activity Fluorometric Assay Kit (ab1438), protocol booklet.",
+          "link": "https://content.abcam.com/content/dam/abcam/product/documents/1/ab1438/HDAC-Activity-Fluorometric-Assay-Kit-protocol-book-v1-ab1438%20(website).pdf"
+        },
+        {
+          "citation": "Wegener D, Wirsching F, Riester D, Schwienhorst A. A fluorogenic histone deacetylase assay well suited for high-throughput activity screening. Chem Biol. 2003;10(1):61–68.",
+          "link": "https://www.sigmaaldrich.com/PL/pl/tech-docs/paper/95389"
+        }
+      ],
+      "word_file": "uploads/histone-deacetylase-assay.docx",
+      "pptx_file": "uploads/histone-deacetylase-assay.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Antibody Titer Determination",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-05",
+      "duration": "About 1.5 days (overnight coating, then about 5 h)",
+      "summary": "Determine the endpoint titer of antigen-specific serum antibodies by indirect ELISA with two-fold serial dilutions and a negative-serum cutoff.",
+      "keywords": "antibody titer endpoint ELISA serial dilution serum cutoff indirect ELISA TMB negative serum",
+      "sources": [
+        {
+          "citation": "Bio-protocol. Indirect ELISA for antibody titer determination in mouse serum (protocol preparation prep2172; updated March 2023).",
+          "link": "https://bio-protocol.org/prep2172"
+        },
+        {
+          "citation": "Frey A, Di Canzio J, Zurakowski D. A statistically defined endpoint titer determination method for immunoassays. J Immunol Methods. 1998;221(1):35–41. doi:10.1016/S0022-1759(98)00170-7.",
+          "link": "https://scilit.com/publications/11b67544f911982297eebe413a4f5a9e"
+        },
+        {
+          "citation": "Barrette RW, Urbonas J, Silbart LK. Quantifying specific antibody concentrations by enzyme-linked immunosorbent assay using slope correction. Clin Vaccine Immunol. 2006;13(7):802–805. doi:10.1128/CVI.00422-05.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1489577"
+        },
+        {
+          "citation": "Sigma-Aldrich (Merck). ELISA procedures: indirect ELISA protocol.",
+          "link": "https://www.sigmaaldrich.com/technical-documents/protocols/biology/elisa-procedures.html"
+        }
+      ],
+      "word_file": "uploads/antibody-titer-determination.docx",
+      "pptx_file": "uploads/antibody-titer-determination.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Caspase Activity Assay",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-05",
+      "duration": "About 4–5 h (plus apoptosis induction)",
+      "summary": "Measure executioner caspase-3/7 activity in mammalian cell lysates with the fluorogenic Ac-DEVD-AMC substrate, including lysis, inhibitor and AMC standard-curve controls and calculation of nmol AMC per minute.",
+      "keywords": "caspase-3 caspase-7 DEVD AMC fluorometric apoptosis lysate Ac-DEVD-CHO standard curve",
+      "sources": [
+        {
+          "citation": "Abcam. Caspase-3 Assay Kit (Fluorometric) ab39383, protocol booklet v4c.",
+          "link": "https://content.abcam.com/content/dam/abcam/product/documents/39/ab39383/Caspase-3-Assay-protocol-book-v4c-ab39383%20(website).pdf"
+        },
+        {
+          "citation": "Molecular Probes (Thermo Fisher Scientific). EnzChek Caspase-3 Assay Kit #1, Z-DEVD-AMC substrate, product information E-13183, revised 2003.",
+          "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/mp13183.pdf"
+        },
+        {
+          "citation": "Sigma-Aldrich. Caspase-3 Fluorometric Assay Kit (Ac-DEVD-AMC), technical bulletin CASP3F.",
+          "link": "https://b2b.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/309/600/casp3fbul.pdf"
+        },
+        {
+          "citation": "Kumar S. Using synthetic peptide substrates to measure Drosophila caspase activity. Cold Spring Harb Protoc. 2015;2015(7):pdb.prot086231.",
+          "link": "https://cshprotocols.cshlp.org/content/2015/7/pdb.prot086231.full"
+        }
+      ],
+      "word_file": "uploads/caspase-activity-assay.docx",
+      "pptx_file": "uploads/caspase-activity-assay.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Bacterial Cell Lysis Methods",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-05",
+      "duration": "About 1–2 h",
+      "summary": "Lyse E. coli to release soluble protein by lysozyme with detergent, sonication, French press or freeze–thaw, with DNase treatment, clarification and fraction sampling.",
+      "keywords": "E. coli lysis lysozyme sonication French press freeze-thaw DNase protein extraction soluble fraction",
+      "sources": [
+        {
+          "citation": "Wolfson Centre for Applied Structural Biology, Hebrew University of Jerusalem. Lysis of bacterial cells (expression procedures).",
+          "link": "https://wolfson.huji.ac.il/expression/procedures/cell_lysis/Lysis_of_bacterial_cells.html"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Traditional methods of cell lysis (Pierce protein methods).",
+          "link": "https://tfcom-global-nginx.commerceprod.thermofisher.com/au/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/traditional-methods-cell-lysis.html"
+        },
+        {
+          "citation": "Green MR, Sambrook J, editors. Preparation of cell extracts for purification of soluble proteins expressed in E. coli. Cold Spring Harb Protoc. 2021;2021(2):pdb.prot102178 (Molecular Cloning collection; overview only was readable).",
+          "link": "https://cshprotocols.cshlp.org/content/2021/2/pdb.prot102178"
+        }
+      ],
+      "word_file": "uploads/bacterial-cell-lysis-methods.docx",
+      "pptx_file": "uploads/bacterial-cell-lysis-methods.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Drosophila Lifespan Assay",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-05",
+      "duration": "2–4 months (plus 2 weeks setup)",
+      "summary": "Measure adult Drosophila lifespan in single-sex cohorts: synchronized rearing, sorting, density, transfers, death scoring with censoring, and Kaplan–Meier analysis.",
+      "keywords": "Drosophila lifespan aging survival curve Kaplan-Meier log-rank SY food cohort",
+      "sources": [
+        {
+          "citation": "Linford NJ, Bilgir C, Ro J, Pletcher SD. Measurement of lifespan in Drosophila melanogaster. J Vis Exp. 2013;(71):50068. doi:10.3791/50068.",
+          "link": "https://jove.com/t/50068"
+        },
+        {
+          "citation": "Piper MDW, Partridge L. Protocols to study aging in Drosophila. Methods Mol Biol. 2016;1478:291–302. doi:10.1007/978-1-4939-6371-3_18.",
+          "link": "https://link.springer.com/doi/10.1007/978-1-4939-6371-3_18"
+        },
+        {
+          "citation": "Landis GN, Doherty D, Tower J. Analysis of Drosophila melanogaster life span. Methods Mol Biol. 2020;2144:47–56. doi:10.1007/978-1-0716-0592-9_4.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8016145/"
+        }
+      ],
+      "word_file": "uploads/drosophila-lifespan-assay.docx",
+      "pptx_file": "uploads/drosophila-lifespan-assay.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Amplicon Sequencing Library Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 1.5 days",
+      "summary": "Prepare an Illumina amplicon library by two-step PCR with indexing, using 16S V3–V4 as the example, with bead cleanup, quantification, normalization and pooling.",
+      "keywords": "amplicon sequencing 16S V3-V4 Illumina library preparation index PCR AMPure pooling PhiX",
+      "sources": [
+        {
+          "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation: Preparing 16S ribosomal RNA gene amplicons for the Illumina MiSeq system. Part 15044223 Rev. B (demonstrated protocol).",
+          "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
+        },
+        {
+          "citation": "Holm JB, Humphrys MS, Robinson CK, et al. Ultrahigh-throughput multiplexing and sequencing of >500-base-pair amplicon regions on the Illumina HiSeq 2500 platform. mSystems. 2019;4(1):e00029-19. doi:10.1128/mSystems.00029-19.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6381223"
+        },
+        {
+          "citation": "de Muinck EJ, Trosvik P, Gilfillan GD, Hov JR, Sundaram AYM. A novel ultra high-throughput 16S rRNA gene amplicon sequencing library preparation method for the Illumina HiSeq platform. Microbiome. 2017;5:68. doi:10.1186/s40168-017-0279-1.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501495/"
+        },
+        {
+          "citation": "Caporaso JG, Weber L, et al. (Earth Microbiome Project). EMP 16S Illumina amplicon protocol, version 1. protocols.io. 2018. doi:10.17504/protocols.io.nuudeww.",
+          "link": "https://www.protocols.io/view/emp-16s-illumina-amplicon-protocol-nuudeww.html"
+        }
+      ],
+      "word_file": "uploads/amplicon-sequencing-library-preparation.docx",
+      "pptx_file": "uploads/amplicon-sequencing-library-preparation.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Topoisomerase Assay",
+      "category": "Biochemistry",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-05",
+      "duration": "About 4–5 h",
+      "summary": "Measure topoisomerase I activity by relaxation of supercoiled plasmid on an agarose gel, with enzyme titration, inhibitor testing and an optional topoisomerase II decatenation assay.",
+      "keywords": "topoisomerase I relaxation supercoiled plasmid agarose gel decatenation kDNA inhibitor assay",
+      "sources": [
+        {
+          "citation": "Nitiss JL, Soans E, Rogojina A, Seth A, Mishina M. Topoisomerase assays. Curr Protoc Pharmacol. 2012;Chapter 3:Unit 3.3. doi:10.1002/0471141755.ph0303s57.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397423"
+        },
+        {
+          "citation": "Nitiss JL, Kiianitsa K, Sun Y, Nitiss KC, Maizels N. Topoisomerase assays. Curr Protoc. 2021;1(10):e250. doi:10.1002/cpz1.250.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8535768"
+        },
+        {
+          "citation": "Inspiralis Ltd. Human topoisomerase I relaxation assay protocol (version 2).",
+          "link": "https://www.inspiralis.com/assets/technical-documents/Human-Topo-I-Relaxation-Assay-Protocol-v2.pdf"
+        }
+      ],
+      "word_file": "uploads/topoisomerase-assay.docx",
+      "pptx_file": "uploads/topoisomerase-assay.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Hematoxylin and Eosin Staining",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 1.5–2 h",
+      "summary": "Regressive H&E staining of FFPE sections with dewaxing, differentiation, bluing, eosin counterstain and mounting, plus a frozen-section variant and troubleshooting.",
+      "keywords": "hematoxylin eosin H&E histology paraffin FFPE frozen section staining microscopy",
+      "sources": [
+        {
+          "citation": "Brown S, Emge DJ. The science and application of hematoxylin and eosin staining. Robert H. Lurie Comprehensive Cancer Center, Northwestern University; 2012.",
+          "link": "https://www.feinberg.northwestern.edu/sites/mhpl/docs/the-science-and-application-of-hematoxylin-and-eosin-staining-6-5-2012.pdf"
+        },
+        {
+          "citation": "School of Medicine, University of St Andrews. Haematoxylin and eosin (H&E) staining, SASoM/METHOD/041.",
+          "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-041-Haematoxylin-and-Eosin-HE-Staining.pdf"
+        },
+        {
+          "citation": "Center for Musculoskeletal Research, University of Rochester Medical Center. H&E staining protocol.",
+          "link": "https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/musculoskeletal-research/core-services/histology/documents/CMSRH-E.pdf"
+        },
+        {
+          "citation": "Comparative Phenotyping Core, University of California San Diego. Hematoxylin and eosin stain protocols.",
+          "link": "https://grtc.ucsd.edu/_files/services/comparative-phenotyping/histopathology/cpc-hematoxylin-and-eosin-stain.pdf"
+        },
+        {
+          "citation": "Fischer AH, Jacobson KA, Rose J, Zeller R. Hematoxylin and eosin staining of tissue and cell sections. CSH Protoc. 2008:pdb.prot4986. doi:10.1101/pdb.prot4986 (repository record).",
+          "link": "https://edoc.unibas.ch/32815"
+        }
+      ],
+      "word_file": "uploads/hematoxylin-and-eosin-staining.docx",
+      "pptx_file": "uploads/hematoxylin-and-eosin-staining.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Metagenomic Shotgun Library Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 4–5 h",
+      "summary": "Prepare indexed shotgun metagenomic libraries from community DNA with bead-linked transposomes, with input-based PCR cycles, double-sided bead cleanup, QC, pooling and contamination controls.",
+      "keywords": "metagenomics shotgun sequencing library preparation Illumina DNA Prep tagmentation microbiome contamination controls",
+      "sources": [
+        {
+          "citation": "Illumina. Illumina DNA Prep Reference Guide, Document 1000000025416 v12; April 2026.",
+          "link": "https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/illumina_prep/1000000025416_12_idp.pdf"
+        },
+        {
+          "citation": "Gaulke CA, Schmeltzer ER, Dasenko M, Tyler BM, Vega Thurber R, Sharpton TJ. Evaluation of the effects of library preparation procedure and sample characteristics on the accuracy of metagenomic profiles. mSystems. 2021;6:e00440-21. doi:10.1128/mSystems.00440-21.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8510527/"
+        },
+        {
+          "citation": "Salter SJ, Cox MJ, Turek EM, et al. Reagent and laboratory contamination can critically impact sequence-based microbiome analyses. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4228153"
+        },
+        {
+          "citation": "Hornung BVH, Zwittink RD, Kuijper EJ. Issues and current standards of controls in microbiome research. FEMS Microbiol Ecol. 2019. doi:10.1093/femsec/fiz045.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469980"
+        }
+      ],
+      "word_file": "uploads/metagenomic-shotgun-library-preparation.docx",
+      "pptx_file": "uploads/metagenomic-shotgun-library-preparation.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Hybridoma Generation Basics",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-05",
+      "duration": "About 12 weeks (fusion day: 6–8 h)",
+      "summary": "Generate monoclonal antibody-secreting hybridomas: immunize mice, fuse splenocytes with SP2/0 myeloma cells using PEG, select in HAT medium, screen by ELISA and subclone by limiting dilution.",
+      "keywords": "hybridoma monoclonal antibody PEG fusion HAT selection SP2/0 splenocytes ELISA limiting dilution",
+      "sources": [
+        {
+          "citation": "Holzlöhner P, Hanack K. Generation of murine monoclonal antibodies by hybridoma technology. J Vis Exp. 2017;(119):54832.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5407676/"
+        },
+        {
+          "citation": "Greenfield EA. Polyethylene glycol fusion for hybridoma production. Cold Spring Harb Protoc. 2018;2018(3):pdb.prot103176.",
+          "link": "https://cshprotocols.cshlp.org/content/2018/3/pdb.prot103176.full"
+        },
+        {
+          "citation": "Harvard Medical School (CBDM protocol collection). Fusion Protocol II (PEG hybridoma fusion).",
+          "link": "https://cbdm.hms.harvard.edu/assets/Protocols/cell%20cultures%20preps/Fusion%20Protocol-II.pdf"
+        },
+        {
+          "citation": "Mayo Clinic Antibody Hybridoma Core. Fusion and screening.",
+          "link": "https://www.mayo.edu/research/core-resources/antibody-hybridoma-core/services/fusion-screening"
+        },
+        {
+          "citation": "Westerwoudt RJJM. Technical aspects of the production and growth of hybridomas. PhD thesis, Erasmus University Rotterdam; 1987.",
+          "link": "https://repub.eur.nl/pub/51223/870902_WESTERWOUDT-Regina-Johanna-Jacoba-Maria.pdf"
+        }
+      ],
+      "word_file": "uploads/hybridoma-generation-basics.docx",
+      "pptx_file": "uploads/hybridoma-generation-basics.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Overlap Extension PCR",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-05",
+      "duration": "About 1 day (about 1 week with cloning)",
+      "summary": "Join DNA fragments or introduce mutations seamlessly by PCR: build overlapping inner primers, amplify fragments, sew them without primers, then amplify the product with outer primers.",
+      "keywords": "overlap extension PCR splicing SOE PCR gene fusion mutagenesis primer design high-fidelity polymerase",
+      "sources": [
+        {
+          "citation": "Behle A. Overlap extension PCR. protocols.io. 2019.",
+          "link": "https://www.protocols.io/view/overlap-extension-pcr-psndnde.pdf"
+        },
+        {
+          "citation": "OpenWetware. PCR Overlap Extension.",
+          "link": "https://openwetware.org/wiki/PCR_Overlap_Extension"
+        },
+        {
+          "citation": "OpenWetware, Lidstrom lab. Overlap Extension PCR.",
+          "link": "https://openwetware.org/wiki/Lidstrom:Overlap_Extension_PCR"
+        },
+        {
+          "citation": "Shevchuk NA, Bryksin AV, Nusinovich YA, Cabello FC, Sutherland M, Ladisch S. Construction of long DNA molecules using long PCR-based fusion of several fragments simultaneously. Nucleic Acids Res. 2004;32(2):e19.",
+          "link": "https://academic.oup.com/nar/article/32/2/e19/2904601"
+        },
+        {
+          "citation": "Heckman KL, Pease LR. Gene splicing and mutagenesis by PCR-driven overlap extension. Nat Protoc. 2007;2(4):924–932.",
+          "link": "https://www.nature.com/articles/nprot.2007.132"
+        }
+      ],
+      "word_file": "uploads/overlap-extension-pcr.docx",
+      "pptx_file": "uploads/overlap-extension-pcr.pptx",
+      "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Antibody Purification with Protein A/G",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-05",
+      "duration": "About 5–6 h plus overnight dialysis",
+      "summary": "Purify IgG from hybridoma supernatant or serum on Protein A or G resin: bind, wash, low-pH elution with immediate neutralization, buffer exchange, A280 quantification and SDS-PAGE check.",
+      "keywords": "antibody purification Protein A Protein G affinity chromatography IgG elution glycine dialysis",
+      "sources": [
+        {
+          "citation": "Addgene. Affinity purification of recombinant antibodies (Protein A/G).",
+          "link": "https://www.addgene.org/protocols/affinity-purification-recombinant-antibodies"
+        },
+        {
+          "citation": "EPFL Protein Production and Structure Core Facility (PTPSP). Protein A/G purification of antibodies (wiki).",
+          "link": "https://wiki.epfl.ch/ptpsp/prota"
+        },
+        {
+          "citation": "Protein A and Protein G purification of antibodies. Cold Spring Harb Protoc. 2019;2019(1):pdb.prot099143. In: Antibodies (Greenfield EA, ed.).",
+          "link": "https://cshprotocols.cshlp.org/content/2019/1/pdb.prot099143.long"
+        }
+      ],
+      "word_file": "uploads/antibody-purification-with-protein-a-g.docx",
+      "pptx_file": "uploads/antibody-purification-with-protein-a-g.pptx",
+      "staged_dir": "review/2026-12-05/"
     }
-   ],
-   "word_file": "uploads/in-gel-digestion-for-mass-spectrometry.docx",
-   "pptx_file": "uploads/in-gel-digestion-for-mass-spectrometry.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "TUNEL Assay for Apoptosis",
-   "category": "Imaging & Microscopy",
-   "organism": "General Lab Methods",
-   "date": "2026-12-05",
-   "duration": "About 4 h (cultured cells) to 5–6 h (paraffin sections)",
-   "summary": "Detect apoptosis-associated DNA breaks in cultured cells and paraffin sections by fluorescent TUNEL labeling, with DNase I and no-TdT controls, counterstaining and a flow cytometry variant.",
-   "keywords": "TUNEL apoptosis TdT dUTP DNA fragmentation fluorescence microscopy paraffin sections DNase I control",
-   "sources": [
-    {
-     "citation": "Promega Corporation. DeadEnd Fluorometric TUNEL System technical bulletin.",
-     "link": "https://www.promega.com/~/media/files/resources/protocols/technical%20bulletins/0/deadend%20fluorometric%20tunel%20system%20protocol.pdf"
-    },
-    {
-     "citation": "Roche Applied Science. In Situ Cell Death Detection Kit, TMR red (Cat. No. 12 156 792 910), instruction manual.",
-     "link": "https://elabdoc-prod.roche.com/LifeScience/Document/6ce618d6-abf3-e311-98a1-00215a9b0ba8"
-    },
-    {
-     "citation": "Darzynkiewicz Z, Galkowski D, Zhao H. Analysis of apoptosis by cytometry using TUNEL assay. Methods. 2008;44(3):250–254. doi:10.1016/j.ymeth.2007.11.008.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2295206"
-    }
-   ],
-   "word_file": "uploads/tunel-assay-for-apoptosis.docx",
-   "pptx_file": "uploads/tunel-assay-for-apoptosis.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Cell Cycle Analysis by Flow Cytometry",
-   "category": "Cell Culture",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-05",
-   "duration": "About 4–5 h, including at least 2 h fixation",
-   "summary": "Measure G0/G1, S and G2/M fractions of mammalian cells by ethanol fixation, propidium iodide/RNase A staining, doublet exclusion and DNA-content modeling.",
-   "keywords": "cell cycle flow cytometry propidium iodide RNase A ethanol fixation DNA content G1 S G2/M doublet discrimination",
-   "sources": [
-    {
-     "citation": "Kim KH, Sederstrom JM. Assaying cell cycle status using flow cytometry. Curr Protoc Mol Biol. 2015;111:28.6.1–28.6.11. doi:10.1002/0471142727.mb2806s111.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4516267"
-    },
-    {
-     "citation": "Rutgers EOHSI Flow Cytometry/Cell Sorting and Confocal Microscopy Core Facility. Cell cycle analysis using ethanol fixation (PDF).",
-     "link": "https://flowcyt.rutgers.edu/wp-content/uploads/2017/10/cellcycle-using-ethanol.pdf"
-    },
-    {
-     "citation": "University of Wisconsin Carbone Cancer Center Flow Cytometry Laboratory. Cell cycle analysis (technical notes, PDF).",
-     "link": "https://cancer.wisc.edu/research/wp-content/uploads/2017/08/Cell-cycle-analysis.pdf"
-    },
-    {
-     "citation": "Cornell University. 10.7.1 Protocol for DNA content analysis using flow cytometry (PDF), 2017.",
-     "link": "https://confluence.cornell.edu/download/attachments/146904761/10.7.1-Protocol%20for%20DNA%20Content%20Analysis%20Using%20Flow%20Cytometry_14JUN17.pdf?api=v2"
-    },
-    {
-     "citation": "Cecchini MJ, Amiri M, Dick FA. Analysis of cell cycle position in mammalian cells. J Vis Exp. 2012;(59):3491. doi:10.3791/3491.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3462567"
-    }
-   ],
-   "word_file": "uploads/cell-cycle-analysis-by-flow-cytometry.docx",
-   "pptx_file": "uploads/cell-cycle-analysis-by-flow-cytometry.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Candida Culture and Biofilm Assay",
-   "category": "Microbiology",
-   "organism": "Other Organisms",
-   "date": "2026-12-05",
-   "duration": "About 4 days (about 8 h hands-on)",
-   "summary": "Grow Candida albicans, form 24 h biofilms in 96-well plates, challenge with antifungals and quantify activity by XTT/menadione reduction and biomass by crystal violet.",
-   "keywords": "candida albicans biofilm 96-well XTT menadione antifungal susceptibility SMIC crystal violet RPMI-1640 YPD",
-   "sources": [
-    {
-     "citation": "Pierce CG, Uppuluri P, Tristan AR, Wormley FL Jr, Mowat E, Ramage G, Lopez-Ribot JL. A simple and reproducible 96-well plate-based method for the formation of fungal biofilms and its application to antifungal susceptibility testing. Nat Protoc. 2008;3(9):1494–1500. doi:10.1038/nprot.2008.141.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2741160"
-    },
-    {
-     "citation": "Nett JE, Cain MT, Crawford K, Andes DR. Optimizing a Candida biofilm microtiter plate model for measurement of antifungal susceptibility by tetrazolium salt assay. J Clin Microbiol. 2011;49(4):1426–1433. doi:10.1128/JCM.02273-10.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3122839"
-    },
-    {
-     "citation": "Gulati M, Lohse MB, Ennis CL, Gonzalez RE, Perry AM, Bapat P, Arevalo AV, Rodriguez DL, Nobile CJ. In vitro culturing and screening of Candida albicans biofilms. Curr Protoc Microbiol. 2018;50(1):e60. doi:10.1002/cpmc.60.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6105388"
-    }
-   ],
-   "word_file": "uploads/candida-culture-and-biofilm-assay.docx",
-   "pptx_file": "uploads/candida-culture-and-biofilm-assay.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Histone Deacetylase Assay",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-12-05",
-   "duration": "About 2 h plus plate and reagent preparation",
-   "summary": "Measure HDAC activity in nuclear extracts or purified enzyme with a two-step fluorogenic AMC-peptide assay, trypsin developer, TSA controls and a standard curve.",
-   "keywords": "HDAC histone deacetylase fluorometric assay AMC substrate trichostatin A nuclear extract developer trypsin",
-   "sources": [
-    {
-     "citation": "Cayman Chemical. HDAC Fluorometric Activity Assay Kit, Item No. 10011563 (product insert).",
-     "link": "https://cdn.caymanchem.com/cdn/insert/10011563.pdf"
-    },
-    {
-     "citation": "Reddy DS, Wu X, Golub VM, Dashwood WM, Dashwood RH. Measuring histone deacetylase inhibition in the brain. Curr Protoc Pharmacol. 2018;81(1):e41. doi:10.1002/cpph.41.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6019607"
-    },
-    {
-     "citation": "Abcam. HDAC Activity Fluorometric Assay Kit (ab1438), protocol booklet.",
-     "link": "https://content.abcam.com/content/dam/abcam/product/documents/1/ab1438/HDAC-Activity-Fluorometric-Assay-Kit-protocol-book-v1-ab1438%20(website).pdf"
-    },
-    {
-     "citation": "Wegener D, Wirsching F, Riester D, Schwienhorst A. A fluorogenic histone deacetylase assay well suited for high-throughput activity screening. Chem Biol. 2003;10(1):61–68.",
-     "link": "https://www.sigmaaldrich.com/PL/pl/tech-docs/paper/95389"
-    }
-   ],
-   "word_file": "uploads/histone-deacetylase-assay.docx",
-   "pptx_file": "uploads/histone-deacetylase-assay.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Antibody Titer Determination",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-05",
-   "duration": "About 1.5 days (overnight coating, then about 5 h)",
-   "summary": "Determine the endpoint titer of antigen-specific serum antibodies by indirect ELISA with two-fold serial dilutions and a negative-serum cutoff.",
-   "keywords": "antibody titer endpoint ELISA serial dilution serum cutoff indirect ELISA TMB negative serum",
-   "sources": [
-    {
-     "citation": "Bio-protocol. Indirect ELISA for antibody titer determination in mouse serum (protocol preparation prep2172; updated March 2023).",
-     "link": "https://bio-protocol.org/prep2172"
-    },
-    {
-     "citation": "Frey A, Di Canzio J, Zurakowski D. A statistically defined endpoint titer determination method for immunoassays. J Immunol Methods. 1998;221(1):35–41. doi:10.1016/S0022-1759(98)00170-7.",
-     "link": "https://scilit.com/publications/11b67544f911982297eebe413a4f5a9e"
-    },
-    {
-     "citation": "Barrette RW, Urbonas J, Silbart LK. Quantifying specific antibody concentrations by enzyme-linked immunosorbent assay using slope correction. Clin Vaccine Immunol. 2006;13(7):802–805. doi:10.1128/CVI.00422-05.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1489577"
-    },
-    {
-     "citation": "Sigma-Aldrich (Merck). ELISA procedures: indirect ELISA protocol.",
-     "link": "https://www.sigmaaldrich.com/technical-documents/protocols/biology/elisa-procedures.html"
-    }
-   ],
-   "word_file": "uploads/antibody-titer-determination.docx",
-   "pptx_file": "uploads/antibody-titer-determination.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Caspase Activity Assay",
-   "category": "Cell Culture",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-05",
-   "duration": "About 4–5 h (plus apoptosis induction)",
-   "summary": "Measure executioner caspase-3/7 activity in mammalian cell lysates with the fluorogenic Ac-DEVD-AMC substrate, including lysis, inhibitor and AMC standard-curve controls and calculation of nmol AMC per minute.",
-   "keywords": "caspase-3 caspase-7 DEVD AMC fluorometric apoptosis lysate Ac-DEVD-CHO standard curve",
-   "sources": [
-    {
-     "citation": "Abcam. Caspase-3 Assay Kit (Fluorometric) ab39383, protocol booklet v4c.",
-     "link": "https://content.abcam.com/content/dam/abcam/product/documents/39/ab39383/Caspase-3-Assay-protocol-book-v4c-ab39383%20(website).pdf"
-    },
-    {
-     "citation": "Molecular Probes (Thermo Fisher Scientific). EnzChek Caspase-3 Assay Kit #1, Z-DEVD-AMC substrate, product information E-13183, revised 2003.",
-     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/mp13183.pdf"
-    },
-    {
-     "citation": "Sigma-Aldrich. Caspase-3 Fluorometric Assay Kit (Ac-DEVD-AMC), technical bulletin CASP3F.",
-     "link": "https://b2b.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/309/600/casp3fbul.pdf"
-    },
-    {
-     "citation": "Kumar S. Using synthetic peptide substrates to measure Drosophila caspase activity. Cold Spring Harb Protoc. 2015;2015(7):pdb.prot086231.",
-     "link": "https://cshprotocols.cshlp.org/content/2015/7/pdb.prot086231.full"
-    }
-   ],
-   "word_file": "uploads/caspase-activity-assay.docx",
-   "pptx_file": "uploads/caspase-activity-assay.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Bacterial Cell Lysis Methods",
-   "category": "Microbiology",
-   "organism": "E. coli & Bacteria",
-   "date": "2026-12-05",
-   "duration": "About 1–2 h",
-   "summary": "Lyse E. coli to release soluble protein by lysozyme with detergent, sonication, French press or freeze–thaw, with DNase treatment, clarification and fraction sampling.",
-   "keywords": "E. coli lysis lysozyme sonication French press freeze-thaw DNase protein extraction soluble fraction",
-   "sources": [
-    {
-     "citation": "Wolfson Centre for Applied Structural Biology, Hebrew University of Jerusalem. Lysis of bacterial cells (expression procedures).",
-     "link": "https://wolfson.huji.ac.il/expression/procedures/cell_lysis/Lysis_of_bacterial_cells.html"
-    },
-    {
-     "citation": "Thermo Fisher Scientific. Traditional methods of cell lysis (Pierce protein methods).",
-     "link": "https://tfcom-global-nginx.commerceprod.thermofisher.com/au/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/traditional-methods-cell-lysis.html"
-    },
-    {
-     "citation": "Green MR, Sambrook J, editors. Preparation of cell extracts for purification of soluble proteins expressed in E. coli. Cold Spring Harb Protoc. 2021;2021(2):pdb.prot102178 (Molecular Cloning collection; overview only was readable).",
-     "link": "https://cshprotocols.cshlp.org/content/2021/2/pdb.prot102178"
-    }
-   ],
-   "word_file": "uploads/bacterial-cell-lysis-methods.docx",
-   "pptx_file": "uploads/bacterial-cell-lysis-methods.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Drosophila Lifespan Assay",
-   "category": "Model Organisms",
-   "organism": "Drosophila",
-   "date": "2026-12-05",
-   "duration": "2–4 months (plus 2 weeks setup)",
-   "summary": "Measure adult Drosophila lifespan in single-sex cohorts: synchronized rearing, sorting, density, transfers, death scoring with censoring, and Kaplan–Meier analysis.",
-   "keywords": "Drosophila lifespan aging survival curve Kaplan-Meier log-rank SY food cohort",
-   "sources": [
-    {
-     "citation": "Linford NJ, Bilgir C, Ro J, Pletcher SD. Measurement of lifespan in Drosophila melanogaster. J Vis Exp. 2013;(71):50068. doi:10.3791/50068.",
-     "link": "https://jove.com/t/50068"
-    },
-    {
-     "citation": "Piper MDW, Partridge L. Protocols to study aging in Drosophila. Methods Mol Biol. 2016;1478:291–302. doi:10.1007/978-1-4939-6371-3_18.",
-     "link": "https://link.springer.com/doi/10.1007/978-1-4939-6371-3_18"
-    },
-    {
-     "citation": "Landis GN, Doherty D, Tower J. Analysis of Drosophila melanogaster life span. Methods Mol Biol. 2020;2144:47–56. doi:10.1007/978-1-0716-0592-9_4.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8016145/"
-    }
-   ],
-   "word_file": "uploads/drosophila-lifespan-assay.docx",
-   "pptx_file": "uploads/drosophila-lifespan-assay.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Amplicon Sequencing Library Preparation",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-12-05",
-   "duration": "About 1.5 days",
-   "summary": "Prepare an Illumina amplicon library by two-step PCR with indexing, using 16S V3–V4 as the example, with bead cleanup, quantification, normalization and pooling.",
-   "keywords": "amplicon sequencing 16S V3-V4 Illumina library preparation index PCR AMPure pooling PhiX",
-   "sources": [
-    {
-     "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation: Preparing 16S ribosomal RNA gene amplicons for the Illumina MiSeq system. Part 15044223 Rev. B (demonstrated protocol).",
-     "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
-    },
-    {
-     "citation": "Holm JB, Humphrys MS, Robinson CK, et al. Ultrahigh-throughput multiplexing and sequencing of >500-base-pair amplicon regions on the Illumina HiSeq 2500 platform. mSystems. 2019;4(1):e00029-19. doi:10.1128/mSystems.00029-19.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6381223"
-    },
-    {
-     "citation": "de Muinck EJ, Trosvik P, Gilfillan GD, Hov JR, Sundaram AYM. A novel ultra high-throughput 16S rRNA gene amplicon sequencing library preparation method for the Illumina HiSeq platform. Microbiome. 2017;5:68. doi:10.1186/s40168-017-0279-1.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501495/"
-    },
-    {
-     "citation": "Caporaso JG, Weber L, et al. (Earth Microbiome Project). EMP 16S Illumina amplicon protocol, version 1. protocols.io. 2018. doi:10.17504/protocols.io.nuudeww.",
-     "link": "https://www.protocols.io/view/emp-16s-illumina-amplicon-protocol-nuudeww.html"
-    }
-   ],
-   "word_file": "uploads/amplicon-sequencing-library-preparation.docx",
-   "pptx_file": "uploads/amplicon-sequencing-library-preparation.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Topoisomerase Assay",
-   "category": "Biochemistry",
-   "organism": "E. coli & Bacteria",
-   "date": "2026-12-05",
-   "duration": "About 4–5 h",
-   "summary": "Measure topoisomerase I activity by relaxation of supercoiled plasmid on an agarose gel, with enzyme titration, inhibitor testing and an optional topoisomerase II decatenation assay.",
-   "keywords": "topoisomerase I relaxation supercoiled plasmid agarose gel decatenation kDNA inhibitor assay",
-   "sources": [
-    {
-     "citation": "Nitiss JL, Soans E, Rogojina A, Seth A, Mishina M. Topoisomerase assays. Curr Protoc Pharmacol. 2012;Chapter 3:Unit 3.3. doi:10.1002/0471141755.ph0303s57.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397423"
-    },
-    {
-     "citation": "Nitiss JL, Kiianitsa K, Sun Y, Nitiss KC, Maizels N. Topoisomerase assays. Curr Protoc. 2021;1(10):e250. doi:10.1002/cpz1.250.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8535768"
-    },
-    {
-     "citation": "Inspiralis Ltd. Human topoisomerase I relaxation assay protocol (version 2).",
-     "link": "https://www.inspiralis.com/assets/technical-documents/Human-Topo-I-Relaxation-Assay-Protocol-v2.pdf"
-    }
-   ],
-   "word_file": "uploads/topoisomerase-assay.docx",
-   "pptx_file": "uploads/topoisomerase-assay.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Hematoxylin and Eosin Staining",
-   "category": "Imaging & Microscopy",
-   "organism": "General Lab Methods",
-   "date": "2026-12-05",
-   "duration": "About 1.5–2 h",
-   "summary": "Regressive H&E staining of FFPE sections with dewaxing, differentiation, bluing, eosin counterstain and mounting, plus a frozen-section variant and troubleshooting.",
-   "keywords": "hematoxylin eosin H&E histology paraffin FFPE frozen section staining microscopy",
-   "sources": [
-    {
-     "citation": "Brown S, Emge DJ. The science and application of hematoxylin and eosin staining. Robert H. Lurie Comprehensive Cancer Center, Northwestern University; 2012.",
-     "link": "https://www.feinberg.northwestern.edu/sites/mhpl/docs/the-science-and-application-of-hematoxylin-and-eosin-staining-6-5-2012.pdf"
-    },
-    {
-     "citation": "School of Medicine, University of St Andrews. Haematoxylin and eosin (H&E) staining, SASoM/METHOD/041.",
-     "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-041-Haematoxylin-and-Eosin-HE-Staining.pdf"
-    },
-    {
-     "citation": "Center for Musculoskeletal Research, University of Rochester Medical Center. H&E staining protocol.",
-     "link": "https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/musculoskeletal-research/core-services/histology/documents/CMSRH-E.pdf"
-    },
-    {
-     "citation": "Comparative Phenotyping Core, University of California San Diego. Hematoxylin and eosin stain protocols.",
-     "link": "https://grtc.ucsd.edu/_files/services/comparative-phenotyping/histopathology/cpc-hematoxylin-and-eosin-stain.pdf"
-    },
-    {
-     "citation": "Fischer AH, Jacobson KA, Rose J, Zeller R. Hematoxylin and eosin staining of tissue and cell sections. CSH Protoc. 2008:pdb.prot4986. doi:10.1101/pdb.prot4986 (repository record).",
-     "link": "https://edoc.unibas.ch/32815"
-    }
-   ],
-   "word_file": "uploads/hematoxylin-and-eosin-staining.docx",
-   "pptx_file": "uploads/hematoxylin-and-eosin-staining.pptx",
-   "staged_dir": "review/2026-12-05/"
-  },
-  {
-   "title": "Metagenomic Shotgun Library Preparation",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-12-05",
-   "duration": "About 4–5 h",
-   "summary": "Prepare indexed shotgun metagenomic libraries from community DNA with bead-linked transposomes, with input-based PCR cycles, double-sided bead cleanup, QC, pooling and contamination controls.",
-   "keywords": "metagenomics shotgun sequencing library preparation Illumina DNA Prep tagmentation microbiome contamination controls",
-   "sources": [
-    {
-     "citation": "Illumina. Illumina DNA Prep Reference Guide, Document 1000000025416 v12; April 2026.",
-     "link": "https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/illumina_prep/1000000025416_12_idp.pdf"
-    },
-    {
-     "citation": "Gaulke CA, Schmeltzer ER, Dasenko M, Tyler BM, Vega Thurber R, Sharpton TJ. Evaluation of the effects of library preparation procedure and sample characteristics on the accuracy of metagenomic profiles. mSystems. 2021;6:e00440-21. doi:10.1128/mSystems.00440-21.",
-     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8510527/"
-    },
-    {
-     "citation": "Salter SJ, Cox MJ, Turek EM, et al. Reagent and laboratory contamination can critically impact sequence-based microbiome analyses. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4228153"
-    },
-    {
-     "citation": "Hornung BVH, Zwittink RD, Kuijper EJ. Issues and current standards of controls in microbiome research. FEMS Microbiol Ecol. 2019. doi:10.1093/femsec/fiz045.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469980"
-    }
-   ],
-   "word_file": "uploads/metagenomic-shotgun-library-preparation.docx",
-   "pptx_file": "uploads/metagenomic-shotgun-library-preparation.pptx",
-   "staged_dir": "review/2026-12-05/"
-  }
- ]
+  ]
 }

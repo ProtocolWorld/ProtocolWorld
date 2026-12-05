@@ -1798,13 +1798,13 @@
   {
    "title": "Hybridoma Generation Basics",
    "category": "Immunology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Overlap Extension PCR",
    "category": "Molecular Biology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
@@ -1858,7 +1858,7 @@
   {
    "title": "Antibody Purification with Protein A/G",
    "category": "Immunology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
