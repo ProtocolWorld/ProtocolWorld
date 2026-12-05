@@ -1828,31 +1828,31 @@
   {
    "title": "Caspase Activity Assay",
    "category": "Cell Culture",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Bacterial Cell Lysis Methods",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "staged",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Drosophila Lifespan Assay",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Drosophila"
   },
   {
    "title": "Amplicon Sequencing Library Preparation",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Topoisomerase Assay",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "E. coli & Bacteria"
   },
   {

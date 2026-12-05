@@ -171,6 +171,144 @@
    "word_file": "uploads/antibody-titer-determination.docx",
    "pptx_file": "uploads/antibody-titer-determination.pptx",
    "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Caspase Activity Assay",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-05",
+   "duration": "About 4–5 h (plus apoptosis induction)",
+   "summary": "Measure executioner caspase-3/7 activity in mammalian cell lysates with the fluorogenic Ac-DEVD-AMC substrate, including lysis, inhibitor and AMC standard-curve controls and calculation of nmol AMC per minute.",
+   "keywords": "caspase-3 caspase-7 DEVD AMC fluorometric apoptosis lysate Ac-DEVD-CHO standard curve",
+   "sources": [
+    {
+     "citation": "Abcam. Caspase-3 Assay Kit (Fluorometric) ab39383, protocol booklet v4c.",
+     "link": "https://content.abcam.com/content/dam/abcam/product/documents/39/ab39383/Caspase-3-Assay-protocol-book-v4c-ab39383%20(website).pdf"
+    },
+    {
+     "citation": "Molecular Probes (Thermo Fisher Scientific). EnzChek Caspase-3 Assay Kit #1, Z-DEVD-AMC substrate, product information E-13183, revised 2003.",
+     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/mp13183.pdf"
+    },
+    {
+     "citation": "Sigma-Aldrich. Caspase-3 Fluorometric Assay Kit (Ac-DEVD-AMC), technical bulletin CASP3F.",
+     "link": "https://b2b.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/309/600/casp3fbul.pdf"
+    },
+    {
+     "citation": "Kumar S. Using synthetic peptide substrates to measure Drosophila caspase activity. Cold Spring Harb Protoc. 2015;2015(7):pdb.prot086231.",
+     "link": "https://cshprotocols.cshlp.org/content/2015/7/pdb.prot086231.full"
+    }
+   ],
+   "word_file": "uploads/caspase-activity-assay.docx",
+   "pptx_file": "uploads/caspase-activity-assay.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Bacterial Cell Lysis Methods",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-05",
+   "duration": "About 1–2 h",
+   "summary": "Lyse E. coli to release soluble protein by lysozyme with detergent, sonication, French press or freeze–thaw, with DNase treatment, clarification and fraction sampling.",
+   "keywords": "E. coli lysis lysozyme sonication French press freeze-thaw DNase protein extraction soluble fraction",
+   "sources": [
+    {
+     "citation": "Wolfson Centre for Applied Structural Biology, Hebrew University of Jerusalem. Lysis of bacterial cells (expression procedures).",
+     "link": "https://wolfson.huji.ac.il/expression/procedures/cell_lysis/Lysis_of_bacterial_cells.html"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Traditional methods of cell lysis (Pierce protein methods).",
+     "link": "https://tfcom-global-nginx.commerceprod.thermofisher.com/au/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/traditional-methods-cell-lysis.html"
+    },
+    {
+     "citation": "Green MR, Sambrook J, editors. Preparation of cell extracts for purification of soluble proteins expressed in E. coli. Cold Spring Harb Protoc. 2021;2021(2):pdb.prot102178 (Molecular Cloning collection; overview only was readable).",
+     "link": "https://cshprotocols.cshlp.org/content/2021/2/pdb.prot102178"
+    }
+   ],
+   "word_file": "uploads/bacterial-cell-lysis-methods.docx",
+   "pptx_file": "uploads/bacterial-cell-lysis-methods.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Drosophila Lifespan Assay",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-05",
+   "duration": "2–4 months (plus 2 weeks setup)",
+   "summary": "Measure adult Drosophila lifespan in single-sex cohorts: synchronized rearing, sorting, density, transfers, death scoring with censoring, and Kaplan–Meier analysis.",
+   "keywords": "Drosophila lifespan aging survival curve Kaplan-Meier log-rank SY food cohort",
+   "sources": [
+    {
+     "citation": "Linford NJ, Bilgir C, Ro J, Pletcher SD. Measurement of lifespan in Drosophila melanogaster. J Vis Exp. 2013;(71):50068. doi:10.3791/50068.",
+     "link": "https://jove.com/t/50068"
+    },
+    {
+     "citation": "Piper MDW, Partridge L. Protocols to study aging in Drosophila. Methods Mol Biol. 2016;1478:291–302. doi:10.1007/978-1-4939-6371-3_18.",
+     "link": "https://link.springer.com/doi/10.1007/978-1-4939-6371-3_18"
+    },
+    {
+     "citation": "Landis GN, Doherty D, Tower J. Analysis of Drosophila melanogaster life span. Methods Mol Biol. 2020;2144:47–56. doi:10.1007/978-1-0716-0592-9_4.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8016145/"
+    }
+   ],
+   "word_file": "uploads/drosophila-lifespan-assay.docx",
+   "pptx_file": "uploads/drosophila-lifespan-assay.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Amplicon Sequencing Library Preparation",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-05",
+   "duration": "About 1.5 days",
+   "summary": "Prepare an Illumina amplicon library by two-step PCR with indexing, using 16S V3–V4 as the example, with bead cleanup, quantification, normalization and pooling.",
+   "keywords": "amplicon sequencing 16S V3-V4 Illumina library preparation index PCR AMPure pooling PhiX",
+   "sources": [
+    {
+     "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation: Preparing 16S ribosomal RNA gene amplicons for the Illumina MiSeq system. Part 15044223 Rev. B (demonstrated protocol).",
+     "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
+    },
+    {
+     "citation": "Holm JB, Humphrys MS, Robinson CK, et al. Ultrahigh-throughput multiplexing and sequencing of >500-base-pair amplicon regions on the Illumina HiSeq 2500 platform. mSystems. 2019;4(1):e00029-19. doi:10.1128/mSystems.00029-19.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6381223"
+    },
+    {
+     "citation": "de Muinck EJ, Trosvik P, Gilfillan GD, Hov JR, Sundaram AYM. A novel ultra high-throughput 16S rRNA gene amplicon sequencing library preparation method for the Illumina HiSeq platform. Microbiome. 2017;5:68. doi:10.1186/s40168-017-0279-1.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501495/"
+    },
+    {
+     "citation": "Caporaso JG, Weber L, et al. (Earth Microbiome Project). EMP 16S Illumina amplicon protocol, version 1. protocols.io. 2018. doi:10.17504/protocols.io.nuudeww.",
+     "link": "https://www.protocols.io/view/emp-16s-illumina-amplicon-protocol-nuudeww.html"
+    }
+   ],
+   "word_file": "uploads/amplicon-sequencing-library-preparation.docx",
+   "pptx_file": "uploads/amplicon-sequencing-library-preparation.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Topoisomerase Assay",
+   "category": "Biochemistry",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-05",
+   "duration": "About 4–5 h",
+   "summary": "Measure topoisomerase I activity by relaxation of supercoiled plasmid on an agarose gel, with enzyme titration, inhibitor testing and an optional topoisomerase II decatenation assay.",
+   "keywords": "topoisomerase I relaxation supercoiled plasmid agarose gel decatenation kDNA inhibitor assay",
+   "sources": [
+    {
+     "citation": "Nitiss JL, Soans E, Rogojina A, Seth A, Mishina M. Topoisomerase assays. Curr Protoc Pharmacol. 2012;Chapter 3:Unit 3.3. doi:10.1002/0471141755.ph0303s57.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397423"
+    },
+    {
+     "citation": "Nitiss JL, Kiianitsa K, Sun Y, Nitiss KC, Maizels N. Topoisomerase assays. Curr Protoc. 2021;1(10):e250. doi:10.1002/cpz1.250.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8535768"
+    },
+    {
+     "citation": "Inspiralis Ltd. Human topoisomerase I relaxation assay protocol (version 2).",
+     "link": "https://www.inspiralis.com/assets/technical-documents/Human-Topo-I-Relaxation-Assay-Protocol-v2.pdf"
+    }
+   ],
+   "word_file": "uploads/topoisomerase-assay.docx",
+   "pptx_file": "uploads/topoisomerase-assay.pptx",
+   "staged_dir": "review/2026-12-05/"
   }
  ]
 }
