@@ -1774,7 +1774,7 @@
   {
    "title": "Mycobacterium Culture Basics",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "skipped",
    "organism": "E. coli & Bacteria"
   },
   {
@@ -1792,7 +1792,7 @@
   {
    "title": "DNA Methyltransferase Assay",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "skipped",
    "organism": "General Lab Methods"
   },
   {
