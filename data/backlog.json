@@ -1762,7 +1762,7 @@
   {
    "title": "Hematoxylin and Eosin Staining",
    "category": "Imaging & Microscopy",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
@@ -1786,7 +1786,7 @@
   {
    "title": "Metagenomic Shotgun Library Preparation",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {

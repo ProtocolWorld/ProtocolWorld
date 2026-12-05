@@ -309,6 +309,70 @@
    "word_file": "uploads/topoisomerase-assay.docx",
    "pptx_file": "uploads/topoisomerase-assay.pptx",
    "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Hematoxylin and Eosin Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-05",
+   "duration": "About 1.5–2 h",
+   "summary": "Regressive H&E staining of FFPE sections with dewaxing, differentiation, bluing, eosin counterstain and mounting, plus a frozen-section variant and troubleshooting.",
+   "keywords": "hematoxylin eosin H&E histology paraffin FFPE frozen section staining microscopy",
+   "sources": [
+    {
+     "citation": "Brown S, Emge DJ. The science and application of hematoxylin and eosin staining. Robert H. Lurie Comprehensive Cancer Center, Northwestern University; 2012.",
+     "link": "https://www.feinberg.northwestern.edu/sites/mhpl/docs/the-science-and-application-of-hematoxylin-and-eosin-staining-6-5-2012.pdf"
+    },
+    {
+     "citation": "School of Medicine, University of St Andrews. Haematoxylin and eosin (H&E) staining, SASoM/METHOD/041.",
+     "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-041-Haematoxylin-and-Eosin-HE-Staining.pdf"
+    },
+    {
+     "citation": "Center for Musculoskeletal Research, University of Rochester Medical Center. H&E staining protocol.",
+     "link": "https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/musculoskeletal-research/core-services/histology/documents/CMSRH-E.pdf"
+    },
+    {
+     "citation": "Comparative Phenotyping Core, University of California San Diego. Hematoxylin and eosin stain protocols.",
+     "link": "https://grtc.ucsd.edu/_files/services/comparative-phenotyping/histopathology/cpc-hematoxylin-and-eosin-stain.pdf"
+    },
+    {
+     "citation": "Fischer AH, Jacobson KA, Rose J, Zeller R. Hematoxylin and eosin staining of tissue and cell sections. CSH Protoc. 2008:pdb.prot4986. doi:10.1101/pdb.prot4986 (repository record).",
+     "link": "https://edoc.unibas.ch/32815"
+    }
+   ],
+   "word_file": "uploads/hematoxylin-and-eosin-staining.docx",
+   "pptx_file": "uploads/hematoxylin-and-eosin-staining.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Metagenomic Shotgun Library Preparation",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-05",
+   "duration": "About 4–5 h",
+   "summary": "Prepare indexed shotgun metagenomic libraries from community DNA with bead-linked transposomes, with input-based PCR cycles, double-sided bead cleanup, QC, pooling and contamination controls.",
+   "keywords": "metagenomics shotgun sequencing library preparation Illumina DNA Prep tagmentation microbiome contamination controls",
+   "sources": [
+    {
+     "citation": "Illumina. Illumina DNA Prep Reference Guide, Document 1000000025416 v12; April 2026.",
+     "link": "https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/illumina_prep/1000000025416_12_idp.pdf"
+    },
+    {
+     "citation": "Gaulke CA, Schmeltzer ER, Dasenko M, Tyler BM, Vega Thurber R, Sharpton TJ. Evaluation of the effects of library preparation procedure and sample characteristics on the accuracy of metagenomic profiles. mSystems. 2021;6:e00440-21. doi:10.1128/mSystems.00440-21.",
+     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8510527/"
+    },
+    {
+     "citation": "Salter SJ, Cox MJ, Turek EM, et al. Reagent and laboratory contamination can critically impact sequence-based microbiome analyses. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4228153"
+    },
+    {
+     "citation": "Hornung BVH, Zwittink RD, Kuijper EJ. Issues and current standards of controls in microbiome research. FEMS Microbiol Ecol. 2019. doi:10.1093/femsec/fiz045.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469980"
+    }
+   ],
+   "word_file": "uploads/metagenomic-shotgun-library-preparation.docx",
+   "pptx_file": "uploads/metagenomic-shotgun-library-preparation.pptx",
+   "staged_dir": "review/2026-12-05/"
   }
  ]
 }
