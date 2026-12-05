@@ -85,6 +85,92 @@
    "word_file": "uploads/cell-cycle-analysis-by-flow-cytometry.docx",
    "pptx_file": "uploads/cell-cycle-analysis-by-flow-cytometry.pptx",
    "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Candida Culture and Biofilm Assay",
+   "category": "Microbiology",
+   "organism": "Other Organisms",
+   "date": "2026-12-05",
+   "duration": "About 4 days (about 8 h hands-on)",
+   "summary": "Grow Candida albicans, form 24 h biofilms in 96-well plates, challenge with antifungals and quantify activity by XTT/menadione reduction and biomass by crystal violet.",
+   "keywords": "candida albicans biofilm 96-well XTT menadione antifungal susceptibility SMIC crystal violet RPMI-1640 YPD",
+   "sources": [
+    {
+     "citation": "Pierce CG, Uppuluri P, Tristan AR, Wormley FL Jr, Mowat E, Ramage G, Lopez-Ribot JL. A simple and reproducible 96-well plate-based method for the formation of fungal biofilms and its application to antifungal susceptibility testing. Nat Protoc. 2008;3(9):1494–1500. doi:10.1038/nprot.2008.141.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2741160"
+    },
+    {
+     "citation": "Nett JE, Cain MT, Crawford K, Andes DR. Optimizing a Candida biofilm microtiter plate model for measurement of antifungal susceptibility by tetrazolium salt assay. J Clin Microbiol. 2011;49(4):1426–1433. doi:10.1128/JCM.02273-10.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3122839"
+    },
+    {
+     "citation": "Gulati M, Lohse MB, Ennis CL, Gonzalez RE, Perry AM, Bapat P, Arevalo AV, Rodriguez DL, Nobile CJ. In vitro culturing and screening of Candida albicans biofilms. Curr Protoc Microbiol. 2018;50(1):e60. doi:10.1002/cpmc.60.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6105388"
+    }
+   ],
+   "word_file": "uploads/candida-culture-and-biofilm-assay.docx",
+   "pptx_file": "uploads/candida-culture-and-biofilm-assay.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Histone Deacetylase Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-05",
+   "duration": "About 2 h plus plate and reagent preparation",
+   "summary": "Measure HDAC activity in nuclear extracts or purified enzyme with a two-step fluorogenic AMC-peptide assay, trypsin developer, TSA controls and a standard curve.",
+   "keywords": "HDAC histone deacetylase fluorometric assay AMC substrate trichostatin A nuclear extract developer trypsin",
+   "sources": [
+    {
+     "citation": "Cayman Chemical. HDAC Fluorometric Activity Assay Kit, Item No. 10011563 (product insert).",
+     "link": "https://cdn.caymanchem.com/cdn/insert/10011563.pdf"
+    },
+    {
+     "citation": "Reddy DS, Wu X, Golub VM, Dashwood WM, Dashwood RH. Measuring histone deacetylase inhibition in the brain. Curr Protoc Pharmacol. 2018;81(1):e41. doi:10.1002/cpph.41.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6019607"
+    },
+    {
+     "citation": "Abcam. HDAC Activity Fluorometric Assay Kit (ab1438), protocol booklet.",
+     "link": "https://content.abcam.com/content/dam/abcam/product/documents/1/ab1438/HDAC-Activity-Fluorometric-Assay-Kit-protocol-book-v1-ab1438%20(website).pdf"
+    },
+    {
+     "citation": "Wegener D, Wirsching F, Riester D, Schwienhorst A. A fluorogenic histone deacetylase assay well suited for high-throughput activity screening. Chem Biol. 2003;10(1):61–68.",
+     "link": "https://www.sigmaaldrich.com/PL/pl/tech-docs/paper/95389"
+    }
+   ],
+   "word_file": "uploads/histone-deacetylase-assay.docx",
+   "pptx_file": "uploads/histone-deacetylase-assay.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Antibody Titer Determination",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-05",
+   "duration": "About 1.5 days (overnight coating, then about 5 h)",
+   "summary": "Determine the endpoint titer of antigen-specific serum antibodies by indirect ELISA with two-fold serial dilutions and a negative-serum cutoff.",
+   "keywords": "antibody titer endpoint ELISA serial dilution serum cutoff indirect ELISA TMB negative serum",
+   "sources": [
+    {
+     "citation": "Bio-protocol. Indirect ELISA for antibody titer determination in mouse serum (protocol preparation prep2172; updated March 2023).",
+     "link": "https://bio-protocol.org/prep2172"
+    },
+    {
+     "citation": "Frey A, Di Canzio J, Zurakowski D. A statistically defined endpoint titer determination method for immunoassays. J Immunol Methods. 1998;221(1–2):35–41. doi:10.1016/S0022-1759(98)00170-7.",
+     "link": "https://scilit.com/publications/11b67544f911982297eebe413a4f5a9e"
+    },
+    {
+     "citation": "Barrette RW, Urbonas J, Silbart LK. Quantifying specific antibody concentrations by enzyme-linked immunosorbent assay using slope correction. Clin Vaccine Immunol. 2006;13(7):802–805. doi:10.1128/CVI.00422-05.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1489577"
+    },
+    {
+     "citation": "Sigma-Aldrich (Merck). ELISA procedures: indirect ELISA protocol.",
+     "link": "https://www.sigmaaldrich.com/technical-documents/protocols/biology/elisa-procedures.html"
+    }
+   ],
+   "word_file": "uploads/antibody-titer-determination.docx",
+   "pptx_file": "uploads/antibody-titer-determination.pptx",
+   "staged_dir": "review/2026-12-05/"
   }
  ]
 }
