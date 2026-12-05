@@ -629,6 +629,88 @@
    "word_file": "uploads/drosophila-salivary-gland-polytene-squash.docx",
    "pptx_file": "uploads/drosophila-salivary-gland-polytene-squash.pptx",
    "staged_dir": "review/2026-12-04/"
+  },
+  {
+   "title": "TIDE and ICE Analysis of Editing Efficiency",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-04",
+   "duration": "About 6 h hands-on, plus 1–2 days for Sanger sequencing",
+   "summary": "Estimate CRISPR-Cas9 indel frequency and spectrum from Sanger traces of an edited pool and a control, using the TIDE and ICE web tools, with amplicon design, PCR, sequencing and quality thresholds.",
+   "keywords": "TIDE ICE CRISPR Cas9 indel editing efficiency Sanger sequencing trace decomposition knockout score",
+   "sources": [
+    {
+     "citation": "Brinkman EK, Chen T, Amendola M, van Steensel B. Easy quantitative assessment of genome editing by sequence trace decomposition. Nucleic Acids Res. 2014;42(22):e168. doi:10.1093/nar/gku936.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267669"
+    },
+    {
+     "citation": "Conant D, Hsiau T, Rossi N, et al. Inference of CRISPR edits from Sanger trace data. CRISPR J. 2022;5(1):123–130. doi:10.1089/crispr.2021.0113. (Method details read in the bioRxiv preprint, doi:10.1101/251082.)",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/35119294/"
+    },
+    {
+     "citation": "Brinkman EK, van Steensel B. Rapid quantitative evaluation of CRISPR genome editing by TIDE and TIDER. In: Luo Y, editor. CRISPR Gene Editing. Methods in Molecular Biology, vol 1961. New York: Humana Press; 2019. p. 29–44. doi:10.1007/978-1-4939-9170-9_3.",
+     "link": "https://link.springer.com/protocol/10.1007/978-1-4939-9170-9_3"
+    },
+    {
+     "citation": "Roginsky J. Analyzing CRISPR editing results with ICE from Synthego. Addgene Blog. May 8, 2018.",
+     "link": "https://blog.addgene.org/analyzing-crispr-editing-results-with-ice-from-synthego"
+    }
+   ],
+   "word_file": "uploads/tide-and-ice-analysis-of-editing-efficiency.docx",
+   "pptx_file": "uploads/tide-and-ice-analysis-of-editing-efficiency.pptx",
+   "staged_dir": "review/2026-12-04/"
+  },
+  {
+   "title": "Two-Dimensional Gel Electrophoresis",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-04",
+   "duration": "About 2–3 days",
+   "summary": "Separate a complex protein lysate by isoelectric point on IPG strips and then by size on SDS-PAGE, including lysis, rehydration, focusing program, equilibration, second dimension and staining.",
+   "keywords": "2D-PAGE two-dimensional gel electrophoresis isoelectric focusing IPG strip proteomics SDS-PAGE equilibration",
+   "sources": [
+    {
+     "citation": "Harper S, Mozdzanowski J, Speicher D. Comparing complex protein samples using two-dimensional polyacrylamide gels. Curr Protoc Protein Sci. 2019;96(1):e87. doi:10.1002/cpps.87.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6579672"
+    },
+    {
+     "citation": "Görg A, Klaus A, Lück C, Weiland F, Weiss W. Two-dimensional electrophoresis with immobilized pH gradients for proteome analysis: a laboratory manual. Technische Universität München; 2007.",
+     "link": "https://webarchiv.it.ls.tum.de/proteomik.wzw.tum.de/fileadmin/documents/2D_Manual-Gorg_2007-short.pdf"
+    },
+    {
+     "citation": "GE Healthcare. 2-D Electrophoresis: Principles and Methods. Handbook 80-6429-60AC. 2004.",
+     "link": "https://www.birmingham.ac.uk/Documents/college-les/biosciences/genomics-lab/2DElectrophoresis.pdf"
+    }
+   ],
+   "word_file": "uploads/two-dimensional-gel-electrophoresis.docx",
+   "pptx_file": "uploads/two-dimensional-gel-electrophoresis.pptx",
+   "staged_dir": "review/2026-12-04/"
+  },
+  {
+   "title": "Immunohistochemistry (IHC)",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-04",
+   "duration": "About 1.5 days",
+   "summary": "Detect a protein in formalin-fixed paraffin-embedded tissue sections with antigen retrieval, peroxidase and serum blocking, primary and biotinylated secondary antibodies, ABC reagent, DAB development and hematoxylin counterstain.",
+   "keywords": "immunohistochemistry IHC FFPE DAB antigen retrieval paraffin sections ABC hematoxylin antibody staining",
+   "sources": [
+    {
+     "citation": "eBioscience (Thermo Fisher Scientific). IHC/ICC BestProtocols: Immunohistochemical staining of formalin-fixed paraffin-embedded tissues. Revised October 5, 2010.",
+     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/ihc-staining-of-formalin-fixed-paraffin-embedded-tissues.pdf"
+    },
+    {
+     "citation": "Center for Organogenesis, Regeneration and Trauma (CORT), UT Southwestern Medical Center. Immunohistochemistry (laboratory protocol).",
+     "link": "https://www.utsouthwestern.edu/research/cort/research-projects-support/protocols/immunohistochemistry.html"
+    },
+    {
+     "citation": "Chi V, Chandy George K. Immunohistochemistry: paraffin sections using the Vectastain ABC kit from Vector Labs. J Vis Exp. 2007;(8):308. doi:10.3791/308.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2562491"
+    }
+   ],
+   "word_file": "uploads/immunohistochemistry-ihc.docx",
+   "pptx_file": "uploads/immunohistochemistry-ihc.pptx",
+   "staged_dir": "review/2026-12-04/"
   }
  ]
 }
