@@ -1876,19 +1876,19 @@
   {
    "title": "In-Gel Digestion for Mass Spectrometry",
    "category": "Protein Analysis",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "TUNEL Assay for Apoptosis",
    "category": "Imaging & Microscopy",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cell Cycle Analysis by Flow Cytometry",
    "category": "Cell Culture",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {

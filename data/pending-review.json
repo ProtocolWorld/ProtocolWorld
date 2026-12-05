@@ -1,3 +1,90 @@
 {
- "pending": []
+ "pending": [
+  {
+   "title": "In-Gel Digestion for Mass Spectrometry",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-05",
+   "duration": "About 4–6 h plus overnight digestion",
+   "summary": "Prepare tryptic peptides from stained polyacrylamide gel bands: destaining, DTT reduction, iodoacetamide alkylation, cold trypsin uptake, overnight digestion and peptide extraction for MALDI or LC-MS/MS.",
+   "keywords": "in-gel digestion trypsin mass spectrometry proteomics LC-MS/MS MALDI destaining alkylation peptide extraction",
+   "sources": [
+    {
+     "citation": "Shevchenko A, Tomas H, Havliš J, Olsen JV, Mann M. In-gel digestion for mass spectrometric characterization of proteins and proteomes. Nat Protoc. 2006;1(6):2856–2860. doi:10.1038/nprot.2006.468.",
+     "link": "https://www.doi.org/10.1038/NPROT.2006.468"
+    },
+    {
+     "citation": "University of Washington Proteomics Resource (UWPR). In-gel digestion protocol.",
+     "link": "https://proteomicsresource.washington.edu/resources/protocols/ingeldigestion/"
+    },
+    {
+     "citation": "University of Guelph Advanced Analysis Centre. In-gel digestion protocol (PDF).",
+     "link": "https://www.uoguelph.ca/aac/system/files/Protocol_In-Gel%20Digest.pdf"
+    }
+   ],
+   "word_file": "uploads/in-gel-digestion-for-mass-spectrometry.docx",
+   "pptx_file": "uploads/in-gel-digestion-for-mass-spectrometry.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "TUNEL Assay for Apoptosis",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-05",
+   "duration": "About 4 h (cultured cells) to 5–6 h (paraffin sections)",
+   "summary": "Detect apoptosis-associated DNA breaks in cultured cells and paraffin sections by fluorescent TUNEL labeling, with DNase I and no-TdT controls, counterstaining and a flow cytometry variant.",
+   "keywords": "TUNEL apoptosis TdT dUTP DNA fragmentation fluorescence microscopy paraffin sections DNase I control",
+   "sources": [
+    {
+     "citation": "Promega Corporation. DeadEnd Fluorometric TUNEL System technical bulletin.",
+     "link": "https://www.promega.com/~/media/files/resources/protocols/technical%20bulletins/0/deadend%20fluorometric%20tunel%20system%20protocol.pdf"
+    },
+    {
+     "citation": "Roche Applied Science. In Situ Cell Death Detection Kit, TMR red (Cat. No. 12 156 792 910), instruction manual.",
+     "link": "https://elabdoc-prod.roche.com/LifeScience/Document/6ce618d6-abf3-e311-98a1-00215a9b0ba8"
+    },
+    {
+     "citation": "Darzynkiewicz Z, Galkowski D, Zhao H. Analysis of apoptosis by cytometry using TUNEL assay. Methods. 2008;44(3):250–254. doi:10.1016/j.ymeth.2007.11.008.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2295206"
+    }
+   ],
+   "word_file": "uploads/tunel-assay-for-apoptosis.docx",
+   "pptx_file": "uploads/tunel-assay-for-apoptosis.pptx",
+   "staged_dir": "review/2026-12-05/"
+  },
+  {
+   "title": "Cell Cycle Analysis by Flow Cytometry",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-05",
+   "duration": "About 4–5 h, including at least 2 h fixation",
+   "summary": "Measure G0/G1, S and G2/M fractions of mammalian cells by ethanol fixation, propidium iodide/RNase A staining, doublet exclusion and DNA-content modeling.",
+   "keywords": "cell cycle flow cytometry propidium iodide RNase A ethanol fixation DNA content G1 S G2/M doublet discrimination",
+   "sources": [
+    {
+     "citation": "Kim KH, Sederstrom JM. Assaying cell cycle status using flow cytometry. Curr Protoc Mol Biol. 2015;111:28.6.1–28.6.11. doi:10.1002/0471142727.mb2806s111.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4516267"
+    },
+    {
+     "citation": "Rutgers EOHSI Flow Cytometry/Cell Sorting and Confocal Microscopy Core Facility. Cell cycle analysis using ethanol fixation (PDF).",
+     "link": "https://flowcyt.rutgers.edu/wp-content/uploads/2017/10/cellcycle-using-ethanol.pdf"
+    },
+    {
+     "citation": "University of Wisconsin Carbone Cancer Center Flow Cytometry Laboratory. Cell cycle analysis (technical notes, PDF).",
+     "link": "https://cancer.wisc.edu/research/wp-content/uploads/2017/08/Cell-cycle-analysis.pdf"
+    },
+    {
+     "citation": "Cornell University. 10.7.1 Protocol for DNA content analysis using flow cytometry (PDF), 2017.",
+     "link": "https://confluence.cornell.edu/download/attachments/146904761/10.7.1-Protocol%20for%20DNA%20Content%20Analysis%20Using%20Flow%20Cytometry_14JUN17.pdf?api=v2"
+    },
+    {
+     "citation": "Cecchini MJ, Amiri M, Dick FA. Analysis of cell cycle position in mammalian cells. J Vis Exp. 2012;(59):3491. doi:10.3791/3491.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3462567"
+    }
+   ],
+   "word_file": "uploads/cell-cycle-analysis-by-flow-cytometry.docx",
+   "pptx_file": "uploads/cell-cycle-analysis-by-flow-cytometry.pptx",
+   "staged_dir": "review/2026-12-05/"
+  }
+ ]
 }
