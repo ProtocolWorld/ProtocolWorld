@@ -655,6 +655,88 @@
       "word_file": "uploads/helicase-unwinding-assay.docx",
       "pptx_file": "uploads/helicase-unwinding-assay.pptx",
       "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Antibody Conjugation to Fluorophores",
+      "category": "Immunology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-06",
+      "duration": "About 3–4 h",
+      "summary": "Label purified IgG with amine-reactive NHS ester dyes: buffer prep, dye:antibody ratios, desalting, degree-of-labeling calculation and validation on bacteria.",
+      "keywords": "antibody conjugation fluorophore NHS ester succinimidyl IgG degree of labeling DOL desalting flow cytometry E. coli",
+      "sources": [
+        {
+          "citation": "Biotium. Protocol: Succinimidyl Ester Labeling of Protein Amines (IgG labeling with CF dyes). Biotium Tech Tips.",
+          "link": "https://biotium.com/tech-tips/protocol-succinimidyl-ester-labeling-of-protein-amines/"
+        },
+        {
+          "citation": "Bio-Techne. Conjugation Protocol for Amine-Reactive (NHS Ester) Dyes. Vendor protocol PDF.",
+          "link": "https://resources.bio-techne.com/bio-techne-assets/images/protocols/conjugation-protocol-for-amine-reactive-dyes.pdf"
+        },
+        {
+          "citation": "AAT Bioquest. Antibody Conjugation Protocol: NHS/Amine Fluorescent Dye Labeling. Application note.",
+          "link": "https://www.aatbio.com/resources/application-notes/antibody-conjugation-protocol"
+        }
+      ],
+      "word_file": "uploads/antibody-conjugation-to-fluorophores.docx",
+      "pptx_file": "uploads/antibody-conjugation-to-fluorophores.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Northern Blotting",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 3 days",
+      "summary": "Detect the size and abundance of a specific RNA by formaldehyde agarose gel electrophoresis, capillary transfer, UV crosslinking, radiolabeled RNA probe hybridization and stringent washes.",
+      "keywords": "northern blot RNA formaldehyde agarose MOPS capillary transfer nylon UV crosslink riboprobe hybridization phosphor imager",
+      "sources": [
+        {
+          "citation": "He SL, Green R. Northern blotting. Methods Enzymol. 2013;530:75–87. doi:10.1016/B978-0-12-420037-1.00003-8.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287216"
+        },
+        {
+          "citation": "Lykke-Andersen Laboratory, University of California San Diego. Northern Blot (laboratory protocol).",
+          "link": "https://labs.biology.ucsd.edu/lykkeandersen/protocols/25.html"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. The Basics: Northern Analysis (Ambion technical resource).",
+          "link": "https://thermofisher.com/de/en/home/references/ambion-tech-support/northern-analysis/general-articles/the-basics-northern-analysis.html"
+        },
+        {
+          "citation": "Cruz C, Houseley J. Protocols for Northern analysis of exosome substrates and other noncoding RNAs. Methods Mol Biol. 2020;2062:83–103. doi:10.1007/978-1-4939-9822-7_5.",
+          "link": "https://link.springer.com/protocol/10.1007/978-1-4939-9822-7_5"
+        }
+      ],
+      "word_file": "uploads/northern-blotting.docx",
+      "pptx_file": "uploads/northern-blotting.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "HDR Knock-In with ssODN Donors",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 4–5 days",
+      "summary": "Introduce a precise small edit in HEK293 cells with Cas9 RNP and an ssODN donor: design rules, RNP assembly, Nucleofector electroporation and RFLP/NGS analysis.",
+      "keywords": "HDR knock-in ssODN donor CRISPR Cas9 RNP electroporation HEK293 homology arms PAM blocking RFLP NGS",
+      "sources": [
+        {
+          "citation": "Jacobi AM, Rettig GR, Turk R, et al. Simplified CRISPR tools for efficient genome editing and streamlined protocols for their delivery into mammalian cells and mouse zygotes. Methods. 2017;121–122:16–28. doi:10.1016/j.ymeth.2017.03.021.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5761324"
+        },
+        {
+          "citation": "Schubert MS, Thommandru B, Woodley J, et al. Optimized design parameters for CRISPR Cas9 and Cas12a homology-directed repair. Sci Rep. 2021;11:19482. doi:10.1038/s41598-021-98965-y.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8484621"
+        },
+        {
+          "citation": "Integrated DNA Technologies. Optimized methods for CRISPR-Cas9 HDR for efficient, high-fidelity genome editing (application note).",
+          "link": "https://go.idtdna.com/rs/400-UEU-432/images/IDT_Optimized%20methods%20for%20CRISPR-Cas9%20HDR%20for%20efficient_high-fidelity%20genome%20editing_application%20note.pdf"
+        }
+      ],
+      "word_file": "uploads/hdr-knock-in-with-ssodn-donors.docx",
+      "pptx_file": "uploads/hdr-knock-in-with-ssodn-donors.pptx",
+      "staged_dir": "review/2026-12-06/"
     }
   ]
 }
