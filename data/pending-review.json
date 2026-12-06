@@ -261,6 +261,100 @@
       "word_file": "uploads/mouse-immunization.docx",
       "pptx_file": "uploads/mouse-immunization.pptx",
       "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "5' RACE",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "1–2 days",
+      "summary": "Map the 5′ end of a transcript by template-switching RACE: anneal an anchored oligo(dT) primer, reverse transcribe with a TSO at 42 °C for 90 min, and amplify with a TSO-specific primer and a nested gene-specific primer, with RLM-RACE for cap confirmation.",
+      "keywords": "5' RACE rapid amplification cDNA ends transcription start site template switching oligo TSO GSP nested PCR RLM-RACE GeneRacer dC tailing",
+      "sources": [
+        {
+          "citation": "New England Biolabs. 5′ RACE Protocol using the Template Switching RT Enzyme Mix (NEB #M0466). Protocol, 2019.",
+          "link": "https://neb.com/protocols/2019/05/09/5-race-protocol-using-the-template-switching-rt-enzyme-mix"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. 5′ RACE System for Rapid Amplification of cDNA Ends: protocol (SuperScript II, TdT dC-tailing, abridged anchor primer).",
+          "link": "https://www.thermofisher.com/us/en/home/references/protocols/nucleic-acid-amplification-and-expression-profiling/cdna-protocol/5-race-system-for-rapid-amplification-of-cdna-ends"
+        },
+        {
+          "citation": "Invitrogen. GeneRacer Kit Instruction Manual for full-length RLM-RACE, version L, 8 April 2004 (Part no. 25-0355).",
+          "link": "https://assets.thermofisher.com/TFS-Assets/LSG/manuals/generacer_man.pdf"
+        },
+        {
+          "citation": "Scotto-Lavino E, Du G, Frohman MA. 5′ end cDNA amplification using classic RACE. Nat Protoc. 2006;1(6):2555–2562. doi:10.1038/nprot.2006.480.",
+          "link": "https://researchconnect.stonybrook.edu/en/publications/5-end-cdna-amplification-using-classic-race/"
+        }
+      ],
+      "word_file": "uploads/5-race.docx",
+      "pptx_file": "uploads/5-race.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Auxin-Inducible Degron Tagging",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "5–8 weeks",
+      "summary": "Tag an endogenous protein with mAID by CRISPR–Cas9 knock-in using about 500 bp homology arms in OsTIR1 cells, select clones, and test depletion with 1 µM 5-Ph-IAA (AID2) or 500 µM IAA.",
+      "keywords": "auxin-inducible degron AID AID2 mAID OsTIR1 5-Ph-IAA IAA auxinole CRISPR knock-in degron tagging protein depletion HCT116",
+      "sources": [
+        {
+          "citation": "Yesbolatova A, Saito Y, Kitamoto N, et al. The auxin-inducible degron 2 technology provides sharp degradation control in yeast, mammalian cells, and mice. Nat Commun. 2020;11:5701. doi:10.1038/s41467-020-19532-z.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/33177522/"
+        },
+        {
+          "citation": "Natsume T, Kiyomitsu T, Saga Y, Kanemaki MT. Rapid protein depletion in human cells by auxin-inducible degron tagging with short homology donors. Cell Rep. 2016;15(1):210–218.",
+          "link": "https://www.pubmed.gov/27052166/"
+        },
+        {
+          "citation": "Generation of conditional auxin-inducible degron (AID) cells and tight control of degron-fused proteins using the degradation inhibitor auxinole. bioRxiv preprint, 530410 (Kanemaki laboratory).",
+          "link": "https://www.biorxiv.org/content/10.1101/530410v1.full"
+        },
+        {
+          "citation": "Nishimura K, Fukagawa T. A simple method to generate super-sensitive AID cells by CRISPR-based gene knockout in various vertebrate cell lines. Bio-protocol. 2021;11(14):e4092. doi:10.21769/BioProtoc.4092.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8329460"
+        }
+      ],
+      "word_file": "uploads/auxin-inducible-degron-tagging.docx",
+      "pptx_file": "uploads/auxin-inducible-degron-tagging.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Phos-Tag Gel Electrophoresis",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "1–2 days",
+      "summary": "Resolve phosphorylated and non-phosphorylated protein forms on Mn²⁺–Phos-tag SDS-PAGE (12% gel, 50 µM Phos-tag), soak in EDTA, transfer to PVDF and immunoblot, with a Zn²⁺ neutral-pH option.",
+      "keywords": "Phos-tag SDS-PAGE phosphorylation mobility shift phosphoprotein Mn2+ Zn2+ EDTA wash immunoblot phosphatase lambda phosphoisoform",
+      "sources": [
+        {
+          "citation": "Phos-tag™-based Mobility Shift Detection of Phosphorylated Proteins, Ver. 12 (August 2014). FUJIFILM Wako Pure Chemical Corporation, protocol compiled by the Koike group, Hiroshima University.",
+          "link": "https://labchem-wako.fujifilm.com/asia/category/docs/00899_doc01.pdf"
+        },
+        {
+          "citation": "Kinoshita E, Kinoshita-Kikuta E, Takiyama K, Koike T. Phosphate-binding tag, a new tool to visualize phosphorylated proteins. Mol Cell Proteomics. 2006;5(4):749–757.",
+          "link": "https://ir.lib.hiroshima-u.ac.jp/17109/files/14043"
+        },
+        {
+          "citation": "Kinoshita E, Kinoshita-Kikuta E, Koike T. Separation and detection of large phosphoproteins using Phos-tag SDS-PAGE. Nat Protoc. 2009;4:1513–1521. doi:10.1038/nprot.2009.154.",
+          "link": "https://www.nature.com/articles/nprot.2009.154"
+        },
+        {
+          "citation": "Kinoshita-Kikuta E, Kinoshita E, Koike T. Neutral phosphate-affinity SDS-PAGE system for profiling of protein phosphorylation. In: Posch A, ed. Proteomic Profiling. Methods in Molecular Biology, vol 1295. Humana Press, New York; 2015:323–354. doi:10.1007/978-1-4939-2550-6_24.",
+          "link": "https://link.springer.com/10.1007/978-1-4939-2550-6_24"
+        },
+        {
+          "citation": "Kinoshita E, Kinoshita-Kikuta E, Koike T. The cutting edge of affinity electrophoresis technology. Proteomes. 2015;3(1):42. doi:10.3390/proteomes3010042.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5302491"
+        }
+      ],
+      "word_file": "uploads/phos-tag-gel-electrophoresis.docx",
+      "pptx_file": "uploads/phos-tag-gel-electrophoresis.pptx",
+      "staged_dir": "review/2026-12-06/"
     }
   ]
 }
