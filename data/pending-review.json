@@ -171,6 +171,96 @@
       "word_file": "uploads/zebrafish-embryo-microinjection.docx",
       "pptx_file": "uploads/zebrafish-embryo-microinjection.pptx",
       "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Microarray Hybridization",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "~1 day (17 h hybridization)",
+      "summary": "Hybridize Cy3- and Cy5-labeled cRNA to an Agilent two-color gene expression microarray: fragment at 60 °C for 30 min, hybridize at 65 °C for 17 h at 10 rpm, wash in two buffers, and scan; includes a spotted-array variant.",
+      "keywords": "microarray hybridization two-color Agilent Cy3 Cy5 cRNA gene expression gasket slide wash scanning spike-in Hi-RPM",
+      "sources": [
+        {
+          "citation": "Agilent Technologies. Two-Color Microarray-Based Gene Expression Analysis (Low Input Quick Amp Labeling) Protocol, version 6.9.1, part number G4140-90050. August 2015.",
+          "link": "https://www.agilent.com/cs/Library/usermanuals/public/G4140-90050_GeneExpression_TwoColor_6.9.pdf"
+        },
+        {
+          "citation": "Kumar SP, Mäder U, Steil L. cDNA synthesis and hybridization protocol (standard operating procedure). Department of Functional Genomics, University of Greifswald, FAIRDOMHub SOP 50.",
+          "link": "https://fairdomhub.org/sops/50/download"
+        },
+        {
+          "citation": "Hybridization to homemade microarrays. Cold Spring Harbor Protocols, Molecular Cloning collection (eds. Green MR, Sambrook J). 2019;(9):pdb.prot096487.",
+          "link": "https://cshprotocols.cshlp.org/content/2019/9/pdb.prot096487.abstract"
+        },
+        {
+          "citation": "Brown laboratory, Stanford University. Hybridization of arrays (web protocol, last updated August 10, 1999).",
+          "link": "https://cmgm-new.stanford.edu/pbrown/protocols/5_hyb_yeast.html"
+        }
+      ],
+      "word_file": "uploads/microarray-hybridization.docx",
+      "pptx_file": "uploads/microarray-hybridization.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "In Vitro Splicing Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "2 days",
+      "summary": "Incubate a ³²P-labeled capped pre-mRNA with HeLa nuclear extract at 30 °C for 90 min, recover the RNA with Proteinase K and phenol:chloroform, and resolve spliced product on a 6% urea gel.",
+      "keywords": "in vitro splicing HeLa nuclear extract pre-mRNA 32P transcription spliceosome urea PAGE Proteinase K phosphorimager",
+      "sources": [
+        {
+          "citation": "Movassat M, Mueller WF, Hertel KJ. In vitro assay of pre-mRNA splicing in mammalian nuclear extract. Methods Mol Biol. 2014;1126:151–160. doi:10.1007/978-1-62703-980-2_11.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4688300"
+        },
+        {
+          "citation": "Movassat M, Shenasa H, Hertel KJ. Preparation of splicing competent nuclear extract from mammalian cells and in vitro pre-mRNA splicing assay. Methods Mol Biol. 2017;1648:11–26. doi:10.1007/978-1-4939-7204-3_2.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972008"
+        },
+        {
+          "citation": "Ilagan JO, Jurica MS. Isolation and accumulation of spliceosomal assembly intermediates. Methods Mol Biol. 2014;1126:179–192. doi:10.1007/978-1-62703-980-2_14.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4038131"
+        }
+      ],
+      "word_file": "uploads/in-vitro-splicing-assay.docx",
+      "pptx_file": "uploads/in-vitro-splicing-assay.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Mouse Immunization",
+      "category": "Immunology",
+      "organism": "Mouse",
+      "date": "2026-12-06",
+      "duration": "5–6 weeks",
+      "summary": "Immunize mice subcutaneously with 50 µg protein in CFA, boost with IFA or aqueous adjuvant on days 14 and 28, test-bleed on day 35 and titer by ELISA before the terminal bleed.",
+      "keywords": "mouse immunization antigen adjuvant Freund CFA IFA subcutaneous boost ELISA titer serum bleed polyclonal hybridoma",
+      "sources": [
+        {
+          "citation": "Thermo Fisher Scientific. Immunization and serum-collection procedures for producing custom mouse polyclonal antibodies (custom antibody production protocol).",
+          "link": "https://www.thermofisher.com/us/en/home/life-science/antibodies/custom-antibodies/custom-antibody-production/custom-polyclonal-antibody-production/custom-mouse-polyclonal-antibody-production-protocols.html"
+        },
+        {
+          "citation": "Cheng Q. Mouse immunization protocol using aqueous adjuvants. protocols.io. doi:10.17504/protocols.io.q26g7q1zqlwz.",
+          "link": "https://www.protocols.io/view/mouse-immunization-protocol-using-aqueous-adjuvant-q26g7q1zqlwz/v1.pdf"
+        },
+        {
+          "citation": "University of California San Francisco IACUC. Standard procedure: immunization to determine immune status and antibody production in mice. Effective August 2025.",
+          "link": "https://iacuc.ucsf.edu/node/901"
+        },
+        {
+          "citation": "Standard immunization of mice, rats, and hamsters. Cold Spring Harbor Protocols, Antibodies collection (ed. Greenfield EA). 2020;(3):pdb.prot100297.",
+          "link": "https://cshprotocols.cshlp.org/content/2020/3/pdb.prot100297.short"
+        },
+        {
+          "citation": "Diehl K-H, Hull R, Morton D, et al. A good practice guide to the administration of substances and removal of blood, including routes and volumes. J Appl Toxicol. 2001;21(1):15–23. doi:10.1002/jat.727.",
+          "link": "https://research.birmingham.ac.uk/en/publications/a-good-practice-guide-to-the-administration-of-substances-and-rem/"
+        }
+      ],
+      "word_file": "uploads/mouse-immunization.docx",
+      "pptx_file": "uploads/mouse-immunization.pptx",
+      "staged_dir": "review/2026-12-06/"
     }
   ]
 }

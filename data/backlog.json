@@ -2026,19 +2026,19 @@
     {
       "title": "Microarray Hybridization",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "In Vitro Splicing Assay",
       "category": "Biochemistry",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Mouse Immunization",
       "category": "Immunology",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mouse"
     },
     {
