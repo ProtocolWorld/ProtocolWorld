@@ -565,6 +565,96 @@
       "word_file": "uploads/bacterial-growth-under-stress-conditions.docx",
       "pptx_file": "uploads/bacterial-growth-under-stress-conditions.pptx",
       "staged_dir": "review/2026-12-05/"
+    },
+    {
+      "title": "Drosophila Climbing Assay",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-06",
+      "duration": "About 2 h per test session (plus 1 h recovery); aging studies run for weeks",
+      "summary": "Measure adult Drosophila negative geotaxis in a two-vial 8 cm format with 10 trials per group, plus tall-cylinder and RING variants, to compare genotypes, drugs and aging.",
+      "keywords": "Drosophila climbing assay negative geotaxis RING locomotor neurodegeneration tau spastin fly behavior",
+      "sources": [
+        {
+          "citation": "Madabattula ST, Strautman JC, Bysice AM, et al. Quantitative analysis of climbing defects in a Drosophila model of neurodegenerative disorders. J Vis Exp. 2015;(100):52741. doi:10.3791/52741.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544889"
+        },
+        {
+          "citation": "Ali YO, Escala W, Ruan K, Zhai RG. Assaying locomotor, learning, and memory deficits in Drosophila models of neurodegeneration. J Vis Exp. 2011;(49):2504. doi:10.3791/2504.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3197301"
+        },
+        {
+          "citation": "Nichols CD, Becnel J, Pandey UB. Methods to assay Drosophila behavior. J Vis Exp. 2012;(61):3795. doi:10.3791/3795.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3671839"
+        },
+        {
+          "citation": "Deeksha K, Paithankar JG, Patil RK. A new climbing assay protocol for Drosophila melanogaster. Drosophila Information Service. 2017;100:190–191.",
+          "link": "https://www.ou.edu/journals/dis/DIS100/Technique/Deeksha%20et%20al%20190.pdf"
+        }
+      ],
+      "word_file": "uploads/drosophila-climbing-assay.docx",
+      "pptx_file": "uploads/drosophila-climbing-assay.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Targeted Capture Sequencing",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 2 days (5–6 h bench time plus 16–24 h hybridization)",
+      "summary": "Enrich exome or panel targets from sheared genomic DNA by library preparation, blocked solution hybridization to biotinylated probes, streptavidin bead capture, stringent washes and post-capture PCR.",
+      "keywords": "targeted capture sequencing hybridization capture exome panel biotinylated probes streptavidin beads library preparation Illumina enrichment",
+      "sources": [
+        {
+          "citation": "Agilent Technologies. SureSelect XT HS2 DNA Kits: Library Preparation (+/−MBC), Overnight-Hyb Target Enrichment, Post-capture Pooling Workflow. User guide G9956-90000, version B0, May 2026.",
+          "link": "https://www.agilent.com/cs/library/usermanuals/public/G9956-90000.pdf"
+        },
+        {
+          "citation": "Integrated DNA Technologies. Rapid protocol for DNA probe hybridization and target capture using an Illumina TruSeq or Ion Torrent library (xGen Lockdown probes), version 2.1, November 2014.",
+          "link": "https://biosciencetechnology.com/pages/docs/default-source/xgen-libraries/xgen-lockdown-protocols/xgen-rapid-capture-protocol-v2_sfvrsn-33.pdf"
+        },
+        {
+          "citation": "Integrated DNA Technologies. Protocol tips to boost your NGS target capture success (reference RUO22-1180_001.1).",
+          "link": "https://sgpages.idtdna.com/pages/education/decoded/article/protocol-tips-to-boost-your-ngs-target-capture-success"
+        },
+        {
+          "citation": "Mah AH, Qi X, Zhao J, et al. A simplified hybrid capture approach retains high specificity and enables PCR-free workflow. BMC Genomics. 2025;26:799. doi:10.1186/s12864-025-11939-6.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12403294"
+        }
+      ],
+      "word_file": "uploads/targeted-capture-sequencing.docx",
+      "pptx_file": "uploads/targeted-capture-sequencing.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Helicase Unwinding Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 6–8 h (annealing, 30 min reaction, 2–2.5 h gel, imaging)",
+      "summary": "Measure ATP-dependent duplex unwinding by a purified helicase using labeled tailed substrates, trap strands, EDTA/SDS quench and native PAGE, with a plate-reader screening variant.",
+      "keywords": "helicase unwinding assay duplex DNA RNA trap strand native PAGE FAM fluorescence ATP kinetics inhibitor",
+      "sources": [
+        {
+          "citation": "Marecki JC, Byrd AK, Raney KD. Identifying RNA helicase inhibitors using duplex unwinding assays. Methods Mol Biol. 2021;2209:53–72. doi:10.1007/978-1-0716-0935-4_4.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8862664"
+        },
+        {
+          "citation": "Thompson MD, Malone E, Byrd A. Monitoring helicase-catalyzed unwinding of multiple duplexes simultaneously. Methods Enzymol. 2022;672:1–27. doi:10.1016/bs.mie.2022.02.018.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9397138"
+        },
+        {
+          "citation": "Pandey M, Levin MK, Patel SS. Experimental and computational analysis of DNA unwinding and polymerization kinetics. Methods Mol Biol. 2010;587:57–83. doi:10.1007/978-1-60327-355-8_5.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3787510"
+        },
+        {
+          "citation": "Wu Y, Sommers JA, Suhasini AN, Aggarwal M, Brosh RM Jr. Molecular analyses of DNA helicases involved in the replicational stress response. Methods. 2010;51(3):303–312. doi:10.1016/j.ymeth.2010.02.021.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2900471"
+        }
+      ],
+      "word_file": "uploads/helicase-unwinding-assay.docx",
+      "pptx_file": "uploads/helicase-unwinding-assay.pptx",
+      "staged_dir": "review/2026-12-06/"
     }
   ]
 }

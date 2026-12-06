@@ -1900,19 +1900,19 @@
   {
    "title": "Drosophila Climbing Assay",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Drosophila"
   },
   {
    "title": "Targeted Capture Sequencing",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Helicase Unwinding Assay",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
