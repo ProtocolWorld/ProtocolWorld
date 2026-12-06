@@ -2008,19 +2008,19 @@
     {
       "title": "Primary Neuron Culture",
       "category": "Cell Culture",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Bacterial Two-Hybrid Assay",
       "category": "Microbiology",
-      "status": "pending",
+      "status": "staged",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Zebrafish Embryo Microinjection",
       "category": "Model Organisms",
-      "status": "pending",
+      "status": "staged",
       "organism": "Zebrafish"
     },
     {

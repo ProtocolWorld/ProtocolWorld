@@ -93,6 +93,84 @@
       "word_file": "uploads/brdu-incorporation-and-detection.docx",
       "pptx_file": "uploads/brdu-incorporation-and-detection.pptx",
       "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Primary Neuron Culture",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-06",
+      "duration": "5 h + 4–21 days culture",
+      "summary": "Isolate E18 rat hippocampal or cortical neurons by papain digestion and gentle trituration, plate about 1 × 10⁵ cells/cm² on poly-D-lysine in serum-free Neurobasal/B-27, and feed half the medium every 3–4 days.",
+      "keywords": "primary neurons hippocampal cortical E18 rat papain poly-D-lysine Neurobasal B-27 trituration MAP2 GFAP serum-free culture",
+      "sources": [
+        {
+          "citation": "Sahu MP, Nikkilä O, Lågas S, Kolehmainen S, Castrén E. Culturing primary neurons from rat hippocampus and cortex. Neuronal Signal. 2019;3(2):NS20180207.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7363313"
+        },
+        {
+          "citation": "Salazar IL, Mele M, Caldeira M, Costa RO, Correia B, Frisari S, Duarte CB. Preparation of primary cultures of embryonic rat hippocampal and cerebrocortical neurons. Bio-protocol. 2017;7(18):e2551.",
+          "link": "https://bio-protocol.org/e2551"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Isolation, culture, and characterization of cortical and hippocampal neurons (rat E18, serum-free protocol).",
+          "link": "https://thermofisher.com/in/en/home/references/protocols/neurobiology/neurobiology-protocols/isolation-culture-and-characterization-of-cortical-and-hippocampal-neurons.html"
+        }
+      ],
+      "word_file": "uploads/primary-neuron-culture.docx",
+      "pptx_file": "uploads/primary-neuron-culture.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Bacterial Two-Hybrid Assay",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-06",
+      "duration": "4–5 days (about 6 h hands-on)",
+      "summary": "Co-transform E. coli BTH101 with T25 and T18 fusion plasmids, score blue colonies on X-gal/IPTG plates at 30 °C, and quantify β-galactosidase activity against a leucine-zipper control.",
+      "keywords": "bacterial two-hybrid BACTH adenylate cyclase T25 T18 BTH101 X-gal IPTG beta-galactosidase protein interaction leucine zipper cAMP",
+      "sources": [
+        {
+          "citation": "Karimova G, Pidoux J, Ullmann A, Ladant D. A bacterial two-hybrid system based on a reconstituted signal transduction pathway. Proc Natl Acad Sci USA. 1998;95(10):5752–5756. doi:10.1073/pnas.95.10.5752.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC20451"
+        },
+        {
+          "citation": "Olson MG, Goldammer M, Gauliard E, Ladant D, Ouellette SP. A bacterial adenylate cyclase-based two-hybrid system compatible with Gateway cloning. Methods Mol Biol. 2018;1794:75–96. doi:10.1007/978-1-4939-7871-7_6.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8315169"
+        },
+        {
+          "citation": "Richardson RM, Pascal SM. Bacterial two-hybrid systems evolved: innovations for protein–protein interaction research. 2025. doi:10.1128/jb.00129-25.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12369361/"
+        }
+      ],
+      "word_file": "uploads/bacterial-two-hybrid-assay.docx",
+      "pptx_file": "uploads/bacterial-two-hybrid-assay.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Zebrafish Embryo Microinjection",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-06",
+      "duration": "3 h + 1–5 days scoring",
+      "summary": "Pull and calibrate needles (0.15 mm drop ≈ 1.76 nL), inject mRNA or morpholino with phenol red into one-cell zebrafish embryos on agarose plates, and raise them at 28.5 °C.",
+      "keywords": "zebrafish Danio rerio microinjection one-cell morpholino mRNA phenol red needle calibration E3 medium embryo agarose",
+      "sources": [
+        {
+          "citation": "Yuan S, Sun Z. Microinjection of mRNA and morpholino antisense oligonucleotides in zebrafish embryos. J Vis Exp. 2009;(27):1113. doi:10.3791/1113.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762915"
+        },
+        {
+          "citation": "University of Queensland, BR Aquatics Division. AQU_004 Microinjection of zebrafish embryos (standard operating procedure, animal ethics committee version 1, 2021).",
+          "link": "https://research-support.uq.edu.au/files/76505/AQU_004%20Microinjection%20of%20zebrafish%20embryos.pdf"
+        },
+        {
+          "citation": "Cold Spring Harbor Protocols. E3 medium (for zebrafish embryos). 2011.",
+          "link": "https://cshprotocols.cshlp.org/content/2011/10/pdb.rec66449"
+        }
+      ],
+      "word_file": "uploads/zebrafish-embryo-microinjection.docx",
+      "pptx_file": "uploads/zebrafish-embryo-microinjection.pptx",
+      "staged_dir": "review/2026-12-06/"
     }
   ]
 }
