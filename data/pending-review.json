@@ -1,3 +1,98 @@
 {
-  "pending": []
+  "pending": [
+    {
+      "title": "Endogenous Tagging with HDR Donors",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "6–8 weeks (about 25 h hands-on)",
+      "summary": "Choose a guide cutting within about 30 nt of the tag site, design an ssODN or plasmid donor with PAM-blocking silent changes, deliver as RNP by electroporation, enrich by HiBiT assay or FACS, and validate single-cell clones by junction PCR and sequencing.",
+      "keywords": "endogenous tagging HDR donor CRISPR Cas9 knock-in ssODN HiBiT fluorescent tag electroporation RNP homology arms genotyping",
+      "sources": [
+        {
+          "citation": "Seiler K, Rafiq S, Tschan MP. Isoform-specific, semi-quantitative determination of highly homologous protein levels via CRISPR–Cas9-mediated HiBiT tagging. Bio-protocol. 2023;13(14):e4777. doi:10.21769/BioProtoc.4777.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366989"
+        },
+        {
+          "citation": "Naigles B, Soroczynski J, Hao N. Genetic knock-ins of endogenous fluorescent tags in RAW 264.7 murine macrophages using CRISPR/Cas9 genome editing. Bio-protocol. 2024;14(6):e4960. doi:10.21769/BioProtoc.4960.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10958172"
+        },
+        {
+          "citation": "Schubert MS, Thommandru B, Woodley J, et al. Optimized design parameters for CRISPR Cas9 and Cas12a homology-directed repair. Sci Rep. 2021;11:19482. doi:10.1038/s41598-021-98965-y.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8484621"
+        },
+        {
+          "citation": "CRISPR/Cas9 knock-in tagging of endogenous medaka genes with fluorescent reporters (short-homology PCR donors). Bio-protocol. 2025;15(12):e5360. doi:10.21769/BioProtoc.5360.",
+          "link": "https://bio-protocol.org/e5360"
+        }
+      ],
+      "word_file": "uploads/endogenous-tagging-with-hdr-donors.docx",
+      "pptx_file": "uploads/endogenous-tagging-with-hdr-donors.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Phosphoprotein Enrichment",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "2 days (about 8 h hands-on)",
+      "summary": "Lyse with phosphatase inhibitors, digest, desalt, and capture phosphopeptides on TiO2 (glycolic acid loading, ammonia elution) or Fe-NTA, with a protein-level kit option and casein spike-in control for LC-MS/MS.",
+      "keywords": "phosphoprotein phosphopeptide enrichment TiO2 Fe-NTA IMAC glycolic acid phosphoproteomics mass spectrometry",
+      "sources": [
+        {
+          "citation": "Thingholm TE, Jørgensen TJD, Jensen ON, Larsen MR. Highly selective enrichment of phosphorylated peptides using titanium dioxide. Nat Protoc. 2006;1:1929–1935. doi:10.1038/nprot.2006.185.",
+          "link": "https://dx.doi.org/10.1038/nprot.2006.185"
+        },
+        {
+          "citation": "Yoo E. Sidoli phosphoenrichment from clean dry peptides. protocols.io. 2023. doi:10.17504/protocols.io.n2bvj8jxngk5/v1.",
+          "link": "https://www.protocols.io/view/sidoli-phosphoenrichment-from-clean-dry-peptides-cpppvmmn.html"
+        },
+        {
+          "citation": "Sanford EJ, Smolka MB. Fe-NTA microcolumn purification of phosphopeptides from immunoprecipitation (IP) eluates for mass spectrometry analysis. Bio-protocol. 2021;11(15):e4113. doi:10.21769/BioProtoc.4113.",
+          "link": "https://bio-protocol.org/e4113"
+        },
+        {
+          "citation": "Li J, Wang J, Yan Y, et al. Comprehensive evaluation of different TiO₂-based phosphopeptide enrichment and fractionation methods for phosphoproteomics. Cells. 2022;11(13):2047. doi:10.3390/cells11132047.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9265536"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Pierce Phosphoprotein Enrichment Kit (product 90003): frequently asked questions.",
+          "link": "https://www.thermofisher.com/order/catalog/product/90003/faqs"
+        }
+      ],
+      "word_file": "uploads/phosphoprotein-enrichment.docx",
+      "pptx_file": "uploads/phosphoprotein-enrichment.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "BrdU Incorporation and Detection",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "2 days (about 5 h hands-on)",
+      "summary": "Label cells with 10 µM BrdU for 2 h, fix, denature DNA with HCl, neutralize, and detect incorporated BrdU with an anti-BrdU antibody for immunofluorescence or tissue IHC.",
+      "keywords": "BrdU incorporation S phase proliferation immunofluorescence HCl denaturation anti-BrdU immunohistochemistry DNA synthesis",
+      "sources": [
+        {
+          "citation": "Thermo Fisher Scientific. BrdU labeling and detection protocol (imaging of adherent cells).",
+          "link": "https://www.thermofisher.com/us/en/home/references/protocols/cell-and-tissue-analysis/protocols/brdu-labeling-and-detection-protocol"
+        },
+        {
+          "citation": "Abcam. BrdU staining protocol (ICC, IHC and in vivo labeling).",
+          "link": "https://www.abcam.com/en-us/technical-resources/protocols/brdu-staining"
+        },
+        {
+          "citation": "Yu J, Wang Z, Wang Y. BrdU incorporation assay to analyze the entry into S phase. In: Cell-Cycle Synchronization. Methods Mol Biol. 2022;2579:209–226. doi:10.1007/978-1-0716-2736-5_16.",
+          "link": "https://link.springer.com/content/pdf/10.1007/978-1-0716-2736-5_16.pdf"
+        },
+        {
+          "citation": "Bosdachin E (adapted from Neale K), Christie Laboratory, University of Victoria. Anti-BrdU-DAB staining of free-floating 50 µm brain slices. 2023.",
+          "link": "https://onlineacademiccommunity.uvic.ca/christielab/wp-content/uploads/sites/4312/2023/08/BrdU-Immuno-Graphical-Protocol-2023-1.pdf"
+        }
+      ],
+      "word_file": "uploads/brdu-incorporation-and-detection.docx",
+      "pptx_file": "uploads/brdu-incorporation-and-detection.pptx",
+      "staged_dir": "review/2026-12-06/"
+    }
+  ]
 }
