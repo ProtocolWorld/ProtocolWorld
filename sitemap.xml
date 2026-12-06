@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/genomic-dna-extraction-from-mammalian-cells.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/protein-extraction-from-mammalian-cells-ripa-lysis.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/thawing-cryopreserved-cells.html</loc><lastmod>2026-11-14</lastmod></url>
@@ -297,4 +297,29 @@
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/tide-and-ice-analysis-of-editing-efficiency.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/two-dimensional-gel-electrophoresis.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/immunohistochemistry-ihc.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/in-gel-digestion-for-mass-spectrometry.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/tunel-assay-for-apoptosis.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/cell-cycle-analysis-by-flow-cytometry.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/candida-culture-and-biofilm-assay.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/histone-deacetylase-assay.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/antibody-titer-determination.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/caspase-activity-assay.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/bacterial-cell-lysis-methods.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-lifespan-assay.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/amplicon-sequencing-library-preparation.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/topoisomerase-assay.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/hematoxylin-and-eosin-staining.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/metagenomic-shotgun-library-preparation.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/hybridoma-generation-basics.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/overlap-extension-pcr.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/antibody-purification-with-protein-a-g.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/inverse-pcr.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/genotyping-pcr-of-edited-clones.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/bacterial-growth-under-stress-conditions.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-climbing-assay.html</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/targeted-capture-sequencing.html</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/helicase-unwinding-assay.html</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/antibody-conjugation-to-fluorophores.html</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/northern-blotting.html</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/hdr-knock-in-with-ssodn-donors.html</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>
