@@ -1,3 +1,90 @@
 {
-  "pending": []
+  "pending": [
+    {
+      "title": "In-Solution Digestion for Mass Spectrometry",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 1 day (2 h hands-on, 16 h digestion)",
+      "summary": "Digest 50 µg of protein into tryptic peptides: urea denaturation, DTT/iodoacetamide, dilution, overnight trypsin, acidification and C18 desalting for LC-MS/MS.",
+      "keywords": "in-solution digestion mass spectrometry proteomics trypsin urea DTT iodoacetamide C18 desalting LC-MS/MS peptides",
+      "sources": [
+        {
+          "citation": "University of Oxford, Dyson Perrins Laboratory Mass Spectrometry Facility. In-solution protein digestion (facility protocol).",
+          "link": "https://massspec.chem.ox.ac.uk/node/1084966"
+        },
+        {
+          "citation": "Varnavides G, Madern M, Anrather D, Hartl N, Reiter W, Hartl M. In search of a universal method: a comparative survey of bottom-up proteomics sample preparation methods. J Proteome Res. 2022;21(10):2397–2411. doi:10.1021/acs.jproteome.2c00265.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9552232"
+        },
+        {
+          "citation": "University of Nebraska–Lincoln Redox Biology Center Proteomics and Metabolomics Core. Procedure for in-solution digestion.",
+          "link": "https://ms.unl.edu/Protocols/InSolDigProc.aspx"
+        },
+        {
+          "citation": "Texas A&M University Proteomics Core. In-solution protein digestion (facility protocol).",
+          "link": "https://mass-spec.chem.tamu.edu/proteomics/protocols/In-solution_digestion.pdf"
+        },
+        {
+          "citation": "Suttapitugsakul S, Xiao H, Smeekens J, Wu R. Evaluation and optimization of reduction and alkylation methods to maximize peptide identification with MS-based proteomics. Mol Biosyst. 2017;13(12):2574–2582. doi:10.1039/c7mb00393e.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698164/"
+        }
+      ],
+      "word_file": "uploads/in-solution-digestion-for-mass-spectrometry.docx",
+      "pptx_file": "uploads/in-solution-digestion-for-mass-spectrometry.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "EdU Proliferation Assay by Imaging",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 5 h (plus overnight cell attachment)",
+      "summary": "Label S-phase cells on coverslips with EdU, detect them by copper-catalyzed click chemistry with a fluorescent azide, and count them against Hoechst-stained nuclei.",
+      "keywords": "EdU proliferation click chemistry S phase DNA synthesis fluorescence microscopy Hoechst Alexa Fluor azide BrdU alternative",
+      "sources": [
+        {
+          "citation": "Salic A, Mitchison TJ. A chemical method for fast and sensitive detection of DNA synthesis in vivo. Proc Natl Acad Sci U S A. 2008;105(7):2415–2420. doi:10.1073/pnas.0712168105.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2268151"
+        },
+        {
+          "citation": "Buck SB, Bradford J, Gee KR, Agnew BJ, Clarke ST, Salic A. Detection of S-phase cell cycle progression using 5-ethynyl-2′-deoxyuridine incorporation with click chemistry, an alternative to using 5-bromo-2′-deoxyuridine antibodies. BioTechniques. 2008;44(7):927–929. doi:10.2144/000112812.",
+          "link": "https://salic.med.harvard.edu/sites/salic.med.harvard.edu/files/publications/Buck_2008_Biotechniques.pdf"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Click-iT Plus EdU imaging protocol (fluorescence microscopy).",
+          "link": "https://www.thermofisher.com/ca/en/home/references/protocols/cell-and-tissue-analysis/protocols/click-it-plus-edu-imaging-protocol.html"
+        }
+      ],
+      "word_file": "uploads/edu-proliferation-assay-by-imaging.docx",
+      "pptx_file": "uploads/edu-proliferation-assay-by-imaging.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Primary Fibroblast Isolation",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-06",
+      "duration": "About 2 weeks to a confluent plate (3 h hands-on on day 0)",
+      "summary": "Establish primary fibroblast cultures from a skin biopsy by Liberase digestion and outgrowth, with notes on human dermis and low-oxygen culture.",
+      "keywords": "primary fibroblast isolation skin biopsy Liberase collagenase explant dermal fibroblasts DMEM/F12 mouse human 3% oxygen",
+      "sources": [
+        {
+          "citation": "Seluanov A, Vaidya A, Gorbunova V. Establishing primary adult fibroblast cultures from rodents. J Vis Exp. 2010;(44):2033. doi:10.3791/2033.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185624"
+        },
+        {
+          "citation": "Supp DM, Hahn JM, Combs KA, McFarland KL, Powell HM. Isolation and feeder-free primary culture of four cell types from a single human skin sample. STAR Protoc. 2022;3(1):101172. doi:10.1016/j.xpro.2022.101172.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844903"
+        },
+        {
+          "citation": "Nejaddehbashi F, Bayati V, Mashali L, et al. Isolating human dermal fibroblasts using serial explant culture. Stem Cell Investig. 2019;6:23. doi:10.21037/sci.2019.08.05.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6737403"
+        }
+      ],
+      "word_file": "uploads/primary-fibroblast-isolation.docx",
+      "pptx_file": "uploads/primary-fibroblast-isolation.pptx",
+      "staged_dir": "review/2026-12-06/"
+    }
+  ]
 }

@@ -1936,19 +1936,19 @@
     {
       "title": "In-Solution Digestion for Mass Spectrometry",
       "category": "Protein Analysis",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "EdU Proliferation Assay by Imaging",
       "category": "Imaging & Microscopy",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Primary Fibroblast Isolation",
       "category": "Cell Culture",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {
