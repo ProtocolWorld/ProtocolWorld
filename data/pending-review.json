@@ -1,274 +1,274 @@
 {
- "pending": [
-  {
-   "title": "In-Solution Digestion for Mass Spectrometry",
-   "category": "Protein Analysis",
-   "organism": "General Lab Methods",
-   "date": "2026-12-06",
-   "duration": "About 1 day (2 h hands-on, 16 h digestion)",
-   "summary": "Digest 50 µg of protein into tryptic peptides: urea denaturation, DTT/iodoacetamide, dilution, overnight trypsin, acidification and C18 desalting for LC-MS/MS.",
-   "keywords": "in-solution digestion mass spectrometry proteomics trypsin urea DTT iodoacetamide C18 desalting LC-MS/MS peptides",
-   "sources": [
+  "pending": [
     {
-     "citation": "University of Oxford, Dyson Perrins Laboratory Mass Spectrometry Facility. In-solution protein digestion (facility protocol).",
-     "link": "https://massspec.chem.ox.ac.uk/node/1084966"
+      "title": "In-Solution Digestion for Mass Spectrometry",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 1 day (2 h hands-on, 16 h digestion)",
+      "summary": "Digest 50 µg of protein into tryptic peptides: urea denaturation, DTT/iodoacetamide, dilution, overnight trypsin, acidification and C18 desalting for LC-MS/MS.",
+      "keywords": "in-solution digestion mass spectrometry proteomics trypsin urea DTT iodoacetamide C18 desalting LC-MS/MS peptides",
+      "sources": [
+        {
+          "citation": "University of Oxford, Dyson Perrins Laboratory Mass Spectrometry Facility. In-solution protein digestion (facility protocol).",
+          "link": "https://massspec.chem.ox.ac.uk/node/1084966"
+        },
+        {
+          "citation": "Varnavides G, Madern M, Anrather D, Hartl N, Reiter W, Hartl M. In search of a universal method: a comparative survey of bottom-up proteomics sample preparation methods. J Proteome Res. 2022;21(10):2397–2411. doi:10.1021/acs.jproteome.2c00265.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9552232"
+        },
+        {
+          "citation": "University of Nebraska–Lincoln Redox Biology Center Proteomics and Metabolomics Core. Procedure for in-solution digestion.",
+          "link": "https://ms.unl.edu/Protocols/InSolDigProc.aspx"
+        },
+        {
+          "citation": "Texas A&M University Proteomics Core. In-solution protein digestion (facility protocol).",
+          "link": "https://mass-spec.chem.tamu.edu/proteomics/protocols/In-solution_digestion.pdf"
+        },
+        {
+          "citation": "Suttapitugsakul S, Xiao H, Smeekens J, Wu R. Evaluation and optimization of reduction and alkylation methods to maximize peptide identification with MS-based proteomics. Mol Biosyst. 2017;13(12):2574–2582. doi:10.1039/c7mb00393e.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698164/"
+        }
+      ],
+      "word_file": "uploads/in-solution-digestion-for-mass-spectrometry.docx",
+      "pptx_file": "uploads/in-solution-digestion-for-mass-spectrometry.pptx",
+      "staged_dir": "review/2026-12-06/"
     },
     {
-     "citation": "Varnavides G, Madern M, Anrather D, Hartl N, Reiter W, Hartl M. In search of a universal method: a comparative survey of bottom-up proteomics sample preparation methods. J Proteome Res. 2022;21(10):2397–2411. doi:10.1021/acs.jproteome.2c00265.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9552232"
+      "title": "EdU Proliferation Assay by Imaging",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 5 h (plus overnight cell attachment)",
+      "summary": "Label S-phase cells on coverslips with EdU, detect them by copper-catalyzed click chemistry with a fluorescent azide, and count them against Hoechst-stained nuclei.",
+      "keywords": "EdU proliferation click chemistry S phase DNA synthesis fluorescence microscopy Hoechst Alexa Fluor azide BrdU alternative",
+      "sources": [
+        {
+          "citation": "Salic A, Mitchison TJ. A chemical method for fast and sensitive detection of DNA synthesis in vivo. Proc Natl Acad Sci U S A. 2008;105(7):2415–2420. doi:10.1073/pnas.0712168105.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2268151"
+        },
+        {
+          "citation": "Buck SB, Bradford J, Gee KR, Agnew BJ, Clarke ST, Salic A. Detection of S-phase cell cycle progression using 5-ethynyl-2′-deoxyuridine incorporation with click chemistry, an alternative to using 5-bromo-2′-deoxyuridine antibodies. BioTechniques. 2008;44(7):927–929. doi:10.2144/000112812.",
+          "link": "https://salic.med.harvard.edu/sites/salic.med.harvard.edu/files/publications/Buck_2008_Biotechniques.pdf"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Click-iT Plus EdU imaging protocol (fluorescence microscopy).",
+          "link": "https://www.thermofisher.com/ca/en/home/references/protocols/cell-and-tissue-analysis/protocols/click-it-plus-edu-imaging-protocol.html"
+        }
+      ],
+      "word_file": "uploads/edu-proliferation-assay-by-imaging.docx",
+      "pptx_file": "uploads/edu-proliferation-assay-by-imaging.pptx",
+      "staged_dir": "review/2026-12-06/"
     },
     {
-     "citation": "University of Nebraska–Lincoln Redox Biology Center Proteomics and Metabolomics Core. Procedure for in-solution digestion.",
-     "link": "https://ms.unl.edu/Protocols/InSolDigProc.aspx"
+      "title": "Primary Fibroblast Isolation",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-06",
+      "duration": "About 2 weeks to a confluent plate (3 h hands-on on day 0)",
+      "summary": "Establish primary fibroblast cultures from a skin biopsy by Liberase digestion and outgrowth, with notes on human dermis and low-oxygen culture.",
+      "keywords": "primary fibroblast isolation skin biopsy Liberase collagenase explant dermal fibroblasts DMEM/F12 mouse human 3% oxygen",
+      "sources": [
+        {
+          "citation": "Seluanov A, Vaidya A, Gorbunova V. Establishing primary adult fibroblast cultures from rodents. J Vis Exp. 2010;(44):2033. doi:10.3791/2033.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185624"
+        },
+        {
+          "citation": "Supp DM, Hahn JM, Combs KA, McFarland KL, Powell HM. Isolation and feeder-free primary culture of four cell types from a single human skin sample. STAR Protoc. 2022;3(1):101172. doi:10.1016/j.xpro.2022.101172.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844903"
+        },
+        {
+          "citation": "Nejaddehbashi F, Bayati V, Mashali L, et al. Isolating human dermal fibroblasts using serial explant culture. Stem Cell Investig. 2019;6:23. doi:10.21037/sci.2019.08.05.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6737403"
+        }
+      ],
+      "word_file": "uploads/primary-fibroblast-isolation.docx",
+      "pptx_file": "uploads/primary-fibroblast-isolation.pptx",
+      "staged_dir": "review/2026-12-06/"
     },
     {
-     "citation": "Texas A&M University Proteomics Core. In-solution protein digestion (facility protocol).",
-     "link": "https://mass-spec.chem.tamu.edu/proteomics/protocols/In-solution_digestion.pdf"
+      "title": "Persister Cell Assay",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-06",
+      "duration": "2 days (about 8 h at the bench, plates overnight)",
+      "summary": "Measure antibiotic persisters in exponential-phase E. coli MG1655: ofloxacin (5 µg/mL) or ampicillin (200 µg/mL) time-kill over 5 h, PBS washes, spot-plating CFU, and a resistance re-test.",
+      "keywords": "persister cells antibiotic tolerance E. coli MG1655 ofloxacin ampicillin time-kill biphasic curve CFU spot plating",
+      "sources": [
+        {
+          "citation": "Orman MA, Mok WWK, Brynildsen MP. Aminoglycoside-enabled elucidation of bacterial persister metabolism. Curr Protoc Microbiol. 2015;36:17.9.1–17.9.14. doi:10.1002/9780471729259.mc1709s36.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380151"
+        },
+        {
+          "citation": "Orman MA, Henry TC, DeCoste CJ, Brynildsen MP. Analyzing persister physiology with fluorescence-activated cell sorting. Methods Mol Biol. 2016;1333:83–100. doi:10.1007/978-1-4939-2854-5_8.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4908830"
+        },
+        {
+          "citation": "Balaban NQ, Helaine S, Lewis K, et al. Definitions and guidelines for research on antibiotic persistence. Nat Rev Microbiol. 2019. doi:10.1038/s41579-019-0196-3.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136161"
+        }
+      ],
+      "word_file": "uploads/persister-cell-assay.docx",
+      "pptx_file": "uploads/persister-cell-assay.pptx",
+      "staged_dir": "review/2026-12-06/"
     },
     {
-     "citation": "Suttapitugsakul S, Xiao H, Smeekens J, Wu R. Evaluation and optimization of reduction and alkylation methods to maximize peptide identification with MS-based proteomics. Mol Biosyst. 2017;13(12):2574–2582. doi:10.1039/c7mb00393e.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698164/"
+      "title": "Zebrafish Husbandry and Breeding",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-06",
+      "duration": "2 days per cross (daily care is ongoing)",
+      "summary": "Keep zebrafish healthy (28.5 °C, 14 h light/10 h dark, water targets), set up pair crosses with a divider, collect and raise embryos in E3, and feed larvae from 5 dpf.",
+      "keywords": "zebrafish Danio rerio husbandry breeding pair cross embryo collection E3 medium larval rearing water quality recirculating system",
+      "sources": [
+        {
+          "citation": "Aleström P, D'Angelo L, Midtlyng PJ, et al. Zebrafish: housing and husbandry recommendations. Lab Anim. 2020;54(3):213–224. doi:10.1177/0023677219869037.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7301644"
+        },
+        {
+          "citation": "Westerfield M. Simple method for steady, low-level embryo production. In: The Zebrafish Book, 4th ed. ZFIN, University of Oregon, chapter 2.1.",
+          "link": "https://zfin.org/zf_info/zfbook/chapt2/2.1.html"
+        },
+        {
+          "citation": "Norton A, Franse KF, Daw T, Gordon L, Vitiello PF, Kinkel MD. Larval rearing methods for small-scale production of healthy zebrafish. East Biol. 2019;Spec Issue:33–46.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6936768"
+        },
+        {
+          "citation": "Albert Einstein College of Medicine. Einstein Zebrafish Facilities Manual.",
+          "link": "https://www.einsteinmed.edu/uploadedFiles/Research/Shared-Facilities/zebrafish/Fish-Facility-Manual-1.pdf"
+        },
+        {
+          "citation": "Cold Spring Harbor Protocols. E3 medium (for zebrafish embryos). 2011.",
+          "link": "https://cshprotocols.cshlp.org/content/2011/10/pdb.rec66449"
+        }
+      ],
+      "word_file": "uploads/zebrafish-husbandry-and-breeding.docx",
+      "pptx_file": "uploads/zebrafish-husbandry-and-breeding.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Exome Sequencing Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "2–3 days (about 12 h at the bench, 16–24 h hybridization)",
+      "summary": "Build an exome-enriched Illumina library: shear 50–100 ng gDNA, ligate adapters, PCR, pool, hybridize to biotinylated probes at 65 °C, capture on streptavidin beads, wash, amplify and QC.",
+      "keywords": "exome sequencing library preparation hybrid capture SureSelect TruSeq Covaris shearing adapter ligation streptavidin beads",
+      "sources": [
+        {
+          "citation": "Chen R, Im H, Snyder M. Whole-exome enrichment with the Agilent SureSelect Human All Exon platform. Cold Spring Harb Protoc. 2015;2015(7):pdb.prot083659. doi:10.1101/pdb.prot083659.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490097"
+        },
+        {
+          "citation": "Illumina, Inc. TruSeq Exome Library Prep Reference Guide. Document 15059911 v01. 2015.",
+          "link": "https://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/samplepreps_truseq/truseqexome/truseq-exome-library-prep-reference-guide-15059911-01.pdf"
+        },
+        {
+          "citation": "Frederick National Laboratory for Cancer Research, MoCha. MCCRD-SOP0023: KAPA Hyper low input whole exome library construction. Revision 08/31/2018.",
+          "link": "https://dctd.cancer.gov/drug-discovery-development/reagents-materials/pdmr/using-pdmr/sops/mccrd-sop0023.pdf"
+        },
+        {
+          "citation": "Díaz-de Usera A, Lorenzo-Salazar JM, Rubio-Rodríguez LA, et al. Evaluation of whole-exome enrichment solutions: lessons from the high-end of the short-read sequencing scale. J Clin Med. 2020;9(11):3656. doi:10.3390/jcm9113656.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7696786"
+        }
+      ],
+      "word_file": "uploads/exome-sequencing-preparation.docx",
+      "pptx_file": "uploads/exome-sequencing-preparation.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "RNA Polymerase Activity Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 3 h (1.5 h hands-on)",
+      "summary": "Measure E. coli σ70 RNA polymerase activity without radioactivity: transcribe a plasmid template for 30 min at 37 °C, remove DNA with DNase I and ultrafiltration, and quantify the RNA with RiboGreen against an rRNA standard curve.",
+      "keywords": "RNA polymerase activity assay in vitro transcription E. coli sigma70 RiboGreen fluorescence DNase I rifampicin NTP Microcon",
+      "sources": [
+        {
+          "citation": "Kuhlman P, Duff H, Galant A. A fluorescence-based assay for multisubunit DNA-dependent RNA polymerases. Anal Biochem. 2004;324(2):183–190. doi:10.1016/j.ab.2003.08.038.",
+          "link": "https://doi.org/10.1016/j.ab.2003.08.038"
+        },
+        {
+          "citation": "Artsimovitch I, Henkin TM. In vitro approaches to analysis of transcription termination. Methods. 2009;47(1):37–43. doi:10.1016/j.ymeth.2008.10.006.",
+          "link": "https://doi.org/10.1016/j.ymeth.2008.10.006"
+        },
+        {
+          "citation": "Bird JG, Nickels BE, Ebright RH. RNA capping by transcription initiation with non-canonical initiating nucleotides (NCINs): determination of relative efficiencies of transcription initiation with NCINs and NTPs. Bio-protocol. 2017;7(12):e2336. doi:10.21769/BioProtoc.2336.",
+          "link": "https://doi.org/10.21769/BioProtoc.2336"
+        },
+        {
+          "citation": "New England Biolabs. E. coli RNA Polymerase, Holoenzyme (M0551) product page.",
+          "link": "https://www.neb.com/M0551"
+        }
+      ],
+      "word_file": "uploads/rna-polymerase-activity-assay.docx",
+      "pptx_file": "uploads/rna-polymerase-activity-assay.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Immunophenotyping of Tumor-Infiltrating Lymphocytes",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-06",
+      "duration": "2 days (about 7 h on day 1, 3 h on day 2)",
+      "summary": "Digest a mouse tumor with collagenase and DNase, enrich lymphocytes, stain with viability dye, Fc block and surface and FoxP3 antibodies, and gate live CD45+ CD3+ CD4/CD8 cells by flow cytometry; notes for human tissue.",
+      "keywords": "tumor-infiltrating lymphocytes TIL flow cytometry immunophenotyping tumor dissociation collagenase FoxP3 PD-1 CD45 CD8 regulatory T cells",
+      "sources": [
+        {
+          "citation": "Kobayashi T, Kumagai S, Doi R, Afonina E, Koyama S, Nishikawa H. Isolation of tumor-infiltrating lymphocytes from preserved human tumor tissue specimens for downstream characterization. STAR Protoc. 2022;3(3):101557. doi:10.1016/j.xpro.2022.101557.",
+          "link": "https://doi.org/10.1016/j.xpro.2022.101557"
+        },
+        {
+          "citation": "Newton JM, Hanoteau A, Sikora AG. Enrichment and characterization of the tumor immune and non-immune microenvironments in established subcutaneous murine tumors. J Vis Exp. 2018;(136):57685. doi:10.3791/57685.",
+          "link": "https://doi.org/10.3791/57685"
+        },
+        {
+          "citation": "Garaud S, Gu-Trantien C, Lodewyckx J-N, et al. A simple and rapid protocol to non-enzymatically dissociate fresh human tissues for the analysis of infiltrating lymphocytes. J Vis Exp. 2014;(94):52392. doi:10.3791/52392.",
+          "link": "https://doi.org/10.3791/52392"
+        },
+        {
+          "citation": "Kim H, Ronai ZA. Preparation of single cells from tumors for immune phenotyping using flow cytometry. Bio-protocol Preprint. 2021;prep1052.",
+          "link": "https://bio-protocol.org/prep1052"
+        },
+        {
+          "citation": "Corgnac S, Lecluse Y, Mami-Chouaib F. Isolation of tumor-resident CD8⁺ T cells from human lung tumors. STAR Protoc. 2021;2(1):100267. doi:10.1016/j.xpro.2020.100267.",
+          "link": "https://doi.org/10.1016/j.xpro.2020.100267"
+        }
+      ],
+      "word_file": "uploads/immunophenotyping-of-tumor-infiltrating-lymphocytes.docx",
+      "pptx_file": "uploads/immunophenotyping-of-tumor-infiltrating-lymphocytes.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Southern Blotting",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "3 days (about 8 h hands-on)",
+      "summary": "Digest genomic DNA, resolve on 0.8% agarose, denature and transfer to nylon by capillary blotting, UV crosslink, hybridize a DIG-labeled probe at 63 °C, wash, and detect by anti-DIG-AP chemiluminescence.",
+      "keywords": "Southern blot DNA hybridization capillary transfer nylon membrane DIG probe restriction digest genomic DNA CDP-Star",
+      "sources": [
+        {
+          "citation": "Southern EM. Detection of specific sequences among DNA fragments separated by gel electrophoresis. J Mol Biol. 1975;98(3):503–517. doi:10.1016/S0022-2836(75)80083-0.",
+          "link": "https://doi.org/10.1016/S0022-2836(75)80083-0"
+        },
+        {
+          "citation": "Heyer Laboratory, University of California, Davis. DIG Southern blot protocol (laboratory handout).",
+          "link": "https://heyerlab.ucdavis.edu/wp-content/uploads/2013/11/Dig-Southern-Blot.pdf"
+        },
+        {
+          "citation": "Koch Institute Swanson Biotechnology Center, MIT. Southern blots with neutral transfer (methods page).",
+          "link": "https://ki-sbc.mit.edu/preclinical-modeling/methods/southern-blots-neutral"
+        },
+        {
+          "citation": "Green MR, Sambrook J (eds). Analysis of DNA by Southern blotting. Cold Spring Harb Protoc. 2021;2021(7). Molecular Cloning collection.",
+          "link": "https://cshprotocols.cshlp.org/content/2021/7/pdb.top100396.full"
+        }
+      ],
+      "word_file": "uploads/southern-blotting.docx",
+      "pptx_file": "uploads/southern-blotting.pptx",
+      "staged_dir": "review/2026-12-06/"
     }
-   ],
-   "word_file": "uploads/in-solution-digestion-for-mass-spectrometry.docx",
-   "pptx_file": "uploads/in-solution-digestion-for-mass-spectrometry.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "EdU Proliferation Assay by Imaging",
-   "category": "Imaging & Microscopy",
-   "organism": "General Lab Methods",
-   "date": "2026-12-06",
-   "duration": "About 5 h (plus overnight cell attachment)",
-   "summary": "Label S-phase cells on coverslips with EdU, detect them by copper-catalyzed click chemistry with a fluorescent azide, and count them against Hoechst-stained nuclei.",
-   "keywords": "EdU proliferation click chemistry S phase DNA synthesis fluorescence microscopy Hoechst Alexa Fluor azide BrdU alternative",
-   "sources": [
-    {
-     "citation": "Salic A, Mitchison TJ. A chemical method for fast and sensitive detection of DNA synthesis in vivo. Proc Natl Acad Sci U S A. 2008;105(7):2415–2420. doi:10.1073/pnas.0712168105.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2268151"
-    },
-    {
-     "citation": "Buck SB, Bradford J, Gee KR, Agnew BJ, Clarke ST, Salic A. Detection of S-phase cell cycle progression using 5-ethynyl-2′-deoxyuridine incorporation with click chemistry, an alternative to using 5-bromo-2′-deoxyuridine antibodies. BioTechniques. 2008;44(7):927–929. doi:10.2144/000112812.",
-     "link": "https://salic.med.harvard.edu/sites/salic.med.harvard.edu/files/publications/Buck_2008_Biotechniques.pdf"
-    },
-    {
-     "citation": "Thermo Fisher Scientific. Click-iT Plus EdU imaging protocol (fluorescence microscopy).",
-     "link": "https://www.thermofisher.com/ca/en/home/references/protocols/cell-and-tissue-analysis/protocols/click-it-plus-edu-imaging-protocol.html"
-    }
-   ],
-   "word_file": "uploads/edu-proliferation-assay-by-imaging.docx",
-   "pptx_file": "uploads/edu-proliferation-assay-by-imaging.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "Primary Fibroblast Isolation",
-   "category": "Cell Culture",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-06",
-   "duration": "About 2 weeks to a confluent plate (3 h hands-on on day 0)",
-   "summary": "Establish primary fibroblast cultures from a skin biopsy by Liberase digestion and outgrowth, with notes on human dermis and low-oxygen culture.",
-   "keywords": "primary fibroblast isolation skin biopsy Liberase collagenase explant dermal fibroblasts DMEM/F12 mouse human 3% oxygen",
-   "sources": [
-    {
-     "citation": "Seluanov A, Vaidya A, Gorbunova V. Establishing primary adult fibroblast cultures from rodents. J Vis Exp. 2010;(44):2033. doi:10.3791/2033.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185624"
-    },
-    {
-     "citation": "Supp DM, Hahn JM, Combs KA, McFarland KL, Powell HM. Isolation and feeder-free primary culture of four cell types from a single human skin sample. STAR Protoc. 2022;3(1):101172. doi:10.1016/j.xpro.2022.101172.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844903"
-    },
-    {
-     "citation": "Nejaddehbashi F, Bayati V, Mashali L, et al. Isolating human dermal fibroblasts using serial explant culture. Stem Cell Investig. 2019;6:23. doi:10.21037/sci.2019.08.05.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6737403"
-    }
-   ],
-   "word_file": "uploads/primary-fibroblast-isolation.docx",
-   "pptx_file": "uploads/primary-fibroblast-isolation.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "Persister Cell Assay",
-   "category": "Microbiology",
-   "organism": "E. coli & Bacteria",
-   "date": "2026-12-06",
-   "duration": "2 days (about 8 h at the bench, plates overnight)",
-   "summary": "Measure antibiotic persisters in exponential-phase E. coli MG1655: ofloxacin (5 µg/mL) or ampicillin (200 µg/mL) time-kill over 5 h, PBS washes, spot-plating CFU, and a resistance re-test.",
-   "keywords": "persister cells antibiotic tolerance E. coli MG1655 ofloxacin ampicillin time-kill biphasic curve CFU spot plating",
-   "sources": [
-    {
-     "citation": "Orman MA, Mok WWK, Brynildsen MP. Aminoglycoside-enabled elucidation of bacterial persister metabolism. Curr Protoc Microbiol. 2015;36:17.9.1–17.9.14. doi:10.1002/9780471729259.mc1709s36.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380151"
-    },
-    {
-     "citation": "Orman MA, Henry TC, DeCoste CJ, Brynildsen MP. Analyzing persister physiology with fluorescence-activated cell sorting. Methods Mol Biol. 2016;1333:83–100. doi:10.1007/978-1-4939-2854-5_8.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4908830"
-    },
-    {
-     "citation": "Balaban NQ, Helaine S, Lewis K, et al. Definitions and guidelines for research on antibiotic persistence. Nat Rev Microbiol. 2019. doi:10.1038/s41579-019-0196-3.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136161"
-    }
-   ],
-   "word_file": "uploads/persister-cell-assay.docx",
-   "pptx_file": "uploads/persister-cell-assay.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "Zebrafish Husbandry and Breeding",
-   "category": "Model Organisms",
-   "organism": "Zebrafish",
-   "date": "2026-12-06",
-   "duration": "2 days per cross (daily care is ongoing)",
-   "summary": "Keep zebrafish healthy (28.5 °C, 14 h light/10 h dark, water targets), set up pair crosses with a divider, collect and raise embryos in E3, and feed larvae from 5 dpf.",
-   "keywords": "zebrafish Danio rerio husbandry breeding pair cross embryo collection E3 medium larval rearing water quality recirculating system",
-   "sources": [
-    {
-     "citation": "Aleström P, D'Angelo L, Midtlyng PJ, et al. Zebrafish: housing and husbandry recommendations. Lab Anim. 2020;54(3):213–224. doi:10.1177/0023677219869037.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7301644"
-    },
-    {
-     "citation": "Westerfield M. Simple method for steady, low-level embryo production. In: The Zebrafish Book, 4th ed. ZFIN, University of Oregon, chapter 2.1.",
-     "link": "https://zfin.org/zf_info/zfbook/chapt2/2.1.html"
-    },
-    {
-     "citation": "Norton A, Franse KF, Daw T, Gordon L, Vitiello PF, Kinkel MD. Larval rearing methods for small-scale production of healthy zebrafish. East Biol. 2019;Spec Issue:33–46.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6936768"
-    },
-    {
-     "citation": "Albert Einstein College of Medicine. Einstein Zebrafish Facilities Manual.",
-     "link": "https://www.einsteinmed.edu/uploadedFiles/Research/Shared-Facilities/zebrafish/Fish-Facility-Manual-1.pdf"
-    },
-    {
-     "citation": "Cold Spring Harbor Protocols. E3 medium (for zebrafish embryos). 2011.",
-     "link": "https://cshprotocols.cshlp.org/content/2011/10/pdb.rec66449"
-    }
-   ],
-   "word_file": "uploads/zebrafish-husbandry-and-breeding.docx",
-   "pptx_file": "uploads/zebrafish-husbandry-and-breeding.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "Exome Sequencing Preparation",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-12-06",
-   "duration": "2–3 days (about 12 h at the bench, 16–24 h hybridization)",
-   "summary": "Build an exome-enriched Illumina library: shear 50–100 ng gDNA, ligate adapters, PCR, pool, hybridize to biotinylated probes at 65 °C, capture on streptavidin beads, wash, amplify and QC.",
-   "keywords": "exome sequencing library preparation hybrid capture SureSelect TruSeq Covaris shearing adapter ligation streptavidin beads",
-   "sources": [
-    {
-     "citation": "Chen R, Im H, Snyder M. Whole-exome enrichment with the Agilent SureSelect Human All Exon platform. Cold Spring Harb Protoc. 2015;2015(7):pdb.prot083659. doi:10.1101/pdb.prot083659.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490097"
-    },
-    {
-     "citation": "Illumina, Inc. TruSeq Exome Library Prep Reference Guide. Document 15059911 v01. 2015.",
-     "link": "https://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/samplepreps_truseq/truseqexome/truseq-exome-library-prep-reference-guide-15059911-01.pdf"
-    },
-    {
-     "citation": "Frederick National Laboratory for Cancer Research, MoCha. MCCRD-SOP0023: KAPA Hyper low input whole exome library construction. Revision 08/31/2018.",
-     "link": "https://dctd.cancer.gov/drug-discovery-development/reagents-materials/pdmr/using-pdmr/sops/mccrd-sop0023.pdf"
-    },
-    {
-     "citation": "Díaz-de Usera A, Lorenzo-Salazar JM, Rubio-Rodríguez LA, et al. Evaluation of whole-exome enrichment solutions: lessons from the high-end of the short-read sequencing scale. J Clin Med. 2020;9(11):3656. doi:10.3390/jcm9113656.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7696786"
-    }
-   ],
-   "word_file": "uploads/exome-sequencing-preparation.docx",
-   "pptx_file": "uploads/exome-sequencing-preparation.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "RNA Polymerase Activity Assay",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-12-06",
-   "duration": "About 3 h (1.5 h hands-on)",
-   "summary": "Measure E. coli σ70 RNA polymerase activity without radioactivity: transcribe a plasmid template for 30 min at 37 °C, remove DNA with DNase I and ultrafiltration, and quantify the RNA with RiboGreen against an rRNA standard curve.",
-   "keywords": "RNA polymerase activity assay in vitro transcription E. coli sigma70 RiboGreen fluorescence DNase I rifampicin NTP Microcon",
-   "sources": [
-    {
-     "citation": "Kuhlman P, Duff H, Galant A. A fluorescence-based assay for multisubunit DNA-dependent RNA polymerases. Anal Biochem. 2004;324(2):183–190. doi:10.1016/j.ab.2003.08.038.",
-     "link": "https://doi.org/10.1016/j.ab.2003.08.038"
-    },
-    {
-     "citation": "Artsimovitch I, Henkin TM. In vitro approaches to analysis of transcription termination. Methods. 2009;47(1):37–43. doi:10.1016/j.ymeth.2008.10.006.",
-     "link": "https://doi.org/10.1016/j.ymeth.2008.10.006"
-    },
-    {
-     "citation": "Bird JG, Nickels BE, Ebright RH. RNA capping by transcription initiation with non-canonical initiating nucleotides (NCINs): determination of relative efficiencies of transcription initiation with NCINs and NTPs. Bio-protocol. 2017;7(12):e2336. doi:10.21769/BioProtoc.2336.",
-     "link": "https://doi.org/10.21769/BioProtoc.2336"
-    },
-    {
-     "citation": "New England Biolabs. E. coli RNA Polymerase, Holoenzyme (M0551) product page.",
-     "link": "https://www.neb.com/M0551"
-    }
-   ],
-   "word_file": "uploads/rna-polymerase-activity-assay.docx",
-   "pptx_file": "uploads/rna-polymerase-activity-assay.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "Immunophenotyping of Tumor-Infiltrating Lymphocytes",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-06",
-   "duration": "2 days (about 7 h on day 1, 3 h on day 2)",
-   "summary": "Digest a mouse tumor with collagenase and DNase, enrich lymphocytes, stain with viability dye, Fc block and surface and FoxP3 antibodies, and gate live CD45+ CD3+ CD4/CD8 cells by flow cytometry; notes for human tissue.",
-   "keywords": "tumor-infiltrating lymphocytes TIL flow cytometry immunophenotyping tumor dissociation collagenase FoxP3 PD-1 CD45 CD8 regulatory T cells",
-   "sources": [
-    {
-     "citation": "Kobayashi T, Kumagai S, Doi R, Afonina E, Koyama S, Nishikawa H. Isolation of tumor-infiltrating lymphocytes from preserved human tumor tissue specimens for downstream characterization. STAR Protoc. 2022;3(3):101557. doi:10.1016/j.xpro.2022.101557.",
-     "link": "https://doi.org/10.1016/j.xpro.2022.101557"
-    },
-    {
-     "citation": "Newton JM, Hanoteau A, Sikora AG. Enrichment and characterization of the tumor immune and non-immune microenvironments in established subcutaneous murine tumors. J Vis Exp. 2018;(136):57685. doi:10.3791/57685.",
-     "link": "https://doi.org/10.3791/57685"
-    },
-    {
-     "citation": "Garaud S, Gu-Trantien C, Lodewyckx J-N, et al. A simple and rapid protocol to non-enzymatically dissociate fresh human tissues for the analysis of infiltrating lymphocytes. J Vis Exp. 2014;(94):52392. doi:10.3791/52392.",
-     "link": "https://doi.org/10.3791/52392"
-    },
-    {
-     "citation": "Kim H, Ronai ZA. Preparation of single cells from tumors for immune phenotyping using flow cytometry. Bio-protocol Preprint. 2021;prep1052.",
-     "link": "https://bio-protocol.org/prep1052"
-    },
-    {
-     "citation": "Corgnac S, Lecluse Y, Mami-Chouaib F. Isolation of tumor-resident CD8⁺ T cells from human lung tumors. STAR Protoc. 2021;2(1):100267. doi:10.1016/j.xpro.2020.100267.",
-     "link": "https://doi.org/10.1016/j.xpro.2020.100267"
-    }
-   ],
-   "word_file": "uploads/immunophenotyping-of-tumor-infiltrating-lymphocytes.docx",
-   "pptx_file": "uploads/immunophenotyping-of-tumor-infiltrating-lymphocytes.pptx",
-   "staged_dir": "review/2026-12-06/"
-  },
-  {
-   "title": "Southern Blotting",
-   "category": "Molecular Biology",
-   "organism": "General Lab Methods",
-   "date": "2026-12-06",
-   "duration": "3 days (about 8 h hands-on)",
-   "summary": "Digest genomic DNA, resolve on 0.8% agarose, denature and transfer to nylon by capillary blotting, UV crosslink, hybridize a DIG-labeled probe at 63 °C, wash, and detect by anti-DIG-AP chemiluminescence.",
-   "keywords": "Southern blot DNA hybridization capillary transfer nylon membrane DIG probe restriction digest genomic DNA CDP-Star",
-   "sources": [
-    {
-     "citation": "Southern EM. Detection of specific sequences among DNA fragments separated by gel electrophoresis. J Mol Biol. 1975;98(3):503–517. doi:10.1016/S0022-2836(75)80083-0.",
-     "link": "https://doi.org/10.1016/S0022-2836(75)80083-0"
-    },
-    {
-     "citation": "Heyer Laboratory, University of California, Davis. DIG Southern blot protocol (laboratory handout).",
-     "link": "https://heyerlab.ucdavis.edu/wp-content/uploads/2013/11/Dig-Southern-Blot.pdf"
-    },
-    {
-     "citation": "Koch Institute Swanson Biotechnology Center, MIT. Southern blots with neutral transfer (methods page).",
-     "link": "https://ki-sbc.mit.edu/preclinical-modeling/methods/southern-blots-neutral"
-    },
-    {
-     "citation": "Green MR, Sambrook J (eds). Analysis of DNA by Southern blotting. Cold Spring Harb Protoc. 2021;2021(7). Molecular Cloning collection.",
-     "link": "https://cshprotocols.cshlp.org/content/2021/7/pdb.top100396.full"
-    }
-   ],
-   "word_file": "uploads/southern-blotting.docx",
-   "pptx_file": "uploads/southern-blotting.pptx",
-   "staged_dir": "review/2026-12-06/"
-  }
- ]
+  ]
 }
