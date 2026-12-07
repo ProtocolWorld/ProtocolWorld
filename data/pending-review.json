@@ -355,6 +355,112 @@
       "word_file": "uploads/phos-tag-gel-electrophoresis.docx",
       "pptx_file": "uploads/phos-tag-gel-electrophoresis.pptx",
       "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Cell Cycle Staining with Propidium Iodide",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-06",
+      "duration": "About 5 h (or 2 days with overnight fixation)",
+      "summary": "Fix 1–2 × 10⁶ cells in cold 70% ethanol, stain with PI (20 µg/mL) and RNase A (100 µg/mL), and read DNA content by flow cytometry to quantify G0/G1, S, G2/M and sub-G1.",
+      "keywords": "propidium iodide PI cell cycle flow cytometry DNA content ethanol fixation RNase G1 S G2/M sub-G1 CV doublet",
+      "sources": [
+        {
+          "citation": "EOHSI Flow Cytometry/Cell Sorting Core, Rutgers University. Cell cycle analysis using ethanol and propidium iodide (protocol dated 2007).",
+          "link": "https://flowcyt.rutgers.edu/wp-content/uploads/2017/10/cellcycle-using-ethanol.pdf"
+        },
+        {
+          "citation": "UC San Diego Moores Cancer Center Flow Cytometry Shared Resource. Cell cycle with PI (protocol page).",
+          "link": "https://sites.medschool.ucsd.edu:443/research/moores/shared-resources/flow-cytometry/protocols/Pages/cell-cycle-with-pi.aspx"
+        },
+        {
+          "citation": "Gene Center Munich, LMU. Cell cycle analysis with PI (training protocol).",
+          "link": "https://www.genzentrum.uni-muenchen.de/technologies/facs1/training-protocols/cell-cycle-analysis-pi.pdf"
+        },
+        {
+          "citation": "Cornell University BRC Flow Cytometry Facility. Protocol for DNA content analysis using flow cytometry (SOP 10.7.1, 14 June 2017).",
+          "link": "https://confluence.cornell.edu/download/attachments/146904761/10.7.1-Protocol%20for%20DNA%20Content%20Analysis%20Using%20Flow%20Cytometry_14JUN17.pdf?api=v2"
+        },
+        {
+          "citation": "Pozarowski P, Darzynkiewicz Z. Analysis of cell cycle by flow cytometry. In: Schönthal AH, editor. Checkpoint Controls and Cancer, Vol. 2. Methods Mol Biol 281. Totowa, NJ: Humana Press; pp. 301–311.",
+          "link": "https://www.tcd.ie/ttmi/facilities/fcf/assets/pdf/Analysis-of-Cell-Cycle-by-Flow-Cytometry.pdf"
+        },
+        {
+          "citation": "Darzynkiewicz Z, Halicka HD, Zhao H. Analysis of cellular DNA content by flow and laser scanning cytometry. Adv Exp Med Biol. 2010;676:137–147.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2967208"
+        }
+      ],
+      "word_file": "uploads/cell-cycle-staining-with-propidium-iodide.docx",
+      "pptx_file": "uploads/cell-cycle-staining-with-propidium-iodide.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Primary Hepatocyte Isolation",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-06",
+      "duration": "About 4–5 h (plus overnight culture)",
+      "summary": "Isolate mouse hepatocytes by IVC two-step collagenase perfusion (EDTA, then collagenase), purify by 50 × g spins and isotonic Percoll, and plate on collagen for overnight culture.",
+      "keywords": "primary hepatocyte isolation mouse liver perfusion collagenase Percoll IVC collagen plating viability trypan blue",
+      "sources": [
+        {
+          "citation": "Charni-Natan M, Goldstein I. Protocol for primary mouse hepatocyte isolation. STAR Protoc. 2020;1(2):100086.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7580103"
+        },
+        {
+          "citation": "Salem ESB, Murakami K, Takahashi T, et al. Isolation of primary mouse hepatocytes for nascent protein synthesis analysis by non-radioactive L-azidohomoalanine labeling method. J Vis Exp. 2018;(140):58323.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6235588"
+        },
+        {
+          "citation": "Mendoza R, Banerjee I, Chidambaranathan Reghupaty S, et al. Isolation and culture of mouse hepatocytes and Kupffer cells (KCs). Methods Mol Biol. 2022;2455:73–84.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919380"
+        },
+        {
+          "citation": "University of Pittsburgh Department of Surgery. Mouse hepatocyte protocol (laboratory SOP, updated March 2015).",
+          "link": "https://surgery.pitt.edu/sites/default/files/GSVLLabInternal/Info_handbook/SOPs/Animal/Mouse%20Hepatocyte%20Protocol%20-%20Updated%203-2015_0.pdf"
+        }
+      ],
+      "word_file": "uploads/primary-hepatocyte-isolation.docx",
+      "pptx_file": "uploads/primary-hepatocyte-isolation.pptx",
+      "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Reporter Gene Assays in Bacteria",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-06",
+      "duration": "2 days (overnight culture; assay about 3 h)",
+      "summary": "Measure promoter activity in E. coli with the lacZ Miller assay (ONPG, SDS/chloroform) and plate-reader luciferase or GFP readouts normalized to OD600.",
+      "keywords": "reporter gene assay bacteria E. coli lacZ beta-galactosidase Miller units ONPG luciferase lux GFP promoter activity OD600",
+      "sources": [
+        {
+          "citation": "Griffith KL, Wolf RE Jr. Measuring β-galactosidase activity in bacteria: cell growth, permeabilization, and enzyme assays in 96-well arrays. Biochem Biophys Res Commun. 2002;290(1):397–402.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/11779182/"
+        },
+        {
+          "citation": "Schaefer J, Jovanovic G, Kotta-Loizou I, Buck M. Single-step method for β-galactosidase assays in Escherichia coli using a 96-well microplate reader. Anal Biochem. 2016;503:56–57.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4865525"
+        },
+        {
+          "citation": "Roth Lab, UC Davis. β-Galactosidase assays (genetics protocol G50).",
+          "link": "https://rothlab.ucdavis.edu/protocols/G50.shtml"
+        },
+        {
+          "citation": "Yamanaka Y, Watanabe H, Yamauchi E, Miyake Y, Yamamoto K. Measurement of the promoter activity in Escherichia coli by using a luciferase reporter. Bio-protocol. 2020;10(2):e3500.",
+          "link": "https://bio-protocol.org/e3500"
+        },
+        {
+          "citation": "Fedorec AJH, Robinson CM, Wen KY, Barnes CP. FlopR: an open source software package for calibration and normalization of plate reader and flow cytometry data. ACS Synth Biol. 2020. doi:10.1021/acssynbio.0c00296.",
+          "link": "https://discovery.ucl.ac.uk/10109549/1/acssynbio.0c00296.pdf"
+        },
+        {
+          "citation": "β-Galactosidase assay (Miller-style protocol), cmbe.engr.uga.edu.",
+          "link": "https://www.cmbe.engr.uga.edu/assays/betagalactosidase.pdf"
+        }
+      ],
+      "word_file": "uploads/reporter-gene-assays-in-bacteria.docx",
+      "pptx_file": "uploads/reporter-gene-assays-in-bacteria.pptx",
+      "staged_dir": "review/2026-12-06/"
     }
   ]
 }
