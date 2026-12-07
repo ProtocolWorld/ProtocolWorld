@@ -2116,19 +2116,19 @@
   {
    "title": "Cycloheximide Chase Protein Stability Assay",
    "category": "Protein Analysis",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Beta-Galactosidase Senescence Staining",
    "category": "Imaging & Microscopy",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Mouse Embryonic Fibroblast (MEF) Isolation",
    "category": "Cell Culture",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mouse"
   },
   {

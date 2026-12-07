@@ -637,6 +637,88 @@
    "word_file": "uploads/base-editing.docx",
    "pptx_file": "uploads/base-editing.pptx",
    "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Cycloheximide Chase Protein Stability Assay",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "2–3 days",
+   "summary": "Block translation with cycloheximide, harvest lysates over a timed chase, and measure the decline of a target protein by western blot to calculate its half-life, with dose, controls and MG132 options.",
+   "keywords": "cycloheximide CHX chase protein half-life protein stability degradation western blot MG132 translation inhibitor proteasome",
+   "sources": [
+    {
+     "citation": "Miao Y, Du Q, Zhang HG, Yuan Y, Zuo Y, Zheng H. Cycloheximide (CHX) chase assay to examine protein half-life. Bio-protocol. 2023;13(11):e4690. doi:10.21769/BioProtoc.4690.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10262206"
+    },
+    {
+     "citation": "Kao SH, Wang WL, Chen CY, et al. Analysis of protein stability by the cycloheximide chase assay. Bio-protocol. 2015;5(1):e1374. doi:10.21769/BioProtoc.1374.",
+     "link": "https://bio-protocol.org/e1374"
+    },
+    {
+     "citation": "Buntenbroich I, Simões T, Escobar-Henriques M. Analysis of protein stability by synthesis shutoff. Bio-protocol. 2021;11(22):e4225. doi:10.21769/BioProtoc.4225.",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol4225.pdf"
+    }
+   ],
+   "word_file": "uploads/cycloheximide-chase-protein-stability-assay.docx",
+   "pptx_file": "uploads/cycloheximide-chase-protein-stability-assay.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Beta-Galactosidase Senescence Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 1 day",
+   "summary": "Stain cultured cells (and frozen sections) for senescence-associated β-galactosidase at pH 6.0 with X-gal: brief fixation, fresh pH-checked stain, dry non-CO₂ incubation, scoring and false-positive controls.",
+   "keywords": "SA-beta-gal senescence X-gal pH 6.0 senescent cells staining aging fibroblasts perinuclear blue colorimetric",
+   "sources": [
+    {
+     "citation": "Itahana K, Itahana Y, Dimri GP. Colorimetric detection of senescence-associated β galactosidase. Methods Mol Biol. 2013;965:143–156. doi:10.1007/978-1-62703-239-1_8.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769963"
+    },
+    {
+     "citation": "Kohli J, Wang B, Brandenburg SM, et al. Algorithmic assessment of cellular senescence in experimental and clinical specimens. Nat Protoc. 2021;16(5):2471–2498. doi:10.1038/s41596-021-00505-5.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8710232"
+    },
+    {
+     "citation": "Debacq-Chainiaux F, Erusalimsky JD, Campisi J, Toussaint O. Protocols to detect senescence-associated beta-galactosidase (SA-βgal) activity, a biomarker of senescent cells in culture and in vivo. Nat Protoc. 2009;4(12):1798–1806. doi:10.1038/nprot.2009.191.",
+     "link": "https://link.springer.com/article/10.1038/nprot.2009.191"
+    },
+    {
+     "citation": "Dimri GP, Lee X, Basile G, et al. A biomarker that identifies senescent human cells in culture and in aging skin in vivo. Proc Natl Acad Sci U S A. 1995;92(20):9363–9367. doi:10.1073/pnas.92.20.9363.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC40985/"
+    }
+   ],
+   "word_file": "uploads/beta-galactosidase-senescence-staining.docx",
+   "pptx_file": "uploads/beta-galactosidase-senescence-staining.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Mouse Embryonic Fibroblast (MEF) Isolation",
+   "category": "Cell Culture",
+   "organism": "Mouse",
+   "date": "2026-12-07",
+   "duration": "About 4 days",
+   "summary": "Isolate primary fibroblasts from E13.5–E14.5 mouse embryos by trypsin digestion, plate, passage and freeze MEFs, with notes on senescence, crisis and feeder use.",
+   "keywords": "MEF mouse embryonic fibroblast isolation E13.5 primary cells trypsin passage freezing senescence feeder",
+   "sources": [
+    {
+     "citation": "Durkin ME, Qian X, Popescu NC, Lowy DR. Isolation of mouse embryo fibroblasts. Bio-protocol. 2013;3(18):e908. doi:10.21769/bioprotoc.908.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928858"
+    },
+    {
+     "citation": "Jacks Laboratory, Koch Institute at MIT. Making MEFs – mouse embryonic fibroblast collection from embryos. Laboratory protocol.",
+     "link": "https://jacks-lab.mit.edu/?p=183"
+    },
+    {
+     "citation": "Burds Connor A. Primary mouse embryonic fibroblasts or feeders. MIT Swanson Biotechnology Center, Preclinical Modeling (PMIT) methods page; updated February 2007.",
+     "link": "https://ki-sbc.mit.edu/preclinical-modeling/methods/primary-MEFs"
+    }
+   ],
+   "word_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.docx",
+   "pptx_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.pptx",
+   "staged_dir": "review/2026-12-07/"
   }
  ]
 }
