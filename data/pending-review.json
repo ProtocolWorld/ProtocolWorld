@@ -1,1100 +1,1198 @@
 {
-  "pending": [
+ "pending": [
+  {
+   "title": "Endogenous Tagging with HDR Donors",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "6–8 weeks (about 25 h hands-on)",
+   "summary": "Choose a guide cutting within about 30 nt of the tag site, design an ssODN or plasmid donor with PAM-blocking silent changes, deliver as RNP by electroporation, enrich by HiBiT assay or FACS, and validate single-cell clones by junction PCR and sequencing.",
+   "keywords": "endogenous tagging HDR donor CRISPR Cas9 knock-in ssODN HiBiT fluorescent tag electroporation RNP homology arms genotyping",
+   "sources": [
     {
-      "title": "Endogenous Tagging with HDR Donors",
-      "category": "Cloning & CRISPR",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "6–8 weeks (about 25 h hands-on)",
-      "summary": "Choose a guide cutting within about 30 nt of the tag site, design an ssODN or plasmid donor with PAM-blocking silent changes, deliver as RNP by electroporation, enrich by HiBiT assay or FACS, and validate single-cell clones by junction PCR and sequencing.",
-      "keywords": "endogenous tagging HDR donor CRISPR Cas9 knock-in ssODN HiBiT fluorescent tag electroporation RNP homology arms genotyping",
-      "sources": [
-        {
-          "citation": "Seiler K, Rafiq S, Tschan MP. Isoform-specific, semi-quantitative determination of highly homologous protein levels via CRISPR–Cas9-mediated HiBiT tagging. Bio-protocol. 2023;13(14):e4777. doi:10.21769/BioProtoc.4777.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366989"
-        },
-        {
-          "citation": "Naigles B, Soroczynski J, Hao N. Genetic knock-ins of endogenous fluorescent tags in RAW 264.7 murine macrophages using CRISPR/Cas9 genome editing. Bio-protocol. 2024;14(6):e4960. doi:10.21769/BioProtoc.4960.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10958172"
-        },
-        {
-          "citation": "Schubert MS, Thommandru B, Woodley J, et al. Optimized design parameters for CRISPR Cas9 and Cas12a homology-directed repair. Sci Rep. 2021;11:19482. doi:10.1038/s41598-021-98965-y.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8484621"
-        },
-        {
-          "citation": "CRISPR/Cas9 knock-in tagging of endogenous medaka genes with fluorescent reporters (short-homology PCR donors). Bio-protocol. 2025;15(12):e5360. doi:10.21769/BioProtoc.5360.",
-          "link": "https://bio-protocol.org/e5360"
-        }
-      ],
-      "word_file": "uploads/endogenous-tagging-with-hdr-donors.docx",
-      "pptx_file": "uploads/endogenous-tagging-with-hdr-donors.pptx",
-      "staged_dir": "review/2026-12-06/"
+     "citation": "Seiler K, Rafiq S, Tschan MP. Isoform-specific, semi-quantitative determination of highly homologous protein levels via CRISPR–Cas9-mediated HiBiT tagging. Bio-protocol. 2023;13(14):e4777. doi:10.21769/BioProtoc.4777.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366989"
     },
     {
-      "title": "Phosphoprotein Enrichment",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "2 days (about 8 h hands-on)",
-      "summary": "Lyse with phosphatase inhibitors, digest, desalt, and capture phosphopeptides on TiO2 (glycolic acid loading, ammonia elution) or Fe-NTA, with a protein-level kit option and casein spike-in control for LC-MS/MS.",
-      "keywords": "phosphoprotein phosphopeptide enrichment TiO2 Fe-NTA IMAC glycolic acid phosphoproteomics mass spectrometry",
-      "sources": [
-        {
-          "citation": "Thingholm TE, Jørgensen TJD, Jensen ON, Larsen MR. Highly selective enrichment of phosphorylated peptides using titanium dioxide. Nat Protoc. 2006;1:1929–1935. doi:10.1038/nprot.2006.185.",
-          "link": "https://dx.doi.org/10.1038/nprot.2006.185"
-        },
-        {
-          "citation": "Yoo E. Sidoli phosphoenrichment from clean dry peptides. protocols.io. 2023. doi:10.17504/protocols.io.n2bvj8jxngk5/v1.",
-          "link": "https://www.protocols.io/view/sidoli-phosphoenrichment-from-clean-dry-peptides-cpppvmmn.html"
-        },
-        {
-          "citation": "Sanford EJ, Smolka MB. Fe-NTA microcolumn purification of phosphopeptides from immunoprecipitation (IP) eluates for mass spectrometry analysis. Bio-protocol. 2021;11(15):e4113. doi:10.21769/BioProtoc.4113.",
-          "link": "https://bio-protocol.org/e4113"
-        },
-        {
-          "citation": "Li J, Wang J, Yan Y, et al. Comprehensive evaluation of different TiO₂-based phosphopeptide enrichment and fractionation methods for phosphoproteomics. Cells. 2022;11(13):2047. doi:10.3390/cells11132047.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9265536"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. Pierce Phosphoprotein Enrichment Kit (product 90003): frequently asked questions.",
-          "link": "https://www.thermofisher.com/order/catalog/product/90003/faqs"
-        }
-      ],
-      "word_file": "uploads/phosphoprotein-enrichment.docx",
-      "pptx_file": "uploads/phosphoprotein-enrichment.pptx",
-      "staged_dir": "review/2026-12-06/"
+     "citation": "Naigles B, Soroczynski J, Hao N. Genetic knock-ins of endogenous fluorescent tags in RAW 264.7 murine macrophages using CRISPR/Cas9 genome editing. Bio-protocol. 2024;14(6):e4960. doi:10.21769/BioProtoc.4960.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10958172"
     },
     {
-      "title": "BrdU Incorporation and Detection",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "2 days (about 5 h hands-on)",
-      "summary": "Label cells with 10 µM BrdU for 2 h, fix, denature DNA with HCl, neutralize, and detect incorporated BrdU with an anti-BrdU antibody for immunofluorescence or tissue IHC.",
-      "keywords": "BrdU incorporation S phase proliferation immunofluorescence HCl denaturation anti-BrdU immunohistochemistry DNA synthesis",
-      "sources": [
-        {
-          "citation": "Thermo Fisher Scientific. BrdU labeling and detection protocol (imaging of adherent cells).",
-          "link": "https://www.thermofisher.com/us/en/home/references/protocols/cell-and-tissue-analysis/protocols/brdu-labeling-and-detection-protocol"
-        },
-        {
-          "citation": "Abcam. BrdU staining protocol (ICC, IHC and in vivo labeling).",
-          "link": "https://www.abcam.com/en-us/technical-resources/protocols/brdu-staining"
-        },
-        {
-          "citation": "Yu J, Wang Z, Wang Y. BrdU incorporation assay to analyze the entry into S phase. In: Cell-Cycle Synchronization. Methods Mol Biol. 2022;2579:209–226. doi:10.1007/978-1-0716-2736-5_16.",
-          "link": "https://link.springer.com/content/pdf/10.1007/978-1-0716-2736-5_16.pdf"
-        },
-        {
-          "citation": "Bosdachin E (adapted from Neale K), Christie Laboratory, University of Victoria. Anti-BrdU-DAB staining of free-floating 50 µm brain slices. 2023.",
-          "link": "https://onlineacademiccommunity.uvic.ca/christielab/wp-content/uploads/sites/4312/2023/08/BrdU-Immuno-Graphical-Protocol-2023-1.pdf"
-        }
-      ],
-      "word_file": "uploads/brdu-incorporation-and-detection.docx",
-      "pptx_file": "uploads/brdu-incorporation-and-detection.pptx",
-      "staged_dir": "review/2026-12-06/"
+     "citation": "Schubert MS, Thommandru B, Woodley J, et al. Optimized design parameters for CRISPR Cas9 and Cas12a homology-directed repair. Sci Rep. 2021;11:19482. doi:10.1038/s41598-021-98965-y.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8484621"
     },
     {
-      "title": "Primary Neuron Culture",
-      "category": "Cell Culture",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-06",
-      "duration": "5 h + 4–21 days culture",
-      "summary": "Isolate E18 rat hippocampal or cortical neurons by papain digestion and gentle trituration, plate about 1 × 10⁵ cells/cm² on poly-D-lysine in serum-free Neurobasal/B-27, and feed half the medium every 3–4 days.",
-      "keywords": "primary neurons hippocampal cortical E18 rat papain poly-D-lysine Neurobasal B-27 trituration MAP2 GFAP serum-free culture",
-      "sources": [
-        {
-          "citation": "Sahu MP, Nikkilä O, Lågas S, Kolehmainen S, Castrén E. Culturing primary neurons from rat hippocampus and cortex. Neuronal Signal. 2019;3(2):NS20180207.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7363313"
-        },
-        {
-          "citation": "Salazar IL, Mele M, Caldeira M, Costa RO, Correia B, Frisari S, Duarte CB. Preparation of primary cultures of embryonic rat hippocampal and cerebrocortical neurons. Bio-protocol. 2017;7(18):e2551.",
-          "link": "https://bio-protocol.org/e2551"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. Isolation, culture, and characterization of cortical and hippocampal neurons (rat E18, serum-free protocol).",
-          "link": "https://thermofisher.com/in/en/home/references/protocols/neurobiology/neurobiology-protocols/isolation-culture-and-characterization-of-cortical-and-hippocampal-neurons.html"
-        }
-      ],
-      "word_file": "uploads/primary-neuron-culture.docx",
-      "pptx_file": "uploads/primary-neuron-culture.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Bacterial Two-Hybrid Assay",
-      "category": "Microbiology",
-      "organism": "E. coli & Bacteria",
-      "date": "2026-12-06",
-      "duration": "4–5 days (about 6 h hands-on)",
-      "summary": "Co-transform E. coli BTH101 with T25 and T18 fusion plasmids, score blue colonies on X-gal/IPTG plates at 30 °C, and quantify β-galactosidase activity against a leucine-zipper control.",
-      "keywords": "bacterial two-hybrid BACTH adenylate cyclase T25 T18 BTH101 X-gal IPTG beta-galactosidase protein interaction leucine zipper cAMP",
-      "sources": [
-        {
-          "citation": "Karimova G, Pidoux J, Ullmann A, Ladant D. A bacterial two-hybrid system based on a reconstituted signal transduction pathway. Proc Natl Acad Sci USA. 1998;95(10):5752–5756. doi:10.1073/pnas.95.10.5752.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC20451"
-        },
-        {
-          "citation": "Olson MG, Goldammer M, Gauliard E, Ladant D, Ouellette SP. A bacterial adenylate cyclase-based two-hybrid system compatible with Gateway cloning. Methods Mol Biol. 2018;1794:75–96. doi:10.1007/978-1-4939-7871-7_6.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8315169"
-        },
-        {
-          "citation": "Richardson RM, Pascal SM. Bacterial two-hybrid systems evolved: innovations for protein–protein interaction research. 2025. doi:10.1128/jb.00129-25.",
-          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12369361/"
-        }
-      ],
-      "word_file": "uploads/bacterial-two-hybrid-assay.docx",
-      "pptx_file": "uploads/bacterial-two-hybrid-assay.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Zebrafish Embryo Microinjection",
-      "category": "Model Organisms",
-      "organism": "Zebrafish",
-      "date": "2026-12-06",
-      "duration": "3 h + 1–5 days scoring",
-      "summary": "Pull and calibrate needles (0.15 mm drop ≈ 1.76 nL), inject mRNA or morpholino with phenol red into one-cell zebrafish embryos on agarose plates, and raise them at 28.5 °C.",
-      "keywords": "zebrafish Danio rerio microinjection one-cell morpholino mRNA phenol red needle calibration E3 medium embryo agarose",
-      "sources": [
-        {
-          "citation": "Yuan S, Sun Z. Microinjection of mRNA and morpholino antisense oligonucleotides in zebrafish embryos. J Vis Exp. 2009;(27):1113. doi:10.3791/1113.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762915"
-        },
-        {
-          "citation": "University of Queensland, BR Aquatics Division. AQU_004 Microinjection of zebrafish embryos (standard operating procedure, animal ethics committee version 1, 2021).",
-          "link": "https://research-support.uq.edu.au/files/76505/AQU_004%20Microinjection%20of%20zebrafish%20embryos.pdf"
-        },
-        {
-          "citation": "Cold Spring Harbor Protocols. E3 medium (for zebrafish embryos). 2011.",
-          "link": "https://cshprotocols.cshlp.org/content/2011/10/pdb.rec66449"
-        }
-      ],
-      "word_file": "uploads/zebrafish-embryo-microinjection.docx",
-      "pptx_file": "uploads/zebrafish-embryo-microinjection.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Microarray Hybridization",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "~1 day (17 h hybridization)",
-      "summary": "Hybridize Cy3- and Cy5-labeled cRNA to an Agilent two-color gene expression microarray: fragment at 60 °C for 30 min, hybridize at 65 °C for 17 h at 10 rpm, wash in two buffers, and scan; includes a spotted-array variant.",
-      "keywords": "microarray hybridization two-color Agilent Cy3 Cy5 cRNA gene expression gasket slide wash scanning spike-in Hi-RPM",
-      "sources": [
-        {
-          "citation": "Agilent Technologies. Two-Color Microarray-Based Gene Expression Analysis (Low Input Quick Amp Labeling) Protocol, version 6.9.1, part number G4140-90050. August 2015.",
-          "link": "https://www.agilent.com/cs/Library/usermanuals/public/G4140-90050_GeneExpression_TwoColor_6.9.pdf"
-        },
-        {
-          "citation": "Kumar SP, Mäder U, Steil L. cDNA synthesis and hybridization protocol (standard operating procedure). Department of Functional Genomics, University of Greifswald, FAIRDOMHub SOP 50.",
-          "link": "https://fairdomhub.org/sops/50/download"
-        },
-        {
-          "citation": "Hybridization to homemade microarrays. Cold Spring Harbor Protocols, Molecular Cloning collection (eds. Green MR, Sambrook J). 2019;(9):pdb.prot096487.",
-          "link": "https://cshprotocols.cshlp.org/content/2019/9/pdb.prot096487.abstract"
-        },
-        {
-          "citation": "Brown laboratory, Stanford University. Hybridization of arrays (web protocol, last updated August 10, 1999).",
-          "link": "https://cmgm-new.stanford.edu/pbrown/protocols/5_hyb_yeast.html"
-        }
-      ],
-      "word_file": "uploads/microarray-hybridization.docx",
-      "pptx_file": "uploads/microarray-hybridization.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "In Vitro Splicing Assay",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "2 days",
-      "summary": "Incubate a ³²P-labeled capped pre-mRNA with HeLa nuclear extract at 30 °C for 90 min, recover the RNA with Proteinase K and phenol:chloroform, and resolve spliced product on a 6% urea gel.",
-      "keywords": "in vitro splicing HeLa nuclear extract pre-mRNA 32P transcription spliceosome urea PAGE Proteinase K phosphorimager",
-      "sources": [
-        {
-          "citation": "Movassat M, Mueller WF, Hertel KJ. In vitro assay of pre-mRNA splicing in mammalian nuclear extract. Methods Mol Biol. 2014;1126:151–160. doi:10.1007/978-1-62703-980-2_11.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4688300"
-        },
-        {
-          "citation": "Movassat M, Shenasa H, Hertel KJ. Preparation of splicing competent nuclear extract from mammalian cells and in vitro pre-mRNA splicing assay. Methods Mol Biol. 2017;1648:11–26. doi:10.1007/978-1-4939-7204-3_2.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972008"
-        },
-        {
-          "citation": "Ilagan JO, Jurica MS. Isolation and accumulation of spliceosomal assembly intermediates. Methods Mol Biol. 2014;1126:179–192. doi:10.1007/978-1-62703-980-2_14.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4038131"
-        }
-      ],
-      "word_file": "uploads/in-vitro-splicing-assay.docx",
-      "pptx_file": "uploads/in-vitro-splicing-assay.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Mouse Immunization",
-      "category": "Immunology",
-      "organism": "Mouse",
-      "date": "2026-12-06",
-      "duration": "5–6 weeks",
-      "summary": "Immunize mice subcutaneously with 50 µg protein in CFA, boost with IFA or aqueous adjuvant on days 14 and 28, test-bleed on day 35 and titer by ELISA before the terminal bleed.",
-      "keywords": "mouse immunization antigen adjuvant Freund CFA IFA subcutaneous boost ELISA titer serum bleed polyclonal hybridoma",
-      "sources": [
-        {
-          "citation": "Thermo Fisher Scientific. Immunization and serum-collection procedures for producing custom mouse polyclonal antibodies (custom antibody production protocol).",
-          "link": "https://www.thermofisher.com/us/en/home/life-science/antibodies/custom-antibodies/custom-antibody-production/custom-polyclonal-antibody-production/custom-mouse-polyclonal-antibody-production-protocols.html"
-        },
-        {
-          "citation": "Cheng Q. Mouse immunization protocol using aqueous adjuvants. protocols.io. doi:10.17504/protocols.io.q26g7q1zqlwz.",
-          "link": "https://www.protocols.io/view/mouse-immunization-protocol-using-aqueous-adjuvant-q26g7q1zqlwz/v1.pdf"
-        },
-        {
-          "citation": "University of California San Francisco IACUC. Standard procedure: immunization to determine immune status and antibody production in mice. Effective August 2025.",
-          "link": "https://iacuc.ucsf.edu/node/901"
-        },
-        {
-          "citation": "Standard immunization of mice, rats, and hamsters. Cold Spring Harbor Protocols, Antibodies collection (ed. Greenfield EA). 2020;(3):pdb.prot100297.",
-          "link": "https://cshprotocols.cshlp.org/content/2020/3/pdb.prot100297.short"
-        },
-        {
-          "citation": "Diehl K-H, Hull R, Morton D, et al. A good practice guide to the administration of substances and removal of blood, including routes and volumes. J Appl Toxicol. 2001;21(1):15–23. doi:10.1002/jat.727.",
-          "link": "https://research.birmingham.ac.uk/en/publications/a-good-practice-guide-to-the-administration-of-substances-and-rem/"
-        }
-      ],
-      "word_file": "uploads/mouse-immunization.docx",
-      "pptx_file": "uploads/mouse-immunization.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "5' RACE",
-      "category": "Molecular Biology",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "1–2 days",
-      "summary": "Map the 5′ end of a transcript by template-switching RACE: anneal an anchored oligo(dT) primer, reverse transcribe with a TSO at 42 °C for 90 min, and amplify with a TSO-specific primer and a nested gene-specific primer, with RLM-RACE for cap confirmation.",
-      "keywords": "5' RACE rapid amplification cDNA ends transcription start site template switching oligo TSO GSP nested PCR RLM-RACE GeneRacer dC tailing",
-      "sources": [
-        {
-          "citation": "New England Biolabs. 5′ RACE Protocol using the Template Switching RT Enzyme Mix (NEB #M0466). Protocol, 2019.",
-          "link": "https://neb.com/protocols/2019/05/09/5-race-protocol-using-the-template-switching-rt-enzyme-mix"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. 5′ RACE System for Rapid Amplification of cDNA Ends: protocol (SuperScript II, TdT dC-tailing, abridged anchor primer).",
-          "link": "https://www.thermofisher.com/us/en/home/references/protocols/nucleic-acid-amplification-and-expression-profiling/cdna-protocol/5-race-system-for-rapid-amplification-of-cdna-ends"
-        },
-        {
-          "citation": "Invitrogen. GeneRacer Kit Instruction Manual for full-length RLM-RACE, version L, 8 April 2004 (Part no. 25-0355).",
-          "link": "https://assets.thermofisher.com/TFS-Assets/LSG/manuals/generacer_man.pdf"
-        },
-        {
-          "citation": "Scotto-Lavino E, Du G, Frohman MA. 5′ end cDNA amplification using classic RACE. Nat Protoc. 2006;1(6):2555–2562. doi:10.1038/nprot.2006.480.",
-          "link": "https://researchconnect.stonybrook.edu/en/publications/5-end-cdna-amplification-using-classic-race/"
-        }
-      ],
-      "word_file": "uploads/5-race.docx",
-      "pptx_file": "uploads/5-race.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Auxin-Inducible Degron Tagging",
-      "category": "Cloning & CRISPR",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "5–8 weeks",
-      "summary": "Tag an endogenous protein with mAID by CRISPR–Cas9 knock-in using about 500 bp homology arms in OsTIR1 cells, select clones, and test depletion with 1 µM 5-Ph-IAA (AID2) or 500 µM IAA.",
-      "keywords": "auxin-inducible degron AID AID2 mAID OsTIR1 5-Ph-IAA IAA auxinole CRISPR knock-in degron tagging protein depletion HCT116",
-      "sources": [
-        {
-          "citation": "Yesbolatova A, Saito Y, Kitamoto N, et al. The auxin-inducible degron 2 technology provides sharp degradation control in yeast, mammalian cells, and mice. Nat Commun. 2020;11:5701. doi:10.1038/s41467-020-19532-z.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/33177522/"
-        },
-        {
-          "citation": "Natsume T, Kiyomitsu T, Saga Y, Kanemaki MT. Rapid protein depletion in human cells by auxin-inducible degron tagging with short homology donors. Cell Rep. 2016;15(1):210–218.",
-          "link": "https://www.pubmed.gov/27052166/"
-        },
-        {
-          "citation": "Generation of conditional auxin-inducible degron (AID) cells and tight control of degron-fused proteins using the degradation inhibitor auxinole. bioRxiv preprint, 530410 (Kanemaki laboratory).",
-          "link": "https://www.biorxiv.org/content/10.1101/530410v1.full"
-        },
-        {
-          "citation": "Nishimura K, Fukagawa T. A simple method to generate super-sensitive AID cells by CRISPR-based gene knockout in various vertebrate cell lines. Bio-protocol. 2021;11(14):e4092. doi:10.21769/BioProtoc.4092.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8329460"
-        }
-      ],
-      "word_file": "uploads/auxin-inducible-degron-tagging.docx",
-      "pptx_file": "uploads/auxin-inducible-degron-tagging.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Phos-Tag Gel Electrophoresis",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "1–2 days",
-      "summary": "Resolve phosphorylated and non-phosphorylated protein forms on Mn²⁺–Phos-tag SDS-PAGE (12% gel, 50 µM Phos-tag), soak in EDTA, transfer to PVDF and immunoblot, with a Zn²⁺ neutral-pH option.",
-      "keywords": "Phos-tag SDS-PAGE phosphorylation mobility shift phosphoprotein Mn2+ Zn2+ EDTA wash immunoblot phosphatase lambda phosphoisoform",
-      "sources": [
-        {
-          "citation": "Phos-tag™-based Mobility Shift Detection of Phosphorylated Proteins, Ver. 12 (August 2014). FUJIFILM Wako Pure Chemical Corporation, protocol compiled by the Koike group, Hiroshima University.",
-          "link": "https://labchem-wako.fujifilm.com/asia/category/docs/00899_doc01.pdf"
-        },
-        {
-          "citation": "Kinoshita E, Kinoshita-Kikuta E, Takiyama K, Koike T. Phosphate-binding tag, a new tool to visualize phosphorylated proteins. Mol Cell Proteomics. 2006;5(4):749–757.",
-          "link": "https://ir.lib.hiroshima-u.ac.jp/17109/files/14043"
-        },
-        {
-          "citation": "Kinoshita E, Kinoshita-Kikuta E, Koike T. Separation and detection of large phosphoproteins using Phos-tag SDS-PAGE. Nat Protoc. 2009;4:1513–1521. doi:10.1038/nprot.2009.154.",
-          "link": "https://www.nature.com/articles/nprot.2009.154"
-        },
-        {
-          "citation": "Kinoshita-Kikuta E, Kinoshita E, Koike T. Neutral phosphate-affinity SDS-PAGE system for profiling of protein phosphorylation. In: Posch A, ed. Proteomic Profiling. Methods in Molecular Biology, vol 1295. Humana Press, New York; 2015:323–354. doi:10.1007/978-1-4939-2550-6_24.",
-          "link": "https://link.springer.com/10.1007/978-1-4939-2550-6_24"
-        },
-        {
-          "citation": "Kinoshita E, Kinoshita-Kikuta E, Koike T. The cutting edge of affinity electrophoresis technology. Proteomes. 2015;3(1):42. doi:10.3390/proteomes3010042.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5302491"
-        }
-      ],
-      "word_file": "uploads/phos-tag-gel-electrophoresis.docx",
-      "pptx_file": "uploads/phos-tag-gel-electrophoresis.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Cell Cycle Staining with Propidium Iodide",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-12-06",
-      "duration": "About 5 h (or 2 days with overnight fixation)",
-      "summary": "Fix 1–2 × 10⁶ cells in cold 70% ethanol, stain with PI (20 µg/mL) and RNase A (100 µg/mL), and read DNA content by flow cytometry to quantify G0/G1, S, G2/M and sub-G1.",
-      "keywords": "propidium iodide PI cell cycle flow cytometry DNA content ethanol fixation RNase G1 S G2/M sub-G1 CV doublet",
-      "sources": [
-        {
-          "citation": "EOHSI Flow Cytometry/Cell Sorting Core, Rutgers University. Cell cycle analysis using ethanol and propidium iodide (protocol dated 2007).",
-          "link": "https://flowcyt.rutgers.edu/wp-content/uploads/2017/10/cellcycle-using-ethanol.pdf"
-        },
-        {
-          "citation": "UC San Diego Moores Cancer Center Flow Cytometry Shared Resource. Cell cycle with PI (protocol page).",
-          "link": "https://sites.medschool.ucsd.edu:443/research/moores/shared-resources/flow-cytometry/protocols/Pages/cell-cycle-with-pi.aspx"
-        },
-        {
-          "citation": "Gene Center Munich, LMU. Cell cycle analysis with PI (training protocol).",
-          "link": "https://www.genzentrum.uni-muenchen.de/technologies/facs1/training-protocols/cell-cycle-analysis-pi.pdf"
-        },
-        {
-          "citation": "Cornell University BRC Flow Cytometry Facility. Protocol for DNA content analysis using flow cytometry (SOP 10.7.1, 14 June 2017).",
-          "link": "https://confluence.cornell.edu/download/attachments/146904761/10.7.1-Protocol%20for%20DNA%20Content%20Analysis%20Using%20Flow%20Cytometry_14JUN17.pdf?api=v2"
-        },
-        {
-          "citation": "Pozarowski P, Darzynkiewicz Z. Analysis of cell cycle by flow cytometry. In: Schönthal AH, editor. Checkpoint Controls and Cancer, Vol. 2. Methods Mol Biol 281. Totowa, NJ: Humana Press; pp. 301–311.",
-          "link": "https://www.tcd.ie/ttmi/facilities/fcf/assets/pdf/Analysis-of-Cell-Cycle-by-Flow-Cytometry.pdf"
-        },
-        {
-          "citation": "Darzynkiewicz Z, Halicka HD, Zhao H. Analysis of cellular DNA content by flow and laser scanning cytometry. Adv Exp Med Biol. 2010;676:137–147.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2967208"
-        }
-      ],
-      "word_file": "uploads/cell-cycle-staining-with-propidium-iodide.docx",
-      "pptx_file": "uploads/cell-cycle-staining-with-propidium-iodide.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Primary Hepatocyte Isolation",
-      "category": "Cell Culture",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-06",
-      "duration": "About 4–5 h (plus overnight culture)",
-      "summary": "Isolate mouse hepatocytes by IVC two-step collagenase perfusion (EDTA, then collagenase), purify by 50 × g spins and isotonic Percoll, and plate on collagen for overnight culture.",
-      "keywords": "primary hepatocyte isolation mouse liver perfusion collagenase Percoll IVC collagen plating viability trypan blue",
-      "sources": [
-        {
-          "citation": "Charni-Natan M, Goldstein I. Protocol for primary mouse hepatocyte isolation. STAR Protoc. 2020;1(2):100086.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7580103"
-        },
-        {
-          "citation": "Salem ESB, Murakami K, Takahashi T, et al. Isolation of primary mouse hepatocytes for nascent protein synthesis analysis by non-radioactive L-azidohomoalanine labeling method. J Vis Exp. 2018;(140):58323.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6235588"
-        },
-        {
-          "citation": "Mendoza R, Banerjee I, Chidambaranathan Reghupaty S, et al. Isolation and culture of mouse hepatocytes and Kupffer cells (KCs). Methods Mol Biol. 2022;2455:73–84.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919380"
-        },
-        {
-          "citation": "University of Pittsburgh Department of Surgery. Mouse hepatocyte protocol (laboratory SOP, updated March 2015).",
-          "link": "https://surgery.pitt.edu/sites/default/files/GSVLLabInternal/Info_handbook/SOPs/Animal/Mouse%20Hepatocyte%20Protocol%20-%20Updated%203-2015_0.pdf"
-        }
-      ],
-      "word_file": "uploads/primary-hepatocyte-isolation.docx",
-      "pptx_file": "uploads/primary-hepatocyte-isolation.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Reporter Gene Assays in Bacteria",
-      "category": "Microbiology",
-      "organism": "E. coli & Bacteria",
-      "date": "2026-12-06",
-      "duration": "2 days (overnight culture; assay about 3 h)",
-      "summary": "Measure promoter activity in E. coli with the lacZ Miller assay (ONPG, SDS/chloroform) and plate-reader luciferase or GFP readouts normalized to OD600.",
-      "keywords": "reporter gene assay bacteria E. coli lacZ beta-galactosidase Miller units ONPG luciferase lux GFP promoter activity OD600",
-      "sources": [
-        {
-          "citation": "Griffith KL, Wolf RE Jr. Measuring β-galactosidase activity in bacteria: cell growth, permeabilization, and enzyme assays in 96-well arrays. Biochem Biophys Res Commun. 2002;290(1):397–402.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/11779182/"
-        },
-        {
-          "citation": "Schaefer J, Jovanovic G, Kotta-Loizou I, Buck M. Single-step method for β-galactosidase assays in Escherichia coli using a 96-well microplate reader. Anal Biochem. 2016;503:56–57.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4865525"
-        },
-        {
-          "citation": "Roth Lab, UC Davis. β-Galactosidase assays (genetics protocol G50).",
-          "link": "https://rothlab.ucdavis.edu/protocols/G50.shtml"
-        },
-        {
-          "citation": "Yamanaka Y, Watanabe H, Yamauchi E, Miyake Y, Yamamoto K. Measurement of the promoter activity in Escherichia coli by using a luciferase reporter. Bio-protocol. 2020;10(2):e3500.",
-          "link": "https://bio-protocol.org/e3500"
-        },
-        {
-          "citation": "Fedorec AJH, Robinson CM, Wen KY, Barnes CP. FlopR: an open source software package for calibration and normalization of plate reader and flow cytometry data. ACS Synth Biol. 2020. doi:10.1021/acssynbio.0c00296.",
-          "link": "https://discovery.ucl.ac.uk/10109549/1/acssynbio.0c00296.pdf"
-        },
-        {
-          "citation": "β-Galactosidase assay (Miller-style protocol), cmbe.engr.uga.edu.",
-          "link": "https://www.cmbe.engr.uga.edu/assays/betagalactosidase.pdf"
-        }
-      ],
-      "word_file": "uploads/reporter-gene-assays-in-bacteria.docx",
-      "pptx_file": "uploads/reporter-gene-assays-in-bacteria.pptx",
-      "staged_dir": "review/2026-12-06/"
-    },
-    {
-      "title": "Zebrafish Whole-Mount In Situ Hybridization",
-      "category": "Model Organisms",
-      "organism": "Zebrafish",
-      "date": "2026-12-07",
-      "duration": "3–4 days (about 10 h hands-on)",
-      "summary": "Localize a transcript in whole zebrafish embryos: fix and permeabilize with proteinase K, hybridize a DIG-labeled antisense riboprobe at 70 °C, wash stringently, detect with anti-DIG alkaline phosphatase and NBT/BCIP, then clear and image.",
-      "keywords": "zebrafish whole-mount in situ hybridization WISH DIG riboprobe proteinase K anti-DIG alkaline phosphatase NBT BCIP embryo gene expression PTU",
-      "sources": [
-        {
-          "citation": "Thisse C, Thisse B. High-resolution whole-mount in situ hybridization (Thisse protocol). The Zebrafish Information Network (ZFIN) Methods.",
-          "link": "https://zfin.org/ZFIN/Methods/ThisseProtocol.html"
-        },
-        {
-          "citation": "Narayanan R, Oates AC. Detection of mRNA by whole mount in situ hybridization and DNA extraction for genotyping of zebrafish embryos. Bio-protocol. 2019;9(6):e3193. doi:10.21769/BioProtoc.3193.",
-          "link": "https://bio-protocol.org/e3193"
-        },
-        {
-          "citation": "Chitramuthu BP, Bennett HPJ. High resolution whole mount in situ hybridization within zebrafish embryos to study gene expression and function. J Vis Exp. 2013;(80):50644.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4396715"
-        }
-      ],
-      "word_file": "uploads/zebrafish-whole-mount-in-situ-hybridization.docx",
-      "pptx_file": "uploads/zebrafish-whole-mount-in-situ-hybridization.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "SNP Genotyping by TaqMan",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "3–4 h (about 1.5 h hands-on)",
-      "summary": "Genotype a SNP in genomic DNA with VIC/FAM TaqMan MGB probes in 10 µL reactions: 1–20 ng DNA, 95 °C 10 min then 40 cycles of 95 °C 15 s / 60 °C 1 min, with no-template controls and calls read from an allelic discrimination plot.",
-      "keywords": "TaqMan SNP genotyping allelic discrimination 5' nuclease VIC FAM MGB probe real-time PCR genotype master mix no-template control",
-      "sources": [
-        {
-          "citation": "Thermo Fisher Scientific. TaqMan SNP Genotyping Assays User Guide. Publication number MAN0009593, Revision D.",
-          "link": "https://assets.fishersci.com/TFS-Assets/LSG/manuals/MAN0009593_TaqManSNP_UG.pdf"
-        },
-        {
-          "citation": "Applied Biosystems. TaqMan Genotyping Master Mix Protocol. Part number 4371131, Rev. B (2010).",
-          "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/cms_039282.pdf"
-        },
-        {
-          "citation": "Niitsuma ENA, Fernandes GR, Lana FCF. PCR protocol for TaqMan genotyping assays. protocols.io. 2018. doi:10.17504/protocols.io.sfzebp6.",
-          "link": "https://www.protocols.io/view/pcr-protocol-for-taqman-reg-genotyping-assays-sfzebp6.html"
-        },
-        {
-          "citation": "Yu S, Li X, Liu X, Wang Y, Yu F, Xue Y, Mao Z, Wang C, Li W. Characteristic and influencing factors of TaqMan genotyping calling error. J Clin Lab Anal. 2018;32(9):e22613. doi:10.1002/jcla.22613.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6817118/"
-        }
-      ],
-      "word_file": "uploads/snp-genotyping-by-taqman.docx",
-      "pptx_file": "uploads/snp-genotyping-by-taqman.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Mitochondrial Isolation",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 2 h (1.5 h hands-on)",
-      "summary": "Isolate coupled mitochondria from mouse liver by homogenizing in cold MSHE buffer and differential centrifugation (700–800 × g to clear nuclei, 10,000–12,000 × g to pellet mitochondria), then wash, quantify by BCA and check purity and respiratory control.",
-      "keywords": "mitochondria isolation differential centrifugation mouse liver MSHE homogenization respiratory control BCA TOM20 citrate synthase",
-      "sources": [
-        {
-          "citation": "Acín-Pérez R, Montales K, Nguyen K, Brownstein A, Stiles L, Divakaruni AS. Isolation of mitochondria from mouse tissues for functional analysis. Methods Mol Biol. 2023;2675:77–96. PMID 37258757.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/37258757/"
-        },
-        {
-          "citation": "Amigo I, Traba J, Rueda CB. Isolating liver mitochondria by differential centrifugation. Bio-protocol. 2016;6(10):e1809. doi:10.21769/BioProtoc.1809.",
-          "link": "https://bio-protocol.org/e1809"
-        },
-        {
-          "citation": "Franko A, Baris OR, Bergschneider E, et al. Efficient isolation of pure and functional mitochondria from mouse tissues using automated tissue disruption and enrichment with anti-TOM22 magnetic beads. PLoS ONE. 2013;8(12):e82392. doi:10.1371/journal.pone.0082392.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3861405"
-        }
-      ],
-      "word_file": "uploads/mitochondrial-isolation.docx",
-      "pptx_file": "uploads/mitochondrial-isolation.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Adjuvant Preparation and Immunization",
-      "category": "Immunology",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-07",
-      "duration": "6–8 weeks (1 h per injection)",
-      "summary": "Prepare a stable water-in-oil Freund's adjuvant emulsion with two syringes and a stopcock, test it, and immunize mice subcutaneously (CFA first, IFA boosts, Ribi/TiterMax and rabbit notes), with bleeding, titer testing and welfare monitoring.",
-      "keywords": "adjuvant Freund's complete incomplete emulsion immunization mouse rabbit antibody titer Ribi TiterMax booster polyclonal",
-      "sources": [
-        {
-          "citation": "NIH Office of Animal Care and Use. Guidelines for the Use of Adjuvants in Research: Special Emphasis on Freund's Adjuvant (revised March 26, 2025).",
-          "link": "https://oacu.oir.nih.gov/system/files/media/file/2025-04/b8_adjuvants.pdf"
-        },
-        {
-          "citation": "University of Maryland, College Park, Division of Laboratory Animal Resources. Polyclonal Antibody Production Guidelines (reviewed May 24, 2016).",
-          "link": "https://research.umd.edu/sites/default/files/2021-12/D10a_Polyclonal_Antibody_Production_Guidelines_5-24-16.pdf"
-        },
-        {
-          "citation": "Boston University Institutional Animal Care and Use Committee. Policy: Adjuvants (last updated June 3, 2025).",
-          "link": "https://www.bu.edu/research/forms-policies/adjuvants-iacuc/"
-        },
-        {
-          "citation": "Immunizing Animals (topic introduction). Cold Spring Harbor Protocols. 2022;(7):pdb.top100180. doi:10.1101/pdb.top100180.",
-          "link": "https://cshprotocols.cshlp.org/content/2022/7/pdb.top100180.full"
-        },
-        {
-          "citation": "Memorial Sloan Kettering Cancer Center Research Animal Resource Center (Weill Cornell). Guidelines for the Production of Polyclonal and Monoclonal Antibodies in Rodents and Rabbits (revision of May 8, 2015).",
-          "link": "https://research.weill.cornell.edu/sites/default/files/policy_forms/guidelines_for_the_produ_of_polyclonal_monoclonal_antibodies_in_rodents_rabbits.pdf"
-        }
-      ],
-      "word_file": "uploads/adjuvant-preparation-and-immunization.docx",
-      "pptx_file": "uploads/adjuvant-preparation-and-immunization.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "3' RACE",
-      "category": "Molecular Biology",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 2 days",
-      "summary": "Amplify the unknown 3′ end of an mRNA by reverse transcribing with an adapter-oligo(dT) primer, then PCR and nested PCR with gene-specific primers and an adapter primer, followed by gel isolation, cloning and sequencing to map polyadenylation sites.",
-      "keywords": "3' RACE rapid amplification cDNA ends poly(A) adapter primer nested PCR polyadenylation site mRNA 3' end",
-      "sources": [
-        {
-          "citation": "Cold Spring Harbor Protocols. Rapid amplification of sequences from the 3′ ends of mRNAs: 3′-RACE. 2019;(5):pdb.prot095216 (from the Molecular Cloning collection, Green MR and Sambrook J, eds.).",
-          "link": "https://cshprotocols.cshlp.org/content/2019/5/pdb.prot095216.short"
-        },
-        {
-          "citation": "Invitrogen. 3′ RACE System for Rapid Amplification of cDNA Ends, instruction manual (catalog no. 18373-019, version E, 2004).",
-          "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/3prime_race_man.pdf"
-        },
-        {
-          "citation": "Ambion. FirstChoice RLM-RACE Kit, manual P/N 1700M, revision D (2010).",
-          "link": "https://homepage.ntu.edu.tw/~dhkuo/RLM-RACE.pdf"
-        },
-        {
-          "citation": "Frohman MA. On beyond classic RACE (rapid amplification of cDNA ends). PCR Methods Appl. 1994;4(1):S40–S58 (Genome Research).",
-          "link": "https://genome.cshlp.org/content/genome/4/1/S40.full.pdf"
-        },
-        {
-          "citation": "Tang L, Xu D, Kapranov P. RACE-Nano-Seq: profiling transcriptome diversity of a genomic locus. Bio-protocol. 2025;15(13):e5374. doi:10.21769/BioProtoc.5374.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12245629/"
-        }
-      ],
-      "word_file": "uploads/3-race.docx",
-      "pptx_file": "uploads/3-race.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Base Editing",
-      "category": "Cloning & CRISPR",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 1 week",
-      "summary": "Install a single-nucleotide change in HEK293T cells with a cytosine or adenine base editor: design the gRNA, clone it by Golden Gate, transfect, harvest, and quantify editing by Sanger/EditR or NGS/CRISPResso2, with optional clonal isolation.",
-      "keywords": "base editing CBE ABE nCas9 deaminase gRNA HEK293T Golden Gate EditR CRISPResso2 single nucleotide variant clonal",
-      "sources": [
-        {
-          "citation": "Vasquez CA, Cowan QT, Komor AC. Base editing in human cells to produce single nucleotide variant clonal cell lines. Curr Protoc Mol Biol. 2020;133(1):e129. doi:10.1002/cpmb.129.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7654285"
-        },
-        {
-          "citation": "Osgood NRB, Zawalick NM, Sawyer CB, et al. Genome editing with programmable base editors in human cells. Methods Enzymol. 2025;712:351–404. doi:10.1016/bs.mie.2025.01.001.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11948366"
-        },
-        {
-          "citation": "Ravi NS, George A, Mohankumar KM. Protocol for arrayed gRNA screening by base editors in mammalian cell lines using lentiviral system. STAR Protoc. 2023;4(4):102668. doi:10.1016/j.xpro.2023.102668.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10656259"
-        }
-      ],
-      "word_file": "uploads/base-editing.docx",
-      "pptx_file": "uploads/base-editing.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Cycloheximide Chase Protein Stability Assay",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "2–3 days",
-      "summary": "Block translation with cycloheximide, harvest lysates over a timed chase, and measure the decline of a target protein by western blot to calculate its half-life, with dose, controls and MG132 options.",
-      "keywords": "cycloheximide CHX chase protein half-life protein stability degradation western blot MG132 translation inhibitor proteasome",
-      "sources": [
-        {
-          "citation": "Miao Y, Du Q, Zhang HG, Yuan Y, Zuo Y, Zheng H. Cycloheximide (CHX) chase assay to examine protein half-life. Bio-protocol. 2023;13(11):e4690. doi:10.21769/BioProtoc.4690.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10262206"
-        },
-        {
-          "citation": "Kao SH, Wang WL, Chen CY, et al. Analysis of protein stability by the cycloheximide chase assay. Bio-protocol. 2015;5(1):e1374. doi:10.21769/BioProtoc.1374.",
-          "link": "https://bio-protocol.org/e1374"
-        },
-        {
-          "citation": "Buntenbroich I, Simões T, Escobar-Henriques M. Analysis of protein stability by synthesis shutoff. Bio-protocol. 2021;11(22):e4225. doi:10.21769/BioProtoc.4225.",
-          "link": "https://en.bio-protocol.org/pdf/Bio-protocol4225.pdf"
-        }
-      ],
-      "word_file": "uploads/cycloheximide-chase-protein-stability-assay.docx",
-      "pptx_file": "uploads/cycloheximide-chase-protein-stability-assay.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Beta-Galactosidase Senescence Staining",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 1 day",
-      "summary": "Stain cultured cells (and frozen sections) for senescence-associated β-galactosidase at pH 6.0 with X-gal: brief fixation, fresh pH-checked stain, dry non-CO₂ incubation, scoring and false-positive controls.",
-      "keywords": "SA-beta-gal senescence X-gal pH 6.0 senescent cells staining aging fibroblasts perinuclear blue colorimetric",
-      "sources": [
-        {
-          "citation": "Itahana K, Itahana Y, Dimri GP. Colorimetric detection of senescence-associated β galactosidase. Methods Mol Biol. 2013;965:143–156. doi:10.1007/978-1-62703-239-1_8.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769963"
-        },
-        {
-          "citation": "Kohli J, Wang B, Brandenburg SM, et al. Algorithmic assessment of cellular senescence in experimental and clinical specimens. Nat Protoc. 2021;16(5):2471–2498. doi:10.1038/s41596-021-00505-5.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8710232"
-        },
-        {
-          "citation": "Debacq-Chainiaux F, Erusalimsky JD, Campisi J, Toussaint O. Protocols to detect senescence-associated beta-galactosidase (SA-βgal) activity, a biomarker of senescent cells in culture and in vivo. Nat Protoc. 2009;4(12):1798–1806. doi:10.1038/nprot.2009.191.",
-          "link": "https://link.springer.com/article/10.1038/nprot.2009.191"
-        },
-        {
-          "citation": "Dimri GP, Lee X, Basile G, et al. A biomarker that identifies senescent human cells in culture and in aging skin in vivo. Proc Natl Acad Sci U S A. 1995;92(20):9363–9367. doi:10.1073/pnas.92.20.9363.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC40985/"
-        }
-      ],
-      "word_file": "uploads/beta-galactosidase-senescence-staining.docx",
-      "pptx_file": "uploads/beta-galactosidase-senescence-staining.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Mouse Embryonic Fibroblast (MEF) Isolation",
-      "category": "Cell Culture",
-      "organism": "Mouse",
-      "date": "2026-12-07",
-      "duration": "About 4 days",
-      "summary": "Isolate primary fibroblasts from E13.5–E14.5 mouse embryos by trypsin digestion, plate, passage and freeze MEFs, with notes on senescence, crisis and feeder use.",
-      "keywords": "MEF mouse embryonic fibroblast isolation E13.5 primary cells trypsin passage freezing senescence feeder",
-      "sources": [
-        {
-          "citation": "Durkin ME, Qian X, Popescu NC, Lowy DR. Isolation of mouse embryo fibroblasts. Bio-protocol. 2013;3(18):e908. doi:10.21769/bioprotoc.908.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928858"
-        },
-        {
-          "citation": "Jacks Laboratory, Koch Institute at MIT. Making MEFs – mouse embryonic fibroblast collection from embryos. Laboratory protocol.",
-          "link": "https://jacks-lab.mit.edu/?p=183"
-        },
-        {
-          "citation": "Burds Connor A. Primary mouse embryonic fibroblasts or feeders. MIT Swanson Biotechnology Center, Preclinical Modeling (PMIT) methods page; updated February 2007.",
-          "link": "https://ki-sbc.mit.edu/preclinical-modeling/methods/primary-MEFs"
-        }
-      ],
-      "word_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.docx",
-      "pptx_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Beta-Galactosidase Assay (Miller Assay)",
-      "category": "Microbiology",
-      "organism": "E. coli & Bacteria",
-      "date": "2026-12-07",
-      "duration": "2 days",
-      "summary": "Measure β-galactosidase (LacZ) activity in E. coli with the classic Miller assay, using chloroform/SDS permeabilization and ONPG, and calculate Miller units; includes a microscale variant.",
-      "keywords": "beta-galactosidase Miller assay lacZ ONPG E. coli Miller units reporter promoter activity Z buffer",
-      "sources": [
-        {
-          "citation": "Price-Carter M. β-Galactosidase activity assay. Roth Laboratory protocols, University of California, Davis (protocol dated 2000; page updated 2024).",
-          "link": "https://rothlab.ucdavis.edu/protocols/beta-galactosidase-3.shtml"
-        },
-        {
-          "citation": "OpenWetWare. β-Galactosidase assay (A better Miller). Community protocol page.",
-          "link": "https://openwetware.org/wiki/%CE%92-Galactosidase_Assay_(A_better_Miller)"
-        },
-        {
-          "citation": "Griffith KL, Wolf RE Jr. Measuring β-galactosidase activity in bacteria: cell growth, permeabilization, and enzyme assays in 96-well arrays. Biochem Biophys Res Commun. 2002;290(1):397–402. doi:10.1006/bbrc.2001.6152.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/11779182/"
-        },
-        {
-          "citation": "Schaefer J, Jovanovic G, Kotta-Loizou I, Buck M. Single-step method for β-galactosidase assays in Escherichia coli using a 96-well microplate reader. Anal Biochem. 2016;503:56–57. doi:10.1016/j.ab.2016.03.017.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4865525"
-        }
-      ],
-      "word_file": "uploads/beta-galactosidase-assay-miller-assay.docx",
-      "pptx_file": "uploads/beta-galactosidase-assay-miller-assay.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Zebrafish Larval Imaging",
-      "category": "Model Organisms",
-      "organism": "Zebrafish",
-      "date": "2026-12-07",
-      "duration": "About 1–2 h per session",
-      "summary": "Anesthetize, mount in low-melting-point agarose and image live zebrafish larvae (3–7 dpf) by confocal microscopy, with PTU, tricaine and recovery steps.",
-      "keywords": "zebrafish larva live imaging tricaine PTU low-melting agarose confocal mounting dpf",
-      "sources": [
-        {
-          "citation": "Murphy H, Fontenas L. Versatile dual mounting enables larval zebrafish imaging across microscope configurations. Bio-protocol. 2026;16(11):e5709. doi:10.21769/BioProtoc.5709.",
-          "link": "https://en.bio-protocol.org/pdf/Bio-protocol5709.pdf"
-        },
-        {
-          "citation": "Geng Y, Peterson RT. Rapid mounting of zebrafish larvae for brain imaging. Zebrafish. 2021;18(6):376–379. doi:10.1089/zeb.2021.0062.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8716516"
-        },
-        {
-          "citation": "Upadhyay S, Vergara L, Shah P, Gustafsson J-Å, Kakadiaris I, Bondesson M. A layered mounting method for extended time-lapse confocal microscopy of whole zebrafish embryos. J Vis Exp. 2020;(155):e60321. doi:10.3791/60321.",
-          "link": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/ce359928-3b5d-4c67-9463-902e65568b3b/content"
-        },
-        {
-          "citation": "Megason SG. In toto imaging of embryogenesis with confocal time-lapse microscopy. Methods Mol Biol. 2009;546:317–332. doi:10.1007/978-1-60327-977-2_19.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2826616"
-        },
-        {
-          "citation": "National Institute of Child Health and Human Development (NICHD). Image acquisition protocol, version 4.0 (confocal imaging of the larval zebrafish brain).",
-          "link": "https://www.nichd.nih.gov/sites/default/files/inline-files/Image_Acquisition_Protocol_v04_0.pdf"
-        },
-        {
-          "citation": "Teh C. A guide to mounting zebrafish larvae for diSPIM imaging. Biophysical Fluorescence Laboratory, National University of Singapore.",
-          "link": "https://dbs.nus.edu.sg/wp-content/uploads/sites/7/2024/07/A-guide-to-mounting-zebrafish-larvae-for-diSPIM-imaging.pdf"
-        }
-      ],
-      "word_file": "uploads/zebrafish-larval-imaging.docx",
-      "pptx_file": "uploads/zebrafish-larval-imaging.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "KASP Genotyping",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 4 h",
-      "summary": "Genotype SNPs by KASP competitive allele-specific PCR in 96- or 384-well plates, with touchdown cycling, FAM/HEX cluster calling and recycling.",
-      "keywords": "KASP SNP genotyping competitive allele-specific PCR FAM HEX LGC touchdown cluster plot",
-      "sources": [
-        {
-          "citation": "LGC Limited. KASP genotyping quick start guide (document 4172/LB/1014). 2014.",
-          "link": "https://www.sheffield.ac.uk/media/13229/download"
-        },
-        {
-          "citation": "LGC Biosearch Technologies. KASP thermal cycling 61–55 °C touchdown protocol (PDF).",
-          "link": "https://biosearchassets.biosearchtech.com/assetsv6/KASP-thermal-cycling-61-55%c2%baC-touchdown-protocol.pdf"
-        },
-        {
-          "citation": "LGC Biosearch Technologies. KASP genotyping assays: frequently asked questions.",
-          "link": "https://www.biosearchtech.com/support/faqs/kasp-genotyping-assays"
-        },
-        {
-          "citation": "KBioscience. Competitive allele-specific polymerase chain reaction (KASPar) assay protocol, as reproduced by the Kansas State University Integrated Genomics Facility.",
-          "link": "https://www.k-state.edu/igenomics/docs/kasp.pdf"
-        },
-        {
-          "citation": "He C, Holme J, Anthony J. SNP genotyping: the KASP assay. In: Fleury D, Whitford R, eds. Crop Breeding. Methods Mol Biol. 2014;1145:75–86. Humana Press. doi:10.1007/978-1-4939-0446-4_7 (abstract consulted).",
-          "link": "https://link.springer.com/content/pdf/10.1007/978-1-4939-0446-4_7.pdf"
-        },
-        {
-          "citation": "LGC Biosearch Technologies. KASP genotyping case-study compilation for agricultural and human applications (includes a University of Bristol exome-marker study in hexaploid wheat).",
-          "link": "https://biosearchassets.biosearchtech.com/assetsv6/compilation_kasp_agbio_human.pdf"
-        }
-      ],
-      "word_file": "uploads/kasp-genotyping.docx",
-      "pptx_file": "uploads/kasp-genotyping.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Mitochondrial Respiration Measurement (Seahorse)",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 2 days",
-      "summary": "Measure live-cell oxygen consumption rate with the Seahorse XF Cell Mito Stress Test (oligomycin, FCCP, rotenone/antimycin A) and derive basal, ATP-linked, maximal and spare respiration.",
-      "keywords": "Seahorse XF Cell Mito Stress Test OCR oxygen consumption oligomycin FCCP rotenone antimycin A basal maximal spare respiratory capacity mitochondria",
-      "sources": [
-        {
-          "citation": "Gu X, Ma Y, Liu Y, Wan Q. Measurement of mitochondrial respiration in adherent cells by Seahorse XF96 Cell Mito Stress Test. STAR Protocols. 2020;2(1):100245.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7797920"
-        },
-        {
-          "citation": "Agilent Technologies. Seahorse XF Cell Mito Stress Test Kit User Guide (kit 103015-100, manual 103016-400, Rev H0, December 2024).",
-          "link": "https://www.agilent.com/cs/library/usermanuals/public/XF_Cell_Mito_Stress_Test_Kit_User_Guide.pdf"
-        },
-        {
-          "citation": "Bridges Lab, University of Michigan School of Public Health. Seahorse: Mitochondrial Stress Test (laboratory protocol wiki).",
-          "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Seahorse_-_Mitochondrial_Stress_Test"
-        },
-        {
-          "citation": "Analysis and interpretation of microplate-based oxygen consumption and pH data. Methods Enzymol. 2014;547:309–354 (abstract consulted).",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/25416364/"
-        }
-      ],
-      "word_file": "uploads/mitochondrial-respiration-measurement-seahorse.docx",
-      "pptx_file": "uploads/mitochondrial-respiration-measurement-seahorse.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Tetramer Staining",
-      "category": "Immunology",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-07",
-      "duration": "About 2.5 h",
-      "summary": "Detect antigen-specific CD8+ T cells by flow cytometry with fluorescent peptide-MHC class I tetramers, including dasatinib pretreatment, titration, controls and gating.",
-      "keywords": "tetramer staining peptide-MHC pMHC CD8 T cells flow cytometry dasatinib antigen-specific TCR",
-      "sources": [
-        {
-          "citation": "Baylor College of Medicine, Advanced Technology Core Labs, MHC Tetramer Production Core. Suggested staining protocol.",
-          "link": "https://www.bcm.edu/research/research-services/advanced-technology-core-labs/mhc-tetramer-production/suggested-staining-protocol"
-        },
-        {
-          "citation": "Lissina A, Ladell K, Skowera A, et al. Protein kinase inhibitors substantially improve the physical detection of T-cells with peptide-MHC tetramers. J Immunol Methods. 2009 (DOI 10.1016/j.jim.2008.09.014).",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3052435"
-        },
-        {
-          "citation": "Gonzalez-Nieto L, Domingues A, Ricciardi M, et al. Analysis of Simian Immunodeficiency Virus-specific CD8⁺ T-cells in rhesus macaques by peptide-MHC-I tetramer staining. J Vis Exp. 2016;(118):e54881.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226457"
-        },
-        {
-          "citation": "Davis MM, Altman JD, Newell EW. Interrogating the repertoire: broadening the scope of peptide–MHC multimer analysis. Nat Rev Immunol. 2011;11(8):551–558.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699324"
-        }
-      ],
-      "word_file": "uploads/tetramer-staining.docx",
-      "pptx_file": "uploads/tetramer-staining.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "In Vitro Transcription with T7 RNA Polymerase",
-      "category": "Molecular Biology",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 4 h",
-      "summary": "Synthesize RNA from a linearized DNA template with T7 RNA polymerase, then remove template with DNase I and purify by LiCl, phenol-chloroform or spin column.",
-      "keywords": "in vitro transcription T7 RNA polymerase IVT run-off RNA DNase I LiCl precipitation linearized template HiScribe",
-      "sources": [
-        {
-          "citation": "New England Biolabs. HiScribe T7 High Yield RNA Synthesis Kit instruction manual (NEB #E2040S/L, version 8.0, August 2025).",
-          "link": "https://www.neb.com/en/-/media/nebus/files/manuals/manuale2040.pdf"
-        },
-        {
-          "citation": "New England Biolabs. Purification of IVT RNA (protocol).",
-          "link": "https://www.neb.com/en/protocols/purification-of-ivt-rna?pdf=true"
-        },
-        {
-          "citation": "Beckert B, Masquida B. Synthesis of RNA by in vitro transcription. Methods Mol Biol. 2011;703:29–41 (abstract consulted).",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/21125481/"
-        }
-      ],
-      "word_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.docx",
-      "pptx_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Prime Editing",
-      "category": "Cloning & CRISPR",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 5 days",
-      "summary": "Install point mutations, small insertions or deletions in human cells without double-strand breaks: design epegRNAs, deliver PEmax with nicking sgRNA and MLH1dn (PE5), and quantify edits by amplicon sequencing.",
-      "keywords": "prime editing PE2 PE3 PE5 PEmax epegRNA pegRNA MLH1dn HEK293T CRISPResso2 genome editing",
-      "sources": [
-        {
-          "citation": "Doman JL, Sousa AA, Randolph PB, Chen PJ, Liu DR. Designing and executing prime editing experiments in mammalian cells. Nat Protoc. 2022;17(11):2431–2468.",
-          "link": "https://doi.org/10.1038/s41596-022-00724-4"
-        },
-        {
-          "citation": "Anzalone AV, Randolph PB, Davis JR, et al. Search-and-replace genome editing without double-strand breaks or donor DNA. Nature. 2019;576(7785):149–157.",
-          "link": "https://doi.org/10.1038/s41586-019-1711-4"
-        },
-        {
-          "citation": "Chen PJ, Hussmann JA, Yan J, et al. Enhanced prime editing systems by manipulating cellular determinants of editing outcomes. Cell. 2021;184(22):5635–5652.",
-          "link": "https://doi.org/10.1016/j.cell.2021.09.018"
-        },
-        {
-          "citation": "Nelson JW, Randolph PB, Shen SP, et al. Engineered pegRNAs improve prime editing efficiency. Nat Biotechnol. 2022;40(3):402–410.",
-          "link": "https://doi.org/10.1038/s41587-021-01039-7"
-        }
-      ],
-      "word_file": "uploads/prime-editing.docx",
-      "pptx_file": "uploads/prime-editing.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Pulse-Chase Labeling",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 2 days",
-      "summary": "Label newly made proteins with [35S]methionine/cysteine, chase with excess cold amino acids, immunoprecipitate the target and read its decay by autoradiography to estimate half-life or processing.",
-      "keywords": "pulse-chase 35S methionine cysteine protein half-life immunoprecipitation autoradiography radiolabeling",
-      "sources": [
-        {
-          "citation": "Elgendy M. Assessment of modulation of protein stability using pulse-chase method. Bio-protocol. 2017;7(16):e2443.",
-          "link": "https://bio-protocol.org/e2443"
-        },
-        {
-          "citation": "Wong LY, Liang Q, Brulois K, Jung J. Pulse chase of suspension cells. Bio-protocol. 2014;4(13):e1170.",
-          "link": "https://bio-protocol.org/e1170"
-        },
-        {
-          "citation": "Soldà T, Olivari S, Molinari M. Analyzing folding and degradation of metabolically labelled polypeptides by conventional and diagonal sodium dodecyl sulfate-polyacrylamide gel electrophoresis. Biol Proced Online. 2005;7(1):136–143.",
-          "link": "https://doi.org/10.1251/bpo111"
-        }
-      ],
-      "word_file": "uploads/pulse-chase-labeling.docx",
-      "pptx_file": "uploads/pulse-chase-labeling.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Oil Red O Staining",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-12-07",
-      "duration": "About 1.5 h",
-      "summary": "Stain and quantify neutral lipid droplets in fixed cultured adipocytes with Oil Red O, by microscopy or by isopropanol elution and absorbance at 510 nm.",
-      "keywords": "Oil Red O lipid droplets 3T3-L1 adipocytes adipogenesis neutral lipid isopropanol elution 510 nm",
-      "sources": [
-        {
-          "citation": "Kraus NA, Ehebauer F, Zapp B, Rudolphi B, Kraus BJ, Kraus D. Quantitative assessment of adipocyte differentiation in cell culture. Adipocyte. 2016;5(4):351–358.",
-          "link": "https://doi.org/10.1080/21623945.2016.1240137"
-        },
-        {
-          "citation": "Bridges Lab, University of Michigan School of Public Health. Oil red O stain for in vitro adipogenesis (laboratory protocol).",
-          "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Oil_red_o_stain_for_in_vitro_adipogenesis"
-        },
-        {
-          "citation": "Sabio Rodriguez L. Lipid (Oil Red O) staining. protocols.io. 2023.",
-          "link": "https://doi.org/10.17504/protocols.io.5qpvo3n9bv4o/v1"
-        },
-        {
-          "citation": "Mehlem A, Hagberg CE, Muhl L, Eriksson U, Falkevall A. Imaging of neutral lipids by oil red O for analyzing the metabolic status in health and disease. Nat Protoc. 2013;8(6):1149–1154 (abstract consulted).",
-          "link": "https://doi.org/10.1038/nprot.2013.055"
-        }
-      ],
-      "word_file": "uploads/oil-red-o-staining.docx",
-      "pptx_file": "uploads/oil-red-o-staining.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Embryonic Stem Cell Culture",
-      "category": "Cell Culture",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-07",
-      "duration": "About 1–2 h per passage (every 2–3 days)",
-      "summary": "Maintain, passage and cryopreserve mouse embryonic stem cells on gelatin in serum/LIF or 2i/LIF medium while keeping them pluripotent.",
-      "keywords": "embryonic stem cells mESC LIF 2i gelatin passaging pluripotency cryopreservation E14 feeder",
-      "sources": [
-        {
-          "citation": "Tamm C, Pijuan Galitó S, Annerén C. A comparative study of protocols for mouse embryonic stem cell culturing. PLoS ONE. 2013;8(12):e81156.",
-          "link": "https://doi.org/10.1371/journal.pone.0081156"
-        },
-        {
-          "citation": "Mulas C, Kalkan T, von Meyenn F, Leitch HG, Nichols J, Smith A. Defined conditions for propagation and manipulation of mouse embryonic stem cells. Development. 2019;146(6):dev173146.",
-          "link": "https://doi.org/10.1242/dev.173146"
-        },
-        {
-          "citation": "Hocheschwender U, McKinney C. Mouse ES cell culture and manipulation protocols. Duke University Neurogenetics Transgenic Program (ENCODE Project document).",
-          "link": "https://www.encodeproject.org/documents/a1578b18-9712-4369-bb44-d3a9c7096541/@@download/attachment/Care%20and%20Culture%20of%20mES%20cells.pdf"
-        },
-        {
-          "citation": "Mutant Mouse Resource and Research Center. Culturing JM8 and JM8.F6 ES cell clones (revised July 2014).",
-          "link": "https://mmrrc.ucdavis.edu/files/protocols/ESC-culture-JM8-JM8F6.pdf"
-        }
-      ],
-      "word_file": "uploads/embryonic-stem-cell-culture.docx",
-      "pptx_file": "uploads/embryonic-stem-cell-culture.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Quorum Sensing Bioassay",
-      "category": "Microbiology",
-      "organism": "E. coli & Bacteria",
-      "date": "2026-12-07",
-      "duration": "2 days (about 2 h hands-on)",
-      "summary": "Detect AHL signals and screen quorum-sensing inhibitors with the Chromobacterium violaceum CV026 violacein biosensor, in streak-plate and 96-well formats.",
-      "keywords": "quorum sensing AHL C6-HSL CV026 Chromobacterium violaceum violacein inhibitor biosensor",
-      "sources": [
-        {
-          "citation": "McClean KH, Winson MK, Fish L, et al. Quorum sensing and Chromobacterium violaceum: exploitation of violacein production and inhibition for the detection of N-acylhomoserine lactones. Microbiology. 1997;143(12):3703–3711.",
-          "link": "https://www.sigmaaldrich.com/TR/en/tech-docs/paper/78377"
-        },
-        {
-          "citation": "Rekha PD, Young CC, Arun AB. Identification of N-acyl-L-homoserine lactones produced by non-pigmented Chromobacterium aquaticum CC-SEYA-1T and pigmented Chromobacterium subtsugae PRAA4-1T. 3 Biotech. 2011;1:239–245.",
-          "link": "https://doi.org/10.1007/s13205-011-0029-1"
-        },
-        {
-          "citation": "Skogman ME, Kanerva S, Manner S, Vuorela PM, Fallarero A. Flavones as quorum sensing inhibitors identified by a newly optimized screening platform using Chromobacterium violaceum as reporter bacteria. Molecules. 2016;21(9):1211.",
-          "link": "https://doi.org/10.3390/molecules21091211"
-        },
-        {
-          "citation": "Martinelli D, Grossmann G, Séquin U, Brandl H, Bachofen R. Effects of natural and chemically synthesized furanones on quorum sensing in Chromobacterium violaceum. BMC Microbiol. 2004;4:25.",
-          "link": "https://doi.org/10.1186/1471-2180-4-25"
-        },
-        {
-          "citation": "Devescovi G, Kojic M, Covaceuszach S, et al. Negative regulation of violacein biosynthesis in Chromobacterium violaceum. Front Microbiol. 2017;8:349.",
-          "link": "https://doi.org/10.3389/fmicb.2017.00349"
-        }
-      ],
-      "word_file": "uploads/quorum-sensing-bioassay.docx",
-      "pptx_file": "uploads/quorum-sensing-bioassay.pptx",
-      "staged_dir": "review/2026-12-07/"
-    },
-    {
-      "title": "Mouse Tail DNA Genotyping",
-      "category": "Model Organisms",
-      "organism": "Mouse",
-      "date": "2026-12-07",
-      "duration": "About 5–6 h (lysis 1–2 h, PCR 2 h, gel 1 h)",
-      "summary": "Prepare PCR-ready DNA from a mouse tail biopsy by HotSHOT or proteinase K lysis and genotype alleles by end-point PCR and gel electrophoresis.",
-      "keywords": "mouse genotyping tail biopsy HotSHOT proteinase K PCR agarose gel controls",
-      "sources": [
-        {
-          "citation": "Truett GE, Heeger P, Mynatt RL, Truett AA, Walker JA, Warman ML. Preparation of PCR-quality mouse genomic DNA with hot sodium hydroxide and tris (HotSHOT). BioTechniques. 2000;29(1):52–54.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/10907076/"
-        },
-        {
-          "citation": "University of Connecticut Health, Mouse Genome Modification Core. HOTSHOT method of DNA preparation.",
-          "link": "https://health.uconn.edu/mouse-genome-modification/protocols/hotshot-method-of-dna-preparation/"
-        },
-        {
-          "citation": "Johns Hopkins Medicine core facility. PCR genotyping from tail biopsy genomic DNA.",
-          "link": "https://hopkinsmedicine.org/core/2021/Protocols/Other_Protocols/PCRgenomtype.html"
-        },
-        {
-          "citation": "The Jackson Laboratory. Standard PCR and melt curve analysis (JAX protocols explained).",
-          "link": "https://www.jax.org/jax-mice-and-services/customer-support/technical-support/genotyping/jax-protocols-explained/standard-pcr-and-melt-curve-analysis"
-        },
-        {
-          "citation": "The Jackson Laboratory. General PCR reminders: dos and don'ts.",
-          "link": "https://www.jax.org/jax-mice-and-services/customer-support/technical-support/genotyping-resources/general-pcr-reminders-dos-and-donts"
-        }
-      ],
-      "word_file": "uploads/mouse-tail-dna-genotyping.docx",
-      "pptx_file": "uploads/mouse-tail-dna-genotyping.pptx",
-      "staged_dir": "review/2026-12-07/"
+     "citation": "CRISPR/Cas9 knock-in tagging of endogenous medaka genes with fluorescent reporters (short-homology PCR donors). Bio-protocol. 2025;15(12):e5360. doi:10.21769/BioProtoc.5360.",
+     "link": "https://bio-protocol.org/e5360"
     }
-  ]
+   ],
+   "word_file": "uploads/endogenous-tagging-with-hdr-donors.docx",
+   "pptx_file": "uploads/endogenous-tagging-with-hdr-donors.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Phosphoprotein Enrichment",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "2 days (about 8 h hands-on)",
+   "summary": "Lyse with phosphatase inhibitors, digest, desalt, and capture phosphopeptides on TiO2 (glycolic acid loading, ammonia elution) or Fe-NTA, with a protein-level kit option and casein spike-in control for LC-MS/MS.",
+   "keywords": "phosphoprotein phosphopeptide enrichment TiO2 Fe-NTA IMAC glycolic acid phosphoproteomics mass spectrometry",
+   "sources": [
+    {
+     "citation": "Thingholm TE, Jørgensen TJD, Jensen ON, Larsen MR. Highly selective enrichment of phosphorylated peptides using titanium dioxide. Nat Protoc. 2006;1:1929–1935. doi:10.1038/nprot.2006.185.",
+     "link": "https://dx.doi.org/10.1038/nprot.2006.185"
+    },
+    {
+     "citation": "Yoo E. Sidoli phosphoenrichment from clean dry peptides. protocols.io. 2023. doi:10.17504/protocols.io.n2bvj8jxngk5/v1.",
+     "link": "https://www.protocols.io/view/sidoli-phosphoenrichment-from-clean-dry-peptides-cpppvmmn.html"
+    },
+    {
+     "citation": "Sanford EJ, Smolka MB. Fe-NTA microcolumn purification of phosphopeptides from immunoprecipitation (IP) eluates for mass spectrometry analysis. Bio-protocol. 2021;11(15):e4113. doi:10.21769/BioProtoc.4113.",
+     "link": "https://bio-protocol.org/e4113"
+    },
+    {
+     "citation": "Li J, Wang J, Yan Y, et al. Comprehensive evaluation of different TiO₂-based phosphopeptide enrichment and fractionation methods for phosphoproteomics. Cells. 2022;11(13):2047. doi:10.3390/cells11132047.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9265536"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Pierce Phosphoprotein Enrichment Kit (product 90003): frequently asked questions.",
+     "link": "https://www.thermofisher.com/order/catalog/product/90003/faqs"
+    }
+   ],
+   "word_file": "uploads/phosphoprotein-enrichment.docx",
+   "pptx_file": "uploads/phosphoprotein-enrichment.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "BrdU Incorporation and Detection",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "2 days (about 5 h hands-on)",
+   "summary": "Label cells with 10 µM BrdU for 2 h, fix, denature DNA with HCl, neutralize, and detect incorporated BrdU with an anti-BrdU antibody for immunofluorescence or tissue IHC.",
+   "keywords": "BrdU incorporation S phase proliferation immunofluorescence HCl denaturation anti-BrdU immunohistochemistry DNA synthesis",
+   "sources": [
+    {
+     "citation": "Thermo Fisher Scientific. BrdU labeling and detection protocol (imaging of adherent cells).",
+     "link": "https://www.thermofisher.com/us/en/home/references/protocols/cell-and-tissue-analysis/protocols/brdu-labeling-and-detection-protocol"
+    },
+    {
+     "citation": "Abcam. BrdU staining protocol (ICC, IHC and in vivo labeling).",
+     "link": "https://www.abcam.com/en-us/technical-resources/protocols/brdu-staining"
+    },
+    {
+     "citation": "Yu J, Wang Z, Wang Y. BrdU incorporation assay to analyze the entry into S phase. In: Cell-Cycle Synchronization. Methods Mol Biol. 2022;2579:209–226. doi:10.1007/978-1-0716-2736-5_16.",
+     "link": "https://link.springer.com/content/pdf/10.1007/978-1-0716-2736-5_16.pdf"
+    },
+    {
+     "citation": "Bosdachin E (adapted from Neale K), Christie Laboratory, University of Victoria. Anti-BrdU-DAB staining of free-floating 50 µm brain slices. 2023.",
+     "link": "https://onlineacademiccommunity.uvic.ca/christielab/wp-content/uploads/sites/4312/2023/08/BrdU-Immuno-Graphical-Protocol-2023-1.pdf"
+    }
+   ],
+   "word_file": "uploads/brdu-incorporation-and-detection.docx",
+   "pptx_file": "uploads/brdu-incorporation-and-detection.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Primary Neuron Culture",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-06",
+   "duration": "5 h + 4–21 days culture",
+   "summary": "Isolate E18 rat hippocampal or cortical neurons by papain digestion and gentle trituration, plate about 1 × 10⁵ cells/cm² on poly-D-lysine in serum-free Neurobasal/B-27, and feed half the medium every 3–4 days.",
+   "keywords": "primary neurons hippocampal cortical E18 rat papain poly-D-lysine Neurobasal B-27 trituration MAP2 GFAP serum-free culture",
+   "sources": [
+    {
+     "citation": "Sahu MP, Nikkilä O, Lågas S, Kolehmainen S, Castrén E. Culturing primary neurons from rat hippocampus and cortex. Neuronal Signal. 2019;3(2):NS20180207.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7363313"
+    },
+    {
+     "citation": "Salazar IL, Mele M, Caldeira M, Costa RO, Correia B, Frisari S, Duarte CB. Preparation of primary cultures of embryonic rat hippocampal and cerebrocortical neurons. Bio-protocol. 2017;7(18):e2551.",
+     "link": "https://bio-protocol.org/e2551"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Isolation, culture, and characterization of cortical and hippocampal neurons (rat E18, serum-free protocol).",
+     "link": "https://thermofisher.com/in/en/home/references/protocols/neurobiology/neurobiology-protocols/isolation-culture-and-characterization-of-cortical-and-hippocampal-neurons.html"
+    }
+   ],
+   "word_file": "uploads/primary-neuron-culture.docx",
+   "pptx_file": "uploads/primary-neuron-culture.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Bacterial Two-Hybrid Assay",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-06",
+   "duration": "4–5 days (about 6 h hands-on)",
+   "summary": "Co-transform E. coli BTH101 with T25 and T18 fusion plasmids, score blue colonies on X-gal/IPTG plates at 30 °C, and quantify β-galactosidase activity against a leucine-zipper control.",
+   "keywords": "bacterial two-hybrid BACTH adenylate cyclase T25 T18 BTH101 X-gal IPTG beta-galactosidase protein interaction leucine zipper cAMP",
+   "sources": [
+    {
+     "citation": "Karimova G, Pidoux J, Ullmann A, Ladant D. A bacterial two-hybrid system based on a reconstituted signal transduction pathway. Proc Natl Acad Sci USA. 1998;95(10):5752–5756. doi:10.1073/pnas.95.10.5752.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC20451"
+    },
+    {
+     "citation": "Olson MG, Goldammer M, Gauliard E, Ladant D, Ouellette SP. A bacterial adenylate cyclase-based two-hybrid system compatible with Gateway cloning. Methods Mol Biol. 2018;1794:75–96. doi:10.1007/978-1-4939-7871-7_6.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8315169"
+    },
+    {
+     "citation": "Richardson RM, Pascal SM. Bacterial two-hybrid systems evolved: innovations for protein–protein interaction research. 2025. doi:10.1128/jb.00129-25.",
+     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12369361/"
+    }
+   ],
+   "word_file": "uploads/bacterial-two-hybrid-assay.docx",
+   "pptx_file": "uploads/bacterial-two-hybrid-assay.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Zebrafish Embryo Microinjection",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-06",
+   "duration": "3 h + 1–5 days scoring",
+   "summary": "Pull and calibrate needles (0.15 mm drop ≈ 1.76 nL), inject mRNA or morpholino with phenol red into one-cell zebrafish embryos on agarose plates, and raise them at 28.5 °C.",
+   "keywords": "zebrafish Danio rerio microinjection one-cell morpholino mRNA phenol red needle calibration E3 medium embryo agarose",
+   "sources": [
+    {
+     "citation": "Yuan S, Sun Z. Microinjection of mRNA and morpholino antisense oligonucleotides in zebrafish embryos. J Vis Exp. 2009;(27):1113. doi:10.3791/1113.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762915"
+    },
+    {
+     "citation": "University of Queensland, BR Aquatics Division. AQU_004 Microinjection of zebrafish embryos (standard operating procedure, animal ethics committee version 1, 2021).",
+     "link": "https://research-support.uq.edu.au/files/76505/AQU_004%20Microinjection%20of%20zebrafish%20embryos.pdf"
+    },
+    {
+     "citation": "Cold Spring Harbor Protocols. E3 medium (for zebrafish embryos). 2011.",
+     "link": "https://cshprotocols.cshlp.org/content/2011/10/pdb.rec66449"
+    }
+   ],
+   "word_file": "uploads/zebrafish-embryo-microinjection.docx",
+   "pptx_file": "uploads/zebrafish-embryo-microinjection.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Microarray Hybridization",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "~1 day (17 h hybridization)",
+   "summary": "Hybridize Cy3- and Cy5-labeled cRNA to an Agilent two-color gene expression microarray: fragment at 60 °C for 30 min, hybridize at 65 °C for 17 h at 10 rpm, wash in two buffers, and scan; includes a spotted-array variant.",
+   "keywords": "microarray hybridization two-color Agilent Cy3 Cy5 cRNA gene expression gasket slide wash scanning spike-in Hi-RPM",
+   "sources": [
+    {
+     "citation": "Agilent Technologies. Two-Color Microarray-Based Gene Expression Analysis (Low Input Quick Amp Labeling) Protocol, version 6.9.1, part number G4140-90050. August 2015.",
+     "link": "https://www.agilent.com/cs/Library/usermanuals/public/G4140-90050_GeneExpression_TwoColor_6.9.pdf"
+    },
+    {
+     "citation": "Kumar SP, Mäder U, Steil L. cDNA synthesis and hybridization protocol (standard operating procedure). Department of Functional Genomics, University of Greifswald, FAIRDOMHub SOP 50.",
+     "link": "https://fairdomhub.org/sops/50/download"
+    },
+    {
+     "citation": "Hybridization to homemade microarrays. Cold Spring Harbor Protocols, Molecular Cloning collection (eds. Green MR, Sambrook J). 2019;(9):pdb.prot096487.",
+     "link": "https://cshprotocols.cshlp.org/content/2019/9/pdb.prot096487.abstract"
+    },
+    {
+     "citation": "Brown laboratory, Stanford University. Hybridization of arrays (web protocol, last updated August 10, 1999).",
+     "link": "https://cmgm-new.stanford.edu/pbrown/protocols/5_hyb_yeast.html"
+    }
+   ],
+   "word_file": "uploads/microarray-hybridization.docx",
+   "pptx_file": "uploads/microarray-hybridization.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "In Vitro Splicing Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "2 days",
+   "summary": "Incubate a ³²P-labeled capped pre-mRNA with HeLa nuclear extract at 30 °C for 90 min, recover the RNA with Proteinase K and phenol:chloroform, and resolve spliced product on a 6% urea gel.",
+   "keywords": "in vitro splicing HeLa nuclear extract pre-mRNA 32P transcription spliceosome urea PAGE Proteinase K phosphorimager",
+   "sources": [
+    {
+     "citation": "Movassat M, Mueller WF, Hertel KJ. In vitro assay of pre-mRNA splicing in mammalian nuclear extract. Methods Mol Biol. 2014;1126:151–160. doi:10.1007/978-1-62703-980-2_11.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4688300"
+    },
+    {
+     "citation": "Movassat M, Shenasa H, Hertel KJ. Preparation of splicing competent nuclear extract from mammalian cells and in vitro pre-mRNA splicing assay. Methods Mol Biol. 2017;1648:11–26. doi:10.1007/978-1-4939-7204-3_2.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972008"
+    },
+    {
+     "citation": "Ilagan JO, Jurica MS. Isolation and accumulation of spliceosomal assembly intermediates. Methods Mol Biol. 2014;1126:179–192. doi:10.1007/978-1-62703-980-2_14.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4038131"
+    }
+   ],
+   "word_file": "uploads/in-vitro-splicing-assay.docx",
+   "pptx_file": "uploads/in-vitro-splicing-assay.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Mouse Immunization",
+   "category": "Immunology",
+   "organism": "Mouse",
+   "date": "2026-12-06",
+   "duration": "5–6 weeks",
+   "summary": "Immunize mice subcutaneously with 50 µg protein in CFA, boost with IFA or aqueous adjuvant on days 14 and 28, test-bleed on day 35 and titer by ELISA before the terminal bleed.",
+   "keywords": "mouse immunization antigen adjuvant Freund CFA IFA subcutaneous boost ELISA titer serum bleed polyclonal hybridoma",
+   "sources": [
+    {
+     "citation": "Thermo Fisher Scientific. Immunization and serum-collection procedures for producing custom mouse polyclonal antibodies (custom antibody production protocol).",
+     "link": "https://www.thermofisher.com/us/en/home/life-science/antibodies/custom-antibodies/custom-antibody-production/custom-polyclonal-antibody-production/custom-mouse-polyclonal-antibody-production-protocols.html"
+    },
+    {
+     "citation": "Cheng Q. Mouse immunization protocol using aqueous adjuvants. protocols.io. doi:10.17504/protocols.io.q26g7q1zqlwz.",
+     "link": "https://www.protocols.io/view/mouse-immunization-protocol-using-aqueous-adjuvant-q26g7q1zqlwz/v1.pdf"
+    },
+    {
+     "citation": "University of California San Francisco IACUC. Standard procedure: immunization to determine immune status and antibody production in mice. Effective August 2025.",
+     "link": "https://iacuc.ucsf.edu/node/901"
+    },
+    {
+     "citation": "Standard immunization of mice, rats, and hamsters. Cold Spring Harbor Protocols, Antibodies collection (ed. Greenfield EA). 2020;(3):pdb.prot100297.",
+     "link": "https://cshprotocols.cshlp.org/content/2020/3/pdb.prot100297.short"
+    },
+    {
+     "citation": "Diehl K-H, Hull R, Morton D, et al. A good practice guide to the administration of substances and removal of blood, including routes and volumes. J Appl Toxicol. 2001;21(1):15–23. doi:10.1002/jat.727.",
+     "link": "https://research.birmingham.ac.uk/en/publications/a-good-practice-guide-to-the-administration-of-substances-and-rem/"
+    }
+   ],
+   "word_file": "uploads/mouse-immunization.docx",
+   "pptx_file": "uploads/mouse-immunization.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "5' RACE",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "1–2 days",
+   "summary": "Map the 5′ end of a transcript by template-switching RACE: anneal an anchored oligo(dT) primer, reverse transcribe with a TSO at 42 °C for 90 min, and amplify with a TSO-specific primer and a nested gene-specific primer, with RLM-RACE for cap confirmation.",
+   "keywords": "5' RACE rapid amplification cDNA ends transcription start site template switching oligo TSO GSP nested PCR RLM-RACE GeneRacer dC tailing",
+   "sources": [
+    {
+     "citation": "New England Biolabs. 5′ RACE Protocol using the Template Switching RT Enzyme Mix (NEB #M0466). Protocol, 2019.",
+     "link": "https://neb.com/protocols/2019/05/09/5-race-protocol-using-the-template-switching-rt-enzyme-mix"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. 5′ RACE System for Rapid Amplification of cDNA Ends: protocol (SuperScript II, TdT dC-tailing, abridged anchor primer).",
+     "link": "https://www.thermofisher.com/us/en/home/references/protocols/nucleic-acid-amplification-and-expression-profiling/cdna-protocol/5-race-system-for-rapid-amplification-of-cdna-ends"
+    },
+    {
+     "citation": "Invitrogen. GeneRacer Kit Instruction Manual for full-length RLM-RACE, version L, 8 April 2004 (Part no. 25-0355).",
+     "link": "https://assets.thermofisher.com/TFS-Assets/LSG/manuals/generacer_man.pdf"
+    },
+    {
+     "citation": "Scotto-Lavino E, Du G, Frohman MA. 5′ end cDNA amplification using classic RACE. Nat Protoc. 2006;1(6):2555–2562. doi:10.1038/nprot.2006.480.",
+     "link": "https://researchconnect.stonybrook.edu/en/publications/5-end-cdna-amplification-using-classic-race/"
+    }
+   ],
+   "word_file": "uploads/5-race.docx",
+   "pptx_file": "uploads/5-race.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Auxin-Inducible Degron Tagging",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "5–8 weeks",
+   "summary": "Tag an endogenous protein with mAID by CRISPR–Cas9 knock-in using about 500 bp homology arms in OsTIR1 cells, select clones, and test depletion with 1 µM 5-Ph-IAA (AID2) or 500 µM IAA.",
+   "keywords": "auxin-inducible degron AID AID2 mAID OsTIR1 5-Ph-IAA IAA auxinole CRISPR knock-in degron tagging protein depletion HCT116",
+   "sources": [
+    {
+     "citation": "Yesbolatova A, Saito Y, Kitamoto N, et al. The auxin-inducible degron 2 technology provides sharp degradation control in yeast, mammalian cells, and mice. Nat Commun. 2020;11:5701. doi:10.1038/s41467-020-19532-z.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/33177522/"
+    },
+    {
+     "citation": "Natsume T, Kiyomitsu T, Saga Y, Kanemaki MT. Rapid protein depletion in human cells by auxin-inducible degron tagging with short homology donors. Cell Rep. 2016;15(1):210–218.",
+     "link": "https://www.pubmed.gov/27052166/"
+    },
+    {
+     "citation": "Generation of conditional auxin-inducible degron (AID) cells and tight control of degron-fused proteins using the degradation inhibitor auxinole. bioRxiv preprint, 530410 (Kanemaki laboratory).",
+     "link": "https://www.biorxiv.org/content/10.1101/530410v1.full"
+    },
+    {
+     "citation": "Nishimura K, Fukagawa T. A simple method to generate super-sensitive AID cells by CRISPR-based gene knockout in various vertebrate cell lines. Bio-protocol. 2021;11(14):e4092. doi:10.21769/BioProtoc.4092.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8329460"
+    }
+   ],
+   "word_file": "uploads/auxin-inducible-degron-tagging.docx",
+   "pptx_file": "uploads/auxin-inducible-degron-tagging.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Phos-Tag Gel Electrophoresis",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "1–2 days",
+   "summary": "Resolve phosphorylated and non-phosphorylated protein forms on Mn²⁺–Phos-tag SDS-PAGE (12% gel, 50 µM Phos-tag), soak in EDTA, transfer to PVDF and immunoblot, with a Zn²⁺ neutral-pH option.",
+   "keywords": "Phos-tag SDS-PAGE phosphorylation mobility shift phosphoprotein Mn2+ Zn2+ EDTA wash immunoblot phosphatase lambda phosphoisoform",
+   "sources": [
+    {
+     "citation": "Phos-tag™-based Mobility Shift Detection of Phosphorylated Proteins, Ver. 12 (August 2014). FUJIFILM Wako Pure Chemical Corporation, protocol compiled by the Koike group, Hiroshima University.",
+     "link": "https://labchem-wako.fujifilm.com/asia/category/docs/00899_doc01.pdf"
+    },
+    {
+     "citation": "Kinoshita E, Kinoshita-Kikuta E, Takiyama K, Koike T. Phosphate-binding tag, a new tool to visualize phosphorylated proteins. Mol Cell Proteomics. 2006;5(4):749–757.",
+     "link": "https://ir.lib.hiroshima-u.ac.jp/17109/files/14043"
+    },
+    {
+     "citation": "Kinoshita E, Kinoshita-Kikuta E, Koike T. Separation and detection of large phosphoproteins using Phos-tag SDS-PAGE. Nat Protoc. 2009;4:1513–1521. doi:10.1038/nprot.2009.154.",
+     "link": "https://www.nature.com/articles/nprot.2009.154"
+    },
+    {
+     "citation": "Kinoshita-Kikuta E, Kinoshita E, Koike T. Neutral phosphate-affinity SDS-PAGE system for profiling of protein phosphorylation. In: Posch A, ed. Proteomic Profiling. Methods in Molecular Biology, vol 1295. Humana Press, New York; 2015:323–354. doi:10.1007/978-1-4939-2550-6_24.",
+     "link": "https://link.springer.com/10.1007/978-1-4939-2550-6_24"
+    },
+    {
+     "citation": "Kinoshita E, Kinoshita-Kikuta E, Koike T. The cutting edge of affinity electrophoresis technology. Proteomes. 2015;3(1):42. doi:10.3390/proteomes3010042.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5302491"
+    }
+   ],
+   "word_file": "uploads/phos-tag-gel-electrophoresis.docx",
+   "pptx_file": "uploads/phos-tag-gel-electrophoresis.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Cell Cycle Staining with Propidium Iodide",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-06",
+   "duration": "About 5 h (or 2 days with overnight fixation)",
+   "summary": "Fix 1–2 × 10⁶ cells in cold 70% ethanol, stain with PI (20 µg/mL) and RNase A (100 µg/mL), and read DNA content by flow cytometry to quantify G0/G1, S, G2/M and sub-G1.",
+   "keywords": "propidium iodide PI cell cycle flow cytometry DNA content ethanol fixation RNase G1 S G2/M sub-G1 CV doublet",
+   "sources": [
+    {
+     "citation": "EOHSI Flow Cytometry/Cell Sorting Core, Rutgers University. Cell cycle analysis using ethanol and propidium iodide (protocol dated 2007).",
+     "link": "https://flowcyt.rutgers.edu/wp-content/uploads/2017/10/cellcycle-using-ethanol.pdf"
+    },
+    {
+     "citation": "UC San Diego Moores Cancer Center Flow Cytometry Shared Resource. Cell cycle with PI (protocol page).",
+     "link": "https://sites.medschool.ucsd.edu:443/research/moores/shared-resources/flow-cytometry/protocols/Pages/cell-cycle-with-pi.aspx"
+    },
+    {
+     "citation": "Gene Center Munich, LMU. Cell cycle analysis with PI (training protocol).",
+     "link": "https://www.genzentrum.uni-muenchen.de/technologies/facs1/training-protocols/cell-cycle-analysis-pi.pdf"
+    },
+    {
+     "citation": "Cornell University BRC Flow Cytometry Facility. Protocol for DNA content analysis using flow cytometry (SOP 10.7.1, 14 June 2017).",
+     "link": "https://confluence.cornell.edu/download/attachments/146904761/10.7.1-Protocol%20for%20DNA%20Content%20Analysis%20Using%20Flow%20Cytometry_14JUN17.pdf?api=v2"
+    },
+    {
+     "citation": "Pozarowski P, Darzynkiewicz Z. Analysis of cell cycle by flow cytometry. In: Schönthal AH, editor. Checkpoint Controls and Cancer, Vol. 2. Methods Mol Biol 281. Totowa, NJ: Humana Press; pp. 301–311.",
+     "link": "https://www.tcd.ie/ttmi/facilities/fcf/assets/pdf/Analysis-of-Cell-Cycle-by-Flow-Cytometry.pdf"
+    },
+    {
+     "citation": "Darzynkiewicz Z, Halicka HD, Zhao H. Analysis of cellular DNA content by flow and laser scanning cytometry. Adv Exp Med Biol. 2010;676:137–147.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2967208"
+    }
+   ],
+   "word_file": "uploads/cell-cycle-staining-with-propidium-iodide.docx",
+   "pptx_file": "uploads/cell-cycle-staining-with-propidium-iodide.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Primary Hepatocyte Isolation",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-06",
+   "duration": "About 4–5 h (plus overnight culture)",
+   "summary": "Isolate mouse hepatocytes by IVC two-step collagenase perfusion (EDTA, then collagenase), purify by 50 × g spins and isotonic Percoll, and plate on collagen for overnight culture.",
+   "keywords": "primary hepatocyte isolation mouse liver perfusion collagenase Percoll IVC collagen plating viability trypan blue",
+   "sources": [
+    {
+     "citation": "Charni-Natan M, Goldstein I. Protocol for primary mouse hepatocyte isolation. STAR Protoc. 2020;1(2):100086.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7580103"
+    },
+    {
+     "citation": "Salem ESB, Murakami K, Takahashi T, et al. Isolation of primary mouse hepatocytes for nascent protein synthesis analysis by non-radioactive L-azidohomoalanine labeling method. J Vis Exp. 2018;(140):58323.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6235588"
+    },
+    {
+     "citation": "Mendoza R, Banerjee I, Chidambaranathan Reghupaty S, et al. Isolation and culture of mouse hepatocytes and Kupffer cells (KCs). Methods Mol Biol. 2022;2455:73–84.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919380"
+    },
+    {
+     "citation": "University of Pittsburgh Department of Surgery. Mouse hepatocyte protocol (laboratory SOP, updated March 2015).",
+     "link": "https://surgery.pitt.edu/sites/default/files/GSVLLabInternal/Info_handbook/SOPs/Animal/Mouse%20Hepatocyte%20Protocol%20-%20Updated%203-2015_0.pdf"
+    }
+   ],
+   "word_file": "uploads/primary-hepatocyte-isolation.docx",
+   "pptx_file": "uploads/primary-hepatocyte-isolation.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Reporter Gene Assays in Bacteria",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-06",
+   "duration": "2 days (overnight culture; assay about 3 h)",
+   "summary": "Measure promoter activity in E. coli with the lacZ Miller assay (ONPG, SDS/chloroform) and plate-reader luciferase or GFP readouts normalized to OD600.",
+   "keywords": "reporter gene assay bacteria E. coli lacZ beta-galactosidase Miller units ONPG luciferase lux GFP promoter activity OD600",
+   "sources": [
+    {
+     "citation": "Griffith KL, Wolf RE Jr. Measuring β-galactosidase activity in bacteria: cell growth, permeabilization, and enzyme assays in 96-well arrays. Biochem Biophys Res Commun. 2002;290(1):397–402.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/11779182/"
+    },
+    {
+     "citation": "Schaefer J, Jovanovic G, Kotta-Loizou I, Buck M. Single-step method for β-galactosidase assays in Escherichia coli using a 96-well microplate reader. Anal Biochem. 2016;503:56–57.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4865525"
+    },
+    {
+     "citation": "Roth Lab, UC Davis. β-Galactosidase assays (genetics protocol G50).",
+     "link": "https://rothlab.ucdavis.edu/protocols/G50.shtml"
+    },
+    {
+     "citation": "Yamanaka Y, Watanabe H, Yamauchi E, Miyake Y, Yamamoto K. Measurement of the promoter activity in Escherichia coli by using a luciferase reporter. Bio-protocol. 2020;10(2):e3500.",
+     "link": "https://bio-protocol.org/e3500"
+    },
+    {
+     "citation": "Fedorec AJH, Robinson CM, Wen KY, Barnes CP. FlopR: an open source software package for calibration and normalization of plate reader and flow cytometry data. ACS Synth Biol. 2020. doi:10.1021/acssynbio.0c00296.",
+     "link": "https://discovery.ucl.ac.uk/10109549/1/acssynbio.0c00296.pdf"
+    },
+    {
+     "citation": "β-Galactosidase assay (Miller-style protocol), cmbe.engr.uga.edu.",
+     "link": "https://www.cmbe.engr.uga.edu/assays/betagalactosidase.pdf"
+    }
+   ],
+   "word_file": "uploads/reporter-gene-assays-in-bacteria.docx",
+   "pptx_file": "uploads/reporter-gene-assays-in-bacteria.pptx",
+   "staged_dir": "review/2026-12-06/"
+  },
+  {
+   "title": "Zebrafish Whole-Mount In Situ Hybridization",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-07",
+   "duration": "3–4 days (about 10 h hands-on)",
+   "summary": "Localize a transcript in whole zebrafish embryos: fix and permeabilize with proteinase K, hybridize a DIG-labeled antisense riboprobe at 70 °C, wash stringently, detect with anti-DIG alkaline phosphatase and NBT/BCIP, then clear and image.",
+   "keywords": "zebrafish whole-mount in situ hybridization WISH DIG riboprobe proteinase K anti-DIG alkaline phosphatase NBT BCIP embryo gene expression PTU",
+   "sources": [
+    {
+     "citation": "Thisse C, Thisse B. High-resolution whole-mount in situ hybridization (Thisse protocol). The Zebrafish Information Network (ZFIN) Methods.",
+     "link": "https://zfin.org/ZFIN/Methods/ThisseProtocol.html"
+    },
+    {
+     "citation": "Narayanan R, Oates AC. Detection of mRNA by whole mount in situ hybridization and DNA extraction for genotyping of zebrafish embryos. Bio-protocol. 2019;9(6):e3193. doi:10.21769/BioProtoc.3193.",
+     "link": "https://bio-protocol.org/e3193"
+    },
+    {
+     "citation": "Chitramuthu BP, Bennett HPJ. High resolution whole mount in situ hybridization within zebrafish embryos to study gene expression and function. J Vis Exp. 2013;(80):50644.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4396715"
+    }
+   ],
+   "word_file": "uploads/zebrafish-whole-mount-in-situ-hybridization.docx",
+   "pptx_file": "uploads/zebrafish-whole-mount-in-situ-hybridization.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "SNP Genotyping by TaqMan",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "3–4 h (about 1.5 h hands-on)",
+   "summary": "Genotype a SNP in genomic DNA with VIC/FAM TaqMan MGB probes in 10 µL reactions: 1–20 ng DNA, 95 °C 10 min then 40 cycles of 95 °C 15 s / 60 °C 1 min, with no-template controls and calls read from an allelic discrimination plot.",
+   "keywords": "TaqMan SNP genotyping allelic discrimination 5' nuclease VIC FAM MGB probe real-time PCR genotype master mix no-template control",
+   "sources": [
+    {
+     "citation": "Thermo Fisher Scientific. TaqMan SNP Genotyping Assays User Guide. Publication number MAN0009593, Revision D.",
+     "link": "https://assets.fishersci.com/TFS-Assets/LSG/manuals/MAN0009593_TaqManSNP_UG.pdf"
+    },
+    {
+     "citation": "Applied Biosystems. TaqMan Genotyping Master Mix Protocol. Part number 4371131, Rev. B (2010).",
+     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/cms_039282.pdf"
+    },
+    {
+     "citation": "Niitsuma ENA, Fernandes GR, Lana FCF. PCR protocol for TaqMan genotyping assays. protocols.io. 2018. doi:10.17504/protocols.io.sfzebp6.",
+     "link": "https://www.protocols.io/view/pcr-protocol-for-taqman-reg-genotyping-assays-sfzebp6.html"
+    },
+    {
+     "citation": "Yu S, Li X, Liu X, Wang Y, Yu F, Xue Y, Mao Z, Wang C, Li W. Characteristic and influencing factors of TaqMan genotyping calling error. J Clin Lab Anal. 2018;32(9):e22613. doi:10.1002/jcla.22613.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6817118/"
+    }
+   ],
+   "word_file": "uploads/snp-genotyping-by-taqman.docx",
+   "pptx_file": "uploads/snp-genotyping-by-taqman.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Mitochondrial Isolation",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 2 h (1.5 h hands-on)",
+   "summary": "Isolate coupled mitochondria from mouse liver by homogenizing in cold MSHE buffer and differential centrifugation (700–800 × g to clear nuclei, 10,000–12,000 × g to pellet mitochondria), then wash, quantify by BCA and check purity and respiratory control.",
+   "keywords": "mitochondria isolation differential centrifugation mouse liver MSHE homogenization respiratory control BCA TOM20 citrate synthase",
+   "sources": [
+    {
+     "citation": "Acín-Pérez R, Montales K, Nguyen K, Brownstein A, Stiles L, Divakaruni AS. Isolation of mitochondria from mouse tissues for functional analysis. Methods Mol Biol. 2023;2675:77–96. PMID 37258757.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/37258757/"
+    },
+    {
+     "citation": "Amigo I, Traba J, Rueda CB. Isolating liver mitochondria by differential centrifugation. Bio-protocol. 2016;6(10):e1809. doi:10.21769/BioProtoc.1809.",
+     "link": "https://bio-protocol.org/e1809"
+    },
+    {
+     "citation": "Franko A, Baris OR, Bergschneider E, et al. Efficient isolation of pure and functional mitochondria from mouse tissues using automated tissue disruption and enrichment with anti-TOM22 magnetic beads. PLoS ONE. 2013;8(12):e82392. doi:10.1371/journal.pone.0082392.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3861405"
+    }
+   ],
+   "word_file": "uploads/mitochondrial-isolation.docx",
+   "pptx_file": "uploads/mitochondrial-isolation.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Adjuvant Preparation and Immunization",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-07",
+   "duration": "6–8 weeks (1 h per injection)",
+   "summary": "Prepare a stable water-in-oil Freund's adjuvant emulsion with two syringes and a stopcock, test it, and immunize mice subcutaneously (CFA first, IFA boosts, Ribi/TiterMax and rabbit notes), with bleeding, titer testing and welfare monitoring.",
+   "keywords": "adjuvant Freund's complete incomplete emulsion immunization mouse rabbit antibody titer Ribi TiterMax booster polyclonal",
+   "sources": [
+    {
+     "citation": "NIH Office of Animal Care and Use. Guidelines for the Use of Adjuvants in Research: Special Emphasis on Freund's Adjuvant (revised March 26, 2025).",
+     "link": "https://oacu.oir.nih.gov/system/files/media/file/2025-04/b8_adjuvants.pdf"
+    },
+    {
+     "citation": "University of Maryland, College Park, Division of Laboratory Animal Resources. Polyclonal Antibody Production Guidelines (reviewed May 24, 2016).",
+     "link": "https://research.umd.edu/sites/default/files/2021-12/D10a_Polyclonal_Antibody_Production_Guidelines_5-24-16.pdf"
+    },
+    {
+     "citation": "Boston University Institutional Animal Care and Use Committee. Policy: Adjuvants (last updated June 3, 2025).",
+     "link": "https://www.bu.edu/research/forms-policies/adjuvants-iacuc/"
+    },
+    {
+     "citation": "Immunizing Animals (topic introduction). Cold Spring Harbor Protocols. 2022;(7):pdb.top100180. doi:10.1101/pdb.top100180.",
+     "link": "https://cshprotocols.cshlp.org/content/2022/7/pdb.top100180.full"
+    },
+    {
+     "citation": "Memorial Sloan Kettering Cancer Center Research Animal Resource Center (Weill Cornell). Guidelines for the Production of Polyclonal and Monoclonal Antibodies in Rodents and Rabbits (revision of May 8, 2015).",
+     "link": "https://research.weill.cornell.edu/sites/default/files/policy_forms/guidelines_for_the_produ_of_polyclonal_monoclonal_antibodies_in_rodents_rabbits.pdf"
+    }
+   ],
+   "word_file": "uploads/adjuvant-preparation-and-immunization.docx",
+   "pptx_file": "uploads/adjuvant-preparation-and-immunization.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "3' RACE",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 2 days",
+   "summary": "Amplify the unknown 3′ end of an mRNA by reverse transcribing with an adapter-oligo(dT) primer, then PCR and nested PCR with gene-specific primers and an adapter primer, followed by gel isolation, cloning and sequencing to map polyadenylation sites.",
+   "keywords": "3' RACE rapid amplification cDNA ends poly(A) adapter primer nested PCR polyadenylation site mRNA 3' end",
+   "sources": [
+    {
+     "citation": "Cold Spring Harbor Protocols. Rapid amplification of sequences from the 3′ ends of mRNAs: 3′-RACE. 2019;(5):pdb.prot095216 (from the Molecular Cloning collection, Green MR and Sambrook J, eds.).",
+     "link": "https://cshprotocols.cshlp.org/content/2019/5/pdb.prot095216.short"
+    },
+    {
+     "citation": "Invitrogen. 3′ RACE System for Rapid Amplification of cDNA Ends, instruction manual (catalog no. 18373-019, version E, 2004).",
+     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/3prime_race_man.pdf"
+    },
+    {
+     "citation": "Ambion. FirstChoice RLM-RACE Kit, manual P/N 1700M, revision D (2010).",
+     "link": "https://homepage.ntu.edu.tw/~dhkuo/RLM-RACE.pdf"
+    },
+    {
+     "citation": "Frohman MA. On beyond classic RACE (rapid amplification of cDNA ends). PCR Methods Appl. 1994;4(1):S40–S58 (Genome Research).",
+     "link": "https://genome.cshlp.org/content/genome/4/1/S40.full.pdf"
+    },
+    {
+     "citation": "Tang L, Xu D, Kapranov P. RACE-Nano-Seq: profiling transcriptome diversity of a genomic locus. Bio-protocol. 2025;15(13):e5374. doi:10.21769/BioProtoc.5374.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12245629/"
+    }
+   ],
+   "word_file": "uploads/3-race.docx",
+   "pptx_file": "uploads/3-race.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Base Editing",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 1 week",
+   "summary": "Install a single-nucleotide change in HEK293T cells with a cytosine or adenine base editor: design the gRNA, clone it by Golden Gate, transfect, harvest, and quantify editing by Sanger/EditR or NGS/CRISPResso2, with optional clonal isolation.",
+   "keywords": "base editing CBE ABE nCas9 deaminase gRNA HEK293T Golden Gate EditR CRISPResso2 single nucleotide variant clonal",
+   "sources": [
+    {
+     "citation": "Vasquez CA, Cowan QT, Komor AC. Base editing in human cells to produce single nucleotide variant clonal cell lines. Curr Protoc Mol Biol. 2020;133(1):e129. doi:10.1002/cpmb.129.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7654285"
+    },
+    {
+     "citation": "Osgood NRB, Zawalick NM, Sawyer CB, et al. Genome editing with programmable base editors in human cells. Methods Enzymol. 2025;712:351–404. doi:10.1016/bs.mie.2025.01.001.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11948366"
+    },
+    {
+     "citation": "Ravi NS, George A, Mohankumar KM. Protocol for arrayed gRNA screening by base editors in mammalian cell lines using lentiviral system. STAR Protoc. 2023;4(4):102668. doi:10.1016/j.xpro.2023.102668.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10656259"
+    }
+   ],
+   "word_file": "uploads/base-editing.docx",
+   "pptx_file": "uploads/base-editing.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Cycloheximide Chase Protein Stability Assay",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "2–3 days",
+   "summary": "Block translation with cycloheximide, harvest lysates over a timed chase, and measure the decline of a target protein by western blot to calculate its half-life, with dose, controls and MG132 options.",
+   "keywords": "cycloheximide CHX chase protein half-life protein stability degradation western blot MG132 translation inhibitor proteasome",
+   "sources": [
+    {
+     "citation": "Miao Y, Du Q, Zhang HG, Yuan Y, Zuo Y, Zheng H. Cycloheximide (CHX) chase assay to examine protein half-life. Bio-protocol. 2023;13(11):e4690. doi:10.21769/BioProtoc.4690.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10262206"
+    },
+    {
+     "citation": "Kao SH, Wang WL, Chen CY, et al. Analysis of protein stability by the cycloheximide chase assay. Bio-protocol. 2015;5(1):e1374. doi:10.21769/BioProtoc.1374.",
+     "link": "https://bio-protocol.org/e1374"
+    },
+    {
+     "citation": "Buntenbroich I, Simões T, Escobar-Henriques M. Analysis of protein stability by synthesis shutoff. Bio-protocol. 2021;11(22):e4225. doi:10.21769/BioProtoc.4225.",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol4225.pdf"
+    }
+   ],
+   "word_file": "uploads/cycloheximide-chase-protein-stability-assay.docx",
+   "pptx_file": "uploads/cycloheximide-chase-protein-stability-assay.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Beta-Galactosidase Senescence Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 1 day",
+   "summary": "Stain cultured cells (and frozen sections) for senescence-associated β-galactosidase at pH 6.0 with X-gal: brief fixation, fresh pH-checked stain, dry non-CO₂ incubation, scoring and false-positive controls.",
+   "keywords": "SA-beta-gal senescence X-gal pH 6.0 senescent cells staining aging fibroblasts perinuclear blue colorimetric",
+   "sources": [
+    {
+     "citation": "Itahana K, Itahana Y, Dimri GP. Colorimetric detection of senescence-associated β galactosidase. Methods Mol Biol. 2013;965:143–156. doi:10.1007/978-1-62703-239-1_8.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769963"
+    },
+    {
+     "citation": "Kohli J, Wang B, Brandenburg SM, et al. Algorithmic assessment of cellular senescence in experimental and clinical specimens. Nat Protoc. 2021;16(5):2471–2498. doi:10.1038/s41596-021-00505-5.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8710232"
+    },
+    {
+     "citation": "Debacq-Chainiaux F, Erusalimsky JD, Campisi J, Toussaint O. Protocols to detect senescence-associated beta-galactosidase (SA-βgal) activity, a biomarker of senescent cells in culture and in vivo. Nat Protoc. 2009;4(12):1798–1806. doi:10.1038/nprot.2009.191.",
+     "link": "https://link.springer.com/article/10.1038/nprot.2009.191"
+    },
+    {
+     "citation": "Dimri GP, Lee X, Basile G, et al. A biomarker that identifies senescent human cells in culture and in aging skin in vivo. Proc Natl Acad Sci U S A. 1995;92(20):9363–9367. doi:10.1073/pnas.92.20.9363.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC40985/"
+    }
+   ],
+   "word_file": "uploads/beta-galactosidase-senescence-staining.docx",
+   "pptx_file": "uploads/beta-galactosidase-senescence-staining.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Mouse Embryonic Fibroblast (MEF) Isolation",
+   "category": "Cell Culture",
+   "organism": "Mouse",
+   "date": "2026-12-07",
+   "duration": "About 4 days",
+   "summary": "Isolate primary fibroblasts from E13.5–E14.5 mouse embryos by trypsin digestion, plate, passage and freeze MEFs, with notes on senescence, crisis and feeder use.",
+   "keywords": "MEF mouse embryonic fibroblast isolation E13.5 primary cells trypsin passage freezing senescence feeder",
+   "sources": [
+    {
+     "citation": "Durkin ME, Qian X, Popescu NC, Lowy DR. Isolation of mouse embryo fibroblasts. Bio-protocol. 2013;3(18):e908. doi:10.21769/bioprotoc.908.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928858"
+    },
+    {
+     "citation": "Jacks Laboratory, Koch Institute at MIT. Making MEFs – mouse embryonic fibroblast collection from embryos. Laboratory protocol.",
+     "link": "https://jacks-lab.mit.edu/?p=183"
+    },
+    {
+     "citation": "Burds Connor A. Primary mouse embryonic fibroblasts or feeders. MIT Swanson Biotechnology Center, Preclinical Modeling (PMIT) methods page; updated February 2007.",
+     "link": "https://ki-sbc.mit.edu/preclinical-modeling/methods/primary-MEFs"
+    }
+   ],
+   "word_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.docx",
+   "pptx_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Beta-Galactosidase Assay (Miller Assay)",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-07",
+   "duration": "2 days",
+   "summary": "Measure β-galactosidase (LacZ) activity in E. coli with the classic Miller assay, using chloroform/SDS permeabilization and ONPG, and calculate Miller units; includes a microscale variant.",
+   "keywords": "beta-galactosidase Miller assay lacZ ONPG E. coli Miller units reporter promoter activity Z buffer",
+   "sources": [
+    {
+     "citation": "Price-Carter M. β-Galactosidase activity assay. Roth Laboratory protocols, University of California, Davis (protocol dated 2000; page updated 2024).",
+     "link": "https://rothlab.ucdavis.edu/protocols/beta-galactosidase-3.shtml"
+    },
+    {
+     "citation": "OpenWetWare. β-Galactosidase assay (A better Miller). Community protocol page.",
+     "link": "https://openwetware.org/wiki/%CE%92-Galactosidase_Assay_(A_better_Miller)"
+    },
+    {
+     "citation": "Griffith KL, Wolf RE Jr. Measuring β-galactosidase activity in bacteria: cell growth, permeabilization, and enzyme assays in 96-well arrays. Biochem Biophys Res Commun. 2002;290(1):397–402. doi:10.1006/bbrc.2001.6152.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/11779182/"
+    },
+    {
+     "citation": "Schaefer J, Jovanovic G, Kotta-Loizou I, Buck M. Single-step method for β-galactosidase assays in Escherichia coli using a 96-well microplate reader. Anal Biochem. 2016;503:56–57. doi:10.1016/j.ab.2016.03.017.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4865525"
+    }
+   ],
+   "word_file": "uploads/beta-galactosidase-assay-miller-assay.docx",
+   "pptx_file": "uploads/beta-galactosidase-assay-miller-assay.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Zebrafish Larval Imaging",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-07",
+   "duration": "About 1–2 h per session",
+   "summary": "Anesthetize, mount in low-melting-point agarose and image live zebrafish larvae (3–7 dpf) by confocal microscopy, with PTU, tricaine and recovery steps.",
+   "keywords": "zebrafish larva live imaging tricaine PTU low-melting agarose confocal mounting dpf",
+   "sources": [
+    {
+     "citation": "Murphy H, Fontenas L. Versatile dual mounting enables larval zebrafish imaging across microscope configurations. Bio-protocol. 2026;16(11):e5709. doi:10.21769/BioProtoc.5709.",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol5709.pdf"
+    },
+    {
+     "citation": "Geng Y, Peterson RT. Rapid mounting of zebrafish larvae for brain imaging. Zebrafish. 2021;18(6):376–379. doi:10.1089/zeb.2021.0062.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8716516"
+    },
+    {
+     "citation": "Upadhyay S, Vergara L, Shah P, Gustafsson J-Å, Kakadiaris I, Bondesson M. A layered mounting method for extended time-lapse confocal microscopy of whole zebrafish embryos. J Vis Exp. 2020;(155):e60321. doi:10.3791/60321.",
+     "link": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/ce359928-3b5d-4c67-9463-902e65568b3b/content"
+    },
+    {
+     "citation": "Megason SG. In toto imaging of embryogenesis with confocal time-lapse microscopy. Methods Mol Biol. 2009;546:317–332. doi:10.1007/978-1-60327-977-2_19.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2826616"
+    },
+    {
+     "citation": "National Institute of Child Health and Human Development (NICHD). Image acquisition protocol, version 4.0 (confocal imaging of the larval zebrafish brain).",
+     "link": "https://www.nichd.nih.gov/sites/default/files/inline-files/Image_Acquisition_Protocol_v04_0.pdf"
+    },
+    {
+     "citation": "Teh C. A guide to mounting zebrafish larvae for diSPIM imaging. Biophysical Fluorescence Laboratory, National University of Singapore.",
+     "link": "https://dbs.nus.edu.sg/wp-content/uploads/sites/7/2024/07/A-guide-to-mounting-zebrafish-larvae-for-diSPIM-imaging.pdf"
+    }
+   ],
+   "word_file": "uploads/zebrafish-larval-imaging.docx",
+   "pptx_file": "uploads/zebrafish-larval-imaging.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "KASP Genotyping",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 4 h",
+   "summary": "Genotype SNPs by KASP competitive allele-specific PCR in 96- or 384-well plates, with touchdown cycling, FAM/HEX cluster calling and recycling.",
+   "keywords": "KASP SNP genotyping competitive allele-specific PCR FAM HEX LGC touchdown cluster plot",
+   "sources": [
+    {
+     "citation": "LGC Limited. KASP genotyping quick start guide (document 4172/LB/1014). 2014.",
+     "link": "https://www.sheffield.ac.uk/media/13229/download"
+    },
+    {
+     "citation": "LGC Biosearch Technologies. KASP thermal cycling 61–55 °C touchdown protocol (PDF).",
+     "link": "https://biosearchassets.biosearchtech.com/assetsv6/KASP-thermal-cycling-61-55%c2%baC-touchdown-protocol.pdf"
+    },
+    {
+     "citation": "LGC Biosearch Technologies. KASP genotyping assays: frequently asked questions.",
+     "link": "https://www.biosearchtech.com/support/faqs/kasp-genotyping-assays"
+    },
+    {
+     "citation": "KBioscience. Competitive allele-specific polymerase chain reaction (KASPar) assay protocol, as reproduced by the Kansas State University Integrated Genomics Facility.",
+     "link": "https://www.k-state.edu/igenomics/docs/kasp.pdf"
+    },
+    {
+     "citation": "He C, Holme J, Anthony J. SNP genotyping: the KASP assay. In: Fleury D, Whitford R, eds. Crop Breeding. Methods Mol Biol. 2014;1145:75–86. Humana Press. doi:10.1007/978-1-4939-0446-4_7 (abstract consulted).",
+     "link": "https://link.springer.com/content/pdf/10.1007/978-1-4939-0446-4_7.pdf"
+    },
+    {
+     "citation": "LGC Biosearch Technologies. KASP genotyping case-study compilation for agricultural and human applications (includes a University of Bristol exome-marker study in hexaploid wheat).",
+     "link": "https://biosearchassets.biosearchtech.com/assetsv6/compilation_kasp_agbio_human.pdf"
+    }
+   ],
+   "word_file": "uploads/kasp-genotyping.docx",
+   "pptx_file": "uploads/kasp-genotyping.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Mitochondrial Respiration Measurement (Seahorse)",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 2 days",
+   "summary": "Measure live-cell oxygen consumption rate with the Seahorse XF Cell Mito Stress Test (oligomycin, FCCP, rotenone/antimycin A) and derive basal, ATP-linked, maximal and spare respiration.",
+   "keywords": "Seahorse XF Cell Mito Stress Test OCR oxygen consumption oligomycin FCCP rotenone antimycin A basal maximal spare respiratory capacity mitochondria",
+   "sources": [
+    {
+     "citation": "Gu X, Ma Y, Liu Y, Wan Q. Measurement of mitochondrial respiration in adherent cells by Seahorse XF96 Cell Mito Stress Test. STAR Protocols. 2020;2(1):100245.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7797920"
+    },
+    {
+     "citation": "Agilent Technologies. Seahorse XF Cell Mito Stress Test Kit User Guide (kit 103015-100, manual 103016-400, Rev H0, December 2024).",
+     "link": "https://www.agilent.com/cs/library/usermanuals/public/XF_Cell_Mito_Stress_Test_Kit_User_Guide.pdf"
+    },
+    {
+     "citation": "Bridges Lab, University of Michigan School of Public Health. Seahorse: Mitochondrial Stress Test (laboratory protocol wiki).",
+     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Seahorse_-_Mitochondrial_Stress_Test"
+    },
+    {
+     "citation": "Analysis and interpretation of microplate-based oxygen consumption and pH data. Methods Enzymol. 2014;547:309–354 (abstract consulted).",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/25416364/"
+    }
+   ],
+   "word_file": "uploads/mitochondrial-respiration-measurement-seahorse.docx",
+   "pptx_file": "uploads/mitochondrial-respiration-measurement-seahorse.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Tetramer Staining",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-07",
+   "duration": "About 2.5 h",
+   "summary": "Detect antigen-specific CD8+ T cells by flow cytometry with fluorescent peptide-MHC class I tetramers, including dasatinib pretreatment, titration, controls and gating.",
+   "keywords": "tetramer staining peptide-MHC pMHC CD8 T cells flow cytometry dasatinib antigen-specific TCR",
+   "sources": [
+    {
+     "citation": "Baylor College of Medicine, Advanced Technology Core Labs, MHC Tetramer Production Core. Suggested staining protocol.",
+     "link": "https://www.bcm.edu/research/research-services/advanced-technology-core-labs/mhc-tetramer-production/suggested-staining-protocol"
+    },
+    {
+     "citation": "Lissina A, Ladell K, Skowera A, et al. Protein kinase inhibitors substantially improve the physical detection of T-cells with peptide-MHC tetramers. J Immunol Methods. 2009 (DOI 10.1016/j.jim.2008.09.014).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3052435"
+    },
+    {
+     "citation": "Gonzalez-Nieto L, Domingues A, Ricciardi M, et al. Analysis of Simian Immunodeficiency Virus-specific CD8⁺ T-cells in rhesus macaques by peptide-MHC-I tetramer staining. J Vis Exp. 2016;(118):e54881.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226457"
+    },
+    {
+     "citation": "Davis MM, Altman JD, Newell EW. Interrogating the repertoire: broadening the scope of peptide–MHC multimer analysis. Nat Rev Immunol. 2011;11(8):551–558.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699324"
+    }
+   ],
+   "word_file": "uploads/tetramer-staining.docx",
+   "pptx_file": "uploads/tetramer-staining.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "In Vitro Transcription with T7 RNA Polymerase",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 4 h",
+   "summary": "Synthesize RNA from a linearized DNA template with T7 RNA polymerase, then remove template with DNase I and purify by LiCl, phenol-chloroform or spin column.",
+   "keywords": "in vitro transcription T7 RNA polymerase IVT run-off RNA DNase I LiCl precipitation linearized template HiScribe",
+   "sources": [
+    {
+     "citation": "New England Biolabs. HiScribe T7 High Yield RNA Synthesis Kit instruction manual (NEB #E2040S/L, version 8.0, August 2025).",
+     "link": "https://www.neb.com/en/-/media/nebus/files/manuals/manuale2040.pdf"
+    },
+    {
+     "citation": "New England Biolabs. Purification of IVT RNA (protocol).",
+     "link": "https://www.neb.com/en/protocols/purification-of-ivt-rna?pdf=true"
+    },
+    {
+     "citation": "Beckert B, Masquida B. Synthesis of RNA by in vitro transcription. Methods Mol Biol. 2011;703:29–41 (abstract consulted).",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/21125481/"
+    }
+   ],
+   "word_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.docx",
+   "pptx_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Prime Editing",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 5 days",
+   "summary": "Install point mutations, small insertions or deletions in human cells without double-strand breaks: design epegRNAs, deliver PEmax with nicking sgRNA and MLH1dn (PE5), and quantify edits by amplicon sequencing.",
+   "keywords": "prime editing PE2 PE3 PE5 PEmax epegRNA pegRNA MLH1dn HEK293T CRISPResso2 genome editing",
+   "sources": [
+    {
+     "citation": "Doman JL, Sousa AA, Randolph PB, Chen PJ, Liu DR. Designing and executing prime editing experiments in mammalian cells. Nat Protoc. 2022;17(11):2431–2468.",
+     "link": "https://doi.org/10.1038/s41596-022-00724-4"
+    },
+    {
+     "citation": "Anzalone AV, Randolph PB, Davis JR, et al. Search-and-replace genome editing without double-strand breaks or donor DNA. Nature. 2019;576(7785):149–157.",
+     "link": "https://doi.org/10.1038/s41586-019-1711-4"
+    },
+    {
+     "citation": "Chen PJ, Hussmann JA, Yan J, et al. Enhanced prime editing systems by manipulating cellular determinants of editing outcomes. Cell. 2021;184(22):5635–5652.",
+     "link": "https://doi.org/10.1016/j.cell.2021.09.018"
+    },
+    {
+     "citation": "Nelson JW, Randolph PB, Shen SP, et al. Engineered pegRNAs improve prime editing efficiency. Nat Biotechnol. 2022;40(3):402–410.",
+     "link": "https://doi.org/10.1038/s41587-021-01039-7"
+    }
+   ],
+   "word_file": "uploads/prime-editing.docx",
+   "pptx_file": "uploads/prime-editing.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Pulse-Chase Labeling",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 2 days",
+   "summary": "Label newly made proteins with [35S]methionine/cysteine, chase with excess cold amino acids, immunoprecipitate the target and read its decay by autoradiography to estimate half-life or processing.",
+   "keywords": "pulse-chase 35S methionine cysteine protein half-life immunoprecipitation autoradiography radiolabeling",
+   "sources": [
+    {
+     "citation": "Elgendy M. Assessment of modulation of protein stability using pulse-chase method. Bio-protocol. 2017;7(16):e2443.",
+     "link": "https://bio-protocol.org/e2443"
+    },
+    {
+     "citation": "Wong LY, Liang Q, Brulois K, Jung J. Pulse chase of suspension cells. Bio-protocol. 2014;4(13):e1170.",
+     "link": "https://bio-protocol.org/e1170"
+    },
+    {
+     "citation": "Soldà T, Olivari S, Molinari M. Analyzing folding and degradation of metabolically labelled polypeptides by conventional and diagonal sodium dodecyl sulfate-polyacrylamide gel electrophoresis. Biol Proced Online. 2005;7(1):136–143.",
+     "link": "https://doi.org/10.1251/bpo111"
+    }
+   ],
+   "word_file": "uploads/pulse-chase-labeling.docx",
+   "pptx_file": "uploads/pulse-chase-labeling.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Oil Red O Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 1.5 h",
+   "summary": "Stain and quantify neutral lipid droplets in fixed cultured adipocytes with Oil Red O, by microscopy or by isopropanol elution and absorbance at 510 nm.",
+   "keywords": "Oil Red O lipid droplets 3T3-L1 adipocytes adipogenesis neutral lipid isopropanol elution 510 nm",
+   "sources": [
+    {
+     "citation": "Kraus NA, Ehebauer F, Zapp B, Rudolphi B, Kraus BJ, Kraus D. Quantitative assessment of adipocyte differentiation in cell culture. Adipocyte. 2016;5(4):351–358.",
+     "link": "https://doi.org/10.1080/21623945.2016.1240137"
+    },
+    {
+     "citation": "Bridges Lab, University of Michigan School of Public Health. Oil red O stain for in vitro adipogenesis (laboratory protocol).",
+     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Oil_red_o_stain_for_in_vitro_adipogenesis"
+    },
+    {
+     "citation": "Sabio Rodriguez L. Lipid (Oil Red O) staining. protocols.io. 2023.",
+     "link": "https://doi.org/10.17504/protocols.io.5qpvo3n9bv4o/v1"
+    },
+    {
+     "citation": "Mehlem A, Hagberg CE, Muhl L, Eriksson U, Falkevall A. Imaging of neutral lipids by oil red O for analyzing the metabolic status in health and disease. Nat Protoc. 2013;8(6):1149–1154 (abstract consulted).",
+     "link": "https://doi.org/10.1038/nprot.2013.055"
+    }
+   ],
+   "word_file": "uploads/oil-red-o-staining.docx",
+   "pptx_file": "uploads/oil-red-o-staining.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Embryonic Stem Cell Culture",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-07",
+   "duration": "About 1–2 h per passage (every 2–3 days)",
+   "summary": "Maintain, passage and cryopreserve mouse embryonic stem cells on gelatin in serum/LIF or 2i/LIF medium while keeping them pluripotent.",
+   "keywords": "embryonic stem cells mESC LIF 2i gelatin passaging pluripotency cryopreservation E14 feeder",
+   "sources": [
+    {
+     "citation": "Tamm C, Pijuan Galitó S, Annerén C. A comparative study of protocols for mouse embryonic stem cell culturing. PLoS ONE. 2013;8(12):e81156.",
+     "link": "https://doi.org/10.1371/journal.pone.0081156"
+    },
+    {
+     "citation": "Mulas C, Kalkan T, von Meyenn F, Leitch HG, Nichols J, Smith A. Defined conditions for propagation and manipulation of mouse embryonic stem cells. Development. 2019;146(6):dev173146.",
+     "link": "https://doi.org/10.1242/dev.173146"
+    },
+    {
+     "citation": "Hocheschwender U, McKinney C. Mouse ES cell culture and manipulation protocols. Duke University Neurogenetics Transgenic Program (ENCODE Project document).",
+     "link": "https://www.encodeproject.org/documents/a1578b18-9712-4369-bb44-d3a9c7096541/@@download/attachment/Care%20and%20Culture%20of%20mES%20cells.pdf"
+    },
+    {
+     "citation": "Mutant Mouse Resource and Research Center. Culturing JM8 and JM8.F6 ES cell clones (revised July 2014).",
+     "link": "https://mmrrc.ucdavis.edu/files/protocols/ESC-culture-JM8-JM8F6.pdf"
+    }
+   ],
+   "word_file": "uploads/embryonic-stem-cell-culture.docx",
+   "pptx_file": "uploads/embryonic-stem-cell-culture.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Quorum Sensing Bioassay",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-07",
+   "duration": "2 days (about 2 h hands-on)",
+   "summary": "Detect AHL signals and screen quorum-sensing inhibitors with the Chromobacterium violaceum CV026 violacein biosensor, in streak-plate and 96-well formats.",
+   "keywords": "quorum sensing AHL C6-HSL CV026 Chromobacterium violaceum violacein inhibitor biosensor",
+   "sources": [
+    {
+     "citation": "McClean KH, Winson MK, Fish L, et al. Quorum sensing and Chromobacterium violaceum: exploitation of violacein production and inhibition for the detection of N-acylhomoserine lactones. Microbiology. 1997;143(12):3703–3711.",
+     "link": "https://www.sigmaaldrich.com/TR/en/tech-docs/paper/78377"
+    },
+    {
+     "citation": "Rekha PD, Young CC, Arun AB. Identification of N-acyl-L-homoserine lactones produced by non-pigmented Chromobacterium aquaticum CC-SEYA-1T and pigmented Chromobacterium subtsugae PRAA4-1T. 3 Biotech. 2011;1:239–245.",
+     "link": "https://doi.org/10.1007/s13205-011-0029-1"
+    },
+    {
+     "citation": "Skogman ME, Kanerva S, Manner S, Vuorela PM, Fallarero A. Flavones as quorum sensing inhibitors identified by a newly optimized screening platform using Chromobacterium violaceum as reporter bacteria. Molecules. 2016;21(9):1211.",
+     "link": "https://doi.org/10.3390/molecules21091211"
+    },
+    {
+     "citation": "Martinelli D, Grossmann G, Séquin U, Brandl H, Bachofen R. Effects of natural and chemically synthesized furanones on quorum sensing in Chromobacterium violaceum. BMC Microbiol. 2004;4:25.",
+     "link": "https://doi.org/10.1186/1471-2180-4-25"
+    },
+    {
+     "citation": "Devescovi G, Kojic M, Covaceuszach S, et al. Negative regulation of violacein biosynthesis in Chromobacterium violaceum. Front Microbiol. 2017;8:349.",
+     "link": "https://doi.org/10.3389/fmicb.2017.00349"
+    }
+   ],
+   "word_file": "uploads/quorum-sensing-bioassay.docx",
+   "pptx_file": "uploads/quorum-sensing-bioassay.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Mouse Tail DNA Genotyping",
+   "category": "Model Organisms",
+   "organism": "Mouse",
+   "date": "2026-12-07",
+   "duration": "About 5–6 h (lysis 1–2 h, PCR 2 h, gel 1 h)",
+   "summary": "Prepare PCR-ready DNA from a mouse tail biopsy by HotSHOT or proteinase K lysis and genotype alleles by end-point PCR and gel electrophoresis.",
+   "keywords": "mouse genotyping tail biopsy HotSHOT proteinase K PCR agarose gel controls",
+   "sources": [
+    {
+     "citation": "Truett GE, Heeger P, Mynatt RL, Truett AA, Walker JA, Warman ML. Preparation of PCR-quality mouse genomic DNA with hot sodium hydroxide and tris (HotSHOT). BioTechniques. 2000;29(1):52–54.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/10907076/"
+    },
+    {
+     "citation": "University of Connecticut Health, Mouse Genome Modification Core. HOTSHOT method of DNA preparation.",
+     "link": "https://health.uconn.edu/mouse-genome-modification/protocols/hotshot-method-of-dna-preparation/"
+    },
+    {
+     "citation": "Johns Hopkins Medicine core facility. PCR genotyping from tail biopsy genomic DNA.",
+     "link": "https://hopkinsmedicine.org/core/2021/Protocols/Other_Protocols/PCRgenomtype.html"
+    },
+    {
+     "citation": "The Jackson Laboratory. Standard PCR and melt curve analysis (JAX protocols explained).",
+     "link": "https://www.jax.org/jax-mice-and-services/customer-support/technical-support/genotyping/jax-protocols-explained/standard-pcr-and-melt-curve-analysis"
+    },
+    {
+     "citation": "The Jackson Laboratory. General PCR reminders: dos and don'ts.",
+     "link": "https://www.jax.org/jax-mice-and-services/customer-support/technical-support/genotyping-resources/general-pcr-reminders-dos-and-donts"
+    }
+   ],
+   "word_file": "uploads/mouse-tail-dna-genotyping.docx",
+   "pptx_file": "uploads/mouse-tail-dna-genotyping.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "High-Resolution Melt Analysis",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 3–4 h",
+   "summary": "Closed-tube genotyping and variant scanning of short PCR amplicons by high-resolution melting with a saturating dye, including primer design, plate setup, melt acquisition, normalization and genotype calling.",
+   "keywords": "high-resolution melt HRM SNP genotyping variant scanning saturating dye melt curve difference plot real-time PCR",
+   "sources": [
+    {
+     "citation": "Bruzzone CM, Tawadros PS, Boardman LA, Steer CJ. Enhanced primer selection and synthetic amplicon templates optimize high-resolution melting analysis of single-nucleotide polymorphisms in a large population. Genet Test Mol Biomarkers. 2013;17(9):675–680.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761402"
+    },
+    {
+     "citation": "Xing L, Quist TS, Stevenson TJ, Dahlem TJ, Bonkowsky JL. Rapid and efficient zebrafish genotyping using PCR with high-resolution melt analysis. J Vis Exp. 2014;(84):e51138.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116811"
+    },
+    {
+     "citation": "Roche Diagnostics. High Resolution Melting: Optimization Strategies. LightCycler 480 System Technical Note No. 1. 2008.",
+     "link": "https://cas.okstate.edu/plant_biology/site_files/documents/lc480_hrm_optimization.pdf"
+    },
+    {
+     "citation": "Erali M, Voelkerding KV, Wittwer CT. High resolution melting applications for clinical laboratory medicine. Exp Mol Pathol. 2008;85(1):50–58.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2606052"
+    },
+    {
+     "citation": "Lyon E, Wittwer CT. LightCycler technology in molecular diagnostics. J Mol Diagn. 2009;11(2):93–101.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2665858"
+    }
+   ],
+   "word_file": "uploads/high-resolution-melt-analysis.docx",
+   "pptx_file": "uploads/high-resolution-melt-analysis.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "ATP Quantification",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 2 h",
+   "summary": "Measure ATP in cultured cells or acid extracts with firefly luciferase, using a lytic plate reagent or TCA extraction, an ATP standard curve and normalization to cell number or protein.",
+   "keywords": "ATP quantification luciferase luminescence cell viability CellTiter-Glo standard curve TCA extraction",
+   "sources": [
+    {
+     "citation": "Promega Corporation. CellTiter-Glo Luminescent Cell Viability Assay Technical Bulletin TB288. Revised 1/23.",
+     "link": "https://promega.com/resources/protocols/technical-bulletins/0/celltiter-glo-luminescent-cell-viability-assay-protocol"
+    },
+    {
+     "citation": "Promega Corporation. ATP assays: what is an ATP assay? Cell biology guide.",
+     "link": "https://at.promega.com/resources/guides/cell-biology/atp-assays/"
+    },
+    {
+     "citation": "Harvard Medical School, DRSC/TRiP Functional Genomics Resources. Cell assay, total ATP.",
+     "link": "https://fgr.hms.harvard.edu/fly-cell-total-atp-readout"
+    },
+    {
+     "citation": "Molecular Devices. Measure cancer cell viability using a homogeneous, stable luminescence assay (application note). 2019.",
+     "link": "https://www.moleculardevices.com/en/assets/app-note/br/measure-cancer-cell-viability-using-homogeneous-stable-luminescence-assay"
+    },
+    {
+     "citation": "Marin M, Marin-Blazquez MP. ATP extraction and measurement. protocols.io. 2024.",
+     "link": "https://www.protocols.io/view/atp-extraction-amp-measurement-dp625rge.pdf"
+    }
+   ],
+   "word_file": "uploads/atp-quantification.docx",
+   "pptx_file": "uploads/atp-quantification.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Intravital Immune Cell Tracking Basics",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-07",
+   "duration": "About 1 day",
+   "summary": "Basic workflow for intravital imaging and tracking of fluorescently labeled immune cells in anesthetized mice: labeling, anesthesia, tissue preparation, time-lapse acquisition, drift correction and motility metrics.",
+   "keywords": "intravital microscopy immune cell tracking two-photon mouse motility speed displacement drift correction",
+   "sources": [
+    {
+     "citation": "Wang B, Zinselmeyer BH, McDole JR, Gieselman PA, Miller MJ. Non-invasive imaging of leukocyte homing and migration in vivo. J Vis Exp. 2010;(46):2062.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3159666"
+    },
+    {
+     "citation": "Schnoor M, Santos-Argumedo L, Girón-Pérez DA, Vadillo E. Analysis of B cell migration by intravital microscopy. Bio-protocol. 2020;10(23):e3842.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7842536"
+    },
+    {
+     "citation": "McArdle S, Seo GY, Kronenberg M, Mikulski Z. Intravital imaging of intestinal intraepithelial lymphocytes. Bio-protocol. 2023;13(14):e4720.",
+     "link": "https://bio-protocol.org/e4720"
+    },
+    {
+     "citation": "Beltman JB, Marée AFM, de Boer RJ. Analysing immune cell migration. Nat Rev Immunol. 2009;9(11):789–798.",
+     "link": "https://doi.org/10.1038/nri2638"
+    }
+   ],
+   "word_file": "uploads/intravital-immune-cell-tracking-basics.docx",
+   "pptx_file": "uploads/intravital-immune-cell-tracking-basics.pptx",
+   "staged_dir": "review/2026-12-07/"
+  }
+ ]
 }
