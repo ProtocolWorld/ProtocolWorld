@@ -719,6 +719,112 @@
    "word_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.docx",
    "pptx_file": "uploads/mouse-embryonic-fibroblast-mef-isolation.pptx",
    "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Beta-Galactosidase Assay (Miller Assay)",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-07",
+   "duration": "2 days",
+   "summary": "Measure β-galactosidase (LacZ) activity in E. coli with the classic Miller assay, using chloroform/SDS permeabilization and ONPG, and calculate Miller units; includes a microscale variant.",
+   "keywords": "beta-galactosidase Miller assay lacZ ONPG E. coli Miller units reporter promoter activity Z buffer",
+   "sources": [
+    {
+     "citation": "Price-Carter M. β-Galactosidase activity assay. Roth Laboratory protocols, University of California, Davis (protocol dated 2000; page updated 2024).",
+     "link": "https://rothlab.ucdavis.edu/protocols/beta-galactosidase-3.shtml"
+    },
+    {
+     "citation": "OpenWetWare. β-Galactosidase assay (A better Miller). Community protocol page.",
+     "link": "https://openwetware.org/wiki/%CE%92-Galactosidase_Assay_(A_better_Miller)"
+    },
+    {
+     "citation": "Griffith KL, Wolf RE Jr. Measuring β-galactosidase activity in bacteria: cell growth, permeabilization, and enzyme assays in 96-well arrays. Biochem Biophys Res Commun. 2002;290(1):397–402. doi:10.1006/bbrc.2001.6152.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/11779182/"
+    },
+    {
+     "citation": "Schaefer J, Jovanovic G, Kotta-Loizou I, Buck M. Single-step method for β-galactosidase assays in Escherichia coli using a 96-well microplate reader. Anal Biochem. 2016;503:56–57. doi:10.1016/j.ab.2016.03.017.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4865525"
+    }
+   ],
+   "word_file": "uploads/beta-galactosidase-assay-miller-assay.docx",
+   "pptx_file": "uploads/beta-galactosidase-assay-miller-assay.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Zebrafish Larval Imaging",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-07",
+   "duration": "About 1–2 h per session",
+   "summary": "Anesthetize, mount in low-melting-point agarose and image live zebrafish larvae (3–7 dpf) by confocal microscopy, with PTU, tricaine and recovery steps.",
+   "keywords": "zebrafish larva live imaging tricaine PTU low-melting agarose confocal mounting dpf",
+   "sources": [
+    {
+     "citation": "Murphy H, Fontenas L. Versatile dual mounting enables larval zebrafish imaging across microscope configurations. Bio-protocol. 2026;16(11):e5709. doi:10.21769/BioProtoc.5709.",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol5709.pdf"
+    },
+    {
+     "citation": "Geng Y, Peterson RT. Rapid mounting of zebrafish larvae for brain imaging. Zebrafish. 2021;18(6):376–379. doi:10.1089/zeb.2021.0062.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8716516"
+    },
+    {
+     "citation": "Upadhyay S, Vergara L, Shah P, Gustafsson J-Å, Kakadiaris I, Bondesson M. A layered mounting method for extended time-lapse confocal microscopy of whole zebrafish embryos. J Vis Exp. 2020;(155):e60321. doi:10.3791/60321.",
+     "link": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/ce359928-3b5d-4c67-9463-902e65568b3b/content"
+    },
+    {
+     "citation": "Megason SG. In toto imaging of embryogenesis with confocal time-lapse microscopy. Methods Mol Biol. 2009;546:317–332. doi:10.1007/978-1-60327-977-2_19.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2826616"
+    },
+    {
+     "citation": "National Institute of Child Health and Human Development (NICHD). Image acquisition protocol, version 4.0 (confocal imaging of the larval zebrafish brain).",
+     "link": "https://www.nichd.nih.gov/sites/default/files/inline-files/Image_Acquisition_Protocol_v04_0.pdf"
+    },
+    {
+     "citation": "Teh C. A guide to mounting zebrafish larvae for diSPIM imaging. Biophysical Fluorescence Laboratory, National University of Singapore.",
+     "link": "https://dbs.nus.edu.sg/wp-content/uploads/sites/7/2024/07/A-guide-to-mounting-zebrafish-larvae-for-diSPIM-imaging.pdf"
+    }
+   ],
+   "word_file": "uploads/zebrafish-larval-imaging.docx",
+   "pptx_file": "uploads/zebrafish-larval-imaging.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "KASP Genotyping",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 4 h",
+   "summary": "Genotype SNPs by KASP competitive allele-specific PCR in 96- or 384-well plates, with touchdown cycling, FAM/HEX cluster calling and recycling.",
+   "keywords": "KASP SNP genotyping competitive allele-specific PCR FAM HEX LGC touchdown cluster plot",
+   "sources": [
+    {
+     "citation": "LGC Limited. KASP genotyping quick start guide (document 4172/LB/1014). 2014.",
+     "link": "https://www.sheffield.ac.uk/media/13229/download"
+    },
+    {
+     "citation": "LGC Biosearch Technologies. KASP thermal cycling 61–55 °C touchdown protocol (PDF).",
+     "link": "https://biosearchassets.biosearchtech.com/assetsv6/KASP-thermal-cycling-61-55%c2%baC-touchdown-protocol.pdf"
+    },
+    {
+     "citation": "LGC Biosearch Technologies. KASP genotyping assays: frequently asked questions.",
+     "link": "https://www.biosearchtech.com/support/faqs/kasp-genotyping-assays"
+    },
+    {
+     "citation": "KBioscience. Competitive allele-specific polymerase chain reaction (KASPar) assay protocol, as reproduced by the Kansas State University Integrated Genomics Facility.",
+     "link": "https://www.k-state.edu/igenomics/docs/kasp.pdf"
+    },
+    {
+     "citation": "He C, Holme J, Anthony J. SNP genotyping: the KASP assay. In: Fleury D, Whitford R, eds. Crop Breeding. Methods Mol Biol. 2014;1145:75–86. Humana Press. doi:10.1007/978-1-4939-0446-4_7 (abstract consulted).",
+     "link": "https://link.springer.com/content/pdf/10.1007/978-1-4939-0446-4_7.pdf"
+    },
+    {
+     "citation": "LGC Biosearch Technologies. KASP genotyping case-study compilation for agricultural and human applications (includes a University of Bristol exome-marker study in hexaploid wheat).",
+     "link": "https://biosearchassets.biosearchtech.com/assetsv6/compilation_kasp_agbio_human.pdf"
+    }
+   ],
+   "word_file": "uploads/kasp-genotyping.docx",
+   "pptx_file": "uploads/kasp-genotyping.pptx",
+   "staged_dir": "review/2026-12-07/"
   }
  ]
 }
