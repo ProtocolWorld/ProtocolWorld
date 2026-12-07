@@ -1193,6 +1193,92 @@
    "word_file": "uploads/intravital-immune-cell-tracking-basics.docx",
    "pptx_file": "uploads/intravital-immune-cell-tracking-basics.pptx",
    "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Primer Extension Assay",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 1 day plus exposure",
+   "summary": "Map the 5′ end of an RNA (transcription start or pre-rRNA processing site) by extending a ³²P-labeled primer with reverse transcriptase and resolving products on a denaturing urea gel next to a sequencing ladder.",
+   "keywords": "primer extension RNA 5' end mapping transcription start site processing site reverse transcriptase urea PAGE 32P pre-rRNA",
+   "sources": [
+    {
+     "citation": "Analysis of RNA by Primer Extension. Cold Spring Harb Protoc. 2021;2021(5):pdb.prot101840 (Molecular Cloning collection; ed. Green MR, Sambrook J).",
+     "link": "https://cshprotocols.cshlp.org/content/2021/5/pdb.prot101840.full"
+    },
+    {
+     "citation": "Carey MF, Peterson CL, Smale ST. The primer extension assay. Cold Spring Harb Protoc. 2013;2013(2):pdb.prot071902.",
+     "link": "https://cshprotocols.cshlp.org/content/2013/2/pdb.prot071902.long"
+    },
+    {
+     "citation": "Promega Corporation. Primer Extension System, AMV Reverse Transcriptase, Technical Bulletin TB113 (rev. 2006).",
+     "link": "https://www.med.upenn.edu/robertsonlab/assets/user-content/documents/primer-extension-system-amv-reverse-transcriptase.pdf"
+    },
+    {
+     "citation": "Bio-protocol. Primer extension protocol, adapted by CNRS UPR 9073 and Université Paris Cité (e240).",
+     "link": "https://bio-protocol.org/e240"
+    }
+   ],
+   "word_file": "uploads/primer-extension-assay.docx",
+   "pptx_file": "uploads/primer-extension-assay.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "CRISPR Interference (CRISPRi)",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 3–4 weeks",
+   "summary": "Knock down a human gene with dCas9-KRAB and TSS-proximal sgRNAs: sgRNA design (−50 to +300 bp), cloning, lentivirus production, stable line generation, selection and RT-qPCR validation.",
+   "keywords": "CRISPRi dCas9 KRAB sgRNA knockdown transcription start site lentivirus repression",
+   "sources": [
+    {
+     "citation": "Larson MH, Gilbert LA, Wang X, Lim WA, Weissman JS, Qi LS. CRISPR interference (CRISPRi) for sequence-specific control of gene expression. Nat Protoc. 2013;8(11):2180–2196. doi:10.1038/nprot.2013.132.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3922765"
+    },
+    {
+     "citation": "Gilbert LA, Horlbeck MA, Adamson B, et al. Genome-scale CRISPR-mediated control of gene repression and activation. Cell. 2014;159(3):647–661. doi:10.1016/j.cell.2014.09.029.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4253859"
+    },
+    {
+     "citation": "Horlbeck MA, Gilbert LA, Villalta JE, et al. Compact and highly active next-generation libraries for CRISPR-mediated gene repression and activation. eLife. 2016;5:e19760. doi:10.7554/eLife.19760.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5094855"
+    },
+    {
+     "citation": "Weissman Lab, Whitehead Institute (MIT). A primer on CRISPRi/a cell line production.",
+     "link": "https://weissman.wi.mit.edu/crispria_cell_line_primer"
+    }
+   ],
+   "word_file": "uploads/crispr-interference-crispri.docx",
+   "pptx_file": "uploads/crispr-interference-crispri.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Proximity Labeling with TurboID",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 1 week (sample preparation)",
+   "summary": "TurboID proximity labeling in human cells: transfection, 10-min biotin labeling, RIPA lysis, streptavidin enrichment with stringent washes, immunoblot QC, on-bead digestion and control-based filtering for mass spectrometry.",
+   "keywords": "TurboID proximity labeling biotin streptavidin proteomics proximitome mass spectrometry BioID",
+   "sources": [
+    {
+     "citation": "Branon TC, Bosch JA, Sanchez AD, et al. Efficient proximity labeling in living cells and organisms with TurboID. Nat Biotechnol. 2018;36(9):880–887. doi:10.1038/nbt.4201.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6126969"
+    },
+    {
+     "citation": "Cho KF, Branon TC, Udeshi ND, Myers SA, Carr SA, Ting AY. Proximity labeling in mammalian cells with TurboID and split-TurboID. Nat Protoc. 2020;15:3971–3999. doi:10.1038/s41596-020-0399-0.",
+     "link": "https://www.nature.com/articles/s41596-020-0399-0"
+    },
+    {
+     "citation": "Shang L, Zhang Y, Liu Y, et al. An antibody-based proximity labeling protocol to identify biotinylated interactors of SARS-CoV-2. STAR Protoc. 2022;3(2):101406. doi:10.1016/j.xpro.2022.101406.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057979"
+    }
+   ],
+   "word_file": "uploads/proximity-labeling-with-turboid.docx",
+   "pptx_file": "uploads/proximity-labeling-with-turboid.pptx",
+   "staged_dir": "review/2026-12-07/"
   }
  ]
 }
