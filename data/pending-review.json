@@ -461,6 +461,88 @@
       "word_file": "uploads/reporter-gene-assays-in-bacteria.docx",
       "pptx_file": "uploads/reporter-gene-assays-in-bacteria.pptx",
       "staged_dir": "review/2026-12-06/"
+    },
+    {
+      "title": "Zebrafish Whole-Mount In Situ Hybridization",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-07",
+      "duration": "3–4 days (about 10 h hands-on)",
+      "summary": "Localize a transcript in whole zebrafish embryos: fix and permeabilize with proteinase K, hybridize a DIG-labeled antisense riboprobe at 70 °C, wash stringently, detect with anti-DIG alkaline phosphatase and NBT/BCIP, then clear and image.",
+      "keywords": "zebrafish whole-mount in situ hybridization WISH DIG riboprobe proteinase K anti-DIG alkaline phosphatase NBT BCIP embryo gene expression PTU",
+      "sources": [
+        {
+          "citation": "Thisse C, Thisse B. High-resolution whole-mount in situ hybridization (Thisse protocol). The Zebrafish Information Network (ZFIN) Methods.",
+          "link": "https://zfin.org/ZFIN/Methods/ThisseProtocol.html"
+        },
+        {
+          "citation": "Narayanan R, Oates AC. Detection of mRNA by whole mount in situ hybridization and DNA extraction for genotyping of zebrafish embryos. Bio-protocol. 2019;9(6):e3193. doi:10.21769/BioProtoc.3193.",
+          "link": "https://bio-protocol.org/e3193"
+        },
+        {
+          "citation": "Chitramuthu BP, Bennett HPJ. High resolution whole mount in situ hybridization within zebrafish embryos to study gene expression and function. J Vis Exp. 2013;(80):50644.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4396715"
+        }
+      ],
+      "word_file": "uploads/zebrafish-whole-mount-in-situ-hybridization.docx",
+      "pptx_file": "uploads/zebrafish-whole-mount-in-situ-hybridization.pptx",
+      "staged_dir": "review/2026-12-07/"
+    },
+    {
+      "title": "SNP Genotyping by TaqMan",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-07",
+      "duration": "3–4 h (about 1.5 h hands-on)",
+      "summary": "Genotype a SNP in genomic DNA with VIC/FAM TaqMan MGB probes in 10 µL reactions: 1–20 ng DNA, 95 °C 10 min then 40 cycles of 95 °C 15 s / 60 °C 1 min, with no-template controls and calls read from an allelic discrimination plot.",
+      "keywords": "TaqMan SNP genotyping allelic discrimination 5' nuclease VIC FAM MGB probe real-time PCR genotype master mix no-template control",
+      "sources": [
+        {
+          "citation": "Thermo Fisher Scientific. TaqMan SNP Genotyping Assays User Guide. Publication number MAN0009593, Revision D.",
+          "link": "https://assets.fishersci.com/TFS-Assets/LSG/manuals/MAN0009593_TaqManSNP_UG.pdf"
+        },
+        {
+          "citation": "Applied Biosystems. TaqMan Genotyping Master Mix Protocol. Part number 4371131, Rev. B (2010).",
+          "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/cms_039282.pdf"
+        },
+        {
+          "citation": "Niitsuma ENA, Fernandes GR, Lana FCF. PCR protocol for TaqMan genotyping assays. protocols.io. 2018. doi:10.17504/protocols.io.sfzebp6.",
+          "link": "https://www.protocols.io/view/pcr-protocol-for-taqman-reg-genotyping-assays-sfzebp6.html"
+        },
+        {
+          "citation": "Yu S, Li X, Liu X, Wang Y, Yu F, Xue Y, Mao Z, Wang C, Li W. Characteristic and influencing factors of TaqMan genotyping calling error. J Clin Lab Anal. 2018;32(9):e22613. doi:10.1002/jcla.22613.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6817118/"
+        }
+      ],
+      "word_file": "uploads/snp-genotyping-by-taqman.docx",
+      "pptx_file": "uploads/snp-genotyping-by-taqman.pptx",
+      "staged_dir": "review/2026-12-07/"
+    },
+    {
+      "title": "Mitochondrial Isolation",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-07",
+      "duration": "About 2 h (1.5 h hands-on)",
+      "summary": "Isolate coupled mitochondria from mouse liver by homogenizing in cold MSHE buffer and differential centrifugation (700–800 × g to clear nuclei, 10,000–12,000 × g to pellet mitochondria), then wash, quantify by BCA and check purity and respiratory control.",
+      "keywords": "mitochondria isolation differential centrifugation mouse liver MSHE homogenization respiratory control BCA TOM20 citrate synthase",
+      "sources": [
+        {
+          "citation": "Acín-Pérez R, Montales K, Nguyen K, Brownstein A, Stiles L, Divakaruni AS. Isolation of mitochondria from mouse tissues for functional analysis. Methods Mol Biol. 2023;2675:77–96. PMID 37258757.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/37258757/"
+        },
+        {
+          "citation": "Amigo I, Traba J, Rueda CB. Isolating liver mitochondria by differential centrifugation. Bio-protocol. 2016;6(10):e1809. doi:10.21769/BioProtoc.1809.",
+          "link": "https://bio-protocol.org/e1809"
+        },
+        {
+          "citation": "Franko A, Baris OR, Bergschneider E, et al. Efficient isolation of pure and functional mitochondria from mouse tissues using automated tissue disruption and enrichment with anti-TOM22 magnetic beads. PLoS ONE. 2013;8(12):e82392. doi:10.1371/journal.pone.0082392.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3861405"
+        }
+      ],
+      "word_file": "uploads/mitochondrial-isolation.docx",
+      "pptx_file": "uploads/mitochondrial-isolation.pptx",
+      "staged_dir": "review/2026-12-07/"
     }
   ]
 }

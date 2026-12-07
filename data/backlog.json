@@ -2080,19 +2080,19 @@
     {
       "title": "Zebrafish Whole-Mount In Situ Hybridization",
       "category": "Model Organisms",
-      "status": "pending",
+      "status": "staged",
       "organism": "Zebrafish"
     },
     {
       "title": "SNP Genotyping by TaqMan",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Mitochondrial Isolation",
       "category": "Biochemistry",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
