@@ -2152,19 +2152,19 @@
   {
    "title": "Mitochondrial Respiration Measurement (Seahorse)",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Tetramer Staining",
    "category": "Immunology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "In Vitro Transcription with T7 RNA Polymerase",
    "category": "Molecular Biology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {

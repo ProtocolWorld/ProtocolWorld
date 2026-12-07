@@ -825,6 +825,92 @@
    "word_file": "uploads/kasp-genotyping.docx",
    "pptx_file": "uploads/kasp-genotyping.pptx",
    "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Mitochondrial Respiration Measurement (Seahorse)",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 2 days",
+   "summary": "Measure live-cell oxygen consumption rate with the Seahorse XF Cell Mito Stress Test (oligomycin, FCCP, rotenone/antimycin A) and derive basal, ATP-linked, maximal and spare respiration.",
+   "keywords": "Seahorse XF Cell Mito Stress Test OCR oxygen consumption oligomycin FCCP rotenone antimycin A basal maximal spare respiratory capacity mitochondria",
+   "sources": [
+    {
+     "citation": "Gu X, Ma Y, Liu Y, Wan Q. Measurement of mitochondrial respiration in adherent cells by Seahorse XF96 Cell Mito Stress Test. STAR Protocols. 2020;2(1):100245.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7797920"
+    },
+    {
+     "citation": "Agilent Technologies. Seahorse XF Cell Mito Stress Test Kit User Guide (kit 103015-100, manual 103016-400, Rev H0, December 2024).",
+     "link": "https://www.agilent.com/cs/library/usermanuals/public/XF_Cell_Mito_Stress_Test_Kit_User_Guide.pdf"
+    },
+    {
+     "citation": "Bridges Lab, University of Michigan School of Public Health. Seahorse: Mitochondrial Stress Test (laboratory protocol wiki).",
+     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Seahorse_-_Mitochondrial_Stress_Test"
+    },
+    {
+     "citation": "Analysis and interpretation of microplate-based oxygen consumption and pH data. Methods Enzymol. 2014;547:309–354 (abstract consulted).",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/25416364/"
+    }
+   ],
+   "word_file": "uploads/mitochondrial-respiration-measurement-seahorse.docx",
+   "pptx_file": "uploads/mitochondrial-respiration-measurement-seahorse.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Tetramer Staining",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-07",
+   "duration": "About 2.5 h",
+   "summary": "Detect antigen-specific CD8+ T cells by flow cytometry with fluorescent peptide-MHC class I tetramers, including dasatinib pretreatment, titration, controls and gating.",
+   "keywords": "tetramer staining peptide-MHC pMHC CD8 T cells flow cytometry dasatinib antigen-specific TCR",
+   "sources": [
+    {
+     "citation": "Baylor College of Medicine, Advanced Technology Core Labs, MHC Tetramer Production Core. Suggested staining protocol.",
+     "link": "https://www.bcm.edu/research/research-services/advanced-technology-core-labs/mhc-tetramer-production/suggested-staining-protocol"
+    },
+    {
+     "citation": "Lissina A, Ladell K, Skowera A, et al. Protein kinase inhibitors substantially improve the physical detection of T-cells with peptide-MHC tetramers. J Immunol Methods. 2009 (DOI 10.1016/j.jim.2008.09.014).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3052435"
+    },
+    {
+     "citation": "Gonzalez-Nieto L, Domingues A, Ricciardi M, et al. Analysis of Simian Immunodeficiency Virus-specific CD8⁺ T-cells in rhesus macaques by peptide-MHC-I tetramer staining. J Vis Exp. 2016;(118):e54881.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226457"
+    },
+    {
+     "citation": "Davis MM, Altman JD, Newell EW. Interrogating the repertoire: broadening the scope of peptide–MHC multimer analysis. Nat Rev Immunol. 2011;11(8):551–558.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699324"
+    }
+   ],
+   "word_file": "uploads/tetramer-staining.docx",
+   "pptx_file": "uploads/tetramer-staining.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "In Vitro Transcription with T7 RNA Polymerase",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 4 h",
+   "summary": "Synthesize RNA from a linearized DNA template with T7 RNA polymerase, then remove template with DNase I and purify by LiCl, phenol-chloroform or spin column.",
+   "keywords": "in vitro transcription T7 RNA polymerase IVT run-off RNA DNase I LiCl precipitation linearized template HiScribe",
+   "sources": [
+    {
+     "citation": "New England Biolabs. HiScribe T7 High Yield RNA Synthesis Kit instruction manual (NEB #E2040S/L, version 8.0, August 2025).",
+     "link": "https://www.neb.com/en/-/media/nebus/files/manuals/manuale2040.pdf"
+    },
+    {
+     "citation": "New England Biolabs. Purification of IVT RNA (protocol).",
+     "link": "https://www.neb.com/en/protocols/purification-of-ivt-rna?pdf=true"
+    },
+    {
+     "citation": "Beckert B, Masquida B. Synthesis of RNA by in vitro transcription. Methods Mol Biol. 2011;703:29–41 (abstract consulted).",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/21125481/"
+    }
+   ],
+   "word_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.docx",
+   "pptx_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.pptx",
+   "staged_dir": "review/2026-12-07/"
   }
  ]
 }
