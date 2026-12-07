@@ -911,6 +911,92 @@
    "word_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.docx",
    "pptx_file": "uploads/in-vitro-transcription-with-t7-rna-polymerase.pptx",
    "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Prime Editing",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 5 days",
+   "summary": "Install point mutations, small insertions or deletions in human cells without double-strand breaks: design epegRNAs, deliver PEmax with nicking sgRNA and MLH1dn (PE5), and quantify edits by amplicon sequencing.",
+   "keywords": "prime editing PE2 PE3 PE5 PEmax epegRNA pegRNA MLH1dn HEK293T CRISPResso2 genome editing",
+   "sources": [
+    {
+     "citation": "Doman JL, Sousa AA, Randolph PB, Chen PJ, Liu DR. Designing and executing prime editing experiments in mammalian cells. Nat Protoc. 2022;17(11):2431–2468.",
+     "link": "https://doi.org/10.1038/s41596-022-00724-4"
+    },
+    {
+     "citation": "Anzalone AV, Randolph PB, Davis JR, et al. Search-and-replace genome editing without double-strand breaks or donor DNA. Nature. 2019;576(7785):149–157.",
+     "link": "https://doi.org/10.1038/s41586-019-1711-4"
+    },
+    {
+     "citation": "Chen PJ, Hussmann JA, Yan J, et al. Enhanced prime editing systems by manipulating cellular determinants of editing outcomes. Cell. 2021;184(22):5635–5652.",
+     "link": "https://doi.org/10.1016/j.cell.2021.09.018"
+    },
+    {
+     "citation": "Nelson JW, Randolph PB, Shen SP, et al. Engineered pegRNAs improve prime editing efficiency. Nat Biotechnol. 2022;40(3):402–410.",
+     "link": "https://doi.org/10.1038/s41587-021-01039-7"
+    }
+   ],
+   "word_file": "uploads/prime-editing.docx",
+   "pptx_file": "uploads/prime-editing.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Pulse-Chase Labeling",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 2 days",
+   "summary": "Label newly made proteins with [35S]methionine/cysteine, chase with excess cold amino acids, immunoprecipitate the target and read its decay by autoradiography to estimate half-life or processing.",
+   "keywords": "pulse-chase 35S methionine cysteine protein half-life immunoprecipitation autoradiography radiolabeling",
+   "sources": [
+    {
+     "citation": "Elgendy M. Assessment of modulation of protein stability using pulse-chase method. Bio-protocol. 2017;7(16):e2443.",
+     "link": "https://bio-protocol.org/e2443"
+    },
+    {
+     "citation": "Wong LY, Liang Q, Brulois K, Jung J. Pulse chase of suspension cells. Bio-protocol. 2014;4(13):e1170.",
+     "link": "https://bio-protocol.org/e1170"
+    },
+    {
+     "citation": "Soldà T, Olivari S, Molinari M. Analyzing folding and degradation of metabolically labelled polypeptides by conventional and diagonal sodium dodecyl sulfate-polyacrylamide gel electrophoresis. Biol Proced Online. 2005;7(1):136–143.",
+     "link": "https://doi.org/10.1251/bpo111"
+    }
+   ],
+   "word_file": "uploads/pulse-chase-labeling.docx",
+   "pptx_file": "uploads/pulse-chase-labeling.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Oil Red O Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 1.5 h",
+   "summary": "Stain and quantify neutral lipid droplets in fixed cultured adipocytes with Oil Red O, by microscopy or by isopropanol elution and absorbance at 510 nm.",
+   "keywords": "Oil Red O lipid droplets 3T3-L1 adipocytes adipogenesis neutral lipid isopropanol elution 510 nm",
+   "sources": [
+    {
+     "citation": "Kraus NA, Ehebauer F, Zapp B, Rudolphi B, Kraus BJ, Kraus D. Quantitative assessment of adipocyte differentiation in cell culture. Adipocyte. 2016;5(4):351–358.",
+     "link": "https://doi.org/10.1080/21623945.2016.1240137"
+    },
+    {
+     "citation": "Bridges Lab, University of Michigan School of Public Health. Oil red O stain for in vitro adipogenesis (laboratory protocol).",
+     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Oil_red_o_stain_for_in_vitro_adipogenesis"
+    },
+    {
+     "citation": "Sabio Rodriguez L. Lipid (Oil Red O) staining. protocols.io. 2023.",
+     "link": "https://doi.org/10.17504/protocols.io.5qpvo3n9bv4o/v1"
+    },
+    {
+     "citation": "Mehlem A, Hagberg CE, Muhl L, Eriksson U, Falkevall A. Imaging of neutral lipids by oil red O for analyzing the metabolic status in health and disease. Nat Protoc. 2013;8(6):1149–1154 (abstract consulted).",
+     "link": "https://doi.org/10.1038/nprot.2013.055"
+    }
+   ],
+   "word_file": "uploads/oil-red-o-staining.docx",
+   "pptx_file": "uploads/oil-red-o-staining.pptx",
+   "staged_dir": "review/2026-12-07/"
   }
  ]
 }
