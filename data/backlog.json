@@ -2314,19 +2314,19 @@
     {
       "title": "Bacterial Protein Overexpression Optimization",
       "category": "Microbiology",
-      "status": "pending",
+      "status": "staged",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Mouse Embryo Isolation",
       "category": "Model Organisms",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mouse"
     },
     {
       "title": "MLPA",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {

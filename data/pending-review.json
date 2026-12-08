@@ -93,6 +93,104 @@
       "word_file": "uploads/embryoid-body-formation.docx",
       "pptx_file": "uploads/embryoid-body-formation.pptx",
       "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Bacterial Protein Overexpression Optimization",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-08",
+      "duration": "About 3 days (screen, analysis, scale-up)",
+      "summary": "Small-scale screen of three temperatures and two IPTG doses in BL21(DE3) with total, soluble and insoluble fractions on SDS-PAGE, then 400 mL scale-up and troubleshooting.",
+      "keywords": "E. coli BL21(DE3) protein overexpression IPTG induction temperature solubility inclusion bodies SDS-PAGE T7 auto-induction optimization",
+      "sources": [
+        {
+          "citation": "Protocol: Small and large-scale recombinant protein expression. University of Nottingham (author not stated on the document).",
+          "link": "https://nottingham.ac.uk/%7Embzidk/Protocols/Recombinant%20Protein%20Expression.DOC"
+        },
+        {
+          "citation": "New England Biolabs. Protein expression using BL21(DE3) (C2527) protocol.",
+          "link": "https://www.neb.com/protocols/0001/01/01/protein-expression-using-bl21de3-c2527"
+        },
+        {
+          "citation": "Rosano GL, Ceccarelli EA. Recombinant protein expression in Escherichia coli: advances and challenges. Front Microbiol. 2014;5:172. doi:10.3389/fmicb.2014.00172.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4029002"
+        },
+        {
+          "citation": "Studier FW. Protein production by auto-induction in high density shaking cultures. Protein Expr Purif. 2005;41(1):207–234. doi:10.1016/j.pep.2005.01.016.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/15915565/"
+        },
+        {
+          "citation": "Small-scale expression of proteins in E. coli. Methods Enzymol. 2014;536:117–131. doi:10.1016/B978-0-12-420070-8.00011-8.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/24423272/"
+        }
+      ],
+      "word_file": "uploads/bacterial-protein-overexpression-optimization.docx",
+      "pptx_file": "uploads/bacterial-protein-overexpression-optimization.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Mouse Embryo Isolation",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-08",
+      "duration": "About 2 h per litter",
+      "summary": "Timed-mating dissection of mouse embryos (E6.5 to E14.5): uterus removal, decidua and membrane removal, somite staging, yolk sac genotyping, fixation and storage.",
+      "keywords": "mouse embryo dissection timed mating plug E0.5 decidua yolk sac somite staging genotyping fixation RNAlater",
+      "sources": [
+        {
+          "citation": "Garcia MD, Udan RS, Hadjantonakis A-K, Dickinson ME. Preparation of postimplantation mouse embryos for imaging. Cold Spring Harb Protoc. 2011;2011(4):pdb.prot5594. doi:10.1101/pdb.prot5594.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830062"
+        },
+        {
+          "citation": "Shea K, Geijsen N. Dissection of 6.5 dpc mouse embryos. J Vis Exp. 2007;(2):160. doi:10.3791/160.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2532933"
+        },
+        {
+          "citation": "Wellcome Sanger Institute. Standard operating procedure: embryo collection pre-E10.5 (Mouse Genetics Project).",
+          "link": "https://ftp.sanger.ac.uk/pub/resources/mouse/phenotyping/Documentation/Standard_Operating_Procedures_SOPS/Embryo%20Collection%20Pre_E10.5.pdf"
+        },
+        {
+          "citation": "Wellcome Sanger Institute. Standard operating procedure: embryo collection E14.5 (recessive lethality screen).",
+          "link": "https://ftp.sanger.ac.uk/pub/resources/mouse/phenotyping/Documentation/Standard_Operating_Procedures_SOPS/Embryo%20Collection%20E14.5.pdf"
+        },
+        {
+          "citation": "Nagy A, Gertsenstein M, Vintersten K, Behringer R. Manipulating the Mouse Embryo: A Laboratory Manual. 3rd ed. Cold Spring Harbor Laboratory Press; 2003 (published December 2002). ISBN 978-0-87969-591-0.",
+          "link": "https://betterread.com.au/book/manipulating-the-mouse-embryo-a-laboratory-manual-book-9780879695910.do"
+        }
+      ],
+      "word_file": "uploads/mouse-embryo-isolation.docx",
+      "pptx_file": "uploads/mouse-embryo-isolation.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "MLPA",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "About 2 days (16–20 h hybridization)",
+      "summary": "Multiplex ligation-dependent probe amplification for copy-number detection: denaturation, 16-20 h hybridization, ligation, PCR, capillary electrophoresis and Coffalyser.Net analysis.",
+      "keywords": "MLPA multiplex ligation-dependent probe amplification copy number deletion duplication SALSA probemix capillary electrophoresis Coffalyser",
+      "sources": [
+        {
+          "citation": "MRC Holland. MLPA general protocol, version MDP-v010 (released May 2025).",
+          "link": "https://support.mrcholland.com/downloads/files/mlpa-general-protocol"
+        },
+        {
+          "citation": "Schouten JP, McElgunn CJ, Waaijer R, Zwijnenburg D, Diepvens F, Pals G. Relative quantification of 40 nucleic acid sequences by multiplex ligation-dependent probe amplification. Nucleic Acids Res. 2002;30(12):e57. doi:10.1093/nar/gnf056.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC117299"
+        },
+        {
+          "citation": "Stuppia L, Antonucci I, Palka G, Gatta V. Use of the MLPA assay in the molecular diagnosis of gene copy number alterations in human genetic diseases. Int J Mol Sci. 2012;13(3):3245. doi:10.3390/ijms13033245.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3317712"
+        },
+        {
+          "citation": "MRC Holland. Getting started with Coffalyser.Net MLPA analysis software (Help Centre).",
+          "link": "https://support.mrcholland.com/kb/articles/3"
+        }
+      ],
+      "word_file": "uploads/mlpa.docx",
+      "pptx_file": "uploads/mlpa.pptx",
+      "staged_dir": "review/2026-12-08/"
     }
   ]
 }
