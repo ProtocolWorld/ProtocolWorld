@@ -1365,6 +1365,104 @@
    "word_file": "uploads/bacterial-rna-extraction.docx",
    "pptx_file": "uploads/bacterial-rna-extraction.pptx",
    "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Mouse Tissue Collection and Fixation",
+   "category": "Model Organisms",
+   "organism": "Mouse",
+   "date": "2026-12-08",
+   "duration": "About 3 h + fixation",
+   "summary": "Perfusion and immersion fixation of mouse organs: saline/4% PFA transcardiac perfusion, organ-specific trimming, post-fixation, sucrose cryoprotection, paraffin and snap-freeze branches.",
+   "keywords": "mouse tissue collection fixation perfusion paraformaldehyde PFA histology cryosection paraffin snap freeze",
+   "sources": [
+    {
+     "citation": "Wu J, Cai Y, Wu X, Ying Y, Tai Y, He M. Transcardiac perfusion of the mouse for brain tissue dissection and fixation. Bio-protocol. 2021;11(5):e3988. doi:10.21769/BioProtoc.3988.",
+     "link": "https://bio-protocol.org/e3988"
+    },
+    {
+     "citation": "Han T-U. Mouse tissue collection. protocols.io. 2024 (NIH/NHGRI; ASAP-000458). doi:10.17504/protocols.io.n2bvj3ejwlk5/v1.",
+     "link": "https://www.protocols.io/view/mouse-tissue-collection-c6kbzcsn.pdf"
+    },
+    {
+     "citation": "Queen's University University Animal Care Committee. SOP 7.15: Whole body perfusion for small rodents (mice), rev. 3. 2024.",
+     "link": "https://www.queensu.ca/animals-in-science/sites/aiswww/files/uploaded_files/policies/UACC/2026/UACC-SOP-7-15-WholeBodyPerfusionForSmallAnimals%28Mice%29-06-10-2024_0.pdf"
+    },
+    {
+     "citation": "UC San Diego Comparative Phenotyping Core, Histopathology. Preserving organs for histopathologic examination.",
+     "link": "https://grtc.ucsd.edu/_files/services/comparative-phenotyping/histopathology/cpc-organs.pdf"
+    },
+    {
+     "citation": "Yale University, Comparative Pathology Research Core. Fixation protocols.",
+     "link": "https://research.yale.edu/fixation-protocols"
+    },
+    {
+     "citation": "University at Buffalo Lab Animal Facilities. SOP 2.A.12, Whole body perfusion of small rodents, rev. 01. 2025.",
+     "link": "https://buffalo.edu/content/dam/www/research/pdf/laf/sop/2A12.pdf"
+    }
+   ],
+   "word_file": "uploads/mouse-tissue-collection-and-fixation.docx",
+   "pptx_file": "uploads/mouse-tissue-collection-and-fixation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Fragment Analysis by Capillary Electrophoresis",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 5 h + run",
+   "summary": "Sizing fluorescently labeled PCR fragments on ABI capillary analyzers: dilution, Hi-Di formamide and LIZ standard mix, denaturation, injection, GeneMapper analysis and troubleshooting.",
+   "keywords": "fragment analysis capillary electrophoresis GeneMapper LIZ size standard microsatellite Hi-Di formamide genotyping",
+   "sources": [
+    {
+     "citation": "Thermo Fisher Scientific (Applied Biosystems). DNA Fragment Analysis by Capillary Electrophoresis: User Guide, Pub. No. 4474504 Rev. B (hosted copy, University of Missouri Genomics Technology Core).",
+     "link": "https://mugenomicscore.missouri.edu/PDF/fragment-analysis-chemistry-guide.pdf"
+    },
+    {
+     "citation": "Cornell University Genomics Facility. Sanger Sequencing Handbook: Fragment Analysis (rev. May 2021).",
+     "link": "https://www.biotech.cornell.edu/sites/default/files/2022-03/Fragment_Analysis_Sanger_Handbook_0.pdf"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Fragment Analysis Support: Troubleshooting.",
+     "link": "https://www.thermofisher.com/mx/es/home/technical-resources/technical-reference-library/capillary-electrophoresis-applications-support-center/fragment-analysis-support/fragment-analysis-support-troubleshooting.html"
+    }
+   ],
+   "word_file": "uploads/fragment-analysis-by-capillary-electrophoresis.docx",
+   "pptx_file": "uploads/fragment-analysis-by-capillary-electrophoresis.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "NAD/NADH Measurement",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 1 day",
+   "summary": "Enzymatic cycling assay for NAD+ and NADH in cells and tissue: acid and base extraction, TCA removal, resazurin/diaphorase readout, standard curve, protein normalization, and kit/HPLC alternatives.",
+   "keywords": "NAD NADH measurement cycling assay resazurin diaphorase TCA extraction NAD+/NADH ratio",
+   "sources": [
+    {
+     "citation": "Kanamori KS, de Oliveira GC, Auxiliadora-Martins M, Schoon RA, Reid JM, Chini EN. Two different methods of quantification of oxidized nicotinamide adenine dinucleotide (NAD⁺) and reduced nicotinamide adenine dinucleotide (NADH) intracellular levels: enzymatic coupled cycling assay and ultra-performance liquid chromatography (UPLC)-mass spectrometry. Bio-protocol. 2018;8(14):e2937. doi:10.21769/BioProtoc.2937.",
+     "link": "https://bio-protocol.org/e2937"
+    },
+    {
+     "citation": "Abcam. NAD/NADH Colorimetric Assay Kit (ab282929) protocol book, version 2. 2023.",
+     "link": "https://content.abcam.com/content/dam/abcam/product/documents/282/ab282929/NAD-NADH-Colorimetric-Assay-protocol-book-v2-ab282929%20(website).pdf"
+    },
+    {
+     "citation": "Yoshino J, Imai S. Accurate measurement of nicotinamide adenine dinucleotide (NAD⁺) with high-performance liquid chromatography. Methods Mol Biol. 2013;1077:203–215. doi:10.1007/978-1-62703-637-5_14.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3935825"
+    },
+    {
+     "citation": "Yang Y, Sauve AA. Assays for determination of cellular and mitochondrial NAD⁺ and NADH content. Methods Mol Biol. 2021;2310:271–285. doi:10.1007/978-1-0716-1433-4_15.",
+     "link": "https://link.springer.com/protocol/10.1007/978-1-0716-1433-4_15"
+    },
+    {
+     "citation": "Li W, Sauve AA. NAD⁺ content and its role in mitochondria. Methods Mol Biol. 2015;1241:39–48. doi:10.1007/978-1-4939-1875-1_4.",
+     "link": "https://link.springer.com/protocol/10.1007/978-1-4939-1875-1_4"
+    }
+   ],
+   "word_file": "uploads/nad-nadh-measurement.docx",
+   "pptx_file": "uploads/nad-nadh-measurement.pptx",
+   "staged_dir": "review/2026-12-08/"
   }
  ]
 }

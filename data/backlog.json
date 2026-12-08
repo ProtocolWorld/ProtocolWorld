@@ -2260,19 +2260,19 @@
   {
    "title": "Mouse Tissue Collection and Fixation",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mouse"
   },
   {
    "title": "Fragment Analysis by Capillary Electrophoresis",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "NAD/NADH Measurement",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
