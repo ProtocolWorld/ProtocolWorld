@@ -1279,6 +1279,92 @@
    "word_file": "uploads/proximity-labeling-with-turboid.docx",
    "pptx_file": "uploads/proximity-labeling-with-turboid.pptx",
    "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Alizarin Red Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-07",
+   "duration": "About 4 hours (after 2–3 weeks of culture)",
+   "summary": "Alizarin Red S staining of calcium deposits in osteogenic cultures: formaldehyde fixation, pH 4.1–4.3 dye, washes, imaging and optional acetic acid extraction with 405 nm quantification.",
+   "keywords": "alizarin red S staining mineralization calcium osteogenic differentiation osteoblast MSC quantification",
+   "sources": [
+    {
+     "citation": "Lee K, Kwon M, Jeong D. In vitro biomineralization assay. Bio-protocol. 2014;4(3):e1036.",
+     "link": "https://bio-protocol.org/pdf/bio-protocol1036.pdf"
+    },
+    {
+     "citation": "ScienCell Research Laboratories. Alizarin Red S Staining Quantification Assay (ARed-Q), Catalog #8678: product protocol.",
+     "link": "https://sciencellonline.com/PS/8678.pdf"
+    },
+    {
+     "citation": "Wang YH, Liu Y, Maye P, Rowe DW. Examination of mineralized nodule formation in living osteoblastic cultures using fluorescent dyes. Biotechnol Prog. 2006;22(6):1697–1701. doi:10.1021/bp060274b.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2538552"
+    },
+    {
+     "citation": "Krause U, Seckinger A, Gregory CA. Assays of osteogenic differentiation by cultured human mesenchymal stem cells. Methods Mol Biol. 2011;698:215–230. doi:10.1007/978-1-60761-999-4_17.",
+     "link": "https://rd.springer.com/protocol/10.1007/978-1-60761-999-4_17"
+    }
+   ],
+   "word_file": "uploads/alizarin-red-staining.docx",
+   "pptx_file": "uploads/alizarin-red-staining.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "iPSC Culture and Passaging",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-07",
+   "duration": "About 1 hour per passage",
+   "summary": "Feeder-free human iPSC maintenance on Matrigel or vitronectin in Essential 8, with gentle EDTA clump passaging, optional single-cell passaging with Y-27632, feeding and quality control.",
+   "keywords": "iPSC culture passaging Essential 8 Matrigel EDTA Y-27632 ROCK inhibitor pluripotent stem cells TrypLE",
+   "sources": [
+    {
+     "citation": "Beers J, Gulbranson DR, George N, et al. Passaging and colony expansion of human pluripotent stem cells by enzyme-free dissociation in chemically defined culture conditions. Nat Protoc. 2012;7(11):2029–2040. doi:10.1038/nprot.2012.130.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3571618"
+    },
+    {
+     "citation": "Takahashi K, Okubo C, Nakamura M, et al. A stress-reduced passaging technique improves the viability of human pluripotent cells. Cell Rep Methods. 2022;2(2):100155. doi:10.1016/j.crmeth.2021.100155.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9017214"
+    },
+    {
+     "citation": "Thomson Lab, Morgridge Institute for Research. Pluripotent stem cell culture: EDTA passaging (research protocol).",
+     "link": "https://morgridge.org/research/labs/thomson/research-protocols/pluripotent-stem-cell-culture/"
+    }
+   ],
+   "word_file": "uploads/ipsc-culture-and-passaging.docx",
+   "pptx_file": "uploads/ipsc-culture-and-passaging.pptx",
+   "staged_dir": "review/2026-12-07/"
+  },
+  {
+   "title": "Bacterial RNA Extraction",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-07",
+   "duration": "About 1 day",
+   "summary": "Total RNA from E. coli and other bacteria: phenol–ethanol stop, hot SDS lysis, hot acid phenol:chloroform extraction, isopropanol precipitation, DNase I treatment and quality control.",
+   "keywords": "bacterial RNA extraction E. coli hot phenol acid phenol chloroform DNase RIN RNA-seq RT-qPCR",
+   "sources": [
+    {
+     "citation": "Hot SDS/Phenol RNA Prep: E. coli RNA purification protocol. Davidson College, GCAT protocols.",
+     "link": "https://bio.davidson.edu/gcat/protocols/ecoli/RNApurification.pdf"
+    },
+    {
+     "citation": "Pawlowski A. Extraction of total RNA from E. coli cells. protocols.io. 2020. doi:10.17504/protocols.io.gtnbwme.",
+     "link": "https://www.protocols.io/view/extraction-of-total-rna-from-e-coli-cells-gtnbwme.pdf"
+    },
+    {
+     "citation": "Bergholz T, Guariglia V, Cohn A. RNA extraction using TriReagent (SOP 8.8.11, v03). Cornell University Food Safety Laboratory; 2020.",
+     "link": "https://confluence.cornell.edu/download/attachments/146903797/RNAextTriReagentUPDATED%20BY%20VG.pdf?api=v2"
+    },
+    {
+     "citation": "Heera R, Sivachandran P, Chinni SV, et al. Efficient extraction of small and large RNAs in bacteria for excellent total RNA sequencing and comprehensive transcriptome analysis. BMC Res Notes. 2015;8:754. doi:10.1186/s13104-015-1726-3.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4673735"
+    }
+   ],
+   "word_file": "uploads/bacterial-rna-extraction.docx",
+   "pptx_file": "uploads/bacterial-rna-extraction.pptx",
+   "staged_dir": "review/2026-12-07/"
   }
  ]
 }
