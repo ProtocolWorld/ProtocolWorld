@@ -2386,19 +2386,19 @@
     {
       "title": "Copy Number Variation by Array CGH",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Glucose Uptake Assay",
       "category": "Biochemistry",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Liver Immune Cell Isolation",
       "category": "Immunology",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {

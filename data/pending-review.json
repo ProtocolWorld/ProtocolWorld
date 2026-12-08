@@ -497,6 +497,88 @@
       "word_file": "uploads/xenopus-oocyte-isolation.docx",
       "pptx_file": "uploads/xenopus-oocyte-isolation.pptx",
       "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Copy Number Variation by Array CGH",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "About 3 days (40 h hybridization)",
+      "summary": "Two-color Agilent oligonucleotide array CGH on human genomic DNA: Alu I/Rsa I digestion, Cy3/Cy5 random-primer labeling, Cot-1 blocking, 40 h hybridization at 65 °C, scanning and log₂ ratio copy-number calling.",
+      "keywords": "array CGH copy number variation Agilent Cy3 Cy5 Cot-1 hybridization oligonucleotide microarray genomic DNA deletion duplication",
+      "sources": [
+        {
+          "citation": "Redon R, Fitzgerald T, Carter NP. Comparative genomic hybridization: DNA labeling, hybridization and detection. Methods Mol Biol. 2009;529:267–278. doi:10.1007/978-1-59745-538-1_17.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2867219"
+        },
+        {
+          "citation": "Kim YH, Pollack JR. Comparative genomic hybridization on spotted oligonucleotide microarrays. Methods Mol Biol. 2009;556:21–32. doi:10.1007/978-1-60327-192-9_3.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209297"
+        },
+        {
+          "citation": "Agilent Technologies. Agilent Oligonucleotide Array-Based CGH for Genomic DNA Analysis, Enzymatic Labeling for Blood, Cells or Tissues, version 6.1 (part G4410-90010), August 2009 (copy hosted by chem-agilent.com).",
+          "link": "https://www.chem-agilent.com/pdf/G4410-90010v6_1_CGH_Enzymatic_Protocol.pdf"
+        }
+      ],
+      "word_file": "uploads/copy-number-variation-by-array-cgh.docx",
+      "pptx_file": "uploads/copy-number-variation-by-array-cgh.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Glucose Uptake Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "About 3 h (+ overnight seeding)",
+      "summary": "2-NBDG glucose uptake in adherent mammalian cells by flow cytometry, with cytochalasin B, phloretin and 2-deoxyglucose controls and an orthogonal 2DG6P luminescence check.",
+      "keywords": "glucose uptake 2-NBDG flow cytometry cytochalasin B phloretin 2-deoxyglucose 2DG6P GLUT transport assay",
+      "sources": [
+        {
+          "citation": "Dong S, Alahari S. FACS-based glucose uptake assay of mouse embryonic fibroblasts and breast cancer cells using 2-NBDG probe. Bio-protocol. 2018;8(8):e2816. doi:10.21769/BioProtoc.2816.",
+          "link": "https://bio-protocol.org/e2816"
+        },
+        {
+          "citation": "Abcam. 2-NBDG Glucose Uptake Assay Kit (ab287845), protocol book v3c.",
+          "link": "https://content.abcam.com/content/dam/abcam/product/documents/287/ab287845/2-NBDG-Glucose-Uptake-Assay-protocol-book-v3c-ab287845%20(website).pdf"
+        },
+        {
+          "citation": "Sinclair LV, Barthelemy C, Cantrell DA. Single cell glucose uptake assays: a cautionary tale. Immunometabolism. 2020;2(4):e200029. doi:10.20900/immunometab20200029.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7116014/"
+        },
+        {
+          "citation": "Promega Corporation. Comparison of glucose uptake assay methods (Promega Notes).",
+          "link": "https://promega.com/resources/pubhub/comparison-of-glucose-uptake-assay-methods"
+        }
+      ],
+      "word_file": "uploads/glucose-uptake-assay.docx",
+      "pptx_file": "uploads/glucose-uptake-assay.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Liver Immune Cell Isolation",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-08",
+      "duration": "About 2–2.5 h",
+      "summary": "Mouse liver perfusion, mechanical or collagenase/DNase dissociation, low-speed hepatocyte removal, 35–42% Percoll gradient and RBC lysis to recover viable intrahepatic leukocytes.",
+      "keywords": "mouse liver intrahepatic lymphocytes NK NKT Kupffer Percoll collagenase perfusion flow cytometry immune cell isolation",
+      "sources": [
+        {
+          "citation": "Blom KG, Qazi MR, Noronha Matos JB, Nelson BD, DePierre JW, Abedi-Valugerdi M. Isolation of murine intrahepatic immune cells employing a modified procedure for mechanical disruption and functional characterization of the B, T and natural killer T cells obtained. Clin Exp Immunol. 2009;155(2):320–329. doi:10.1111/j.1365-2249.2008.03815.x.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675264"
+        },
+        {
+          "citation": "Prosser A, Dart S, Larma-Cornwall I, Lucas M. Flow cytometric characterization of tissue-resident lymphocytes after murine liver and heart transplantation. STAR Protoc. 2021;2(4):100810. doi:10.1016/j.xpro.2021.100810.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449134"
+        },
+        {
+          "citation": "Kucykowicz S, Amin OE, Burton AR, et al. Isolation of human intrahepatic leukocytes for phenotypic and functional characterization by flow cytometry. STAR Protoc. 2022;3(3):101356. doi:10.1016/j.xpro.2022.101356.",
+          "link": "https://discovery.ucl.ac.uk/10148355/1/1-s2.0-S2666166722002362-main.pdf"
+        }
+      ],
+      "word_file": "uploads/liver-immune-cell-isolation.docx",
+      "pptx_file": "uploads/liver-immune-cell-isolation.pptx",
+      "staged_dir": "review/2026-12-08/"
     }
   ]
 }
