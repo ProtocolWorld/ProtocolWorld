@@ -1990,307 +1990,307 @@
     {
       "title": "Endogenous Tagging with HDR Donors",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Phosphoprotein Enrichment",
       "category": "Protein Analysis",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "BrdU Incorporation and Detection",
       "category": "Imaging & Microscopy",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Primary Neuron Culture",
       "category": "Cell Culture",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Bacterial Two-Hybrid Assay",
       "category": "Microbiology",
-      "status": "staged",
+      "status": "done",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Zebrafish Embryo Microinjection",
       "category": "Model Organisms",
-      "status": "staged",
+      "status": "done",
       "organism": "Zebrafish"
     },
     {
       "title": "Microarray Hybridization",
       "category": "Genomics & Sequencing",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "In Vitro Splicing Assay",
       "category": "Biochemistry",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Mouse Immunization",
       "category": "Immunology",
-      "status": "staged",
+      "status": "done",
       "organism": "Mouse"
     },
     {
       "title": "5' RACE",
       "category": "Molecular Biology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Auxin-Inducible Degron Tagging",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Phos-Tag Gel Electrophoresis",
       "category": "Protein Analysis",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Cell Cycle Staining with Propidium Iodide",
       "category": "Imaging & Microscopy",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Primary Hepatocyte Isolation",
       "category": "Cell Culture",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Reporter Gene Assays in Bacteria",
       "category": "Microbiology",
-      "status": "staged",
+      "status": "done",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Zebrafish Whole-Mount In Situ Hybridization",
       "category": "Model Organisms",
-      "status": "staged",
+      "status": "done",
       "organism": "Zebrafish"
     },
     {
       "title": "SNP Genotyping by TaqMan",
       "category": "Genomics & Sequencing",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Mitochondrial Isolation",
       "category": "Biochemistry",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Adjuvant Preparation and Immunization",
       "category": "Immunology",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "3' RACE",
       "category": "Molecular Biology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Base Editing",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Cycloheximide Chase Protein Stability Assay",
       "category": "Protein Analysis",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Beta-Galactosidase Senescence Staining",
       "category": "Imaging & Microscopy",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Mouse Embryonic Fibroblast (MEF) Isolation",
       "category": "Cell Culture",
-      "status": "staged",
+      "status": "done",
       "organism": "Mouse"
     },
     {
       "title": "Beta-Galactosidase Assay (Miller Assay)",
       "category": "Microbiology",
-      "status": "staged",
+      "status": "done",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Zebrafish Larval Imaging",
       "category": "Model Organisms",
-      "status": "staged",
+      "status": "done",
       "organism": "Zebrafish"
     },
     {
       "title": "KASP Genotyping",
       "category": "Genomics & Sequencing",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Mitochondrial Respiration Measurement (Seahorse)",
       "category": "Biochemistry",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Tetramer Staining",
       "category": "Immunology",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "In Vitro Transcription with T7 RNA Polymerase",
       "category": "Molecular Biology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Prime Editing",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Pulse-Chase Labeling",
       "category": "Protein Analysis",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Oil Red O Staining",
       "category": "Imaging & Microscopy",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Embryonic Stem Cell Culture",
       "category": "Cell Culture",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Quorum Sensing Bioassay",
       "category": "Microbiology",
-      "status": "staged",
+      "status": "done",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Mouse Tail DNA Genotyping",
       "category": "Model Organisms",
-      "status": "staged",
+      "status": "done",
       "organism": "Mouse"
     },
     {
       "title": "High-Resolution Melt Analysis",
       "category": "Genomics & Sequencing",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "ATP Quantification",
       "category": "Biochemistry",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Intravital Immune Cell Tracking Basics",
       "category": "Immunology",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Primer Extension Assay",
       "category": "Molecular Biology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "CRISPR Interference (CRISPRi)",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Proximity Labeling with TurboID",
       "category": "Protein Analysis",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Alizarin Red Staining",
       "category": "Imaging & Microscopy",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "iPSC Culture and Passaging",
       "category": "Cell Culture",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Bacterial RNA Extraction",
       "category": "Microbiology",
-      "status": "staged",
+      "status": "done",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Mouse Tissue Collection and Fixation",
       "category": "Model Organisms",
-      "status": "staged",
+      "status": "done",
       "organism": "Mouse"
     },
     {
       "title": "Fragment Analysis by Capillary Electrophoresis",
       "category": "Genomics & Sequencing",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "NAD/NADH Measurement",
       "category": "Biochemistry",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "Lymph Node Processing for Flow Cytometry",
       "category": "Immunology",
-      "status": "staged",
+      "status": "done",
       "organism": "Mammalian Cells"
     },
     {
       "title": "RNase Protection Assay",
       "category": "Molecular Biology",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
       "title": "CRISPR Activation (CRISPRa)",
       "category": "Cloning & CRISPR",
-      "status": "staged",
+      "status": "done",
       "organism": "General Lab Methods"
     },
     {
