@@ -1,3 +1,98 @@
 {
-  "pending": []
+  "pending": [
+    {
+      "title": "BioID Sample Preparation",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "About 2 days",
+      "summary": "Urea-based BioID sample preparation: biotin labeling, lysis, sonication, streptavidin capture, stringent washes, western QC and on-bead preparation for mass spectrometry.",
+      "keywords": "BioID proximity labeling biotin streptavidin urea lysis on-bead digestion mass spectrometry proteomics",
+      "sources": [
+        {
+          "citation": "Sears RM, May DG, Roux KJ. BioID as a tool for protein-proximity labeling in living cells. Methods Mol Biol. 2019;2012:299–313. doi:10.1007/978-1-4939-9546-2_15.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583792"
+        },
+        {
+          "citation": "May DG, Roux KJ. BioID: a method to generate a history of protein associations. Methods Mol Biol. 2019;2008:83–95. doi:10.1007/978-1-4939-9537-0_7.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6588160"
+        },
+        {
+          "citation": "Roux KJ, Kim DI, Burke B, May DG. BioID pull-down to identify candidate proteins. Curr Protoc Protein Sci. 2018;91:19.23.1–19.23.15 (protocol PDF hosted by Université de Sherbrooke).",
+          "link": "https://www.usherbrooke.ca/dep-immunologie-biologie-cellulaire/fileadmin/sites/dep-immunologie-biologie-cellulaire/images/plateforme/LCMS/protocoles/Protocol_BioID_2021.pdf"
+        },
+        {
+          "citation": "Firat-Karalar EN, Stearns T. Probing mammalian centrosome structure using BioID proximity-dependent biotinylation. Methods Cell Biol. 2015;129:153–170. doi:10.1016/bs.mcb.2015.03.016.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720124"
+        }
+      ],
+      "word_file": "uploads/bioid-sample-preparation.docx",
+      "pptx_file": "uploads/bioid-sample-preparation.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Live/Dead Cell Staining",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "1–2 hours",
+      "summary": "Calcein AM / ethidium homodimer-1 live-dead staining for microscopy, flow cytometry, and spheroids, with a fixable viability dye alternative, controls, and troubleshooting.",
+      "keywords": "live dead viability calcein AM ethidium homodimer fixable viability dye flow cytometry spheroid",
+      "sources": [
+        {
+          "citation": "Thermo Fisher Scientific. Cell viability assays for neural stem cells (LIVE/DEAD Viability/Cytotoxicity Kit, L3224, protocol page).",
+          "link": "https://www.thermofisher.com/us/en/home/references/protocols/neurobiology/neurobiology-protocols/cell-viability-assays-for-neural-stem-cells.html"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. LIVE/DEAD Viability/Cytotoxicity Kit for mammalian cells (protocol page).",
+          "link": "https://commerce.thermofisher.com/tw/en/home/references/protocols/cell-and-tissue-analysis/protocols/live-dead-viability-cytotoxicity-kit-for-mammalian-cells.html"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Viability staining for flow cytometry using fixable viability dyes (protocol page).",
+          "link": "https://www.thermofisher.com/sg/en/home/references/protocols/cell-and-tissue-analysis/protocols/viability-staining-flow-cytometry.html"
+        },
+        {
+          "citation": "Mullen P. 3D cell viability assay using calcein AM, propidium iodide and Hoechst 33342. SASoM/METHOD/095, version 3. University of St Andrews School of Medicine; 2020.",
+          "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-095-3D-Cell-Viability-Assay-using-Calcein-AM-PI-and-Hoescht-33342.pdf"
+        }
+      ],
+      "word_file": "uploads/live-dead-cell-staining.docx",
+      "pptx_file": "uploads/live-dead-cell-staining.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Embryoid Body Formation",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-08",
+      "duration": "3–4 days",
+      "summary": "Embryoid body formation from human pluripotent stem cells (and mouse ESCs) by self-aggregation, hanging drop, or AggreWell microwells, with ROCK inhibitor use, feeding, and troubleshooting.",
+      "keywords": "embryoid body hPSC AggreWell hanging drop ROCK inhibitor Y-27632 pluripotent differentiation",
+      "sources": [
+        {
+          "citation": "Lin Y, Chen G. Embryoid body formation from human pluripotent stem cells in chemically defined E8 media. StemBook. 2014.",
+          "link": "https://www.stembook.org/protocols/embryoid-body-formation-from-human-pluripotent-stem-cells-in-chemically-defined-e8-media/"
+        },
+        {
+          "citation": "Stover AE, Schwartz PH. The generation of embryoid bodies from feeder-based or feeder-free human pluripotent stem cell cultures. Methods Mol Biol. 2011;767:391–398. doi:10.1007/978-1-61779-201-4_28.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3695818"
+        },
+        {
+          "citation": "Cold Spring Harbor Protocols. Differentiating mouse embryonic stem cells into embryoid bodies in AggreWell plates. Cold Spring Harb Protoc. 2017;2017(6):pdb.prot094169 (Manipulating the Mouse Embryo collection).",
+          "link": "https://cshprotocols.cshlp.org/content/2017/6/pdb.prot094169.full"
+        },
+        {
+          "citation": "Behringer R, Gertsenstein M, Nagy KV, Nagy A. Differentiating mouse embryonic stem cells into embryoid bodies by hanging-drop cultures. Cold Spring Harb Protoc. 2016;2016(12):1073–1076. doi:10.1101/pdb.prot092429.",
+          "link": "https://mdanderson.elsevierpure.com/en/publications/differentiating-mouse-embryonic-stem-cells-into-embryoid-bodies-b"
+        },
+        {
+          "citation": "STEMCELL Technologies. AggreWell plates for drug discovery and regenerative medicine applications. White paper 29493, version 1.0.1; 2012.",
+          "link": "https://www.stemcell.com/media/files/whitepaper/WP29493-Aggrewell_Plates_Drug_Discovery_Regenerative_Medicine_Applications.pdf"
+        }
+      ],
+      "word_file": "uploads/embryoid-body-formation.docx",
+      "pptx_file": "uploads/embryoid-body-formation.pptx",
+      "staged_dir": "review/2026-12-08/"
+    }
+  ]
 }
