@@ -399,6 +399,104 @@
       "word_file": "uploads/calcium-imaging.docx",
       "pptx_file": "uploads/calcium-imaging.pptx",
       "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "3D Spheroid Culture",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-08",
+      "duration": "About 1 h setup, then 4–8 days of culture",
+      "summary": "Forming one uniform spheroid per well from adherent mammalian cells in ultra-low attachment round-bottom 96-well plates: seeding density, centrifugation, half-medium changes, imaging, ATP viability readout and troubleshooting.",
+      "keywords": "3D spheroid culture ultra-low attachment ULA 96-well round-bottom Matrigel Y-27632 tumor spheroid viability CellTiter-Glo 3D",
+      "sources": [
+        {
+          "citation": "Corning Incorporated. Application Note CLS-AN-308: Formation and analysis of 3D spheroids in Corning spheroid microplates.",
+          "link": "https://www.corning.com/catalog/cls/documents/protocols/CLS-AN-308.pdf"
+        },
+        {
+          "citation": "abm Inc. 3D Spheroid Culture Protocol, version 1.0 (May 2026).",
+          "link": "https://www.abmgood.com/uploads/document/abm_3D_Spheroid_Culture_Protocol_Final.pdf"
+        },
+        {
+          "citation": "Vinci M, Gowan S, Boxall F, et al. Advances in establishment and analysis of three-dimensional tumor spheroid-based functional assays for target validation and drug evaluation. BMC Biol. 2012;10:29. doi:10.1186/1741-7007-10-29.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3349530"
+        },
+        {
+          "citation": "Friedrich J, Seidel C, Ebner R, Kunz-Schughart LA. Spheroid-based drug screen: considerations and practical approach. Nat Protoc. 2009;4:309–324. doi:10.1038/nprot.2008.226.",
+          "link": "https://www.doi.org/10.1038/nprot.2008.226"
+        }
+      ],
+      "word_file": "uploads/3d-spheroid-culture.docx",
+      "pptx_file": "uploads/3d-spheroid-culture.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Gut Microbiome DNA Extraction from Stool",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-08",
+      "duration": "About 4 h for 12 samples",
+      "summary": "Bead-beating, guanidine/sarcosine lysis and phenol–chloroform extraction of microbial DNA from stool aliquots, with sample handling, controls, quantification and QC thresholds for 16S or shotgun sequencing.",
+      "keywords": "stool DNA extraction gut microbiome bead beating guanidine thiocyanate phenol chloroform fecal metagenomics 16S mock community",
+      "sources": [
+        {
+          "citation": "Costea PI, Zeller G, Sunagawa S, et al. Towards standards for human fecal sample processing in metagenomic studies. Nat Biotechnol. 2017;35:1069–1076. doi:10.1038/nbt.3960.",
+          "link": "https://www.doi.org/10.1038/nbt.3960"
+        },
+        {
+          "citation": "Wagner Mackenzie B, Waite DW, Taylor MW. Evaluating variation in human gut microbiota profiles due to DNA extraction method and inter-subject differences. Front Microbiol. 2015;6:130. doi:10.3389/fmicb.2015.00130.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4332372"
+        },
+        {
+          "citation": "Santiago A, Panda S, Mengels G, et al. Processing faecal samples: a step forward for standards in microbial community analysis. BMC Microbiol. 2014;14:112. doi:10.1186/1471-2180-14-112.",
+          "link": "https://link.springer.com/article/10.1186/1471-2180-14-112"
+        },
+        {
+          "citation": "Isokääntä H, Tomnikov N, Vanhatalo S, et al. High-throughput DNA extraction strategy for fecal microbiome studies. Microbiol Spectr. 2024;12(6):e02932-23. doi:10.1128/spectrum.02932-23.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237708/"
+        },
+        {
+          "citation": "Yang F, Sun J, Luo H, et al. Assessment of fecal DNA extraction protocols for metagenomic studies. GigaScience. 2020;9(7):giaa071. doi:10.1093/gigascience/giaa071.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7355182"
+        }
+      ],
+      "word_file": "uploads/gut-microbiome-dna-extraction-from-stool.docx",
+      "pptx_file": "uploads/gut-microbiome-dna-extraction-from-stool.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Xenopus Oocyte Isolation",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-08",
+      "duration": "About 6–8 h, plus recovery",
+      "summary": "Surgical ovary removal, collagenase digestion in Ca²⁺-free OR-2, defolliculation, stage V–VI selection, ND96 storage and vegetal-pole mRNA injection of Xenopus laevis oocytes.",
+      "keywords": "Xenopus laevis oocyte isolation collagenase OR-2 ND96 defolliculation stage VI microinjection mRNA",
+      "sources": [
+        {
+          "citation": "Miyamoto K, Simpson D, Gurdon JB. Manipulation and in vitro maturation of Xenopus laevis oocytes, followed by intracytoplasmic sperm injection, to study embryonic development. J Vis Exp. 2015;(96):52496. doi:10.3791/52496.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4354630"
+        },
+        {
+          "citation": "Maldifassi MC, Wongsamitkul N, Baur R, Sigel E. Xenopus oocytes: optimized methods for microinjection, removal of follicular cell layers, and fast solution changes in electrophysiological experiments. J Vis Exp. 2016;(118):55034. doi:10.3791/55034.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408650/"
+        },
+        {
+          "citation": "Bianchi L, Driscoll M. Heterologous expression of C. elegans ion channels in Xenopus oocytes. WormBook. 2006.",
+          "link": "https://www.ncbi.nlm.nih.gov/books/NBK19789/"
+        },
+        {
+          "citation": "Tournaire C. Préparation des ovocytes, injection d'ARN et mesure de perméabilité osmotique (laboratory procedure MO_OVOCYTES_AQUA, version 2). Montpellier (INRA intranet); 19 December 2017.",
+          "link": "https://www1.montpellier.inra.fr/wp-inra/intranetbpmp/wp-content/uploads/sites/13/2018/08/MO_OVOCYTES_aquav2.pdf"
+        },
+        {
+          "citation": "Sive HL, Grainger RM, Harland RM. Isolation of Xenopus oocytes. Cold Spring Harb Protoc. 2010 (adapted from Early Development of Xenopus laevis: A Laboratory Manual, CSHL Press, 2000).",
+          "link": "https://cshprotocols.cshlp.org/content/2010/12/pdb.prot5534.short"
+        }
+      ],
+      "word_file": "uploads/xenopus-oocyte-isolation.docx",
+      "pptx_file": "uploads/xenopus-oocyte-isolation.pptx",
+      "staged_dir": "review/2026-12-08/"
     }
   ]
 }

@@ -2368,19 +2368,19 @@
     {
       "title": "3D Spheroid Culture",
       "category": "Cell Culture",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Gut Microbiome DNA Extraction from Stool",
       "category": "Microbiology",
-      "status": "pending",
+      "status": "staged",
       "organism": "E. coli & Bacteria"
     },
     {
       "title": "Xenopus Oocyte Isolation",
       "category": "Model Organisms",
-      "status": "pending",
+      "status": "staged",
       "organism": "Other Organisms"
     },
     {
