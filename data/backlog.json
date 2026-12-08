@@ -2332,19 +2332,19 @@
     {
       "title": "Reactive Oxygen Species (ROS) Measurement",
       "category": "Biochemistry",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Lung Tissue Digestion for Flow Cytometry",
       "category": "Immunology",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Copy Number Determination by qPCR",
       "category": "Molecular Biology",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
