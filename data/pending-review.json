@@ -579,6 +579,100 @@
       "word_file": "uploads/liver-immune-cell-isolation.docx",
       "pptx_file": "uploads/liver-immune-cell-isolation.pptx",
       "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Sanger Sequencing Sample Preparation",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "About 2–3 h hands-on (plus 1–2 business days at the facility)",
+      "summary": "Template and primer preparation for a Sanger sequencing facility: gel check, ExoSAP or column cleanup, fluorometric quantification, 18 µL submission mix (25 pmol primer), plus optional in-house BigDye cycle sequencing.",
+      "keywords": "Sanger sequencing sample preparation PCR cleanup ExoSAP-IT primer template quantification BigDye capillary electrophoresis submission",
+      "sources": [
+        {
+          "citation": "Cornell University Genomics Facility. Full Service Sanger Handbook. Cornell University Institute of Biotechnology; 2024.",
+          "link": "https://www.biotech.cornell.edu/sites/default/files/2024-01/Full_service_Sanger_Handbook.pdf"
+        },
+        {
+          "citation": "Cornell University Biotechnology Resource Center. PCR product purification and Sanger sequencing submission (standard operating procedure). 2019.",
+          "link": "https://confluence.cornell.edu/download/attachments/146903797/PCR%20Product%20Purification%20and%20Sanger%20Sequencing%20Submission_10112019.pdf?api=v2"
+        },
+        {
+          "citation": "Ristaino Lab, North Carolina State University. ExoSAP-IT PCR clean-up protocol (Thermo Fisher ExoSAP-IT, cat. no. 78201).",
+          "link": "https://ristainolab.cals.ncsu.edu/files/2025/03/ExoSAP-IT-PCR-clean-up-protocol.pdf"
+        },
+        {
+          "citation": "Griffith University DNA Sequencing Facility (GUDSF). GUDSF Sequencing Protocol, version 1.0. 2009.",
+          "link": "https://www.griffith.edu.au/__data/assets/pdf_file/0030/268356/GUDSF-Sequencing-Protocol-250509.pdf"
+        },
+        {
+          "citation": "University of Guelph Advanced Analysis Centre, Genomics Facility. DNA sequencing protocol (BigDye Terminator v3.1 cycle sequencing and cleanup).",
+          "link": "https://www.uoguelph.ca/aac/system/files/Genomics%20Facility%20DNA%20Sequencing%20Protocol.pdf"
+        }
+      ],
+      "word_file": "uploads/sanger-sequencing-sample-preparation.docx",
+      "pptx_file": "uploads/sanger-sequencing-sample-preparation.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Pooled CRISPR Screen Lentiviral Transduction",
+      "category": "Cloning & CRISPR",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-08",
+      "duration": "About 3–4 weeks (virus titration to final harvest)",
+      "summary": "Pooled sgRNA library lentiviral transduction at MOI 0.3–0.4 with 200–500× coverage: kill curve, virus titration, polybrene, puromycin selection, T0 and passage harvests, and gDNA extraction.",
+      "keywords": "pooled CRISPR screen lentivirus library transduction MOI coverage polybrene puromycin TKOv3 GeCKO T0 genomic DNA",
+      "sources": [
+        {
+          "citation": "Joung J, Konermann S, Gootenberg JS, et al. Genome-scale CRISPR-Cas9 knockout and transcriptional activation screening. Nat Protoc. 2017;12(4):828–863. doi:10.1038/nprot.2017.016.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5526071"
+        },
+        {
+          "citation": "Yau EH, Rana TM. Next-generation sequencing of genome-wide CRISPR screens. Methods Mol Biol. 2018;1712:203–216. doi:10.1007/978-1-4939-7514-3_13.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089254"
+        },
+        {
+          "citation": "Mathiowetz AJ, Roberts MA, Morgens DW, Olzmann JA, Li Z. Protocol for performing pooled CRISPR-Cas9 loss-of-function screens. STAR Protoc. 2023;4(2):102201. doi:10.1016/j.xpro.2023.102201.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068611"
+        },
+        {
+          "citation": "Moffat Lab. Pooled CRISPR screen protocol, version 2 (TKOv3 library). Hosted by Addgene.",
+          "link": "https://media.addgene.org/cms/filer_public/d0/56/d056f5b4-1016-4dfe-b7e7-9d7fa0c812df/moffat_lab_crispr_screen_protocol_v2.pdf"
+        }
+      ],
+      "word_file": "uploads/pooled-crispr-screen-lentiviral-transduction.docx",
+      "pptx_file": "uploads/pooled-crispr-screen-lentiviral-transduction.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Cross-Linking Mass Spectrometry Sample Preparation",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "About 2–3 days (plus instrument time)",
+      "summary": "DSSO and BS3 cross-linking of protein complexes or lysates: amine-free buffer, titration, quench, urea/TCEP/CAA, Lys-C/trypsin digestion, SCX or SEC enrichment and LC–MS/MS acquisition.",
+      "keywords": "cross-linking mass spectrometry XL-MS DSSO BS3 lysine SCX enrichment XlinkX protein interactions structural proteomics",
+      "sources": [
+        {
+          "citation": "Klykov O, Steigenberger B, Pektaş S, Fasci D, Heck AJR, Scheltema RA. Efficient and robust proteome-wide approaches for cross-linking mass spectrometry. Nat Protoc. 2018;13(12):2964–2990. doi:10.1038/s41596-018-0074-x.",
+          "link": "https://doi.org/10.1038/s41596-018-0074-x"
+        },
+        {
+          "citation": "Khan K, Baleanu-Gogonea C, Willard B, Gogonea V, Fox PL. An optimized protocol for in vitro and in cellulo structural determination of the multi-tRNA synthetase complex by cross-linking mass spectrometry. STAR Protoc. 2022;3(1):101201. doi:10.1016/j.xpro.2022.101201.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914369"
+        },
+        {
+          "citation": "Haupt C, Hofmann T, Wittig S, Kostmann S, Politis A, Schmidt C. Combining chemical cross-linking and mass spectrometry of intact protein complexes to study the architecture of multi-subunit protein assemblies. J Vis Exp. 2017;(129):56747. doi:10.3791/56747.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755487"
+        },
+        {
+          "citation": "Max Perutz Labs Mass Spectrometry Facility. Sample preparation guidelines for MS-based cross-linking (XL-MS). Version March 2021.",
+          "link": "https://www.maxperutzlabs.ac.at/fileadmin/user_upload/Facilities/Mass_Spec/MS_Cross_linking_guidelines_01.pdf"
+        }
+      ],
+      "word_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.docx",
+      "pptx_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.pptx",
+      "staged_dir": "review/2026-12-08/"
     }
   ]
 }

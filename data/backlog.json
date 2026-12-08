@@ -2404,19 +2404,19 @@
     {
       "title": "Sanger Sequencing Sample Preparation",
       "category": "Molecular Biology",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Pooled CRISPR Screen Lentiviral Transduction",
       "category": "Cloning & CRISPR",
-      "status": "pending",
+      "status": "staged",
       "organism": "Mammalian Cells"
     },
     {
       "title": "Cross-Linking Mass Spectrometry Sample Preparation",
       "category": "Protein Analysis",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
