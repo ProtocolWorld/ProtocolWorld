@@ -1127,6 +1127,100 @@
    "word_file": "uploads/optical-genome-mapping.docx",
    "pptx_file": "uploads/optical-genome-mapping.pptx",
    "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Thin-Layer Chromatography",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 3 hours",
+   "summary": "Silica gel thin-layer chromatography for lipids: plate activation, chamber saturation, neutral and polar lipid solvent systems, spotting, development, Coomassie or primulin staining, Rf calculation and quantification.",
+   "keywords": "thin-layer chromatography TLC HPTLC silica gel lipids Rf mobile phase Coomassie primulin",
+   "sources": [
+    {
+     "citation": "Nichols L. Step-by-step procedures for thin layer chromatography. In: Organic Chemistry Lab Techniques, section 2.3E. Chemistry LibreTexts.",
+     "link": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/02%3A_Chromatography/2.03%3A_Thin_Layer_Chromatography_(TLC)/2.3E%3A_Step-by-Step_Procedures_for_Thin_Layer_Chromatography"
+    },
+    {
+     "citation": "Christie WW. Thin-layer chromatography of lipids. AOCS Lipid Library; revised 2019.",
+     "link": "https://www.aocs.org/resource/thin-layer-chromatography-of-lipids/"
+    },
+    {
+     "citation": "Li D, Zhang Z, He C, Xie Z. Yeast lipid extraction and analysis by HPTLC. Bio-protocol. 2021;11(13):e4081.",
+     "link": "https://bio-protocol.org/e4081"
+    },
+    {
+     "citation": "Fougère L, Moreau H, Mirande-Bret C, Fouillen L, Boutté Y. PhosphoLIMBO: an easy and efficient protocol to separate and analyze phospholipids by HPTLC from plant material. Bio-protocol. 2025;15(17):e5434.",
+     "link": "https://bio-protocol.org/e5434"
+    }
+   ],
+   "word_file": "uploads/thin-layer-chromatography.docx",
+   "pptx_file": "uploads/thin-layer-chromatography.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Skin Immune Cell Isolation",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-09",
+   "duration": "About 5 hours",
+   "summary": "Preparation of single-cell suspensions from mouse skin for flow cytometry: fat removal, Liberase or collagenase digestion, epidermis and dermis separation, filtering, viability and antibody staining, and CD45 gating.",
+   "keywords": "mouse skin immune cells dermis epidermis Liberase collagenase DNase flow cytometry dendritic cells keratinocytes",
+   "sources": [
+    {
+     "citation": "Sakamoto K, Goel S, Funakoshi A, Honda T, Nagao K. Flow cytometry analysis of the subpopulations of mouse keratinocytes and skin immune cells. STAR Protoc. 2021;3(1):101052.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8689364"
+    },
+    {
+     "citation": "Broggi A, Cigni C, Zanoni I, Granucci F. Preparation of single-cell suspensions for cytofluorimetric analysis from different mouse skin regions. J Vis Exp. 2016;(110):52589.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4941935"
+    },
+    {
+     "citation": "Lou F, Sun Y, Wang H. Protocol for flow cytometric detection of immune cell infiltration in the epidermis and dermis of a psoriasis mouse model. STAR Protoc. 2020;1(3):100115.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7757015"
+    }
+   ],
+   "word_file": "uploads/skin-immune-cell-isolation.docx",
+   "pptx_file": "uploads/skin-immune-cell-isolation.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Methylation-Specific PCR",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 1 day",
+   "summary": "Methylation-specific PCR on bisulfite-converted DNA: primer design for methylated and unmethylated alleles, conversion with a spin-column kit, PCR, gel scoring, controls and troubleshooting.",
+   "keywords": "methylation-specific PCR MSP bisulfite conversion CpG methylation primers promoter epigenetics",
+   "sources": [
+    {
+     "citation": "Herman JG, Graff JR, Myöhänen S, Nelkin BD, Baylin SB. Methylation-specific PCR: a novel PCR assay for methylation status of CpG islands. Proc Natl Acad Sci U S A. 1996;93(18):9821–9826.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC38513"
+    },
+    {
+     "citation": "Derks S, Lentjes MHFM, Hellebrekers DMEI, de Bruïne AP, Herman JG, van Engeland M. Methylation-specific PCR unraveled. Cell Oncol. 2004;26(5–6):291–299.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4611123"
+    },
+    {
+     "citation": "Zymo Research. EZ DNA Methylation-Gold Kit instruction manual, version 2.1.3 (catalog nos. D5005 and D5006).",
+     "link": "https://gannet.fish.washington.edu/seashell/bu-owl-halfshell/bu-git-repos/LabDocs/protocols/Commercial_Protocols/ZymoResearch_EZ_DNA_Methylation-Gold_Kit_d5005i.pdf"
+    },
+    {
+     "citation": "Li Y, Tollefsbol TO. DNA methylation detection: bisulfite genomic sequencing analysis. Methods Mol Biol. 2011;791:11–21.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233226"
+    },
+    {
+     "citation": "Piperi C, Farmaki E, Vlastos F, Papavassiliou AG, Martinet N. DNA methylation signature analysis: how easy is it to perform? J Biomol Tech. 2008;19(5):281–284.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2628070"
+    },
+    {
+     "citation": "QIAGEN. Methylation-specific PCR: MSP primer design. QIAGEN Bench Guide, Epigenetics.",
+     "link": "https://www.qiagen.com/us/knowledge-and-support/knowledge-hub/bench-guide/epigenetics/methylation-specific-pcr/msp-primer-design"
+    }
+   ],
+   "word_file": "uploads/methylation-specific-pcr.docx",
+   "pptx_file": "uploads/methylation-specific-pcr.pptx",
+   "staged_dir": "review/2026-12-09/"
   }
  ]
 }
