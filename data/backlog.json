@@ -2494,19 +2494,19 @@
   {
    "title": "Water Quality Testing for Coliforms",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "staged",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Arabidopsis Growth and Seed Sterilization",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Plant"
   },
   {
    "title": "Optical Genome Mapping",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
