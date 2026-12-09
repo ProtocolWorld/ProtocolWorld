@@ -673,6 +673,96 @@
       "word_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.docx",
       "pptx_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.pptx",
       "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Transmission Electron Microscopy Sample Preparation",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-08",
+      "duration": "About 4–5 days (plus sectioning and imaging)",
+      "summary": "Chemical fixation of cultured cells for TEM: glutaraldehyde/paraformaldehyde in cacodylate, osmium–ferrocyanide post-fixation, uranyl acetate en bloc stain, ethanol dehydration, Epon embedding, ultrathin sectioning and lead citrate staining.",
+      "keywords": "transmission electron microscopy TEM sample preparation glutaraldehyde osmium tetroxide Epon embedding ultramicrotome uranyl acetate lead citrate ultrastructure",
+      "sources": [
+        {
+          "citation": "University of Gothenburg. Ultrastructure: protocol for monolayers (electron microscopy sample preparation). [PDF protocol].",
+          "link": "https://www.gu.se/sites/default/files/2020-06/ULTRASTRUCTURE_monolayers.pdf"
+        },
+        {
+          "citation": "Boykins LG, Jones JCR, Estraño CE, Schwartzbach SD, Skalli O. Pre-embedding double-label immunoelectron microscopy of chemically fixed tissue culture cells. Methods Mol Biol. 2016;1474:217–232. doi:10.1007/978-1-4939-6352-2_13.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5734918"
+        },
+        {
+          "citation": "Peng W-H, Lu K-S, Lai S-M, Shy H-T, Kung H-N. Transmission electron microscopy (TEM) protocol: observation details within cells. Bio-protocol. 2013;3(13):e816. doi:10.21769/BioProtoc.816.",
+          "link": "https://bio-protocol.org/e816"
+        },
+        {
+          "citation": "McGill University, Facility for Electron Microscopy Research. Sample processing and embedding for morphology by electron microscopy.",
+          "link": "https://www.mcgill.ca/femr/resources/protocols/sample-processing-and-embedding-morphology-electron-microscopy"
+        },
+        {
+          "citation": "Northwestern University Feinberg School of Medicine, Center for Advanced Microscopy. Transmission electron microscopy methods (cells, tissue and pellets). [PDF protocol].",
+          "link": "https://www.feinberg.northwestern.edu/sites/cam/docs/protocols/tem-methods.pdf"
+        }
+      ],
+      "word_file": "uploads/transmission-electron-microscopy-sample-preparation.docx",
+      "pptx_file": "uploads/transmission-electron-microscopy-sample-preparation.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Organoid Culture",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-08",
+      "duration": "About 2 h hands-on per passage; 7-day cycle",
+      "summary": "Human intestinal organoids in BME domes: thawing, expansion medium (Wnt, R-spondin, Noggin, EGF), fragment passaging, splitting ratios, Y-27632 use and cryopreservation, with troubleshooting.",
+      "keywords": "organoid culture intestinal organoids BME Matrigel Wnt R-spondin Noggin Y-27632 passaging cryopreservation stem cells",
+      "sources": [
+        {
+          "citation": "Pleguezuelos-Manzano C, Puschhof J, van den Brink S, Geurts V, Beumer J, Clevers H. Establishment and culture of human intestinal organoids derived from adult stem cells. Curr Protoc Immunol. 2020;130(1):e106. doi:10.1002/cpim.106.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285512"
+        },
+        {
+          "citation": "Stewart CJ, Estes MK, Ramani S. Establishing human intestinal enteroid/organoid lines from preterm infant and adult tissue. Methods Mol Biol. 2020;2121:185–198. doi:10.1007/978-1-0716-0338-3_16.",
+          "link": "https://link.springer.com/protocol/10.1007/978-1-0716-0338-3_16"
+        },
+        {
+          "citation": "Bio-Techne. Human intestinal organoid culture protocol. R&D Systems and Tocris Bioscience.",
+          "link": "https://bio-techne.com/resources/protocols-troubleshooting/human-intestinal-organoid-culture"
+        }
+      ],
+      "word_file": "uploads/organoid-culture.docx",
+      "pptx_file": "uploads/organoid-culture.pptx",
+      "staged_dir": "review/2026-12-08/"
+    },
+    {
+      "title": "Metagenomic 16S Library Preparation",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-08",
+      "duration": "About 1.5 days (plus an overnight sequencing run)",
+      "summary": "Illumina two-step 16S V3–V4 amplicon library preparation: 341F/805R amplicon PCR, AMPure cleanups, Nextera XT index PCR, quantification, pooling, PhiX spike-in and MiSeq loading, with controls.",
+      "keywords": "16S rRNA metagenomic library preparation amplicon V3-V4 Illumina MiSeq Nextera index AMPure microbiome E. coli bacteria",
+      "sources": [
+        {
+          "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation: preparing 16S ribosomal RNA gene amplicons for the Illumina MiSeq system (Part 15044223 Rev. B; copy hosted by the Harvard Medical School Biopolymers Facility).",
+          "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
+        },
+        {
+          "citation": "Klindworth A, Pruesse E, Schweer T, Peplies J, Quast C, Horn M, Glöckner FO. Evaluation of general 16S ribosomal RNA gene PCR primers for classical and next-generation sequencing-based diversity studies. Nucleic Acids Res. 2013;41(1):e1. doi:10.1093/nar/gks808.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3592464"
+        },
+        {
+          "citation": "de Muinck EJ, Trosvik P, Gilfillan GD, Hov JR, Sundaram AYM. A novel ultra high-throughput 16S rRNA gene amplicon sequencing library preparation method for the Illumina HiSeq platform. Microbiome. 2017;5:68. doi:10.1186/s40168-017-0279-1.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501495"
+        },
+        {
+          "citation": "Earth Microbiome Project. 16S Illumina amplicon protocol (515F/806R; protocols.io doi:10.17504/protocols.io.nuudeww).",
+          "link": "https://earthmicrobiome.ucsd.edu/?p=891"
+        }
+      ],
+      "word_file": "uploads/metagenomic-16s-library-preparation.docx",
+      "pptx_file": "uploads/metagenomic-16s-library-preparation.pptx",
+      "staged_dir": "review/2026-12-08/"
     }
   ]
 }
