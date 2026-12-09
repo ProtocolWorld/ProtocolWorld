@@ -12893,6 +12893,159 @@
     }
    ],
    "daily": false
+  },
+  {
+   "title": "Xenopus Egg Extract Preparation",
+   "category": "Model Organisms",
+   "date": "2026-12-09",
+   "duration": "3–4 h + priming",
+   "summary": "Preparation of metaphase-arrested (CSF) cytoplasmic extract from unfertilized Xenopus laevis eggs: hormone priming, dejellying, packing and crushing spins, supplements, and calcium-release quality check.",
+   "keywords": "Xenopus egg extract CSF metaphase arrest cytoplasm frog eggs spindle assembly cell cycle nuclear assembly cytochalasin",
+   "word_file": "uploads/xenopus-egg-extract-preparation.docx",
+   "pptx_file": "uploads/xenopus-egg-extract-preparation.pptx",
+   "sources": [
+    {
+     "citation": "Good MC, Heald R. Preparation of cellular extracts from Xenopus eggs and embryos. Cold Spring Harb Protoc. 2018;2018(6):pdb.prot097055.",
+     "link": "https://cshprotocols.cshlp.org/content/2018/6/pdb.prot097055"
+    },
+    {
+     "citation": "Bernis C, Forbes DJ. Analysis of nuclear reconstitution, nuclear envelope assembly, and nuclear pore assembly using Xenopus in vitro assays. Methods Cell Biol. 2014;122:165–191.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4454467"
+    },
+    {
+     "citation": "Sparks J, Walter JC. Extracts for analysis of DNA replication in a nucleus-free system. Cold Spring Harb Protoc. 2019 (published online 2018). doi:10.1101/pdb.prot097154.",
+     "link": "https://walter.hms.harvard.edu/wp-content/uploads/2021/09/10.1101-pdb.prot097154.pdf"
+    },
+    {
+     "citation": "Field CM, Mitchison TJ. Assembly of spindles and asters in Xenopus egg extracts. Cold Spring Harb Protoc. 2018;2018(6):pdb.prot099796.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984692"
+    },
+    {
+     "citation": "Xenbase Wiki. CSF extract, Mike's protocol (Stukenberg lab).",
+     "link": "https://wiki.xenbase.org/xenwiki/index.php/CSF_extract,_mike%27s_protocol_(Stukenberg_lab)"
+    }
+   ],
+   "daily": true
+  },
+  {
+   "title": "Chromosome Spreads and Karyotyping",
+   "category": "Genomics & Sequencing",
+   "date": "2026-12-09",
+   "duration": "About 6 h + overnight",
+   "summary": "Metaphase chromosome spreads from cultured mammalian cells: colcemid arrest, hypotonic swelling, Carnoy fixation, slide dropping, Giemsa and G-banding, chromosome counting and karyotype assembly.",
+   "keywords": "chromosome spreads karyotyping metaphase colcemid hypotonic KCl Carnoy fixative Giemsa G-banding cytogenetics",
+   "word_file": "uploads/chromosome-spreads-and-karyotyping.docx",
+   "pptx_file": "uploads/chromosome-spreads-and-karyotyping.pptx",
+   "sources": [
+    {
+     "citation": "MacLeod RAF, Kaufmann M, Drexler HG. Cytogenetic harvesting of commonly used tumor cell lines. Nat Protoc. 2007;2:372–382. doi:10.1038/nprot.2007.29.",
+     "link": "https://www.nature.com/articles/nprot.2007.29"
+    },
+    {
+     "citation": "National Cancer Institute, Center for Cancer Research. Metaphase chromosome spreading (protocol sheet).",
+     "link": "https://ccr.cancer.gov/sites/default/files/metaphase_chromosome_spreading.508.pdf"
+    },
+    {
+     "citation": "University of Vermont. MMG-203 Mammalian Cell Culture in Biomedical Research: Karyology of Cells in Culture (course page).",
+     "link": "https://uvm.edu/~wschaeff/8Karyology.html"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Giemsa banding (\"GTG\" banding) protocol.",
+     "link": "https://www.thermofisher.com/ar/en/home/references/protocols/cell-and-tissue-analysis/staining-protocol/giemsa-banding.html"
+    },
+    {
+     "citation": "University of Leicester. Mitotic chromosome preparations from mammalian cell cultures (open protocol).",
+     "link": "https://www.le.ac.uk/bl/phh4/openpubs/prmitotic.htm"
+    }
+   ],
+   "daily": true
+  },
+  {
+   "title": "Lipid Extraction (Bligh and Dyer)",
+   "category": "Biochemistry",
+   "date": "2026-12-09",
+   "duration": "About 2 h",
+   "summary": "Bligh and Dyer chloroform–methanol–water total lipid extraction from cells or tissue homogenates, with re-extraction, drying, storage, additives and limitations for high-lipid samples.",
+   "keywords": "lipid extraction Bligh Dyer chloroform methanol lipidomics phospholipid total lipid phase separation",
+   "word_file": "uploads/lipid-extraction-bligh-and-dyer.docx",
+   "pptx_file": "uploads/lipid-extraction-bligh-and-dyer.pptx",
+   "sources": [
+    {
+     "citation": "Cyberlipid (GERLI). Extraction of liquid samples: Bligh and Dyer method.",
+     "link": "https://cyberlipid.gerli.com/techniques-of-analysis/extraction-handling-of-extracts/liquid-samples-bligh-dyer"
+    },
+    {
+     "citation": "Ulmer CZ, Jones CM, Yost RA, Garrett TJ, Bowden JA. Optimization of Folch, Bligh-Dyer, and Matyash sample-to-extraction solvent ratios for human plasma-based lipidomics studies. Anal Chim Acta. 2018;1037:351–357. doi:10.1016/j.aca.2018.08.004.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261534"
+    },
+    {
+     "citation": "Ware TB, Shin M, Hsu KL. Metabolomics analysis of lipid metabolizing enzyme activity. Methods Enzymol. 2019;626:407–428. doi:10.1016/bs.mie.2019.06.027.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8589470"
+    },
+    {
+     "citation": "Iverson SJ, Lang SLC, Cooper MH. Comparison of the Bligh and Dyer and Folch methods for total lipid determination in a broad range of marine tissue. Lipids. 2001;36(11):1283–1287. doi:10.1007/s11745-001-0843-0.",
+     "link": "https://link.springer.com/doi/10.1007/s11745-001-0843-0"
+    },
+    {
+     "citation": "Simon Fraser University, BISC 429. Lipid analysis: extraction of lipids from lipophorin (course page).",
+     "link": "https://www.sfu.ca/bisc/bisc-429/lipidextract.html"
+    }
+   ],
+   "daily": true
+  },
+  {
+   "title": "Gut Lamina Propria Cell Isolation",
+   "category": "Immunology",
+   "date": "2026-12-09",
+   "duration": "About 4–5 h (mouse small intestine or colon)",
+   "summary": "Mouse small-intestine and colon lamina propria immune cell isolation: EDTA/DTT epithelial stripping, collagenase/dispase/DNase digestion, optional 40/80% Percoll enrichment, counting and staining.",
+   "keywords": "gut lamina propria cell isolation mouse intestine colon small intestine collagenase DTT EDTA Percoll flow cytometry immune cells",
+   "word_file": "uploads/gut-lamina-propria-cell-isolation.docx",
+   "pptx_file": "uploads/gut-lamina-propria-cell-isolation.pptx",
+   "sources": [
+    {
+     "citation": "Shanmugavadivu A, Carter K, Poursadegh Zonouzi A, Waisman A, Regen T. Protocol for the collection and analysis of the different immune cell subsets in the murine intestinal lamina propria. STAR Protocols. 2024;5(3):103154. doi:10.1016/j.xpro.2024.103154.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11260864"
+    },
+    {
+     "citation": "Couter CJ, Surana NK. Isolation and flow cytometric characterization of murine small intestinal lymphocytes. J Vis Exp. 2016;(111):54114. doi:10.3791/54114.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4942069"
+    },
+    {
+     "citation": "Harvard Medical School, Center for Computational Biomedicine (Hill lab). Small and large intestine prep (Gut Prep), protocol by Darce J, edited by Wu J and Hill J. April 2010.",
+     "link": "https://cbdm.hms.harvard.edu/assets/Protocols/mouse%20procedures.%20sample%20collection/SmallAndLargeIntestinePrep.pdf"
+    },
+    {
+     "citation": "Weigmann B, Tubbe I, Seidel D, Nicolaev A, Becker C, Neurath MF. Isolation and subsequent analysis of murine lamina propria mononuclear cells from colonic tissue. Nat Protoc. 2007;2:2307–2311. doi:10.1038/nprot.2007.315 (abstract consulted: collagenase, DNase and dispase digestion followed by Percoll purification).",
+     "link": "https://www.nature.com/articles/nprot.2007.315"
+    }
+   ],
+   "daily": true
+  },
+  {
+   "title": "Bisulfite Conversion for DNA Methylation Analysis",
+   "category": "Molecular Biology",
+   "date": "2026-12-09",
+   "duration": "About 4–5 h",
+   "summary": "Column-based sodium bisulfite conversion of genomic DNA (98 °C/64 °C), desulfonation and cleanup, bisulfite-PCR primer rules, conversion controls and troubleshooting, with notes on the manual solution method.",
+   "keywords": "bisulfite conversion DNA methylation 5mC CpG desulfonation bisulfite PCR EZ DNA Methylation-Gold",
+   "word_file": "uploads/bisulfite-conversion-for-dna-methylation-analysis.docx",
+   "pptx_file": "uploads/bisulfite-conversion-for-dna-methylation-analysis.pptx",
+   "sources": [
+    {
+     "citation": "Zymo Research. EZ DNA Methylation-Gold Kit instruction manual, Ver. 2.1.5 (catalog D5005, D5006). 2021.",
+     "link": "https://files.zymoresearch.com/protocols/_d5005_d5006_ez_dna_methylation-goldga_o_kit.pdf"
+    },
+    {
+     "citation": "Darst RP, Pardo CE, Ai L, Brown KD, Kladde MP. Bisulfite sequencing of DNA. Curr Protoc Mol Biol. 2010;Chapter 7:Unit 7.9.1–17. doi:10.1002/0471142727.mb0709s91.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3214597"
+    },
+    {
+     "citation": "Grunau C, Clark SJ, Rosenthal A. Bisulfite genomic sequencing: systematic investigation of critical experimental parameters. Nucleic Acids Res. 2001;29(13):e65. doi:10.1093/nar/29.13.e65.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC55789"
+    }
+   ],
+   "daily": true
   }
  ]
 }

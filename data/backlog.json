@@ -2440,31 +2440,31 @@
   {
    "title": "Xenopus Egg Extract Preparation",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Other Organisms"
   },
   {
    "title": "Chromosome Spreads and Karyotyping",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Lipid Extraction (Bligh and Dyer)",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Gut Lamina Propria Cell Isolation",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Bisulfite Conversion for DNA Methylation Analysis",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
