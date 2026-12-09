@@ -1,870 +1,952 @@
 {
-  "pending": [
+ "pending": [
+  {
+   "title": "BioID Sample Preparation",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 2 days",
+   "summary": "Urea-based BioID sample preparation: biotin labeling, lysis, sonication, streptavidin capture, stringent washes, western QC and on-bead preparation for mass spectrometry.",
+   "keywords": "BioID proximity labeling biotin streptavidin urea lysis on-bead digestion mass spectrometry proteomics",
+   "sources": [
     {
-      "title": "BioID Sample Preparation",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 2 days",
-      "summary": "Urea-based BioID sample preparation: biotin labeling, lysis, sonication, streptavidin capture, stringent washes, western QC and on-bead preparation for mass spectrometry.",
-      "keywords": "BioID proximity labeling biotin streptavidin urea lysis on-bead digestion mass spectrometry proteomics",
-      "sources": [
-        {
-          "citation": "Sears RM, May DG, Roux KJ. BioID as a tool for protein-proximity labeling in living cells. Methods Mol Biol. 2019;2012:299–313. doi:10.1007/978-1-4939-9546-2_15.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583792"
-        },
-        {
-          "citation": "May DG, Roux KJ. BioID: a method to generate a history of protein associations. Methods Mol Biol. 2019;2008:83–95. doi:10.1007/978-1-4939-9537-0_7.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6588160"
-        },
-        {
-          "citation": "Roux KJ, Kim DI, Burke B, May DG. BioID pull-down to identify candidate proteins. Curr Protoc Protein Sci. 2018;91:19.23.1–19.23.15 (protocol PDF hosted by Université de Sherbrooke).",
-          "link": "https://www.usherbrooke.ca/dep-immunologie-biologie-cellulaire/fileadmin/sites/dep-immunologie-biologie-cellulaire/images/plateforme/LCMS/protocoles/Protocol_BioID_2021.pdf"
-        },
-        {
-          "citation": "Firat-Karalar EN, Stearns T. Probing mammalian centrosome structure using BioID proximity-dependent biotinylation. Methods Cell Biol. 2015;129:153–170. doi:10.1016/bs.mcb.2015.03.016.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720124"
-        }
-      ],
-      "word_file": "uploads/bioid-sample-preparation.docx",
-      "pptx_file": "uploads/bioid-sample-preparation.pptx",
-      "staged_dir": "review/2026-12-08/"
+     "citation": "Sears RM, May DG, Roux KJ. BioID as a tool for protein-proximity labeling in living cells. Methods Mol Biol. 2019;2012:299–313. doi:10.1007/978-1-4939-9546-2_15.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583792"
     },
     {
-      "title": "Live/Dead Cell Staining",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "1–2 hours",
-      "summary": "Calcein AM / ethidium homodimer-1 live-dead staining for microscopy, flow cytometry, and spheroids, with a fixable viability dye alternative, controls, and troubleshooting.",
-      "keywords": "live dead viability calcein AM ethidium homodimer fixable viability dye flow cytometry spheroid",
-      "sources": [
-        {
-          "citation": "Thermo Fisher Scientific. Cell viability assays for neural stem cells (LIVE/DEAD Viability/Cytotoxicity Kit, L3224, protocol page).",
-          "link": "https://www.thermofisher.com/us/en/home/references/protocols/neurobiology/neurobiology-protocols/cell-viability-assays-for-neural-stem-cells.html"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. LIVE/DEAD Viability/Cytotoxicity Kit for mammalian cells (protocol page).",
-          "link": "https://commerce.thermofisher.com/tw/en/home/references/protocols/cell-and-tissue-analysis/protocols/live-dead-viability-cytotoxicity-kit-for-mammalian-cells.html"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. Viability staining for flow cytometry using fixable viability dyes (protocol page).",
-          "link": "https://www.thermofisher.com/sg/en/home/references/protocols/cell-and-tissue-analysis/protocols/viability-staining-flow-cytometry.html"
-        },
-        {
-          "citation": "Mullen P. 3D cell viability assay using calcein AM, propidium iodide and Hoechst 33342. SASoM/METHOD/095, version 3. University of St Andrews School of Medicine; 2020.",
-          "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-095-3D-Cell-Viability-Assay-using-Calcein-AM-PI-and-Hoescht-33342.pdf"
-        }
-      ],
-      "word_file": "uploads/live-dead-cell-staining.docx",
-      "pptx_file": "uploads/live-dead-cell-staining.pptx",
-      "staged_dir": "review/2026-12-08/"
+     "citation": "May DG, Roux KJ. BioID: a method to generate a history of protein associations. Methods Mol Biol. 2019;2008:83–95. doi:10.1007/978-1-4939-9537-0_7.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6588160"
     },
     {
-      "title": "Embryoid Body Formation",
-      "category": "Cell Culture",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-08",
-      "duration": "3–4 days",
-      "summary": "Embryoid body formation from human pluripotent stem cells (and mouse ESCs) by self-aggregation, hanging drop, or AggreWell microwells, with ROCK inhibitor use, feeding, and troubleshooting.",
-      "keywords": "embryoid body hPSC AggreWell hanging drop ROCK inhibitor Y-27632 pluripotent differentiation",
-      "sources": [
-        {
-          "citation": "Lin Y, Chen G. Embryoid body formation from human pluripotent stem cells in chemically defined E8 media. StemBook. 2014.",
-          "link": "https://www.stembook.org/protocols/embryoid-body-formation-from-human-pluripotent-stem-cells-in-chemically-defined-e8-media/"
-        },
-        {
-          "citation": "Stover AE, Schwartz PH. The generation of embryoid bodies from feeder-based or feeder-free human pluripotent stem cell cultures. Methods Mol Biol. 2011;767:391–398. doi:10.1007/978-1-61779-201-4_28.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3695818"
-        },
-        {
-          "citation": "Cold Spring Harbor Protocols. Differentiating mouse embryonic stem cells into embryoid bodies in AggreWell plates. Cold Spring Harb Protoc. 2017;2017(6):pdb.prot094169 (Manipulating the Mouse Embryo collection).",
-          "link": "https://cshprotocols.cshlp.org/content/2017/6/pdb.prot094169.full"
-        },
-        {
-          "citation": "Behringer R, Gertsenstein M, Nagy KV, Nagy A. Differentiating mouse embryonic stem cells into embryoid bodies by hanging-drop cultures. Cold Spring Harb Protoc. 2016;2016(12):1073–1076. doi:10.1101/pdb.prot092429.",
-          "link": "https://mdanderson.elsevierpure.com/en/publications/differentiating-mouse-embryonic-stem-cells-into-embryoid-bodies-b"
-        },
-        {
-          "citation": "STEMCELL Technologies. AggreWell plates for drug discovery and regenerative medicine applications. White paper 29493, version 1.0.1; 2012.",
-          "link": "https://www.stemcell.com/media/files/whitepaper/WP29493-Aggrewell_Plates_Drug_Discovery_Regenerative_Medicine_Applications.pdf"
-        }
-      ],
-      "word_file": "uploads/embryoid-body-formation.docx",
-      "pptx_file": "uploads/embryoid-body-formation.pptx",
-      "staged_dir": "review/2026-12-08/"
+     "citation": "Roux KJ, Kim DI, Burke B, May DG. BioID pull-down to identify candidate proteins. Curr Protoc Protein Sci. 2018;91:19.23.1–19.23.15 (protocol PDF hosted by Université de Sherbrooke).",
+     "link": "https://www.usherbrooke.ca/dep-immunologie-biologie-cellulaire/fileadmin/sites/dep-immunologie-biologie-cellulaire/images/plateforme/LCMS/protocoles/Protocol_BioID_2021.pdf"
     },
     {
-      "title": "Bacterial Protein Overexpression Optimization",
-      "category": "Microbiology",
-      "organism": "E. coli & Bacteria",
-      "date": "2026-12-08",
-      "duration": "About 3 days (screen, analysis, scale-up)",
-      "summary": "Small-scale screen of three temperatures and two IPTG doses in BL21(DE3) with total, soluble and insoluble fractions on SDS-PAGE, then 400 mL scale-up and troubleshooting.",
-      "keywords": "E. coli BL21(DE3) protein overexpression IPTG induction temperature solubility inclusion bodies SDS-PAGE T7 auto-induction optimization",
-      "sources": [
-        {
-          "citation": "Protocol: Small and large-scale recombinant protein expression. University of Nottingham (author not stated on the document).",
-          "link": "https://nottingham.ac.uk/%7Embzidk/Protocols/Recombinant%20Protein%20Expression.DOC"
-        },
-        {
-          "citation": "New England Biolabs. Protein expression using BL21(DE3) (C2527) protocol.",
-          "link": "https://www.neb.com/protocols/0001/01/01/protein-expression-using-bl21de3-c2527"
-        },
-        {
-          "citation": "Rosano GL, Ceccarelli EA. Recombinant protein expression in Escherichia coli: advances and challenges. Front Microbiol. 2014;5:172. doi:10.3389/fmicb.2014.00172.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4029002"
-        },
-        {
-          "citation": "Studier FW. Protein production by auto-induction in high density shaking cultures. Protein Expr Purif. 2005;41(1):207–234. doi:10.1016/j.pep.2005.01.016.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/15915565/"
-        },
-        {
-          "citation": "Small-scale expression of proteins in E. coli. Methods Enzymol. 2014;536:117–131. doi:10.1016/B978-0-12-420070-8.00011-8.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/24423272/"
-        }
-      ],
-      "word_file": "uploads/bacterial-protein-overexpression-optimization.docx",
-      "pptx_file": "uploads/bacterial-protein-overexpression-optimization.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Mouse Embryo Isolation",
-      "category": "Model Organisms",
-      "organism": "Mouse",
-      "date": "2026-12-08",
-      "duration": "About 2 h per litter",
-      "summary": "Timed-mating dissection of mouse embryos (E6.5 to E14.5): uterus removal, decidua and membrane removal, somite staging, yolk sac genotyping, fixation and storage.",
-      "keywords": "mouse embryo dissection timed mating plug E0.5 decidua yolk sac somite staging genotyping fixation RNAlater",
-      "sources": [
-        {
-          "citation": "Garcia MD, Udan RS, Hadjantonakis A-K, Dickinson ME. Preparation of postimplantation mouse embryos for imaging. Cold Spring Harb Protoc. 2011;2011(4):pdb.prot5594. doi:10.1101/pdb.prot5594.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830062"
-        },
-        {
-          "citation": "Shea K, Geijsen N. Dissection of 6.5 dpc mouse embryos. J Vis Exp. 2007;(2):160. doi:10.3791/160.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2532933"
-        },
-        {
-          "citation": "Wellcome Sanger Institute. Standard operating procedure: embryo collection pre-E10.5 (Mouse Genetics Project).",
-          "link": "https://ftp.sanger.ac.uk/pub/resources/mouse/phenotyping/Documentation/Standard_Operating_Procedures_SOPS/Embryo%20Collection%20Pre_E10.5.pdf"
-        },
-        {
-          "citation": "Wellcome Sanger Institute. Standard operating procedure: embryo collection E14.5 (recessive lethality screen).",
-          "link": "https://ftp.sanger.ac.uk/pub/resources/mouse/phenotyping/Documentation/Standard_Operating_Procedures_SOPS/Embryo%20Collection%20E14.5.pdf"
-        },
-        {
-          "citation": "Nagy A, Gertsenstein M, Vintersten K, Behringer R. Manipulating the Mouse Embryo: A Laboratory Manual. 3rd ed. Cold Spring Harbor Laboratory Press; 2003 (published December 2002). ISBN 978-0-87969-591-0.",
-          "link": "https://betterread.com.au/book/manipulating-the-mouse-embryo-a-laboratory-manual-book-9780879695910.do"
-        }
-      ],
-      "word_file": "uploads/mouse-embryo-isolation.docx",
-      "pptx_file": "uploads/mouse-embryo-isolation.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "MLPA",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 2 days (16–20 h hybridization)",
-      "summary": "Multiplex ligation-dependent probe amplification for copy-number detection: denaturation, 16-20 h hybridization, ligation, PCR, capillary electrophoresis and Coffalyser.Net analysis.",
-      "keywords": "MLPA multiplex ligation-dependent probe amplification copy number deletion duplication SALSA probemix capillary electrophoresis Coffalyser",
-      "sources": [
-        {
-          "citation": "MRC Holland. MLPA general protocol, version MDP-v010 (released May 2025).",
-          "link": "https://support.mrcholland.com/downloads/files/mlpa-general-protocol"
-        },
-        {
-          "citation": "Schouten JP, McElgunn CJ, Waaijer R, Zwijnenburg D, Diepvens F, Pals G. Relative quantification of 40 nucleic acid sequences by multiplex ligation-dependent probe amplification. Nucleic Acids Res. 2002;30(12):e57. doi:10.1093/nar/gnf056.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC117299"
-        },
-        {
-          "citation": "Stuppia L, Antonucci I, Palka G, Gatta V. Use of the MLPA assay in the molecular diagnosis of gene copy number alterations in human genetic diseases. Int J Mol Sci. 2012;13(3):3245. doi:10.3390/ijms13033245.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3317712"
-        },
-        {
-          "citation": "MRC Holland. Getting started with Coffalyser.Net MLPA analysis software (Help Centre).",
-          "link": "https://support.mrcholland.com/kb/articles/3"
-        }
-      ],
-      "word_file": "uploads/mlpa.docx",
-      "pptx_file": "uploads/mlpa.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Reactive Oxygen Species (ROS) Measurement",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 3 h (plus overnight cell seeding)",
-      "summary": "Intracellular ROS measurement with H2DCFDA by 96-well plate reader (SRB-normalized) or flow cytometry, with H2O2, NAC/Trolox and cell-free controls and notes on probe limitations.",
-      "keywords": "ROS reactive oxygen species H2DCFDA DCFH-DA DCF oxidative stress plate reader flow cytometry SRB NAC Trolox hydrogen peroxide",
-      "sources": [
-        {
-          "citation": "Ng NS, Ooi L. A simple microplate assay for reactive oxygen species generation and rapid cellular protein normalization. Bio-protocol. 2021;11(1):e3877. doi:10.21769/BioProtoc.3877.",
-          "link": "https://www.bio-protocol.org/e3877"
-        },
-        {
-          "citation": "Kim H, Xue X. Detection of total reactive oxygen species in adherent cells by 2′,7′-dichlorodihydrofluorescein diacetate staining. J Vis Exp. 2020;(160):e60682. doi:10.3791/60682.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7712457"
-        },
-        {
-          "citation": "Wu D, Yotnda P. Production and detection of reactive oxygen species (ROS) in cancers. J Vis Exp. 2011;(57):3357. doi:10.3791/3357.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3308605"
-        },
-        {
-          "citation": "Bode K, Link C, Krammer PH, Weyd H. Flow-cytometric detection of low-level reactive oxygen species in cell lines and primary immune cells. Bio-protocol. 2020;10(17):e3737. doi:10.21769/BioProtoc.3737.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/33659398/"
-        },
-        {
-          "citation": "Murphy MP, Bayir H, Belousov V, et al. Guidelines for measuring reactive oxygen species and oxidative damage in cells and in vivo. Nat Metab. 2022;4(6):651–662. doi:10.1038/s42255-022-00591-z.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/35760871/"
-        }
-      ],
-      "word_file": "uploads/reactive-oxygen-species-ros-measurement.docx",
-      "pptx_file": "uploads/reactive-oxygen-species-ros-measurement.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Lung Tissue Digestion for Flow Cytometry",
-      "category": "Immunology",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-08",
-      "duration": "About 3 h (mouse lung, per batch of up to 6 lungs)",
-      "summary": "Mouse lung single-cell suspension for flow cytometry: perfusion, mincing, collagenase/DNase I digestion, 70 µm filtration, ACK lysis, counting, Fc block and staining, with troubleshooting.",
-      "keywords": "lung digestion single cell suspension flow cytometry collagenase DNase mouse perfusion ACK lysis macrophages immune cells",
-      "sources": [
-        {
-          "citation": "Singer BD, Mock JR, D'Alessio FR, et al. Flow-cytometric method for simultaneous analysis of mouse lung epithelial, endothelial, and hematopoietic lineage cells. Am J Physiol Lung Cell Mol Physiol. 2016;310(9):L796–L801. doi:10.1152/ajplung.00334.2015.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867353"
-        },
-        {
-          "citation": "Christofides A, Cao C, Pal R, Aksoylar HI, Boussiotis VA. Flow cytometric analysis for identification of the innate and adaptive immune cells of murine lung. J Vis Exp. 2021;(177):e62985. doi:10.3791/62985.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10859906"
-        },
-        {
-          "citation": "Misharin AV, Morales-Nebreda L, Mutlu GM, Budinger GRS, Perlman H. Flow cytometric analysis of macrophages and dendritic cell subsets in the mouse lung. Am J Respir Cell Mol Biol. 2013;49(4):503–510. doi:10.1165/rcmb.2013-0086MA.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3824047"
-        },
-        {
-          "citation": "Han H, Ziegler SF. Bronchoalveolar lavage and lung tissue digestion. Bio-protocol. 2013;3(16):e859. doi:10.21769/bioprotoc.859.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4933514"
-        },
-        {
-          "citation": "STEMCELL Technologies. How to dissociate mouse lung into a single-cell suspension (technical resource).",
-          "link": "https://www.stemcell.com/how-to-dissociate-mouse-lung-tissue-into-a-single-cell-suspension.html"
-        }
-      ],
-      "word_file": "uploads/lung-tissue-digestion-for-flow-cytometry.docx",
-      "pptx_file": "uploads/lung-tissue-digestion-for-flow-cytometry.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Copy Number Determination by qPCR",
-      "category": "Molecular Biology",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 4 h (plus DNA preparation)",
-      "summary": "Transgene or plasmid copy number per genome by real-time PCR: DNA normalization, standard curves, efficiency checks, absolute and 2^-ΔΔCt calculation against a calibrator, and QC.",
-      "keywords": "copy number qPCR transgene plasmid standard curve ddCt calibrator reference gene efficiency real-time PCR zygosity",
-      "sources": [
-        {
-          "citation": "Yun JJ, Heisler LE, Hwang IIL, et al. Genomic DNA functions as a universal external standard in quantitative real-time PCR. Nucleic Acids Res. 2006;34(12):e85. doi:10.1093/nar/gkl400.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1524913"
-        },
-        {
-          "citation": "Škulj M, Okršlar V, Jalen Š, et al. Improved determination of plasmid copy number using quantitative real-time PCR for monitoring fermentation processes. Microb Cell Fact. 2008;7:6. doi:10.1186/1475-2859-7-6.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2311272"
-        },
-        {
-          "citation": "Bubner B, Baldwin IT. Use of real-time PCR for determining copy number and zygosity in transgenic plants. Plant Cell Rep. 2004;23(5):263–271. doi:10.1007/s00299-004-0859-y.",
-          "link": "https://www.doi.org/10.1007/S00299-004-0859-Y"
-        },
-        {
-          "citation": "Mieog JC, Howitt CA, Ral JP. Fast-tracking development of homozygous transgenic cereal lines using a simple and highly flexible real-time PCR assay. BMC Plant Biol. 2013;13:71. doi:10.1186/1471-2229-13-71.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3668147"
-        },
-        {
-          "citation": "Yuan JS, Burris J, Stewart NR, Mentewab A, Stewart CN Jr. Statistical tools for transgene copy number estimation based on real-time PCR. BMC Bioinformatics. 2007;8(Suppl 7):S6. doi:10.1186/1471-2105-8-S7-S6.",
-          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2099498/"
-        },
-        {
-          "citation": "Barrick Lab. qPCR to quantify plasmid copy number (laboratory protocol).",
-          "link": "https://barricklab.org/twiki/bin/view/Lab/QPCRToQuantifyPlasmidCopyNumber?raw=on"
-        }
-      ],
-      "word_file": "uploads/copy-number-determination-by-qpcr.docx",
-      "pptx_file": "uploads/copy-number-determination-by-qpcr.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Pooled CRISPR Library Amplification",
-      "category": "Cloning & CRISPR",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "2 days (about 6 h hands-on) plus QC",
-      "summary": "Amplify a pooled CRISPR plasmid library in E. coli: electroporation, titer plates, plating on large dishes at 30 °C, scraping, maxiprep, colony-count coverage, restriction digest and NGS QC.",
-      "keywords": "pooled CRISPR library amplification sgRNA plasmid electroporation Endura coverage colonies bioassay plate maxiprep recombination NGS QC lentiviral",
-      "sources": [
-        {
-          "citation": "Addgene. Pooled Library Amplification (CRISPR library amplification protocol). Addgene protocols, page last updated August 2023.",
-          "link": "https://addgene.org/protocols/pooled-library-amplification"
-        },
-        {
-          "citation": "Addgene. Pooled Library Amplification. protocols.io, 2020. doi:10.17504/protocols.io.ba79ihr6.",
-          "link": "https://www.protocols.io/view/pooled-library-amplification-ba79ihr6.html"
-        },
-        {
-          "citation": "Moffat Lab, University of Toronto. Pooled Genome-Scale CRISPR-Cas9 Knock-out Screens in Human Cells (protocol, revision 2019-07-23), section 3.1 library amplification.",
-          "link": "https://media.addgene.org/cms/filer_public/d0/56/d056f5b4-1016-4dfe-b7e7-9d7fa0c812df/moffat_lab_crispr_screen_protocol_v2.pdf"
-        },
-        {
-          "citation": "Addgene blog. Pooled Library Amplifications: Plasmids 101.",
-          "link": "https://blog.addgene.org/pooled-library-amplifications"
-        },
-        {
-          "citation": "Addgene blog. Plasmids 101: NGS Quality Control for Pooled Libraries.",
-          "link": "https://blog.addgene.org/ngs-quality-control-for-pooled-libraries"
-        }
-      ],
-      "word_file": "uploads/pooled-crispr-library-amplification.docx",
-      "pptx_file": "uploads/pooled-crispr-library-amplification.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Biotin-Streptavidin Pull-Down",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 4 h (or overnight binding) plus detection",
-      "summary": "Capture biotinylated bait proteins from cell lysate on streptavidin magnetic beads: lysis, binding, stringent or gentle washes, heat/SDS or biotin elution, and controls for western blot or mass spectrometry.",
-      "keywords": "biotin streptavidin pull-down magnetic beads biotinylated bait BirA TurboID BioID proximity labeling elution SDS interaction",
-      "sources": [
-        {
-          "citation": "New England Biolabs. Binding Biotinylated Nucleic Acids, Antibodies or Proteins to Streptavidin Magnetic Beads (S1420 protocol), 2024.",
-          "link": "https://international.neb.com/protocols/2024/02/09/binding-biotinylated-nucleic-acids-antibodies-or-proteins-to-streptavidin"
-        },
-        {
-          "citation": "MilliporeSigma (Merck). Purification or Removal of Biotin and Biotinylated Biomolecules with Magnetic Beads (Streptavidin Mag Sepharose and Sera-Mag SpeedBeads protocols).",
-          "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/protein-purification/purification-or-removal-of-biotin-and-biotinylated-biomolecules-with-magnetic-beads"
-        },
-        {
-          "citation": "Cheah JS, Yamada S. A simple elution strategy for biotinylated proteins bound to streptavidin conjugated beads using excess biotin and heat. Biochem Biophys Res Commun. 2017;493(4):1522–1527. doi:10.1016/j.bbrc.2017.09.168.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5693302"
-        },
-        {
-          "citation": "Xu T, Yan Y, Harikumar KG, Miller LJ, Melcher K, Xu HE. Streptavidin bead pulldown assay to determine protein homooligomerization. Bio-protocol. 2017;7(22):e2901. doi:10.21769/BioProtoc.2901.",
-          "link": "https://bio-protocol.org/e2901"
-        },
-        {
-          "citation": "Dwivedi-Agnihotri H, Srivastava A, Shukla AK. Reversible biotinylation of purified proteins for measuring protein–protein interactions. Methods Enzymol. 2019;633:281–294. doi:10.1016/bs.mie.2019.11.008.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7115918"
-        }
-      ],
-      "word_file": "uploads/biotin-streptavidin-pull-down.docx",
-      "pptx_file": "uploads/biotin-streptavidin-pull-down.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Calcium Imaging",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 3 h (plus cell plating the day before)",
-      "summary": "Single-cell cytosolic Ca²⁺ imaging in cultured cells with Fluo-4 AM: dye loading with Pluronic and probenecid, imaging buffer, agonist stimulation, ionomycin/EGTA calibration, and ΔF/F₀ analysis.",
-      "keywords": "calcium imaging Fluo-4 AM Pluronic probenecid Ringer ionomycin EGTA dF/F0 fluorescence microscopy cytosolic Ca2+",
-      "sources": [
-        {
-          "citation": "Jairaman A, Cahalan MD. Calcium imaging in T lymphocytes: a protocol for use with genetically encoded or chemical Ca²⁺ indicators. Bio-protocol. 2021;11(19):e4170. doi:10.21769/BioProtoc.4170.",
-          "link": "https://bio-protocol.org/e4170"
-        },
-        {
-          "citation": "Barreto-Chang OL, Dolmetsch RE. Calcium imaging of cortical neurons using Fura-2 AM. J Vis Exp. 2009;(23):1067. doi:10.3791/1067.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2763293"
-        },
-        {
-          "citation": "Molecular Probes (Invitrogen). MP 01240: Fluo Calcium Indicators, product information, revised February 2011.",
-          "link": "https://wahoo.cns.umass.edu/sites/default/files/fluo-4.pdf"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. Fluorescent Ca²⁺ indicators excited with visible light. In: The Molecular Probes Handbook.",
-          "link": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/indicators-for-ca2-mg2-zn2-and-other-metal-ions/fluorescent-ca2-indicators-excited-with-visible-light.html"
-        },
-        {
-          "citation": "NICHD Microscopy and Imaging Core. General loading protocol for Ca²⁺-sensitive AM dyes (fura, fluo, rhod).",
-          "link": "https://www.nichd.nih.gov/about/org/dir/other-facilities/cores/microscopyandimaging/support/general-loading"
-        }
-      ],
-      "word_file": "uploads/calcium-imaging.docx",
-      "pptx_file": "uploads/calcium-imaging.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "3D Spheroid Culture",
-      "category": "Cell Culture",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-08",
-      "duration": "About 1 h setup, then 4–8 days of culture",
-      "summary": "Forming one uniform spheroid per well from adherent mammalian cells in ultra-low attachment round-bottom 96-well plates: seeding density, centrifugation, half-medium changes, imaging, ATP viability readout and troubleshooting.",
-      "keywords": "3D spheroid culture ultra-low attachment ULA 96-well round-bottom Matrigel Y-27632 tumor spheroid viability CellTiter-Glo 3D",
-      "sources": [
-        {
-          "citation": "Corning Incorporated. Application Note CLS-AN-308: Formation and analysis of 3D spheroids in Corning spheroid microplates.",
-          "link": "https://www.corning.com/catalog/cls/documents/protocols/CLS-AN-308.pdf"
-        },
-        {
-          "citation": "abm Inc. 3D Spheroid Culture Protocol, version 1.0 (May 2026).",
-          "link": "https://www.abmgood.com/uploads/document/abm_3D_Spheroid_Culture_Protocol_Final.pdf"
-        },
-        {
-          "citation": "Vinci M, Gowan S, Boxall F, et al. Advances in establishment and analysis of three-dimensional tumor spheroid-based functional assays for target validation and drug evaluation. BMC Biol. 2012;10:29. doi:10.1186/1741-7007-10-29.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3349530"
-        },
-        {
-          "citation": "Friedrich J, Seidel C, Ebner R, Kunz-Schughart LA. Spheroid-based drug screen: considerations and practical approach. Nat Protoc. 2009;4:309–324. doi:10.1038/nprot.2008.226.",
-          "link": "https://www.doi.org/10.1038/nprot.2008.226"
-        }
-      ],
-      "word_file": "uploads/3d-spheroid-culture.docx",
-      "pptx_file": "uploads/3d-spheroid-culture.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Gut Microbiome DNA Extraction from Stool",
-      "category": "Microbiology",
-      "organism": "E. coli & Bacteria",
-      "date": "2026-12-08",
-      "duration": "About 4 h for 12 samples",
-      "summary": "Bead-beating, guanidine/sarcosine lysis and phenol–chloroform extraction of microbial DNA from stool aliquots, with sample handling, controls, quantification and QC thresholds for 16S or shotgun sequencing.",
-      "keywords": "stool DNA extraction gut microbiome bead beating guanidine thiocyanate phenol chloroform fecal metagenomics 16S mock community",
-      "sources": [
-        {
-          "citation": "Costea PI, Zeller G, Sunagawa S, et al. Towards standards for human fecal sample processing in metagenomic studies. Nat Biotechnol. 2017;35:1069–1076. doi:10.1038/nbt.3960.",
-          "link": "https://www.doi.org/10.1038/nbt.3960"
-        },
-        {
-          "citation": "Wagner Mackenzie B, Waite DW, Taylor MW. Evaluating variation in human gut microbiota profiles due to DNA extraction method and inter-subject differences. Front Microbiol. 2015;6:130. doi:10.3389/fmicb.2015.00130.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4332372"
-        },
-        {
-          "citation": "Santiago A, Panda S, Mengels G, et al. Processing faecal samples: a step forward for standards in microbial community analysis. BMC Microbiol. 2014;14:112. doi:10.1186/1471-2180-14-112.",
-          "link": "https://link.springer.com/article/10.1186/1471-2180-14-112"
-        },
-        {
-          "citation": "Isokääntä H, Tomnikov N, Vanhatalo S, et al. High-throughput DNA extraction strategy for fecal microbiome studies. Microbiol Spectr. 2024;12(6):e02932-23. doi:10.1128/spectrum.02932-23.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237708/"
-        },
-        {
-          "citation": "Yang F, Sun J, Luo H, et al. Assessment of fecal DNA extraction protocols for metagenomic studies. GigaScience. 2020;9(7):giaa071. doi:10.1093/gigascience/giaa071.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7355182"
-        }
-      ],
-      "word_file": "uploads/gut-microbiome-dna-extraction-from-stool.docx",
-      "pptx_file": "uploads/gut-microbiome-dna-extraction-from-stool.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Xenopus Oocyte Isolation",
-      "category": "Model Organisms",
-      "organism": "Other Organisms",
-      "date": "2026-12-08",
-      "duration": "About 6–8 h, plus recovery",
-      "summary": "Surgical ovary removal, collagenase digestion in Ca²⁺-free OR-2, defolliculation, stage V–VI selection, ND96 storage and vegetal-pole mRNA injection of Xenopus laevis oocytes.",
-      "keywords": "Xenopus laevis oocyte isolation collagenase OR-2 ND96 defolliculation stage VI microinjection mRNA",
-      "sources": [
-        {
-          "citation": "Miyamoto K, Simpson D, Gurdon JB. Manipulation and in vitro maturation of Xenopus laevis oocytes, followed by intracytoplasmic sperm injection, to study embryonic development. J Vis Exp. 2015;(96):52496. doi:10.3791/52496.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4354630"
-        },
-        {
-          "citation": "Maldifassi MC, Wongsamitkul N, Baur R, Sigel E. Xenopus oocytes: optimized methods for microinjection, removal of follicular cell layers, and fast solution changes in electrophysiological experiments. J Vis Exp. 2016;(118):55034. doi:10.3791/55034.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408650/"
-        },
-        {
-          "citation": "Bianchi L, Driscoll M. Heterologous expression of C. elegans ion channels in Xenopus oocytes. WormBook. 2006.",
-          "link": "https://www.ncbi.nlm.nih.gov/books/NBK19789/"
-        },
-        {
-          "citation": "Tournaire C. Préparation des ovocytes, injection d'ARN et mesure de perméabilité osmotique (laboratory procedure MO_OVOCYTES_AQUA, version 2). Montpellier (INRA intranet); 19 December 2017.",
-          "link": "https://www1.montpellier.inra.fr/wp-inra/intranetbpmp/wp-content/uploads/sites/13/2018/08/MO_OVOCYTES_aquav2.pdf"
-        },
-        {
-          "citation": "Sive HL, Grainger RM, Harland RM. Isolation of Xenopus oocytes. Cold Spring Harb Protoc. 2010 (adapted from Early Development of Xenopus laevis: A Laboratory Manual, CSHL Press, 2000).",
-          "link": "https://cshprotocols.cshlp.org/content/2010/12/pdb.prot5534.short"
-        }
-      ],
-      "word_file": "uploads/xenopus-oocyte-isolation.docx",
-      "pptx_file": "uploads/xenopus-oocyte-isolation.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Copy Number Variation by Array CGH",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 3 days (40 h hybridization)",
-      "summary": "Two-color Agilent oligonucleotide array CGH on human genomic DNA: Alu I/Rsa I digestion, Cy3/Cy5 random-primer labeling, Cot-1 blocking, 40 h hybridization at 65 °C, scanning and log₂ ratio copy-number calling.",
-      "keywords": "array CGH copy number variation Agilent Cy3 Cy5 Cot-1 hybridization oligonucleotide microarray genomic DNA deletion duplication",
-      "sources": [
-        {
-          "citation": "Redon R, Fitzgerald T, Carter NP. Comparative genomic hybridization: DNA labeling, hybridization and detection. Methods Mol Biol. 2009;529:267–278. doi:10.1007/978-1-59745-538-1_17.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2867219"
-        },
-        {
-          "citation": "Kim YH, Pollack JR. Comparative genomic hybridization on spotted oligonucleotide microarrays. Methods Mol Biol. 2009;556:21–32. doi:10.1007/978-1-60327-192-9_3.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209297"
-        },
-        {
-          "citation": "Agilent Technologies. Agilent Oligonucleotide Array-Based CGH for Genomic DNA Analysis, Enzymatic Labeling for Blood, Cells or Tissues, version 6.1 (part G4410-90010), August 2009 (copy hosted by chem-agilent.com).",
-          "link": "https://www.chem-agilent.com/pdf/G4410-90010v6_1_CGH_Enzymatic_Protocol.pdf"
-        }
-      ],
-      "word_file": "uploads/copy-number-variation-by-array-cgh.docx",
-      "pptx_file": "uploads/copy-number-variation-by-array-cgh.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Glucose Uptake Assay",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 3 h (+ overnight seeding)",
-      "summary": "2-NBDG glucose uptake in adherent mammalian cells by flow cytometry, with cytochalasin B, phloretin and 2-deoxyglucose controls and an orthogonal 2DG6P luminescence check.",
-      "keywords": "glucose uptake 2-NBDG flow cytometry cytochalasin B phloretin 2-deoxyglucose 2DG6P GLUT transport assay",
-      "sources": [
-        {
-          "citation": "Dong S, Alahari S. FACS-based glucose uptake assay of mouse embryonic fibroblasts and breast cancer cells using 2-NBDG probe. Bio-protocol. 2018;8(8):e2816. doi:10.21769/BioProtoc.2816.",
-          "link": "https://bio-protocol.org/e2816"
-        },
-        {
-          "citation": "Abcam. 2-NBDG Glucose Uptake Assay Kit (ab287845), protocol book v3c.",
-          "link": "https://content.abcam.com/content/dam/abcam/product/documents/287/ab287845/2-NBDG-Glucose-Uptake-Assay-protocol-book-v3c-ab287845%20(website).pdf"
-        },
-        {
-          "citation": "Sinclair LV, Barthelemy C, Cantrell DA. Single cell glucose uptake assays: a cautionary tale. Immunometabolism. 2020;2(4):e200029. doi:10.20900/immunometab20200029.",
-          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7116014/"
-        },
-        {
-          "citation": "Promega Corporation. Comparison of glucose uptake assay methods (Promega Notes).",
-          "link": "https://promega.com/resources/pubhub/comparison-of-glucose-uptake-assay-methods"
-        }
-      ],
-      "word_file": "uploads/glucose-uptake-assay.docx",
-      "pptx_file": "uploads/glucose-uptake-assay.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Liver Immune Cell Isolation",
-      "category": "Immunology",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-08",
-      "duration": "About 2–2.5 h",
-      "summary": "Mouse liver perfusion, mechanical or collagenase/DNase dissociation, low-speed hepatocyte removal, 35–42% Percoll gradient and RBC lysis to recover viable intrahepatic leukocytes.",
-      "keywords": "mouse liver intrahepatic lymphocytes NK NKT Kupffer Percoll collagenase perfusion flow cytometry immune cell isolation",
-      "sources": [
-        {
-          "citation": "Blom KG, Qazi MR, Noronha Matos JB, Nelson BD, DePierre JW, Abedi-Valugerdi M. Isolation of murine intrahepatic immune cells employing a modified procedure for mechanical disruption and functional characterization of the B, T and natural killer T cells obtained. Clin Exp Immunol. 2009;155(2):320–329. doi:10.1111/j.1365-2249.2008.03815.x.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675264"
-        },
-        {
-          "citation": "Prosser A, Dart S, Larma-Cornwall I, Lucas M. Flow cytometric characterization of tissue-resident lymphocytes after murine liver and heart transplantation. STAR Protoc. 2021;2(4):100810. doi:10.1016/j.xpro.2021.100810.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449134"
-        },
-        {
-          "citation": "Kucykowicz S, Amin OE, Burton AR, et al. Isolation of human intrahepatic leukocytes for phenotypic and functional characterization by flow cytometry. STAR Protoc. 2022;3(3):101356. doi:10.1016/j.xpro.2022.101356.",
-          "link": "https://discovery.ucl.ac.uk/10148355/1/1-s2.0-S2666166722002362-main.pdf"
-        }
-      ],
-      "word_file": "uploads/liver-immune-cell-isolation.docx",
-      "pptx_file": "uploads/liver-immune-cell-isolation.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Sanger Sequencing Sample Preparation",
-      "category": "Molecular Biology",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 2–3 h hands-on (plus 1–2 business days at the facility)",
-      "summary": "Template and primer preparation for a Sanger sequencing facility: gel check, ExoSAP or column cleanup, fluorometric quantification, 18 µL submission mix (25 pmol primer), plus optional in-house BigDye cycle sequencing.",
-      "keywords": "Sanger sequencing sample preparation PCR cleanup ExoSAP-IT primer template quantification BigDye capillary electrophoresis submission",
-      "sources": [
-        {
-          "citation": "Cornell University Genomics Facility. Full Service Sanger Handbook. Cornell University Institute of Biotechnology; 2024.",
-          "link": "https://www.biotech.cornell.edu/sites/default/files/2024-01/Full_service_Sanger_Handbook.pdf"
-        },
-        {
-          "citation": "Cornell University Biotechnology Resource Center. PCR product purification and Sanger sequencing submission (standard operating procedure). 2019.",
-          "link": "https://confluence.cornell.edu/download/attachments/146903797/PCR%20Product%20Purification%20and%20Sanger%20Sequencing%20Submission_10112019.pdf?api=v2"
-        },
-        {
-          "citation": "Ristaino Lab, North Carolina State University. ExoSAP-IT PCR clean-up protocol (Thermo Fisher ExoSAP-IT, cat. no. 78201).",
-          "link": "https://ristainolab.cals.ncsu.edu/files/2025/03/ExoSAP-IT-PCR-clean-up-protocol.pdf"
-        },
-        {
-          "citation": "Griffith University DNA Sequencing Facility (GUDSF). GUDSF Sequencing Protocol, version 1.0. 2009.",
-          "link": "https://www.griffith.edu.au/__data/assets/pdf_file/0030/268356/GUDSF-Sequencing-Protocol-250509.pdf"
-        },
-        {
-          "citation": "University of Guelph Advanced Analysis Centre, Genomics Facility. DNA sequencing protocol (BigDye Terminator v3.1 cycle sequencing and cleanup).",
-          "link": "https://www.uoguelph.ca/aac/system/files/Genomics%20Facility%20DNA%20Sequencing%20Protocol.pdf"
-        }
-      ],
-      "word_file": "uploads/sanger-sequencing-sample-preparation.docx",
-      "pptx_file": "uploads/sanger-sequencing-sample-preparation.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Pooled CRISPR Screen Lentiviral Transduction",
-      "category": "Cloning & CRISPR",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-08",
-      "duration": "About 3–4 weeks (virus titration to final harvest)",
-      "summary": "Pooled sgRNA library lentiviral transduction at MOI 0.3–0.4 with 200–500× coverage: kill curve, virus titration, polybrene, puromycin selection, T0 and passage harvests, and gDNA extraction.",
-      "keywords": "pooled CRISPR screen lentivirus library transduction MOI coverage polybrene puromycin TKOv3 GeCKO T0 genomic DNA",
-      "sources": [
-        {
-          "citation": "Joung J, Konermann S, Gootenberg JS, et al. Genome-scale CRISPR-Cas9 knockout and transcriptional activation screening. Nat Protoc. 2017;12(4):828–863. doi:10.1038/nprot.2017.016.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5526071"
-        },
-        {
-          "citation": "Yau EH, Rana TM. Next-generation sequencing of genome-wide CRISPR screens. Methods Mol Biol. 2018;1712:203–216. doi:10.1007/978-1-4939-7514-3_13.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089254"
-        },
-        {
-          "citation": "Mathiowetz AJ, Roberts MA, Morgens DW, Olzmann JA, Li Z. Protocol for performing pooled CRISPR-Cas9 loss-of-function screens. STAR Protoc. 2023;4(2):102201. doi:10.1016/j.xpro.2023.102201.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068611"
-        },
-        {
-          "citation": "Moffat Lab. Pooled CRISPR screen protocol, version 2 (TKOv3 library). Hosted by Addgene.",
-          "link": "https://media.addgene.org/cms/filer_public/d0/56/d056f5b4-1016-4dfe-b7e7-9d7fa0c812df/moffat_lab_crispr_screen_protocol_v2.pdf"
-        }
-      ],
-      "word_file": "uploads/pooled-crispr-screen-lentiviral-transduction.docx",
-      "pptx_file": "uploads/pooled-crispr-screen-lentiviral-transduction.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Cross-Linking Mass Spectrometry Sample Preparation",
-      "category": "Protein Analysis",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 2–3 days (plus instrument time)",
-      "summary": "DSSO and BS3 cross-linking of protein complexes or lysates: amine-free buffer, titration, quench, urea/TCEP/CAA, Lys-C/trypsin digestion, SCX or SEC enrichment and LC–MS/MS acquisition.",
-      "keywords": "cross-linking mass spectrometry XL-MS DSSO BS3 lysine SCX enrichment XlinkX protein interactions structural proteomics",
-      "sources": [
-        {
-          "citation": "Klykov O, Steigenberger B, Pektaş S, Fasci D, Heck AJR, Scheltema RA. Efficient and robust proteome-wide approaches for cross-linking mass spectrometry. Nat Protoc. 2018;13(12):2964–2990. doi:10.1038/s41596-018-0074-x.",
-          "link": "https://doi.org/10.1038/s41596-018-0074-x"
-        },
-        {
-          "citation": "Khan K, Baleanu-Gogonea C, Willard B, Gogonea V, Fox PL. An optimized protocol for in vitro and in cellulo structural determination of the multi-tRNA synthetase complex by cross-linking mass spectrometry. STAR Protoc. 2022;3(1):101201. doi:10.1016/j.xpro.2022.101201.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914369"
-        },
-        {
-          "citation": "Haupt C, Hofmann T, Wittig S, Kostmann S, Politis A, Schmidt C. Combining chemical cross-linking and mass spectrometry of intact protein complexes to study the architecture of multi-subunit protein assemblies. J Vis Exp. 2017;(129):56747. doi:10.3791/56747.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755487"
-        },
-        {
-          "citation": "Max Perutz Labs Mass Spectrometry Facility. Sample preparation guidelines for MS-based cross-linking (XL-MS). Version March 2021.",
-          "link": "https://www.maxperutzlabs.ac.at/fileadmin/user_upload/Facilities/Mass_Spec/MS_Cross_linking_guidelines_01.pdf"
-        }
-      ],
-      "word_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.docx",
-      "pptx_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Transmission Electron Microscopy Sample Preparation",
-      "category": "Imaging & Microscopy",
-      "organism": "General Lab Methods",
-      "date": "2026-12-08",
-      "duration": "About 4–5 days (plus sectioning and imaging)",
-      "summary": "Chemical fixation of cultured cells for TEM: glutaraldehyde/paraformaldehyde in cacodylate, osmium–ferrocyanide post-fixation, uranyl acetate en bloc stain, ethanol dehydration, Epon embedding, ultrathin sectioning and lead citrate staining.",
-      "keywords": "transmission electron microscopy TEM sample preparation glutaraldehyde osmium tetroxide Epon embedding ultramicrotome uranyl acetate lead citrate ultrastructure",
-      "sources": [
-        {
-          "citation": "University of Gothenburg. Ultrastructure: protocol for monolayers (electron microscopy sample preparation). [PDF protocol].",
-          "link": "https://www.gu.se/sites/default/files/2020-06/ULTRASTRUCTURE_monolayers.pdf"
-        },
-        {
-          "citation": "Boykins LG, Jones JCR, Estraño CE, Schwartzbach SD, Skalli O. Pre-embedding double-label immunoelectron microscopy of chemically fixed tissue culture cells. Methods Mol Biol. 2016;1474:217–232. doi:10.1007/978-1-4939-6352-2_13.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5734918"
-        },
-        {
-          "citation": "Peng W-H, Lu K-S, Lai S-M, Shy H-T, Kung H-N. Transmission electron microscopy (TEM) protocol: observation details within cells. Bio-protocol. 2013;3(13):e816. doi:10.21769/BioProtoc.816.",
-          "link": "https://bio-protocol.org/e816"
-        },
-        {
-          "citation": "McGill University, Facility for Electron Microscopy Research. Sample processing and embedding for morphology by electron microscopy.",
-          "link": "https://www.mcgill.ca/femr/resources/protocols/sample-processing-and-embedding-morphology-electron-microscopy"
-        },
-        {
-          "citation": "Northwestern University Feinberg School of Medicine, Center for Advanced Microscopy. Transmission electron microscopy methods (cells, tissue and pellets). [PDF protocol].",
-          "link": "https://www.feinberg.northwestern.edu/sites/cam/docs/protocols/tem-methods.pdf"
-        }
-      ],
-      "word_file": "uploads/transmission-electron-microscopy-sample-preparation.docx",
-      "pptx_file": "uploads/transmission-electron-microscopy-sample-preparation.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Organoid Culture",
-      "category": "Cell Culture",
-      "organism": "Mammalian Cells",
-      "date": "2026-12-08",
-      "duration": "About 2 h hands-on per passage; 7-day cycle",
-      "summary": "Human intestinal organoids in BME domes: thawing, expansion medium (Wnt, R-spondin, Noggin, EGF), fragment passaging, splitting ratios, Y-27632 use and cryopreservation, with troubleshooting.",
-      "keywords": "organoid culture intestinal organoids BME Matrigel Wnt R-spondin Noggin Y-27632 passaging cryopreservation stem cells",
-      "sources": [
-        {
-          "citation": "Pleguezuelos-Manzano C, Puschhof J, van den Brink S, Geurts V, Beumer J, Clevers H. Establishment and culture of human intestinal organoids derived from adult stem cells. Curr Protoc Immunol. 2020;130(1):e106. doi:10.1002/cpim.106.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285512"
-        },
-        {
-          "citation": "Stewart CJ, Estes MK, Ramani S. Establishing human intestinal enteroid/organoid lines from preterm infant and adult tissue. Methods Mol Biol. 2020;2121:185–198. doi:10.1007/978-1-0716-0338-3_16.",
-          "link": "https://link.springer.com/protocol/10.1007/978-1-0716-0338-3_16"
-        },
-        {
-          "citation": "Bio-Techne. Human intestinal organoid culture protocol. R&D Systems and Tocris Bioscience.",
-          "link": "https://bio-techne.com/resources/protocols-troubleshooting/human-intestinal-organoid-culture"
-        }
-      ],
-      "word_file": "uploads/organoid-culture.docx",
-      "pptx_file": "uploads/organoid-culture.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Metagenomic 16S Library Preparation",
-      "category": "Microbiology",
-      "organism": "E. coli & Bacteria",
-      "date": "2026-12-08",
-      "duration": "About 1.5 days (plus an overnight sequencing run)",
-      "summary": "Illumina two-step 16S V3–V4 amplicon library preparation: 341F/805R amplicon PCR, AMPure cleanups, Nextera XT index PCR, quantification, pooling, PhiX spike-in and MiSeq loading, with controls.",
-      "keywords": "16S rRNA metagenomic library preparation amplicon V3-V4 Illumina MiSeq Nextera index AMPure microbiome E. coli bacteria",
-      "sources": [
-        {
-          "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation: preparing 16S ribosomal RNA gene amplicons for the Illumina MiSeq system (Part 15044223 Rev. B; copy hosted by the Harvard Medical School Biopolymers Facility).",
-          "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
-        },
-        {
-          "citation": "Klindworth A, Pruesse E, Schweer T, Peplies J, Quast C, Horn M, Glöckner FO. Evaluation of general 16S ribosomal RNA gene PCR primers for classical and next-generation sequencing-based diversity studies. Nucleic Acids Res. 2013;41(1):e1. doi:10.1093/nar/gks808.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3592464"
-        },
-        {
-          "citation": "de Muinck EJ, Trosvik P, Gilfillan GD, Hov JR, Sundaram AYM. A novel ultra high-throughput 16S rRNA gene amplicon sequencing library preparation method for the Illumina HiSeq platform. Microbiome. 2017;5:68. doi:10.1186/s40168-017-0279-1.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501495"
-        },
-        {
-          "citation": "Earth Microbiome Project. 16S Illumina amplicon protocol (515F/806R; protocols.io doi:10.17504/protocols.io.nuudeww).",
-          "link": "https://earthmicrobiome.ucsd.edu/?p=891"
-        }
-      ],
-      "word_file": "uploads/metagenomic-16s-library-preparation.docx",
-      "pptx_file": "uploads/metagenomic-16s-library-preparation.pptx",
-      "staged_dir": "review/2026-12-08/"
-    },
-    {
-      "title": "Xenopus Egg Extract Preparation",
-      "category": "Model Organisms",
-      "organism": "Other Organisms",
-      "date": "2026-12-09",
-      "duration": "3–4 h + priming",
-      "summary": "Preparation of metaphase-arrested (CSF) cytoplasmic extract from unfertilized Xenopus laevis eggs: hormone priming, dejellying, packing and crushing spins, supplements, and calcium-release quality check.",
-      "keywords": "Xenopus egg extract CSF metaphase arrest cytoplasm frog eggs spindle assembly cell cycle nuclear assembly cytochalasin",
-      "sources": [
-        {
-          "citation": "Good MC, Heald R. Preparation of cellular extracts from Xenopus eggs and embryos. Cold Spring Harb Protoc. 2018;2018(6):pdb.prot097055.",
-          "link": "https://cshprotocols.cshlp.org/content/2018/6/pdb.prot097055"
-        },
-        {
-          "citation": "Bernis C, Forbes DJ. Analysis of nuclear reconstitution, nuclear envelope assembly, and nuclear pore assembly using Xenopus in vitro assays. Methods Cell Biol. 2014;122:165–191.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4454467"
-        },
-        {
-          "citation": "Sparks J, Walter JC. Extracts for analysis of DNA replication in a nucleus-free system. Cold Spring Harb Protoc. 2018. doi:10.1101/pdb.prot097154.",
-          "link": "https://walter.hms.harvard.edu/wp-content/uploads/2021/09/10.1101-pdb.prot097154.pdf"
-        },
-        {
-          "citation": "Field CM, Mitchison TJ. Assembly of spindles and asters in Xenopus egg extracts. Cold Spring Harb Protoc. 2018;2018(6):pdb.prot099796.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984692"
-        },
-        {
-          "citation": "Xenbase Wiki. CSF extract, Mike's protocol (Stukenberg lab).",
-          "link": "https://wiki.xenbase.org/xenwiki/index.php/CSF_extract,_mike%27s_protocol_(Stukenberg_lab)"
-        }
-      ],
-      "word_file": "uploads/xenopus-egg-extract-preparation.docx",
-      "pptx_file": "uploads/xenopus-egg-extract-preparation.pptx",
-      "staged_dir": "review/2026-12-09/"
-    },
-    {
-      "title": "Chromosome Spreads and Karyotyping",
-      "category": "Genomics & Sequencing",
-      "organism": "General Lab Methods",
-      "date": "2026-12-09",
-      "duration": "About 6 h + overnight",
-      "summary": "Metaphase chromosome spreads from cultured mammalian cells: colcemid arrest, hypotonic swelling, Carnoy fixation, slide dropping, Giemsa and G-banding, chromosome counting and karyotype assembly.",
-      "keywords": "chromosome spreads karyotyping metaphase colcemid hypotonic KCl Carnoy fixative Giemsa G-banding cytogenetics",
-      "sources": [
-        {
-          "citation": "MacLeod RAF, Kaufmann M, Drexler HG. Cytogenetic harvesting of commonly used tumor cell lines. Nat Protoc. 2007;2:372–382. doi:10.1038/nprot.2007.29.",
-          "link": "https://www.nature.com/articles/nprot.2007.29"
-        },
-        {
-          "citation": "National Cancer Institute, Center for Cancer Research. Metaphase chromosome spreading (protocol sheet).",
-          "link": "https://ccr.cancer.gov/sites/default/files/metaphase_chromosome_spreading.508.pdf"
-        },
-        {
-          "citation": "University of Vermont. MMG-203 Mammalian Cell Culture in Biomedical Research: Karyology of Cells in Culture (course page).",
-          "link": "https://uvm.edu/~wschaeff/8Karyology.html"
-        },
-        {
-          "citation": "Thermo Fisher Scientific. Giemsa banding (\"GTG\" banding) protocol.",
-          "link": "https://www.thermofisher.com/ar/en/home/references/protocols/cell-and-tissue-analysis/staining-protocol/giemsa-banding.html"
-        },
-        {
-          "citation": "University of Leicester. Mitotic chromosome preparations from mammalian cell cultures (open protocol).",
-          "link": "https://www.le.ac.uk/bl/phh4/openpubs/prmitotic.htm"
-        }
-      ],
-      "word_file": "uploads/chromosome-spreads-and-karyotyping.docx",
-      "pptx_file": "uploads/chromosome-spreads-and-karyotyping.pptx",
-      "staged_dir": "review/2026-12-09/"
-    },
-    {
-      "title": "Lipid Extraction (Bligh and Dyer)",
-      "category": "Biochemistry",
-      "organism": "General Lab Methods",
-      "date": "2026-12-09",
-      "duration": "About 2 h",
-      "summary": "Bligh and Dyer chloroform–methanol–water total lipid extraction from cells or tissue homogenates, with re-extraction, drying, storage, additives and limitations for high-lipid samples.",
-      "keywords": "lipid extraction Bligh Dyer chloroform methanol lipidomics phospholipid total lipid phase separation",
-      "sources": [
-        {
-          "citation": "Cyberlipid (GERLI). Extraction of liquid samples: Bligh and Dyer method.",
-          "link": "https://cyberlipid.gerli.com/techniques-of-analysis/extraction-handling-of-extracts/liquid-samples-bligh-dyer"
-        },
-        {
-          "citation": "Ulmer CZ, Jones CM, Yost RA, Garrett TJ, Bowden JA. Optimization of Folch, Bligh-Dyer, and Matyash sample-to-extraction solvent ratios for human plasma-based lipidomics studies. Anal Chim Acta. 2018;1037:351–357. doi:10.1016/j.aca.2018.08.004.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261534"
-        },
-        {
-          "citation": "Ware TB, Shin M, Hsu KL. Metabolomics analysis of lipid metabolizing enzyme activity. Methods Enzymol. 2019;626:407–428. doi:10.1016/bs.mie.2019.06.027.",
-          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8589470"
-        },
-        {
-          "citation": "Iverson SJ, Lang SLC, Cooper MH. Comparison of the Bligh and Dyer and Folch methods for total lipid determination in a broad range of marine tissue. Lipids. 2001;36(11):1283–1287. doi:10.1007/s11745-001-0843-0.",
-          "link": "https://link.springer.com/doi/10.1007/s11745-001-0843-0"
-        },
-        {
-          "citation": "Simon Fraser University, BISC 429. Lipid analysis: extraction of lipids from lipophorin (course page).",
-          "link": "https://www.sfu.ca/bisc/bisc-429/lipidextract.html"
-        }
-      ],
-      "word_file": "uploads/lipid-extraction-bligh-and-dyer.docx",
-      "pptx_file": "uploads/lipid-extraction-bligh-and-dyer.pptx",
-      "staged_dir": "review/2026-12-09/"
+     "citation": "Firat-Karalar EN, Stearns T. Probing mammalian centrosome structure using BioID proximity-dependent biotinylation. Methods Cell Biol. 2015;129:153–170. doi:10.1016/bs.mcb.2015.03.016.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720124"
     }
-  ]
+   ],
+   "word_file": "uploads/bioid-sample-preparation.docx",
+   "pptx_file": "uploads/bioid-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Live/Dead Cell Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "1–2 hours",
+   "summary": "Calcein AM / ethidium homodimer-1 live-dead staining for microscopy, flow cytometry, and spheroids, with a fixable viability dye alternative, controls, and troubleshooting.",
+   "keywords": "live dead viability calcein AM ethidium homodimer fixable viability dye flow cytometry spheroid",
+   "sources": [
+    {
+     "citation": "Thermo Fisher Scientific. Cell viability assays for neural stem cells (LIVE/DEAD Viability/Cytotoxicity Kit, L3224, protocol page).",
+     "link": "https://www.thermofisher.com/us/en/home/references/protocols/neurobiology/neurobiology-protocols/cell-viability-assays-for-neural-stem-cells.html"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. LIVE/DEAD Viability/Cytotoxicity Kit for mammalian cells (protocol page).",
+     "link": "https://commerce.thermofisher.com/tw/en/home/references/protocols/cell-and-tissue-analysis/protocols/live-dead-viability-cytotoxicity-kit-for-mammalian-cells.html"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Viability staining for flow cytometry using fixable viability dyes (protocol page).",
+     "link": "https://www.thermofisher.com/sg/en/home/references/protocols/cell-and-tissue-analysis/protocols/viability-staining-flow-cytometry.html"
+    },
+    {
+     "citation": "Mullen P. 3D cell viability assay using calcein AM, propidium iodide and Hoechst 33342. SASoM/METHOD/095, version 3. University of St Andrews School of Medicine; 2020.",
+     "link": "https://med.st-andrews.ac.uk/wp-content/uploads/sites/27/2014/10/SASoM-METHOD-095-3D-Cell-Viability-Assay-using-Calcein-AM-PI-and-Hoescht-33342.pdf"
+    }
+   ],
+   "word_file": "uploads/live-dead-cell-staining.docx",
+   "pptx_file": "uploads/live-dead-cell-staining.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Embryoid Body Formation",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-08",
+   "duration": "3–4 days",
+   "summary": "Embryoid body formation from human pluripotent stem cells (and mouse ESCs) by self-aggregation, hanging drop, or AggreWell microwells, with ROCK inhibitor use, feeding, and troubleshooting.",
+   "keywords": "embryoid body hPSC AggreWell hanging drop ROCK inhibitor Y-27632 pluripotent differentiation",
+   "sources": [
+    {
+     "citation": "Lin Y, Chen G. Embryoid body formation from human pluripotent stem cells in chemically defined E8 media. StemBook. 2014.",
+     "link": "https://www.stembook.org/protocols/embryoid-body-formation-from-human-pluripotent-stem-cells-in-chemically-defined-e8-media/"
+    },
+    {
+     "citation": "Stover AE, Schwartz PH. The generation of embryoid bodies from feeder-based or feeder-free human pluripotent stem cell cultures. Methods Mol Biol. 2011;767:391–398. doi:10.1007/978-1-61779-201-4_28.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3695818"
+    },
+    {
+     "citation": "Cold Spring Harbor Protocols. Differentiating mouse embryonic stem cells into embryoid bodies in AggreWell plates. Cold Spring Harb Protoc. 2017;2017(6):pdb.prot094169 (Manipulating the Mouse Embryo collection).",
+     "link": "https://cshprotocols.cshlp.org/content/2017/6/pdb.prot094169.full"
+    },
+    {
+     "citation": "Behringer R, Gertsenstein M, Nagy KV, Nagy A. Differentiating mouse embryonic stem cells into embryoid bodies by hanging-drop cultures. Cold Spring Harb Protoc. 2016;2016(12):1073–1076. doi:10.1101/pdb.prot092429.",
+     "link": "https://mdanderson.elsevierpure.com/en/publications/differentiating-mouse-embryonic-stem-cells-into-embryoid-bodies-b"
+    },
+    {
+     "citation": "STEMCELL Technologies. AggreWell plates for drug discovery and regenerative medicine applications. White paper 29493, version 1.0.1; 2012.",
+     "link": "https://www.stemcell.com/media/files/whitepaper/WP29493-Aggrewell_Plates_Drug_Discovery_Regenerative_Medicine_Applications.pdf"
+    }
+   ],
+   "word_file": "uploads/embryoid-body-formation.docx",
+   "pptx_file": "uploads/embryoid-body-formation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Bacterial Protein Overexpression Optimization",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-08",
+   "duration": "About 3 days (screen, analysis, scale-up)",
+   "summary": "Small-scale screen of three temperatures and two IPTG doses in BL21(DE3) with total, soluble and insoluble fractions on SDS-PAGE, then 400 mL scale-up and troubleshooting.",
+   "keywords": "E. coli BL21(DE3) protein overexpression IPTG induction temperature solubility inclusion bodies SDS-PAGE T7 auto-induction optimization",
+   "sources": [
+    {
+     "citation": "Protocol: Small and large-scale recombinant protein expression. University of Nottingham (author not stated on the document).",
+     "link": "https://nottingham.ac.uk/%7Embzidk/Protocols/Recombinant%20Protein%20Expression.DOC"
+    },
+    {
+     "citation": "New England Biolabs. Protein expression using BL21(DE3) (C2527) protocol.",
+     "link": "https://www.neb.com/protocols/0001/01/01/protein-expression-using-bl21de3-c2527"
+    },
+    {
+     "citation": "Rosano GL, Ceccarelli EA. Recombinant protein expression in Escherichia coli: advances and challenges. Front Microbiol. 2014;5:172. doi:10.3389/fmicb.2014.00172.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4029002"
+    },
+    {
+     "citation": "Studier FW. Protein production by auto-induction in high density shaking cultures. Protein Expr Purif. 2005;41(1):207–234. doi:10.1016/j.pep.2005.01.016.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/15915565/"
+    },
+    {
+     "citation": "Small-scale expression of proteins in E. coli. Methods Enzymol. 2014;536:117–131. doi:10.1016/B978-0-12-420070-8.00011-8.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/24423272/"
+    }
+   ],
+   "word_file": "uploads/bacterial-protein-overexpression-optimization.docx",
+   "pptx_file": "uploads/bacterial-protein-overexpression-optimization.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Mouse Embryo Isolation",
+   "category": "Model Organisms",
+   "organism": "Mouse",
+   "date": "2026-12-08",
+   "duration": "About 2 h per litter",
+   "summary": "Timed-mating dissection of mouse embryos (E6.5 to E14.5): uterus removal, decidua and membrane removal, somite staging, yolk sac genotyping, fixation and storage.",
+   "keywords": "mouse embryo dissection timed mating plug E0.5 decidua yolk sac somite staging genotyping fixation RNAlater",
+   "sources": [
+    {
+     "citation": "Garcia MD, Udan RS, Hadjantonakis A-K, Dickinson ME. Preparation of postimplantation mouse embryos for imaging. Cold Spring Harb Protoc. 2011;2011(4):pdb.prot5594. doi:10.1101/pdb.prot5594.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830062"
+    },
+    {
+     "citation": "Shea K, Geijsen N. Dissection of 6.5 dpc mouse embryos. J Vis Exp. 2007;(2):160. doi:10.3791/160.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2532933"
+    },
+    {
+     "citation": "Wellcome Sanger Institute. Standard operating procedure: embryo collection pre-E10.5 (Mouse Genetics Project).",
+     "link": "https://ftp.sanger.ac.uk/pub/resources/mouse/phenotyping/Documentation/Standard_Operating_Procedures_SOPS/Embryo%20Collection%20Pre_E10.5.pdf"
+    },
+    {
+     "citation": "Wellcome Sanger Institute. Standard operating procedure: embryo collection E14.5 (recessive lethality screen).",
+     "link": "https://ftp.sanger.ac.uk/pub/resources/mouse/phenotyping/Documentation/Standard_Operating_Procedures_SOPS/Embryo%20Collection%20E14.5.pdf"
+    },
+    {
+     "citation": "Nagy A, Gertsenstein M, Vintersten K, Behringer R. Manipulating the Mouse Embryo: A Laboratory Manual. 3rd ed. Cold Spring Harbor Laboratory Press; 2003 (published December 2002). ISBN 978-0-87969-591-0.",
+     "link": "https://betterread.com.au/book/manipulating-the-mouse-embryo-a-laboratory-manual-book-9780879695910.do"
+    }
+   ],
+   "word_file": "uploads/mouse-embryo-isolation.docx",
+   "pptx_file": "uploads/mouse-embryo-isolation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "MLPA",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 2 days (16–20 h hybridization)",
+   "summary": "Multiplex ligation-dependent probe amplification for copy-number detection: denaturation, 16-20 h hybridization, ligation, PCR, capillary electrophoresis and Coffalyser.Net analysis.",
+   "keywords": "MLPA multiplex ligation-dependent probe amplification copy number deletion duplication SALSA probemix capillary electrophoresis Coffalyser",
+   "sources": [
+    {
+     "citation": "MRC Holland. MLPA general protocol, version MDP-v010 (released May 2025).",
+     "link": "https://support.mrcholland.com/downloads/files/mlpa-general-protocol"
+    },
+    {
+     "citation": "Schouten JP, McElgunn CJ, Waaijer R, Zwijnenburg D, Diepvens F, Pals G. Relative quantification of 40 nucleic acid sequences by multiplex ligation-dependent probe amplification. Nucleic Acids Res. 2002;30(12):e57. doi:10.1093/nar/gnf056.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC117299"
+    },
+    {
+     "citation": "Stuppia L, Antonucci I, Palka G, Gatta V. Use of the MLPA assay in the molecular diagnosis of gene copy number alterations in human genetic diseases. Int J Mol Sci. 2012;13(3):3245. doi:10.3390/ijms13033245.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3317712"
+    },
+    {
+     "citation": "MRC Holland. Getting started with Coffalyser.Net MLPA analysis software (Help Centre).",
+     "link": "https://support.mrcholland.com/kb/articles/3"
+    }
+   ],
+   "word_file": "uploads/mlpa.docx",
+   "pptx_file": "uploads/mlpa.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Reactive Oxygen Species (ROS) Measurement",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 3 h (plus overnight cell seeding)",
+   "summary": "Intracellular ROS measurement with H2DCFDA by 96-well plate reader (SRB-normalized) or flow cytometry, with H2O2, NAC/Trolox and cell-free controls and notes on probe limitations.",
+   "keywords": "ROS reactive oxygen species H2DCFDA DCFH-DA DCF oxidative stress plate reader flow cytometry SRB NAC Trolox hydrogen peroxide",
+   "sources": [
+    {
+     "citation": "Ng NS, Ooi L. A simple microplate assay for reactive oxygen species generation and rapid cellular protein normalization. Bio-protocol. 2021;11(1):e3877. doi:10.21769/BioProtoc.3877.",
+     "link": "https://www.bio-protocol.org/e3877"
+    },
+    {
+     "citation": "Kim H, Xue X. Detection of total reactive oxygen species in adherent cells by 2′,7′-dichlorodihydrofluorescein diacetate staining. J Vis Exp. 2020;(160):e60682. doi:10.3791/60682.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7712457"
+    },
+    {
+     "citation": "Wu D, Yotnda P. Production and detection of reactive oxygen species (ROS) in cancers. J Vis Exp. 2011;(57):3357. doi:10.3791/3357.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3308605"
+    },
+    {
+     "citation": "Bode K, Link C, Krammer PH, Weyd H. Flow-cytometric detection of low-level reactive oxygen species in cell lines and primary immune cells. Bio-protocol. 2020;10(17):e3737. doi:10.21769/BioProtoc.3737.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/33659398/"
+    },
+    {
+     "citation": "Murphy MP, Bayir H, Belousov V, et al. Guidelines for measuring reactive oxygen species and oxidative damage in cells and in vivo. Nat Metab. 2022;4(6):651–662. doi:10.1038/s42255-022-00591-z.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/35760871/"
+    }
+   ],
+   "word_file": "uploads/reactive-oxygen-species-ros-measurement.docx",
+   "pptx_file": "uploads/reactive-oxygen-species-ros-measurement.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Lung Tissue Digestion for Flow Cytometry",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-08",
+   "duration": "About 3 h (mouse lung, per batch of up to 6 lungs)",
+   "summary": "Mouse lung single-cell suspension for flow cytometry: perfusion, mincing, collagenase/DNase I digestion, 70 µm filtration, ACK lysis, counting, Fc block and staining, with troubleshooting.",
+   "keywords": "lung digestion single cell suspension flow cytometry collagenase DNase mouse perfusion ACK lysis macrophages immune cells",
+   "sources": [
+    {
+     "citation": "Singer BD, Mock JR, D'Alessio FR, et al. Flow-cytometric method for simultaneous analysis of mouse lung epithelial, endothelial, and hematopoietic lineage cells. Am J Physiol Lung Cell Mol Physiol. 2016;310(9):L796–L801. doi:10.1152/ajplung.00334.2015.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867353"
+    },
+    {
+     "citation": "Christofides A, Cao C, Pal R, Aksoylar HI, Boussiotis VA. Flow cytometric analysis for identification of the innate and adaptive immune cells of murine lung. J Vis Exp. 2021;(177):e62985. doi:10.3791/62985.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10859906"
+    },
+    {
+     "citation": "Misharin AV, Morales-Nebreda L, Mutlu GM, Budinger GRS, Perlman H. Flow cytometric analysis of macrophages and dendritic cell subsets in the mouse lung. Am J Respir Cell Mol Biol. 2013;49(4):503–510. doi:10.1165/rcmb.2013-0086MA.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3824047"
+    },
+    {
+     "citation": "Han H, Ziegler SF. Bronchoalveolar lavage and lung tissue digestion. Bio-protocol. 2013;3(16):e859. doi:10.21769/bioprotoc.859.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4933514"
+    },
+    {
+     "citation": "STEMCELL Technologies. How to dissociate mouse lung into a single-cell suspension (technical resource).",
+     "link": "https://www.stemcell.com/how-to-dissociate-mouse-lung-tissue-into-a-single-cell-suspension.html"
+    }
+   ],
+   "word_file": "uploads/lung-tissue-digestion-for-flow-cytometry.docx",
+   "pptx_file": "uploads/lung-tissue-digestion-for-flow-cytometry.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Copy Number Determination by qPCR",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 4 h (plus DNA preparation)",
+   "summary": "Transgene or plasmid copy number per genome by real-time PCR: DNA normalization, standard curves, efficiency checks, absolute and 2^-ΔΔCt calculation against a calibrator, and QC.",
+   "keywords": "copy number qPCR transgene plasmid standard curve ddCt calibrator reference gene efficiency real-time PCR zygosity",
+   "sources": [
+    {
+     "citation": "Yun JJ, Heisler LE, Hwang IIL, et al. Genomic DNA functions as a universal external standard in quantitative real-time PCR. Nucleic Acids Res. 2006;34(12):e85. doi:10.1093/nar/gkl400.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1524913"
+    },
+    {
+     "citation": "Škulj M, Okršlar V, Jalen Š, et al. Improved determination of plasmid copy number using quantitative real-time PCR for monitoring fermentation processes. Microb Cell Fact. 2008;7:6. doi:10.1186/1475-2859-7-6.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2311272"
+    },
+    {
+     "citation": "Bubner B, Baldwin IT. Use of real-time PCR for determining copy number and zygosity in transgenic plants. Plant Cell Rep. 2004;23(5):263–271. doi:10.1007/s00299-004-0859-y.",
+     "link": "https://www.doi.org/10.1007/S00299-004-0859-Y"
+    },
+    {
+     "citation": "Mieog JC, Howitt CA, Ral JP. Fast-tracking development of homozygous transgenic cereal lines using a simple and highly flexible real-time PCR assay. BMC Plant Biol. 2013;13:71. doi:10.1186/1471-2229-13-71.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3668147"
+    },
+    {
+     "citation": "Yuan JS, Burris J, Stewart NR, Mentewab A, Stewart CN Jr. Statistical tools for transgene copy number estimation based on real-time PCR. BMC Bioinformatics. 2007;8(Suppl 7):S6. doi:10.1186/1471-2105-8-S7-S6.",
+     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2099498/"
+    },
+    {
+     "citation": "Barrick Lab. qPCR to quantify plasmid copy number (laboratory protocol).",
+     "link": "https://barricklab.org/twiki/bin/view/Lab/QPCRToQuantifyPlasmidCopyNumber?raw=on"
+    }
+   ],
+   "word_file": "uploads/copy-number-determination-by-qpcr.docx",
+   "pptx_file": "uploads/copy-number-determination-by-qpcr.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Pooled CRISPR Library Amplification",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "2 days (about 6 h hands-on) plus QC",
+   "summary": "Amplify a pooled CRISPR plasmid library in E. coli: electroporation, titer plates, plating on large dishes at 30 °C, scraping, maxiprep, colony-count coverage, restriction digest and NGS QC.",
+   "keywords": "pooled CRISPR library amplification sgRNA plasmid electroporation Endura coverage colonies bioassay plate maxiprep recombination NGS QC lentiviral",
+   "sources": [
+    {
+     "citation": "Addgene. Pooled Library Amplification (CRISPR library amplification protocol). Addgene protocols, page last updated August 2023.",
+     "link": "https://addgene.org/protocols/pooled-library-amplification"
+    },
+    {
+     "citation": "Addgene. Pooled Library Amplification. protocols.io, 2020. doi:10.17504/protocols.io.ba79ihr6.",
+     "link": "https://www.protocols.io/view/pooled-library-amplification-ba79ihr6.html"
+    },
+    {
+     "citation": "Moffat Lab, University of Toronto. Pooled Genome-Scale CRISPR-Cas9 Knock-out Screens in Human Cells (protocol, revision 2019-07-23), section 3.1 library amplification.",
+     "link": "https://media.addgene.org/cms/filer_public/d0/56/d056f5b4-1016-4dfe-b7e7-9d7fa0c812df/moffat_lab_crispr_screen_protocol_v2.pdf"
+    },
+    {
+     "citation": "Addgene blog. Pooled Library Amplifications: Plasmids 101.",
+     "link": "https://blog.addgene.org/pooled-library-amplifications"
+    },
+    {
+     "citation": "Addgene blog. Plasmids 101: NGS Quality Control for Pooled Libraries.",
+     "link": "https://blog.addgene.org/ngs-quality-control-for-pooled-libraries"
+    }
+   ],
+   "word_file": "uploads/pooled-crispr-library-amplification.docx",
+   "pptx_file": "uploads/pooled-crispr-library-amplification.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Biotin-Streptavidin Pull-Down",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 4 h (or overnight binding) plus detection",
+   "summary": "Capture biotinylated bait proteins from cell lysate on streptavidin magnetic beads: lysis, binding, stringent or gentle washes, heat/SDS or biotin elution, and controls for western blot or mass spectrometry.",
+   "keywords": "biotin streptavidin pull-down magnetic beads biotinylated bait BirA TurboID BioID proximity labeling elution SDS interaction",
+   "sources": [
+    {
+     "citation": "New England Biolabs. Binding Biotinylated Nucleic Acids, Antibodies or Proteins to Streptavidin Magnetic Beads (S1420 protocol), 2024.",
+     "link": "https://international.neb.com/protocols/2024/02/09/binding-biotinylated-nucleic-acids-antibodies-or-proteins-to-streptavidin"
+    },
+    {
+     "citation": "MilliporeSigma (Merck). Purification or Removal of Biotin and Biotinylated Biomolecules with Magnetic Beads (Streptavidin Mag Sepharose and Sera-Mag SpeedBeads protocols).",
+     "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/protein-purification/purification-or-removal-of-biotin-and-biotinylated-biomolecules-with-magnetic-beads"
+    },
+    {
+     "citation": "Cheah JS, Yamada S. A simple elution strategy for biotinylated proteins bound to streptavidin conjugated beads using excess biotin and heat. Biochem Biophys Res Commun. 2017;493(4):1522–1527. doi:10.1016/j.bbrc.2017.09.168.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5693302"
+    },
+    {
+     "citation": "Xu T, Yan Y, Harikumar KG, Miller LJ, Melcher K, Xu HE. Streptavidin bead pulldown assay to determine protein homooligomerization. Bio-protocol. 2017;7(22):e2901. doi:10.21769/BioProtoc.2901.",
+     "link": "https://bio-protocol.org/e2901"
+    },
+    {
+     "citation": "Dwivedi-Agnihotri H, Srivastava A, Shukla AK. Reversible biotinylation of purified proteins for measuring protein–protein interactions. Methods Enzymol. 2019;633:281–294. doi:10.1016/bs.mie.2019.11.008.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7115918"
+    }
+   ],
+   "word_file": "uploads/biotin-streptavidin-pull-down.docx",
+   "pptx_file": "uploads/biotin-streptavidin-pull-down.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Calcium Imaging",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 3 h (plus cell plating the day before)",
+   "summary": "Single-cell cytosolic Ca²⁺ imaging in cultured cells with Fluo-4 AM: dye loading with Pluronic and probenecid, imaging buffer, agonist stimulation, ionomycin/EGTA calibration, and ΔF/F₀ analysis.",
+   "keywords": "calcium imaging Fluo-4 AM Pluronic probenecid Ringer ionomycin EGTA dF/F0 fluorescence microscopy cytosolic Ca2+",
+   "sources": [
+    {
+     "citation": "Jairaman A, Cahalan MD. Calcium imaging in T lymphocytes: a protocol for use with genetically encoded or chemical Ca²⁺ indicators. Bio-protocol. 2021;11(19):e4170. doi:10.21769/BioProtoc.4170.",
+     "link": "https://bio-protocol.org/e4170"
+    },
+    {
+     "citation": "Barreto-Chang OL, Dolmetsch RE. Calcium imaging of cortical neurons using Fura-2 AM. J Vis Exp. 2009;(23):1067. doi:10.3791/1067.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2763293"
+    },
+    {
+     "citation": "Molecular Probes (Invitrogen). MP 01240: Fluo Calcium Indicators, product information, revised February 2011.",
+     "link": "https://wahoo.cns.umass.edu/sites/default/files/fluo-4.pdf"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Fluorescent Ca²⁺ indicators excited with visible light. In: The Molecular Probes Handbook.",
+     "link": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/indicators-for-ca2-mg2-zn2-and-other-metal-ions/fluorescent-ca2-indicators-excited-with-visible-light.html"
+    },
+    {
+     "citation": "NICHD Microscopy and Imaging Core. General loading protocol for Ca²⁺-sensitive AM dyes (fura, fluo, rhod).",
+     "link": "https://www.nichd.nih.gov/about/org/dir/other-facilities/cores/microscopyandimaging/support/general-loading"
+    }
+   ],
+   "word_file": "uploads/calcium-imaging.docx",
+   "pptx_file": "uploads/calcium-imaging.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "3D Spheroid Culture",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-08",
+   "duration": "About 1 h setup, then 4–8 days of culture",
+   "summary": "Forming one uniform spheroid per well from adherent mammalian cells in ultra-low attachment round-bottom 96-well plates: seeding density, centrifugation, half-medium changes, imaging, ATP viability readout and troubleshooting.",
+   "keywords": "3D spheroid culture ultra-low attachment ULA 96-well round-bottom Matrigel Y-27632 tumor spheroid viability CellTiter-Glo 3D",
+   "sources": [
+    {
+     "citation": "Corning Incorporated. Application Note CLS-AN-308: Formation and analysis of 3D spheroids in Corning spheroid microplates.",
+     "link": "https://www.corning.com/catalog/cls/documents/protocols/CLS-AN-308.pdf"
+    },
+    {
+     "citation": "abm Inc. 3D Spheroid Culture Protocol, version 1.0 (May 2026).",
+     "link": "https://www.abmgood.com/uploads/document/abm_3D_Spheroid_Culture_Protocol_Final.pdf"
+    },
+    {
+     "citation": "Vinci M, Gowan S, Boxall F, et al. Advances in establishment and analysis of three-dimensional tumor spheroid-based functional assays for target validation and drug evaluation. BMC Biol. 2012;10:29. doi:10.1186/1741-7007-10-29.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3349530"
+    },
+    {
+     "citation": "Friedrich J, Seidel C, Ebner R, Kunz-Schughart LA. Spheroid-based drug screen: considerations and practical approach. Nat Protoc. 2009;4:309–324. doi:10.1038/nprot.2008.226.",
+     "link": "https://www.doi.org/10.1038/nprot.2008.226"
+    }
+   ],
+   "word_file": "uploads/3d-spheroid-culture.docx",
+   "pptx_file": "uploads/3d-spheroid-culture.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Gut Microbiome DNA Extraction from Stool",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-08",
+   "duration": "About 4 h for 12 samples",
+   "summary": "Bead-beating, guanidine/sarcosine lysis and phenol–chloroform extraction of microbial DNA from stool aliquots, with sample handling, controls, quantification and QC thresholds for 16S or shotgun sequencing.",
+   "keywords": "stool DNA extraction gut microbiome bead beating guanidine thiocyanate phenol chloroform fecal metagenomics 16S mock community",
+   "sources": [
+    {
+     "citation": "Costea PI, Zeller G, Sunagawa S, et al. Towards standards for human fecal sample processing in metagenomic studies. Nat Biotechnol. 2017;35:1069–1076. doi:10.1038/nbt.3960.",
+     "link": "https://www.doi.org/10.1038/nbt.3960"
+    },
+    {
+     "citation": "Wagner Mackenzie B, Waite DW, Taylor MW. Evaluating variation in human gut microbiota profiles due to DNA extraction method and inter-subject differences. Front Microbiol. 2015;6:130. doi:10.3389/fmicb.2015.00130.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4332372"
+    },
+    {
+     "citation": "Santiago A, Panda S, Mengels G, et al. Processing faecal samples: a step forward for standards in microbial community analysis. BMC Microbiol. 2014;14:112. doi:10.1186/1471-2180-14-112.",
+     "link": "https://link.springer.com/article/10.1186/1471-2180-14-112"
+    },
+    {
+     "citation": "Isokääntä H, Tomnikov N, Vanhatalo S, et al. High-throughput DNA extraction strategy for fecal microbiome studies. Microbiol Spectr. 2024;12(6):e02932-23. doi:10.1128/spectrum.02932-23.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237708/"
+    },
+    {
+     "citation": "Yang F, Sun J, Luo H, et al. Assessment of fecal DNA extraction protocols for metagenomic studies. GigaScience. 2020;9(7):giaa071. doi:10.1093/gigascience/giaa071.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7355182"
+    }
+   ],
+   "word_file": "uploads/gut-microbiome-dna-extraction-from-stool.docx",
+   "pptx_file": "uploads/gut-microbiome-dna-extraction-from-stool.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Xenopus Oocyte Isolation",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-08",
+   "duration": "About 6–8 h, plus recovery",
+   "summary": "Surgical ovary removal, collagenase digestion in Ca²⁺-free OR-2, defolliculation, stage V–VI selection, ND96 storage and vegetal-pole mRNA injection of Xenopus laevis oocytes.",
+   "keywords": "Xenopus laevis oocyte isolation collagenase OR-2 ND96 defolliculation stage VI microinjection mRNA",
+   "sources": [
+    {
+     "citation": "Miyamoto K, Simpson D, Gurdon JB. Manipulation and in vitro maturation of Xenopus laevis oocytes, followed by intracytoplasmic sperm injection, to study embryonic development. J Vis Exp. 2015;(96):52496. doi:10.3791/52496.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4354630"
+    },
+    {
+     "citation": "Maldifassi MC, Wongsamitkul N, Baur R, Sigel E. Xenopus oocytes: optimized methods for microinjection, removal of follicular cell layers, and fast solution changes in electrophysiological experiments. J Vis Exp. 2016;(118):55034. doi:10.3791/55034.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408650/"
+    },
+    {
+     "citation": "Bianchi L, Driscoll M. Heterologous expression of C. elegans ion channels in Xenopus oocytes. WormBook. 2006.",
+     "link": "https://www.ncbi.nlm.nih.gov/books/NBK19789/"
+    },
+    {
+     "citation": "Tournaire C. Préparation des ovocytes, injection d'ARN et mesure de perméabilité osmotique (laboratory procedure MO_OVOCYTES_AQUA, version 2). Montpellier (INRA intranet); 19 December 2017.",
+     "link": "https://www1.montpellier.inra.fr/wp-inra/intranetbpmp/wp-content/uploads/sites/13/2018/08/MO_OVOCYTES_aquav2.pdf"
+    },
+    {
+     "citation": "Sive HL, Grainger RM, Harland RM. Isolation of Xenopus oocytes. Cold Spring Harb Protoc. 2010 (adapted from Early Development of Xenopus laevis: A Laboratory Manual, CSHL Press, 2000).",
+     "link": "https://cshprotocols.cshlp.org/content/2010/12/pdb.prot5534.short"
+    }
+   ],
+   "word_file": "uploads/xenopus-oocyte-isolation.docx",
+   "pptx_file": "uploads/xenopus-oocyte-isolation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Copy Number Variation by Array CGH",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 3 days (40 h hybridization)",
+   "summary": "Two-color Agilent oligonucleotide array CGH on human genomic DNA: Alu I/Rsa I digestion, Cy3/Cy5 random-primer labeling, Cot-1 blocking, 40 h hybridization at 65 °C, scanning and log₂ ratio copy-number calling.",
+   "keywords": "array CGH copy number variation Agilent Cy3 Cy5 Cot-1 hybridization oligonucleotide microarray genomic DNA deletion duplication",
+   "sources": [
+    {
+     "citation": "Redon R, Fitzgerald T, Carter NP. Comparative genomic hybridization: DNA labeling, hybridization and detection. Methods Mol Biol. 2009;529:267–278. doi:10.1007/978-1-59745-538-1_17.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2867219"
+    },
+    {
+     "citation": "Kim YH, Pollack JR. Comparative genomic hybridization on spotted oligonucleotide microarrays. Methods Mol Biol. 2009;556:21–32. doi:10.1007/978-1-60327-192-9_3.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209297"
+    },
+    {
+     "citation": "Agilent Technologies. Agilent Oligonucleotide Array-Based CGH for Genomic DNA Analysis, Enzymatic Labeling for Blood, Cells or Tissues, version 6.1 (part G4410-90010), August 2009 (copy hosted by chem-agilent.com).",
+     "link": "https://www.chem-agilent.com/pdf/G4410-90010v6_1_CGH_Enzymatic_Protocol.pdf"
+    }
+   ],
+   "word_file": "uploads/copy-number-variation-by-array-cgh.docx",
+   "pptx_file": "uploads/copy-number-variation-by-array-cgh.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Glucose Uptake Assay",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 3 h (+ overnight seeding)",
+   "summary": "2-NBDG glucose uptake in adherent mammalian cells by flow cytometry, with cytochalasin B, phloretin and 2-deoxyglucose controls and an orthogonal 2DG6P luminescence check.",
+   "keywords": "glucose uptake 2-NBDG flow cytometry cytochalasin B phloretin 2-deoxyglucose 2DG6P GLUT transport assay",
+   "sources": [
+    {
+     "citation": "Dong S, Alahari S. FACS-based glucose uptake assay of mouse embryonic fibroblasts and breast cancer cells using 2-NBDG probe. Bio-protocol. 2018;8(8):e2816. doi:10.21769/BioProtoc.2816.",
+     "link": "https://bio-protocol.org/e2816"
+    },
+    {
+     "citation": "Abcam. 2-NBDG Glucose Uptake Assay Kit (ab287845), protocol book v3c.",
+     "link": "https://content.abcam.com/content/dam/abcam/product/documents/287/ab287845/2-NBDG-Glucose-Uptake-Assay-protocol-book-v3c-ab287845%20(website).pdf"
+    },
+    {
+     "citation": "Sinclair LV, Barthelemy C, Cantrell DA. Single cell glucose uptake assays: a cautionary tale. Immunometabolism. 2020;2(4):e200029. doi:10.20900/immunometab20200029.",
+     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7116014/"
+    },
+    {
+     "citation": "Promega Corporation. Comparison of glucose uptake assay methods (Promega Notes).",
+     "link": "https://promega.com/resources/pubhub/comparison-of-glucose-uptake-assay-methods"
+    }
+   ],
+   "word_file": "uploads/glucose-uptake-assay.docx",
+   "pptx_file": "uploads/glucose-uptake-assay.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Liver Immune Cell Isolation",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-08",
+   "duration": "About 2–2.5 h",
+   "summary": "Mouse liver perfusion, mechanical or collagenase/DNase dissociation, low-speed hepatocyte removal, 35–42% Percoll gradient and RBC lysis to recover viable intrahepatic leukocytes.",
+   "keywords": "mouse liver intrahepatic lymphocytes NK NKT Kupffer Percoll collagenase perfusion flow cytometry immune cell isolation",
+   "sources": [
+    {
+     "citation": "Blom KG, Qazi MR, Noronha Matos JB, Nelson BD, DePierre JW, Abedi-Valugerdi M. Isolation of murine intrahepatic immune cells employing a modified procedure for mechanical disruption and functional characterization of the B, T and natural killer T cells obtained. Clin Exp Immunol. 2009;155(2):320–329. doi:10.1111/j.1365-2249.2008.03815.x.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675264"
+    },
+    {
+     "citation": "Prosser A, Dart S, Larma-Cornwall I, Lucas M. Flow cytometric characterization of tissue-resident lymphocytes after murine liver and heart transplantation. STAR Protoc. 2021;2(4):100810. doi:10.1016/j.xpro.2021.100810.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449134"
+    },
+    {
+     "citation": "Kucykowicz S, Amin OE, Burton AR, et al. Isolation of human intrahepatic leukocytes for phenotypic and functional characterization by flow cytometry. STAR Protoc. 2022;3(3):101356. doi:10.1016/j.xpro.2022.101356.",
+     "link": "https://discovery.ucl.ac.uk/10148355/1/1-s2.0-S2666166722002362-main.pdf"
+    }
+   ],
+   "word_file": "uploads/liver-immune-cell-isolation.docx",
+   "pptx_file": "uploads/liver-immune-cell-isolation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Sanger Sequencing Sample Preparation",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 2–3 h hands-on (plus 1–2 business days at the facility)",
+   "summary": "Template and primer preparation for a Sanger sequencing facility: gel check, ExoSAP or column cleanup, fluorometric quantification, 18 µL submission mix (25 pmol primer), plus optional in-house BigDye cycle sequencing.",
+   "keywords": "Sanger sequencing sample preparation PCR cleanup ExoSAP-IT primer template quantification BigDye capillary electrophoresis submission",
+   "sources": [
+    {
+     "citation": "Cornell University Genomics Facility. Full Service Sanger Handbook. Cornell University Institute of Biotechnology; 2024.",
+     "link": "https://www.biotech.cornell.edu/sites/default/files/2024-01/Full_service_Sanger_Handbook.pdf"
+    },
+    {
+     "citation": "Cornell University Biotechnology Resource Center. PCR product purification and Sanger sequencing submission (standard operating procedure). 2019.",
+     "link": "https://confluence.cornell.edu/download/attachments/146903797/PCR%20Product%20Purification%20and%20Sanger%20Sequencing%20Submission_10112019.pdf?api=v2"
+    },
+    {
+     "citation": "Ristaino Lab, North Carolina State University. ExoSAP-IT PCR clean-up protocol (Thermo Fisher ExoSAP-IT, cat. no. 78201).",
+     "link": "https://ristainolab.cals.ncsu.edu/files/2025/03/ExoSAP-IT-PCR-clean-up-protocol.pdf"
+    },
+    {
+     "citation": "Griffith University DNA Sequencing Facility (GUDSF). GUDSF Sequencing Protocol, version 1.0. 2009.",
+     "link": "https://www.griffith.edu.au/__data/assets/pdf_file/0030/268356/GUDSF-Sequencing-Protocol-250509.pdf"
+    },
+    {
+     "citation": "University of Guelph Advanced Analysis Centre, Genomics Facility. DNA sequencing protocol (BigDye Terminator v3.1 cycle sequencing and cleanup).",
+     "link": "https://www.uoguelph.ca/aac/system/files/Genomics%20Facility%20DNA%20Sequencing%20Protocol.pdf"
+    }
+   ],
+   "word_file": "uploads/sanger-sequencing-sample-preparation.docx",
+   "pptx_file": "uploads/sanger-sequencing-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Pooled CRISPR Screen Lentiviral Transduction",
+   "category": "Cloning & CRISPR",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-08",
+   "duration": "About 3–4 weeks (virus titration to final harvest)",
+   "summary": "Pooled sgRNA library lentiviral transduction at MOI 0.3–0.4 with 200–500× coverage: kill curve, virus titration, polybrene, puromycin selection, T0 and passage harvests, and gDNA extraction.",
+   "keywords": "pooled CRISPR screen lentivirus library transduction MOI coverage polybrene puromycin TKOv3 GeCKO T0 genomic DNA",
+   "sources": [
+    {
+     "citation": "Joung J, Konermann S, Gootenberg JS, et al. Genome-scale CRISPR-Cas9 knockout and transcriptional activation screening. Nat Protoc. 2017;12(4):828–863. doi:10.1038/nprot.2017.016.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5526071"
+    },
+    {
+     "citation": "Yau EH, Rana TM. Next-generation sequencing of genome-wide CRISPR screens. Methods Mol Biol. 2018;1712:203–216. doi:10.1007/978-1-4939-7514-3_13.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089254"
+    },
+    {
+     "citation": "Mathiowetz AJ, Roberts MA, Morgens DW, Olzmann JA, Li Z. Protocol for performing pooled CRISPR-Cas9 loss-of-function screens. STAR Protoc. 2023;4(2):102201. doi:10.1016/j.xpro.2023.102201.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068611"
+    },
+    {
+     "citation": "Moffat Lab. Pooled CRISPR screen protocol, version 2 (TKOv3 library). Hosted by Addgene.",
+     "link": "https://media.addgene.org/cms/filer_public/d0/56/d056f5b4-1016-4dfe-b7e7-9d7fa0c812df/moffat_lab_crispr_screen_protocol_v2.pdf"
+    }
+   ],
+   "word_file": "uploads/pooled-crispr-screen-lentiviral-transduction.docx",
+   "pptx_file": "uploads/pooled-crispr-screen-lentiviral-transduction.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Cross-Linking Mass Spectrometry Sample Preparation",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 2–3 days (plus instrument time)",
+   "summary": "DSSO and BS3 cross-linking of protein complexes or lysates: amine-free buffer, titration, quench, urea/TCEP/CAA, Lys-C/trypsin digestion, SCX or SEC enrichment and LC–MS/MS acquisition.",
+   "keywords": "cross-linking mass spectrometry XL-MS DSSO BS3 lysine SCX enrichment XlinkX protein interactions structural proteomics",
+   "sources": [
+    {
+     "citation": "Klykov O, Steigenberger B, Pektaş S, Fasci D, Heck AJR, Scheltema RA. Efficient and robust proteome-wide approaches for cross-linking mass spectrometry. Nat Protoc. 2018;13(12):2964–2990. doi:10.1038/s41596-018-0074-x.",
+     "link": "https://doi.org/10.1038/s41596-018-0074-x"
+    },
+    {
+     "citation": "Khan K, Baleanu-Gogonea C, Willard B, Gogonea V, Fox PL. An optimized protocol for in vitro and in cellulo structural determination of the multi-tRNA synthetase complex by cross-linking mass spectrometry. STAR Protoc. 2022;3(1):101201. doi:10.1016/j.xpro.2022.101201.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914369"
+    },
+    {
+     "citation": "Haupt C, Hofmann T, Wittig S, Kostmann S, Politis A, Schmidt C. Combining chemical cross-linking and mass spectrometry of intact protein complexes to study the architecture of multi-subunit protein assemblies. J Vis Exp. 2017;(129):56747. doi:10.3791/56747.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755487"
+    },
+    {
+     "citation": "Max Perutz Labs Mass Spectrometry Facility. Sample preparation guidelines for MS-based cross-linking (XL-MS). Version March 2021.",
+     "link": "https://www.maxperutzlabs.ac.at/fileadmin/user_upload/Facilities/Mass_Spec/MS_Cross_linking_guidelines_01.pdf"
+    }
+   ],
+   "word_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.docx",
+   "pptx_file": "uploads/cross-linking-mass-spectrometry-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Transmission Electron Microscopy Sample Preparation",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-08",
+   "duration": "About 4–5 days (plus sectioning and imaging)",
+   "summary": "Chemical fixation of cultured cells for TEM: glutaraldehyde/paraformaldehyde in cacodylate, osmium–ferrocyanide post-fixation, uranyl acetate en bloc stain, ethanol dehydration, Epon embedding, ultrathin sectioning and lead citrate staining.",
+   "keywords": "transmission electron microscopy TEM sample preparation glutaraldehyde osmium tetroxide Epon embedding ultramicrotome uranyl acetate lead citrate ultrastructure",
+   "sources": [
+    {
+     "citation": "University of Gothenburg. Ultrastructure: protocol for monolayers (electron microscopy sample preparation). [PDF protocol].",
+     "link": "https://www.gu.se/sites/default/files/2020-06/ULTRASTRUCTURE_monolayers.pdf"
+    },
+    {
+     "citation": "Boykins LG, Jones JCR, Estraño CE, Schwartzbach SD, Skalli O. Pre-embedding double-label immunoelectron microscopy of chemically fixed tissue culture cells. Methods Mol Biol. 2016;1474:217–232. doi:10.1007/978-1-4939-6352-2_13.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5734918"
+    },
+    {
+     "citation": "Peng W-H, Lu K-S, Lai S-M, Shy H-T, Kung H-N. Transmission electron microscopy (TEM) protocol: observation details within cells. Bio-protocol. 2013;3(13):e816. doi:10.21769/BioProtoc.816.",
+     "link": "https://bio-protocol.org/e816"
+    },
+    {
+     "citation": "McGill University, Facility for Electron Microscopy Research. Sample processing and embedding for morphology by electron microscopy.",
+     "link": "https://www.mcgill.ca/femr/resources/protocols/sample-processing-and-embedding-morphology-electron-microscopy"
+    },
+    {
+     "citation": "Northwestern University Feinberg School of Medicine, Center for Advanced Microscopy. Transmission electron microscopy methods (cells, tissue and pellets). [PDF protocol].",
+     "link": "https://www.feinberg.northwestern.edu/sites/cam/docs/protocols/tem-methods.pdf"
+    }
+   ],
+   "word_file": "uploads/transmission-electron-microscopy-sample-preparation.docx",
+   "pptx_file": "uploads/transmission-electron-microscopy-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Organoid Culture",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-08",
+   "duration": "About 2 h hands-on per passage; 7-day cycle",
+   "summary": "Human intestinal organoids in BME domes: thawing, expansion medium (Wnt, R-spondin, Noggin, EGF), fragment passaging, splitting ratios, Y-27632 use and cryopreservation, with troubleshooting.",
+   "keywords": "organoid culture intestinal organoids BME Matrigel Wnt R-spondin Noggin Y-27632 passaging cryopreservation stem cells",
+   "sources": [
+    {
+     "citation": "Pleguezuelos-Manzano C, Puschhof J, van den Brink S, Geurts V, Beumer J, Clevers H. Establishment and culture of human intestinal organoids derived from adult stem cells. Curr Protoc Immunol. 2020;130(1):e106. doi:10.1002/cpim.106.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285512"
+    },
+    {
+     "citation": "Stewart CJ, Estes MK, Ramani S. Establishing human intestinal enteroid/organoid lines from preterm infant and adult tissue. Methods Mol Biol. 2020;2121:185–198. doi:10.1007/978-1-0716-0338-3_16.",
+     "link": "https://link.springer.com/protocol/10.1007/978-1-0716-0338-3_16"
+    },
+    {
+     "citation": "Bio-Techne. Human intestinal organoid culture protocol. R&D Systems and Tocris Bioscience.",
+     "link": "https://bio-techne.com/resources/protocols-troubleshooting/human-intestinal-organoid-culture"
+    }
+   ],
+   "word_file": "uploads/organoid-culture.docx",
+   "pptx_file": "uploads/organoid-culture.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Metagenomic 16S Library Preparation",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-08",
+   "duration": "About 1.5 days (plus an overnight sequencing run)",
+   "summary": "Illumina two-step 16S V3–V4 amplicon library preparation: 341F/805R amplicon PCR, AMPure cleanups, Nextera XT index PCR, quantification, pooling, PhiX spike-in and MiSeq loading, with controls.",
+   "keywords": "16S rRNA metagenomic library preparation amplicon V3-V4 Illumina MiSeq Nextera index AMPure microbiome E. coli bacteria",
+   "sources": [
+    {
+     "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation: preparing 16S ribosomal RNA gene amplicons for the Illumina MiSeq system (Part 15044223 Rev. B; copy hosted by the Harvard Medical School Biopolymers Facility).",
+     "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
+    },
+    {
+     "citation": "Klindworth A, Pruesse E, Schweer T, Peplies J, Quast C, Horn M, Glöckner FO. Evaluation of general 16S ribosomal RNA gene PCR primers for classical and next-generation sequencing-based diversity studies. Nucleic Acids Res. 2013;41(1):e1. doi:10.1093/nar/gks808.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3592464"
+    },
+    {
+     "citation": "de Muinck EJ, Trosvik P, Gilfillan GD, Hov JR, Sundaram AYM. A novel ultra high-throughput 16S rRNA gene amplicon sequencing library preparation method for the Illumina HiSeq platform. Microbiome. 2017;5:68. doi:10.1186/s40168-017-0279-1.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501495"
+    },
+    {
+     "citation": "Earth Microbiome Project. 16S Illumina amplicon protocol (515F/806R; protocols.io doi:10.17504/protocols.io.nuudeww).",
+     "link": "https://earthmicrobiome.ucsd.edu/?p=891"
+    }
+   ],
+   "word_file": "uploads/metagenomic-16s-library-preparation.docx",
+   "pptx_file": "uploads/metagenomic-16s-library-preparation.pptx",
+   "staged_dir": "review/2026-12-08/"
+  },
+  {
+   "title": "Xenopus Egg Extract Preparation",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-09",
+   "duration": "3–4 h + priming",
+   "summary": "Preparation of metaphase-arrested (CSF) cytoplasmic extract from unfertilized Xenopus laevis eggs: hormone priming, dejellying, packing and crushing spins, supplements, and calcium-release quality check.",
+   "keywords": "Xenopus egg extract CSF metaphase arrest cytoplasm frog eggs spindle assembly cell cycle nuclear assembly cytochalasin",
+   "sources": [
+    {
+     "citation": "Good MC, Heald R. Preparation of cellular extracts from Xenopus eggs and embryos. Cold Spring Harb Protoc. 2018;2018(6):pdb.prot097055.",
+     "link": "https://cshprotocols.cshlp.org/content/2018/6/pdb.prot097055"
+    },
+    {
+     "citation": "Bernis C, Forbes DJ. Analysis of nuclear reconstitution, nuclear envelope assembly, and nuclear pore assembly using Xenopus in vitro assays. Methods Cell Biol. 2014;122:165–191.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4454467"
+    },
+    {
+     "citation": "Sparks J, Walter JC. Extracts for analysis of DNA replication in a nucleus-free system. Cold Spring Harb Protoc. 2018. doi:10.1101/pdb.prot097154.",
+     "link": "https://walter.hms.harvard.edu/wp-content/uploads/2021/09/10.1101-pdb.prot097154.pdf"
+    },
+    {
+     "citation": "Field CM, Mitchison TJ. Assembly of spindles and asters in Xenopus egg extracts. Cold Spring Harb Protoc. 2018;2018(6):pdb.prot099796.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984692"
+    },
+    {
+     "citation": "Xenbase Wiki. CSF extract, Mike's protocol (Stukenberg lab).",
+     "link": "https://wiki.xenbase.org/xenwiki/index.php/CSF_extract,_mike%27s_protocol_(Stukenberg_lab)"
+    }
+   ],
+   "word_file": "uploads/xenopus-egg-extract-preparation.docx",
+   "pptx_file": "uploads/xenopus-egg-extract-preparation.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Chromosome Spreads and Karyotyping",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 6 h + overnight",
+   "summary": "Metaphase chromosome spreads from cultured mammalian cells: colcemid arrest, hypotonic swelling, Carnoy fixation, slide dropping, Giemsa and G-banding, chromosome counting and karyotype assembly.",
+   "keywords": "chromosome spreads karyotyping metaphase colcemid hypotonic KCl Carnoy fixative Giemsa G-banding cytogenetics",
+   "sources": [
+    {
+     "citation": "MacLeod RAF, Kaufmann M, Drexler HG. Cytogenetic harvesting of commonly used tumor cell lines. Nat Protoc. 2007;2:372–382. doi:10.1038/nprot.2007.29.",
+     "link": "https://www.nature.com/articles/nprot.2007.29"
+    },
+    {
+     "citation": "National Cancer Institute, Center for Cancer Research. Metaphase chromosome spreading (protocol sheet).",
+     "link": "https://ccr.cancer.gov/sites/default/files/metaphase_chromosome_spreading.508.pdf"
+    },
+    {
+     "citation": "University of Vermont. MMG-203 Mammalian Cell Culture in Biomedical Research: Karyology of Cells in Culture (course page).",
+     "link": "https://uvm.edu/~wschaeff/8Karyology.html"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Giemsa banding (\"GTG\" banding) protocol.",
+     "link": "https://www.thermofisher.com/ar/en/home/references/protocols/cell-and-tissue-analysis/staining-protocol/giemsa-banding.html"
+    },
+    {
+     "citation": "University of Leicester. Mitotic chromosome preparations from mammalian cell cultures (open protocol).",
+     "link": "https://www.le.ac.uk/bl/phh4/openpubs/prmitotic.htm"
+    }
+   ],
+   "word_file": "uploads/chromosome-spreads-and-karyotyping.docx",
+   "pptx_file": "uploads/chromosome-spreads-and-karyotyping.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Lipid Extraction (Bligh and Dyer)",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 2 h",
+   "summary": "Bligh and Dyer chloroform–methanol–water total lipid extraction from cells or tissue homogenates, with re-extraction, drying, storage, additives and limitations for high-lipid samples.",
+   "keywords": "lipid extraction Bligh Dyer chloroform methanol lipidomics phospholipid total lipid phase separation",
+   "sources": [
+    {
+     "citation": "Cyberlipid (GERLI). Extraction of liquid samples: Bligh and Dyer method.",
+     "link": "https://cyberlipid.gerli.com/techniques-of-analysis/extraction-handling-of-extracts/liquid-samples-bligh-dyer"
+    },
+    {
+     "citation": "Ulmer CZ, Jones CM, Yost RA, Garrett TJ, Bowden JA. Optimization of Folch, Bligh-Dyer, and Matyash sample-to-extraction solvent ratios for human plasma-based lipidomics studies. Anal Chim Acta. 2018;1037:351–357. doi:10.1016/j.aca.2018.08.004.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261534"
+    },
+    {
+     "citation": "Ware TB, Shin M, Hsu KL. Metabolomics analysis of lipid metabolizing enzyme activity. Methods Enzymol. 2019;626:407–428. doi:10.1016/bs.mie.2019.06.027.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8589470"
+    },
+    {
+     "citation": "Iverson SJ, Lang SLC, Cooper MH. Comparison of the Bligh and Dyer and Folch methods for total lipid determination in a broad range of marine tissue. Lipids. 2001;36(11):1283–1287. doi:10.1007/s11745-001-0843-0.",
+     "link": "https://link.springer.com/doi/10.1007/s11745-001-0843-0"
+    },
+    {
+     "citation": "Simon Fraser University, BISC 429. Lipid analysis: extraction of lipids from lipophorin (course page).",
+     "link": "https://www.sfu.ca/bisc/bisc-429/lipidextract.html"
+    }
+   ],
+   "word_file": "uploads/lipid-extraction-bligh-and-dyer.docx",
+   "pptx_file": "uploads/lipid-extraction-bligh-and-dyer.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Gut Lamina Propria Cell Isolation",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-09",
+   "duration": "About 4–5 h (mouse small intestine or colon)",
+   "summary": "Mouse small-intestine and colon lamina propria immune cell isolation: EDTA/DTT epithelial stripping, collagenase/dispase/DNase digestion, optional 40/80% Percoll enrichment, counting and staining.",
+   "keywords": "gut lamina propria cell isolation mouse intestine colon small intestine collagenase DTT EDTA Percoll flow cytometry immune cells",
+   "sources": [
+    {
+     "citation": "Shanmugavadivu A, Carter K, Poursadegh Zonouzi A, Waisman A, Regen T. Protocol for the collection and analysis of the different immune cell subsets in the murine intestinal lamina propria. STAR Protocols. 2024;5(3):103154. doi:10.1016/j.xpro.2024.103154.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11260864"
+    },
+    {
+     "citation": "Couter CJ, Surana NK. Isolation and flow cytometric characterization of murine small intestinal lymphocytes. J Vis Exp. 2016;(111):54114. doi:10.3791/54114.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4942069"
+    },
+    {
+     "citation": "Harvard Medical School, Center for Computational Biomedicine (Hill lab). Small and large intestine prep (Gut Prep), protocol by Darce J, edited by Wu J and Hill J. April 2010.",
+     "link": "https://cbdm.hms.harvard.edu/assets/Protocols/mouse%20procedures.%20sample%20collection/SmallAndLargeIntestinePrep.pdf"
+    },
+    {
+     "citation": "Weigmann B, Tubbe I, Seidel D, Nicolaev A, Becker C, Neurath MF. Isolation and subsequent analysis of murine lamina propria mononuclear cells from colonic tissue. Nat Protoc. 2007;2:2307–2311. doi:10.1038/nprot.2007.315 (abstract consulted: collagenase, DNase and dispase digestion followed by Percoll purification).",
+     "link": "https://www.nature.com/articles/nprot.2007.315"
+    }
+   ],
+   "word_file": "uploads/gut-lamina-propria-cell-isolation.docx",
+   "pptx_file": "uploads/gut-lamina-propria-cell-isolation.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Bisulfite Conversion for DNA Methylation Analysis",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 4–5 h",
+   "summary": "Column-based sodium bisulfite conversion of genomic DNA (98 °C/64 °C), desulfonation and cleanup, bisulfite-PCR primer rules, conversion controls and troubleshooting, with notes on the manual solution method.",
+   "keywords": "bisulfite conversion DNA methylation 5mC CpG desulfonation bisulfite PCR EZ DNA Methylation-Gold",
+   "sources": [
+    {
+     "citation": "Zymo Research. EZ DNA Methylation-Gold Kit instruction manual, Ver. 2.1.5 (catalog D5005, D5006). 2021.",
+     "link": "https://files.zymoresearch.com/protocols/_d5005_d5006_ez_dna_methylation-goldga_o_kit.pdf"
+    },
+    {
+     "citation": "Darst RP, Pardo CE, Ai L, Brown KD, Kladde MP. Bisulfite sequencing of DNA. Curr Protoc Mol Biol. 2010;Chapter 7:Unit 7.9.1–17. doi:10.1002/0471142727.mb0709s91.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3214597"
+    },
+    {
+     "citation": "Grunau C, Clark SJ, Rosenthal A. Bisulfite genomic sequencing: systematic investigation of critical experimental parameters. Nucleic Acids Res. 2001;29(13):e65. doi:10.1093/nar/29.13.e65.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC55789"
+    }
+   ],
+   "word_file": "uploads/bisulfite-conversion-for-dna-methylation-analysis.docx",
+   "pptx_file": "uploads/bisulfite-conversion-for-dna-methylation-analysis.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "sgRNA Library Sequencing Preparation",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 2 days (gDNA extraction to library QC), plus sequencing",
+   "summary": "Amplification of integrated sgRNA cassettes from pooled CRISPR screen gDNA with staggered, barcoded primers; coverage calculations, cycle pilot, cleanup, QC and Illumina sequencing setup.",
+   "keywords": "sgRNA library sequencing CRISPR screen genomic DNA PCR Illumina barcode staggered primers coverage NGS",
+   "sources": [
+    {
+     "citation": "Joung J, Konermann S, Gootenberg JS, Abudayyeh OO, Platt RJ, Brigham MD, Sanjana NE, Zhang F. Genome-scale CRISPR-Cas9 knockout and transcriptional activation screening. Nat Protoc. 2017;12(4):828–863. doi:10.1038/nprot.2017.016.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/5526071"
+    },
+    {
+     "citation": "Yau EH, Rana TM. Next-generation sequencing of genome-wide CRISPR screens. Methods Mol Biol. 2018;1712:203–216. doi:10.1007/978-1-4939-7514-3_13.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089254"
+    },
+    {
+     "citation": "Wohlhieter CA, Uddin F, Quintanal-Villalonga À, Poirier JT, Sen T, Rudin CM. An optimized NGS sample preparation protocol for in vitro CRISPR screens. STAR Protocols. 2021;2(2):100390. doi:10.1016/j.xpro.2021.100390.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9680194"
+    }
+   ],
+   "word_file": "uploads/sgrna-library-sequencing-preparation.docx",
+   "pptx_file": "uploads/sgrna-library-sequencing-preparation.pptx",
+   "staged_dir": "review/2026-12-09/"
+  }
+ ]
 }
