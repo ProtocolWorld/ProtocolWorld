@@ -1221,6 +1221,88 @@
    "word_file": "uploads/methylation-specific-pcr.docx",
    "pptx_file": "uploads/methylation-specific-pcr.pptx",
    "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Cas9 Protein Purification",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 5 days",
+   "summary": "Purify recombinant SpCas9 from E. coli: His-tag Ni-NTA capture, high-salt nucleic acid wash, heparin or cation-exchange chromatography, optional gel filtration, storage, QC and a cleavage activity test.",
+   "keywords": "Cas9 protein purification SpCas9 Ni-NTA heparin cation exchange gel filtration RNP genome editing",
+   "sources": [
+    {
+     "citation": "Lin SW, Nguyen VQ, Lin S. Preparation of Cas9 ribonucleoproteins for genome editing. Bio-protocol. 2022;12(10):e4420.",
+     "link": "https://bio-protocol.org/e4420"
+    },
+    {
+     "citation": "Rajagopalan N, Kagale S, Bhowmik P, Song H. A two-step method for obtaining highly pure Cas9 nuclease for genome editing, biophysical, and structural studies. Methods Protoc. 2018;1(2):17.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6526429"
+    },
+    {
+     "citation": "D'Amico M, Maggiolini FAM, Forleo LR, Cardone MF, Velasco R, Basile T, Bergamini C. Simplified protocol for the purification of native Cas nucleases for DNA-free genome editing. Methods Protoc. 2025;8(1):16.",
+     "link": "https://mdpi.com/2409-9279/8/1/16"
+    }
+   ],
+   "word_file": "uploads/cas9-protein-purification.docx",
+   "pptx_file": "uploads/cas9-protein-purification.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Differential Scanning Fluorimetry",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 4 h",
+   "summary": "Differential scanning fluorimetry (thermal shift assay) with SYPRO Orange on a qPCR instrument: setup, melt program, Tm and ΔTm analysis, buffer and ligand screening, controls and troubleshooting.",
+   "keywords": "differential scanning fluorimetry DSF thermal shift assay SYPRO Orange Tm protein stability ligand screening",
+   "sources": [
+    {
+     "citation": "Huynh K, Partch CL. Analysis of protein stability and ligand interactions by thermal shift assay. Curr Protoc Protein Sci. 2015;79:28.9.1–28.9.14.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4332540"
+    },
+    {
+     "citation": "Wu T, Hornsby M, Zhu L, Yu JC, Shokat KM, Gestwicki JE. Protocol for performing and optimizing differential scanning fluorimetry experiments. STAR Protoc. 2023;4(4):102688.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663957"
+    },
+    {
+     "citation": "Gao K, Oerlemans R, Groves MR. Theory and applications of differential scanning fluorimetry in early-stage drug discovery. Biophys Rev. 2020;12:85–104.",
+     "link": "https://link.springer.com/article/10.1007/s12551-020-00619-2"
+    },
+    {
+     "citation": "Niesen FH, Berglund H, Vedadi M. The use of differential scanning fluorimetry to detect ligand interactions that promote protein stability. Nat Protoc. 2007;2:2212–2221.",
+     "link": "https://www.nature.com/articles/nprot.2007.321"
+    }
+   ],
+   "word_file": "uploads/differential-scanning-fluorimetry.docx",
+   "pptx_file": "uploads/differential-scanning-fluorimetry.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Immunogold Labeling",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 2 days",
+   "summary": "Post-embedding immunogold labeling of ultrathin resin sections for TEM: grid blocking, primary and gold-conjugated secondary antibodies, washes, contrast staining, controls and troubleshooting.",
+   "keywords": "immunogold labeling TEM post-embedding Lowicryl LR White gold secondary antibody ultrastructure",
+   "sources": [
+    {
+     "citation": "Jones JCR. Pre- and post-embedding immunogold labeling of tissue sections. Methods Mol Biol. 2016;1474:291–307.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5734921/"
+    },
+    {
+     "citation": "Petralia RS, Wang YX. Review of post-embedding immunogold methods for the study of neuronal structures. Front Neuroanat. 2021;15:763427.",
+     "link": "https://www.frontiersin.org/journals/neuroanatomy/articles/10.3389/fnana.2021.763427/full"
+    },
+    {
+     "citation": "McGill University, Facility for Electron Microscopy Research. Protocol for immunogold labelling (post-embedding) of tissue or cells for TEM.",
+     "link": "https://www.mcgill.ca/femr/resources/protocols/immunogold-labelling-tissue-tem"
+    }
+   ],
+   "word_file": "uploads/immunogold-labeling.docx",
+   "pptx_file": "uploads/immunogold-labeling.pptx",
+   "staged_dir": "review/2026-12-09/"
   }
  ]
 }
