@@ -93,6 +93,92 @@
    "word_file": "uploads/inflammasome-activation-assay.docx",
    "pptx_file": "uploads/inflammasome-activation-assay.pptx",
    "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "RT-PCR for Alternative Splicing Analysis",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 7 h (plus optional cycle titration)",
+   "summary": "Semi-quantitative RT-PCR for cassette-exon inclusion versus skipping: primer design, random-primed RT, cycle titration to stay in the exponential range, 2% agarose densitometry, percent inclusion, controls and troubleshooting.",
+   "keywords": "RT-PCR alternative splicing percent inclusion cassette exon skipping semi-quantitative PCR cDNA densitometry isoform",
+   "sources": [
+    {
+     "citation": "Harvey SE, Cheng C. Methods for characterization of alternative RNA splicing. Methods Mol Biol. 2016;1402:229–241.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4770877"
+    },
+    {
+     "citation": "Leparc GG, Mitra RD. A sensitive procedure to detect alternatively spliced mRNA in pooled-tissue samples. Nucleic Acids Res. 2007;35(21):e146.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2175357"
+    },
+    {
+     "citation": "Tokheim C, Park JW, Xing Y. PrimerSeq: design and visualization of RT-PCR primers for alternative splicing using RNA-seq data. Genomics Proteomics Bioinformatics. 2014;12(2):105–109.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4411361"
+    },
+    {
+     "citation": "Percifield R, Murphy D, Stoilov P. Medium throughput analysis of alternative splicing by fluorescently labeled RT-PCR. Methods Mol Biol. 2014;1126.",
+     "link": "https://rd.springer.com/protocol/10.1007/978-1-62703-980-2_22"
+    }
+   ],
+   "word_file": "uploads/rt-pcr-for-alternative-splicing-analysis.docx",
+   "pptx_file": "uploads/rt-pcr-for-alternative-splicing-analysis.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "In Vitro Cas9 Cleavage Assay",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 3 h (plus gel analysis)",
+   "summary": "Cell-free SpCas9 RNP cleavage assay: sgRNA and substrate preparation, 10:10:1 RNP-to-target ratio, 25 °C preincubation, 37 °C digestion, proteinase K stop, gel analysis, time courses, controls and troubleshooting.",
+   "keywords": "Cas9 in vitro cleavage assay sgRNA RNP guide validation proteinase K SpCas9 CRISPR agarose gel",
+   "sources": [
+    {
+     "citation": "Anders C, Jinek M. In vitro enzymology of Cas9. Methods Enzymol. 2014;546:1–20.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5074358"
+    },
+    {
+     "citation": "Nguyen GT, Raju A, Sashital DG. Analysis of metal-dependent DNA nicking activities by Cas endonucleases. Methods Enzymol. 2025;712:117–142.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879167"
+    },
+    {
+     "citation": "New England Biolabs. In vitro digestion of DNA with Cas9 Nuclease, S. pyogenes (M0386). NEB protocol.",
+     "link": "https://international.neb.com/protocols/2014/05/01/in-vitro-digestion-of-dna-with-cas9-nuclease-s-pyogenes-m0386"
+    }
+   ],
+   "word_file": "uploads/in-vitro-cas9-cleavage-assay.docx",
+   "pptx_file": "uploads/in-vitro-cas9-cleavage-assay.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Circular Dichroism of Proteins",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 4 h (sample preparation, scans and analysis)",
+   "summary": "Far-UV CD of purified proteins: buffer and concentration requirements, nitrogen purge and CSA calibration, scan settings, baseline subtraction, mean residue ellipticity conversion, secondary structure estimation and thermal melts.",
+   "keywords": "circular dichroism CD spectroscopy protein secondary structure far-UV mean residue ellipticity BeStSel DichroWeb thermal melt",
+   "sources": [
+    {
+     "citation": "Greenfield NJ. Using circular dichroism spectra to estimate protein secondary structure. Nat Protoc. 2006;1:2876–2890.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/2728378"
+    },
+    {
+     "citation": "Micsonai A, Bulyáki É, Kardos J. BeStSel: from secondary structure analysis to protein fold prediction by circular dichroism spectroscopy. Methods Mol Biol. 2021;2199:175–189.",
+     "link": "https://link.springer.com/protocol/10.1007/978-1-0716-0892-0_11"
+    },
+    {
+     "citation": "Kelly SM, Jess TJ, Price NC. How to study proteins by circular dichroism. Biochim Biophys Acta. 2005;1751:119–139.",
+     "link": "https://www.doi.org/10.1016/J.BBAPAP.2005.06.005"
+    },
+    {
+     "citation": "Harvard Medical School Center for Macromolecular Interactions. Circular dichroism (CD): sample preparation and acquisition guidance.",
+     "link": "https://cmi.hms.harvard.edu/circular-dichroism.md"
+    }
+   ],
+   "word_file": "uploads/circular-dichroism-of-proteins.docx",
+   "pptx_file": "uploads/circular-dichroism-of-proteins.pptx",
+   "staged_dir": "review/2026-12-09/"
   }
  ]
 }
