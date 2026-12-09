@@ -1,3 +1,98 @@
 {
- "pending": []
+ "pending": [
+  {
+   "title": "Nanopore Direct RNA Sequencing",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 3 h library prep + sequencing run",
+   "summary": "SQK-RNA004 direct RNA library preparation: RT adapter ligation, Induro reverse transcription (60 °C/70 °C), two RNAClean XP cleanups, RNA adapter ligation, flow cell priming and loading, QC targets and troubleshooting.",
+   "keywords": "nanopore direct RNA sequencing SQK-RNA004 poly(A) RNA Induro RNAClean XP MinION native RNA",
+   "sources": [
+    {
+     "citation": "Oxford Nanopore Technologies. Direct RNA sequencing (SQK-RNA004), protocol DRS_9195_v4_revJ, 24 Nov 2025.",
+     "link": "https://nanoporetech.com/document/direct-rna-sequencing-sqk-rna004"
+    },
+    {
+     "citation": "protocols.io. Direct RNA sequencing (SQK-RNA004) for ONT PromethION (Oxford Nanopore Technologies, 2024).",
+     "link": "https://www.protocols.io/view/direct-rna-sequencing-sqk-rna004-for-ont-promethio-dqwz5xf6.html"
+    },
+    {
+     "citation": "Garalde DR, Snell EA, Jachimowicz D, et al. Highly parallel direct RNA sequencing on an array of nanopores. Nat Methods. 2018.",
+     "link": "https://nanoporetech.com/resource-centre/highly-parallel-direct-rna-sequencing-array-nanopores"
+    },
+    {
+     "citation": "Soneson C, Yao Y, Bratus-Neuenschwander A, et al. A comprehensive examination of Nanopore native RNA sequencing for characterization of complex transcriptomes. Nat Commun. 2019;10:3359.",
+     "link": "https://doi.org/10.1038/s41467-019-11272-z"
+    }
+   ],
+   "word_file": "uploads/nanopore-direct-rna-sequencing.docx",
+   "pptx_file": "uploads/nanopore-direct-rna-sequencing.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "HPLC Sample Preparation",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 1–2 h",
+   "summary": "Preparing samples for HPLC: solvent choice, 0.1–1 mg/mL working concentration, acetonitrile precipitation of serum (2:1), centrifugation, SPE, 0.22 µm filtration, vial handling, blanks and troubleshooting.",
+   "keywords": "HPLC sample preparation filtration 0.22 µm protein precipitation acetonitrile solid-phase extraction injection solvent",
+   "sources": [
+    {
+     "citation": "University of Florida, Polymer Chemistry Characterization Laboratory. Sample Preparation – HPLC.",
+     "link": "https://pccl.chem.ufl.edu/sample-preparation-hplc/"
+    },
+    {
+     "citation": "Phenomenex. Guide to LC-MS sample preparation (knowledge center).",
+     "link": "https://www.phenomenex.com/resources/knowledge-center/hplc-knowledge-center/guide-to-prepare-lcms-sample-preparation"
+    },
+    {
+     "citation": "Merck (Sigma-Aldrich). Sample preparation for chromatographic purification (protocol, 2021).",
+     "link": "https://www.sigmaaldrich.com/NL/en/technical-documents/protocol/protein-biology/protein-purification/sample-preparation-chromatographic-purification"
+    },
+    {
+     "citation": "Lab Manager. HPLC sample prep: critical first steps in LC analysis.",
+     "link": "https://www.labmanager.com/hplc-sample-prep-critical-first-steps-in-lc-analysis-18008"
+    },
+    {
+     "citation": "Merrell K, Southwick K, Graves SW, Esplin MS, Lewis NE, Thulin CD. Analysis of low-abundance, low-molecular-weight serum proteins using mass spectrometry. J Biomol Tech. 2004;15(4):238–248.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2291707"
+    }
+   ],
+   "word_file": "uploads/hplc-sample-preparation.docx",
+   "pptx_file": "uploads/hplc-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Inflammasome Activation Assay",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-09",
+   "duration": "About 2 days (1 day to plate cells, 1 day for stimulation and readouts)",
+   "summary": "Two-signal NLRP3 inflammasome activation in mouse BMDMs: LPS priming, ATP or nigericin or crystal triggers, LDH pyroptosis assay, IL-1β ELISA, immunoblots, genotype and inhibitor controls.",
+   "keywords": "inflammasome NLRP3 BMDM LPS priming ATP nigericin IL-1β ELISA LDH pyroptosis caspase-1 gasdermin D",
+   "sources": [
+    {
+     "citation": "Guo H, Ting JP-Y. Inflammasome assays in vitro and in mouse models. Curr Protoc Immunol. 2020;131(1):e107. doi:10.1002/cpim.107.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7751762"
+    },
+    {
+     "citation": "Tweedell RE, Malireddi RKS, Kanneganti T-D. A comprehensive guide to studying inflammasome activation and cell death. Nat Protoc. 2020;15:3284–3333. doi:10.1038/s41596-020-0374-9.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7716618"
+    },
+    {
+     "citation": "Saller BS, Neuwirt E, Groß O. Methods to activate the NLRP3 inflammasome. Methods Mol Biol. 2023;2696:169–197. doi:10.1007/978-1-0716-3350-2_12.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/37578723/"
+    },
+    {
+     "citation": "protocols.io. Assaying NLRP3-mediated LDH and IL-1β release (iBMDMs). 2024.",
+     "link": "https://www.protocols.io/view/assaying-nlrp3-mediated-ldh-and-il-1-release-db2d2qa6.html"
+    }
+   ],
+   "word_file": "uploads/inflammasome-activation-assay.docx",
+   "pptx_file": "uploads/inflammasome-activation-assay.pptx",
+   "staged_dir": "review/2026-12-09/"
+  }
+ ]
 }
