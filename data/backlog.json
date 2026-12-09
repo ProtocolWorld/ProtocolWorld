@@ -2440,19 +2440,19 @@
     {
       "title": "Xenopus Egg Extract Preparation",
       "category": "Model Organisms",
-      "status": "pending",
+      "status": "staged",
       "organism": "Other Organisms"
     },
     {
       "title": "Chromosome Spreads and Karyotyping",
       "category": "Genomics & Sequencing",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
       "title": "Lipid Extraction (Bligh and Dyer)",
       "category": "Biochemistry",
-      "status": "pending",
+      "status": "staged",
       "organism": "General Lab Methods"
     },
     {
