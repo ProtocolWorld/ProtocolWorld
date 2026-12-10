@@ -375,6 +375,92 @@
    "word_file": "uploads/mass-spectrometry-metabolite-extraction.docx",
    "pptx_file": "uploads/mass-spectrometry-metabolite-extraction.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "NF-κB Reporter Assay",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-10",
+   "duration": "About 3 days (6–7 h hands-on)",
+   "summary": "Dual-luciferase NF-κB reporter assay in HEK293 cells: co-transfection of pGL4.32 and a Renilla control with FuGENE HD, TNF-α stimulation, passive lysis, sequential firefly/Renilla readout and fold-induction analysis.",
+   "keywords": "NF-kB luciferase reporter dual-luciferase HEK293 TNF-alpha Renilla FuGENE pGL4.32 signaling",
+   "sources": [
+    {
+     "citation": "Promega. Dual-Luciferase® Reporter Assay System Technical Manual TM040.",
+     "link": "https://www.promega.com/-/media/files/resources/protocols/technical-manuals/0/dual-luciferase-reporter-assay-system-protocol.pdf"
+    },
+    {
+     "citation": "Molecular Devices. Monitor NF-κB activation with a sensitive dual-luciferase reporter assay (application note, HEK 293 cells).",
+     "link": "https://www.moleculardevices.com/applications/reporter-gene-assays/monitor-nf-kb-activation-sensitive-dual-luciferase-reporter-assay"
+    },
+    {
+     "citation": "Feles S, Diegeler S, Henschenmacher B, Baumstark-Khan C, Hellweg CE. Comparison of Dual-Luciferase Reporter Assay and a Stably Transfected NF-κB Reporter Cell Line for Detecting TNF-α and X-Ray-Induced Pathway Activation. Methods Protoc. 2026;9(6):164.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797557/"
+    },
+    {
+     "citation": "Promega. GloResponse™ NF-κB-RE-luc2P HEK293 Cell Line Technical Bulletin TB380.",
+     "link": "https://be.promega.com/-/media/files/resources/protocols/technical-bulletins/101/gloresponse-nf-kb-re-luc2p-hek293-cell-line-protocol.pdf"
+    }
+   ],
+   "word_file": "uploads/nf-kb-reporter-assay.docx",
+   "pptx_file": "uploads/nf-kb-reporter-assay.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "mRNA Half-Life Measurement with Actinomycin D",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 2 days (6–8 h on the assay day)",
+   "summary": "mRNA decay time course in cultured mammalian cells: actinomycin D transcription block, timed harvest, column RNA extraction, RT-qPCR with stable and labile controls, and exponential-decay half-life calculation.",
+   "keywords": "mRNA half-life actinomycin D mRNA decay stability RT-qPCR transcription inhibition",
+   "sources": [
+    {
+     "citation": "Qiu LQ, Lai WS, Stumpo DJ, Blackshear PJ. Measurement of mRNA Decay in Mouse Embryonic Fibroblasts. Bio-protocol. 2016;6(13):e1858.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431572"
+    },
+    {
+     "citation": "Lai WS, Arvola RM, Goldstrohm AC, Blackshear PJ. Inhibiting transcription in cultured metazoan cells with actinomycin D to monitor mRNA turnover. Methods. 2019;155:77–87.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6392460"
+    },
+    {
+     "citation": "Yang E, van Nimwegen E, Zavolan M, Rajewsky N, Schroeder M, Magnasco M, Darnell JE Jr. Decay rates of human mRNAs: correlation with functional characteristics and sequence attributes. Genome Res. 2003;13(8):1863–1872.",
+     "link": "https://genome.cshlp.org/content/13/8/1863"
+    }
+   ],
+   "word_file": "uploads/mrna-half-life-measurement-with-actinomycin-d.docx",
+   "pptx_file": "uploads/mrna-half-life-measurement-with-actinomycin-d.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Off-Target Analysis by Amplicon Sequencing",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 3 days + sequencing run",
+   "summary": "Deep targeted amplicon sequencing of CRISPR-Cas9 on- and off-target sites: site nomination, tailed-primer PCR, indexing, bead cleanup, MiSeq loading and CRISPResso2 indel quantification against mock controls.",
+   "keywords": "CRISPR off-target amplicon sequencing NGS indel CRISPResso2 GUIDE-seq MiSeq Cas9",
+   "sources": [
+    {
+     "citation": "Park SH, Lee CM, Bao G. Identification and Validation of CRISPR/Cas9 Off-target Activity in Hematopoietic Stem and Progenitor Cells. Methods Mol Biol. 2022;2429:281–306.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10972534"
+    },
+    {
+     "citation": "Tsai SQ, Zheng Z, Nguyen NT, et al. GUIDE-Seq enables genome-wide profiling of off-target cleavage by CRISPR-Cas nucleases. Nat Biotechnol. 2015;33(2):187–197.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4320685"
+    },
+    {
+     "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation (Part # 15044223 Rev. B), two-step amplicon library protocol as hosted by Harvard Medical School.",
+     "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
+    },
+    {
+     "citation": "Clement K, Rees H, Canver MC, et al. CRISPResso2 provides accurate and rapid genome editing sequence analysis. Nat Biotechnol. 2019;37(3):224–226.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6533916"
+    }
+   ],
+   "word_file": "uploads/off-target-analysis-by-amplicon-sequencing.docx",
+   "pptx_file": "uploads/off-target-analysis-by-amplicon-sequencing.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }

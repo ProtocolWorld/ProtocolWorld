@@ -2644,13 +2644,13 @@
   {
    "title": "mRNA Half-Life Measurement with Actinomycin D",
    "category": "Molecular Biology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Off-Target Analysis by Amplicon Sequencing",
    "category": "Cloning & CRISPR",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
