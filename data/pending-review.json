@@ -919,6 +919,108 @@
    "word_file": "uploads/maize-pollination-and-crossing.docx",
    "pptx_file": "uploads/maize-pollination-and-crossing.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "GWAS Sample Preparation Basics",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "1–2 days bench work, plus core genotyping time",
+   "summary": "Preparing human genomic DNA for array genotyping in a GWAS: purity and dsDNA fluorometric quantification, integrity check, normalization to core windows, randomized plate maps with duplicates and controls, manifest, and post-genotyping sample QC thresholds.",
+   "keywords": "GWAS genome-wide association genotyping array Illumina Infinium DNA quality control plate map call rate sex check",
+   "sources": [
+    {
+     "citation": "Illumina. DNA input recommendations for Infinium microarrays (Illumina Knowledge, microarray reference material).",
+     "link": "https://knowledge.illumina.com/microarray/general/microarray-general-reference_material-list/000002180"
+    },
+    {
+     "citation": "Center for Inherited Disease Research (CIDR), Johns Hopkins University. Arrays: sample requirements.",
+     "link": "https://cidr.jhmi.edu/ArraysSampleRequirements.html"
+    },
+    {
+     "citation": "Zhao S, Jing W, Samuels DC, Sheng Q, Shyr Y, Guo Y. Strategies for processing and quality control of Illumina genotyping arrays. Briefings in Bioinformatics. 2018;19(5):765–775.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171493"
+    },
+    {
+     "citation": "Coleman JRI, Euesden J, Patel H, Folarin AA, Newhouse S, Breen G. Quality control, imputation and analysis of genome-wide genotyping data from the Illumina HumanCoreExome microarray. Briefings in Functional Genomics. 2016;15(4):298–304.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5863770"
+    },
+    {
+     "citation": "Guo Y, He J, Zhao S, et al. Illumina human exome genotyping array clustering and quality control. Nature Protocols. 2014;9:2643–2662.",
+     "link": "https://www.nature.com/articles/nprot.2014.174"
+    }
+   ],
+   "word_file": "uploads/gwas-sample-preparation-basics.docx",
+   "pptx_file": "uploads/gwas-sample-preparation-basics.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Density Gradient Centrifugation",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 8 h (includes 3 h ultracentrifugation)",
+   "summary": "Iodixanol (OptiPrep) membrane and organelle fractionation from cultured cells or tissue: post-nuclear supernatant, 18% cushion, 350,000 × g self-generated gradient, fractionation and marker analysis, with Percoll and Ficoll-Paque variants.",
+   "keywords": "density gradient centrifugation iodixanol OptiPrep Percoll Ficoll isopycnic organelle fractionation ultracentrifuge",
+   "sources": [
+    {
+     "citation": "University of Nottingham. Protocol: membrane fractionation by iodixanol density gradient (adapted from Graham, Ford and Rickwood, Anal Biochem 1994).",
+     "link": "https://nottingham.ac.uk/%7Embzidk/Protocols/Iodixanol%20gradient%20centrifugation.doc"
+    },
+    {
+     "citation": "OptiPrep Application Sheet S47a, 7th edition, January 2020: intracellular exocytic vesicle trafficking and the exocyst complex (mirror copy of the manufacturer's sheet).",
+     "link": "https://genp.odoo.com/s47a-pdf"
+    },
+    {
+     "citation": "Sigma-Aldrich (Merck). How to make and use gradients of Percoll (protocol).",
+     "link": "https://wwwqws.sigmaaldrich.com/US/en/technical-documents/protocol/cell-culture-and-cell-culture-analysis/mammalian-cell-culture/gradients-of-percoll-protocol"
+    },
+    {
+     "citation": "Sigma-Aldrich (Merck). Recommended standard method for isolating mononuclear cells with Ficoll-Paque (protocol).",
+     "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/clinical-testing-and-diagnostics-manufacturing/hematology/recommended-standard-method"
+    },
+    {
+     "citation": "Sigma-Aldrich (Merck). Centrifugation separations (technical article).",
+     "link": "https://www.sigmaaldrich.com/BR/en/technical-documents/technical-article/protein-biology/protein-pulldown/centrifugation-separations"
+    },
+    {
+     "citation": "Graham JM. OptiPrep density gradient solutions for mammalian organelles. Protocol article, published 29 May 2002; DOI 10.1100/tsw.2002.840.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6009533"
+    }
+   ],
+   "word_file": "uploads/density-gradient-centrifugation.docx",
+   "pptx_file": "uploads/density-gradient-centrifugation.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Cytometry by Time of Flight (CyTOF) Sample Preparation",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-10",
+   "duration": "2 days (about 6 h bench work plus overnight intercalation)",
+   "summary": "Human PBMC mass cytometry staining: cisplatin viability, Fc block, metal-tagged surface and intracellular antibodies, PFA fixation, methanol permeabilization, iridium intercalation, EQ beads and acquisition settings.",
+   "keywords": "CyTOF mass cytometry PBMC cisplatin iridium intercalator metal-conjugated antibodies EQ beads Helios",
+   "sources": [
+    {
+     "citation": "Ioannidis LJ, Mitchell AJ, Zhou T, Hansen DS, et al. CyTOF mass cytometry analysis of human memory CD4⁺ T cells and memory B cells. STAR Protocols. 2022.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8976126"
+    },
+    {
+     "citation": "Amouzgar M, Favaro P, Ho D, Bruce T, Vijayaragavan K, Bendall S. CyTOF staining (version 2). protocols.io, Stanford University; January 17, 2025.",
+     "link": "https://www.protocols.io/view/cytof-staining-dx4y7qxw.html"
+    },
+    {
+     "citation": "Vivanco Gonzalez N, Oliveria J-P, Tebaykin D, et al. An optimized protocol for phenotyping human granulocytes by mass cytometry. STAR Protocols. 2022;3(2):101280.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9010787"
+    },
+    {
+     "citation": "Leipold MD, Newell EW, Maecker HT. Multiparameter phenotyping of human PBMCs using mass cytometry. In: Shaw AC, ed. Immunosenescence: Methods and Protocols. Methods in Molecular Biology, vol. 1343. Springer; 2015.",
+     "link": "https://med.virginia.edu/flow-cytometry-facility/wp-content/uploads/sites/170/2015/10/Leipold-2015-Methods-Mol-Biol.pdf"
+    }
+   ],
+   "word_file": "uploads/cytometry-by-time-of-flight-cytof-sample-preparation.docx",
+   "pptx_file": "uploads/cytometry-by-time-of-flight-cytof-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }
