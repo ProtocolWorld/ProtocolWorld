@@ -461,6 +461,100 @@
    "word_file": "uploads/off-target-analysis-by-amplicon-sequencing.docx",
    "pptx_file": "uploads/off-target-analysis-by-amplicon-sequencing.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Dot Blot",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 3.5 h",
+   "summary": "Dot blot detection of proteins and peptides on nitrocellulose: sample spotting, blocking, primary and HRP-secondary antibody incubations, ECL detection, controls, standard curves, quantification and troubleshooting.",
+   "keywords": "dot blot nitrocellulose antibody screening ECL peptide standards semi-quantitative",
+   "sources": [
+    {
+     "citation": "Abcam. Dot blot protocol.",
+     "link": "https://www.abcam.com/en-us/technical-resources/protocols/dot-blot"
+    },
+    {
+     "citation": "R&D Systems (Bio-Techne). Dot blot protocol.",
+     "link": "https://www.rndsystems.com/resources/protocols/dot-blot-protocol"
+    },
+    {
+     "citation": "QIAGEN. Dot blots. In: Bench Guide, Protein Analysis.",
+     "link": "https://www.qiagen.com/qa/knowledge-and-support/knowledge-hub/bench-guide/protein/protein-analysis/dot-blots"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Optimizing antibody dilutions by dot blot (Technical note TR0024).",
+     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/Application-Notes/TR0024-Optimize-Ab-dilutions.pdf"
+    }
+   ],
+   "word_file": "uploads/dot-blot.docx",
+   "pptx_file": "uploads/dot-blot.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Colocalization Analysis",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 4 h",
+   "summary": "Two-color colocalization analysis in Fiji: acquisition (Nyquist sampling, bleed-through controls), ROI selection, Pearson and Manders coefficients, Costes thresholding and randomization, controls and troubleshooting.",
+   "keywords": "colocalization Pearson Manders Costes Coloc 2 Fiji ImageJ confocal fluorescence microscopy",
+   "sources": [
+    {
+     "citation": "Dunn KW, Kamocka MM, McDonald JH. A practical guide to evaluating colocalization in biological microscopy. Am J Physiol Cell Physiol. 2011;300(4):C723–C742.",
+     "link": "https://doi.org/10.1152/ajpcell.00462.2010"
+    },
+    {
+     "citation": "Bolte S, Cordelières FP. A guided tour into subcellular colocalization analysis in light microscopy. J Microsc. 2006;224(3):213–232.",
+     "link": "https://doi.org/10.1111/j.1365-2818.2006.01706.x"
+    },
+    {
+     "citation": "ImageJ Wiki. Colocalization analysis (Coloc 2).",
+     "link": "https://imagej.net/Colocalization_Analysis"
+    },
+    {
+     "citation": "Adler J, Parmryd I. Colocalization analysis in fluorescence microscopy. Methods Mol Biol. 2013;931:97–109.",
+     "link": "https://doi.org/10.1007/978-1-62703-056-4_5"
+    },
+    {
+     "citation": "Biozentrum Imaging Core Facility (IMCF), University of Basel. Colocalisation analysis with deconvolution and JACoP in Fiji (course protocol, 2019).",
+     "link": "https://www.biozentrum.unibas.ch/fileadmin/redaktion/05_Facilities/01_Technology_Platforms/IMCF/presentations/2019_ColocalisationAnalysisComplete.pdf"
+    }
+   ],
+   "word_file": "uploads/colocalization-analysis.docx",
+   "pptx_file": "uploads/colocalization-analysis.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Hypoxia Treatment of Cells",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-10",
+   "duration": "About 6 h",
+   "summary": "Hypoxic (1–2% O₂) and CoCl₂ treatment of adherent mammalian cells, medium equilibration, 4 h exposure, rapid lysis in Laemmli buffer to preserve HIF-1α, controls and troubleshooting.",
+   "keywords": "hypoxia HIF-1α CoCl2 low oxygen chamber mammalian cells Laemmli lysis normoxia",
+   "sources": [
+    {
+     "citation": "Wenger RH, Kurtcuoglu V, Scholz CC, Marti HH, Hoogewijs D. Frequently asked questions in hypoxia research. Hypoxia (Auckl). 2015;3:35–43.",
+     "link": "https://doi.org/10.2147/HP.S92198"
+    },
+    {
+     "citation": "Martinez C-A, Cistulli PA, Cook KM. A cell culture model that mimics physiological tissue oxygenation using oxygen-permeable membranes. Bio-protocol. 2019;9(18):e3371.",
+     "link": "https://doi.org/10.21769/BioProtoc.3371"
+    },
+    {
+     "citation": "R&D Systems (Bio-Techne). Cellular response to hypoxia protocols.",
+     "link": "https://rndsystems.com/resources/protocols/cellular-response-hypoxia"
+    },
+    {
+     "citation": "Novus Biologicals (Bio-Techne). Protocol: Hypoxic and simulated-hypoxic cell lysate preparations (manual NB100-122).",
+     "link": "https://resources.bio-techne.com/products/documents/manual/Manual-NB100-122-36927627.pdf"
+    }
+   ],
+   "word_file": "uploads/hypoxia-treatment-of-cells.docx",
+   "pptx_file": "uploads/hypoxia-treatment-of-cells.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }
