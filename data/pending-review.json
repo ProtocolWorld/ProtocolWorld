@@ -1,560 +1,646 @@
 {
- "pending": [
-  {
-   "title": "Nanopore Direct RNA Sequencing",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-12-09",
-   "duration": "About 3 h library prep + sequencing run",
-   "summary": "SQK-RNA004 direct RNA library preparation: RT adapter ligation, Induro reverse transcription (60 °C/70 °C), two RNAClean XP cleanups, RNA adapter ligation, flow cell priming and loading, QC targets and troubleshooting.",
-   "keywords": "nanopore direct RNA sequencing SQK-RNA004 poly(A) RNA Induro RNAClean XP MinION native RNA",
-   "sources": [
+  "pending": [
     {
-     "citation": "Oxford Nanopore Technologies. Direct RNA sequencing (SQK-RNA004), protocol DRS_9195_v4_revJ, 24 Nov 2025.",
-     "link": "https://nanoporetech.com/document/direct-rna-sequencing-sqk-rna004"
+      "title": "Nanopore Direct RNA Sequencing",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-09",
+      "duration": "About 3 h library prep + sequencing run",
+      "summary": "SQK-RNA004 direct RNA library preparation: RT adapter ligation, Induro reverse transcription (60 °C/70 °C), two RNAClean XP cleanups, RNA adapter ligation, flow cell priming and loading, QC targets and troubleshooting.",
+      "keywords": "nanopore direct RNA sequencing SQK-RNA004 poly(A) RNA Induro RNAClean XP MinION native RNA",
+      "sources": [
+        {
+          "citation": "Oxford Nanopore Technologies. Direct RNA sequencing (SQK-RNA004), protocol DRS_9195_v4_revJ, 24 Nov 2025.",
+          "link": "https://nanoporetech.com/document/direct-rna-sequencing-sqk-rna004"
+        },
+        {
+          "citation": "protocols.io. Direct RNA sequencing (SQK-RNA004) for ONT PromethION (Oxford Nanopore Technologies, 2024).",
+          "link": "https://www.protocols.io/view/direct-rna-sequencing-sqk-rna004-for-ont-promethio-dqwz5xf6.html"
+        },
+        {
+          "citation": "Garalde DR, Snell EA, Jachimowicz D, et al. Highly parallel direct RNA sequencing on an array of nanopores. Nat Methods. 2018.",
+          "link": "https://nanoporetech.com/resource-centre/highly-parallel-direct-rna-sequencing-array-nanopores"
+        },
+        {
+          "citation": "Soneson C, Yao Y, Bratus-Neuenschwander A, et al. A comprehensive examination of Nanopore native RNA sequencing for characterization of complex transcriptomes. Nat Commun. 2019;10:3359.",
+          "link": "https://doi.org/10.1038/s41467-019-11272-z"
+        }
+      ],
+      "word_file": "uploads/nanopore-direct-rna-sequencing.docx",
+      "pptx_file": "uploads/nanopore-direct-rna-sequencing.pptx",
+      "staged_dir": "review/2026-12-09/"
     },
     {
-     "citation": "protocols.io. Direct RNA sequencing (SQK-RNA004) for ONT PromethION (Oxford Nanopore Technologies, 2024).",
-     "link": "https://www.protocols.io/view/direct-rna-sequencing-sqk-rna004-for-ont-promethio-dqwz5xf6.html"
+      "title": "HPLC Sample Preparation",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-09",
+      "duration": "About 1–2 h",
+      "summary": "Preparing samples for HPLC: solvent choice, 0.1–1 mg/mL working concentration, acetonitrile precipitation of serum (2:1), centrifugation, SPE, 0.22 µm filtration, vial handling, blanks and troubleshooting.",
+      "keywords": "HPLC sample preparation filtration 0.22 µm protein precipitation acetonitrile solid-phase extraction injection solvent",
+      "sources": [
+        {
+          "citation": "University of Florida, Polymer Chemistry Characterization Laboratory. Sample Preparation – HPLC.",
+          "link": "https://pccl.chem.ufl.edu/sample-preparation-hplc/"
+        },
+        {
+          "citation": "Phenomenex. Guide to LC-MS sample preparation (knowledge center).",
+          "link": "https://www.phenomenex.com/resources/knowledge-center/hplc-knowledge-center/guide-to-prepare-lcms-sample-preparation"
+        },
+        {
+          "citation": "Merck (Sigma-Aldrich). Sample preparation for chromatographic purification (protocol, 2021).",
+          "link": "https://www.sigmaaldrich.com/NL/en/technical-documents/protocol/protein-biology/protein-purification/sample-preparation-chromatographic-purification"
+        },
+        {
+          "citation": "Lab Manager. HPLC sample prep: critical first steps in LC analysis.",
+          "link": "https://www.labmanager.com/hplc-sample-prep-critical-first-steps-in-lc-analysis-18008"
+        },
+        {
+          "citation": "Merrell K, Southwick K, Graves SW, Esplin MS, Lewis NE, Thulin CD. Analysis of low-abundance, low-molecular-weight serum proteins using mass spectrometry. J Biomol Tech. 2004;15(4):238–248.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2291707"
+        }
+      ],
+      "word_file": "uploads/hplc-sample-preparation.docx",
+      "pptx_file": "uploads/hplc-sample-preparation.pptx",
+      "staged_dir": "review/2026-12-09/"
     },
     {
-     "citation": "Garalde DR, Snell EA, Jachimowicz D, et al. Highly parallel direct RNA sequencing on an array of nanopores. Nat Methods. 2018.",
-     "link": "https://nanoporetech.com/resource-centre/highly-parallel-direct-rna-sequencing-array-nanopores"
+      "title": "Inflammasome Activation Assay",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-09",
+      "duration": "About 2 days (1 day to plate cells, 1 day for stimulation and readouts)",
+      "summary": "Two-signal NLRP3 inflammasome activation in mouse BMDMs: LPS priming, ATP or nigericin or crystal triggers, LDH pyroptosis assay, IL-1β ELISA, immunoblots, genotype and inhibitor controls.",
+      "keywords": "inflammasome NLRP3 BMDM LPS priming ATP nigericin IL-1β ELISA LDH pyroptosis caspase-1 gasdermin D",
+      "sources": [
+        {
+          "citation": "Guo H, Ting JP-Y. Inflammasome assays in vitro and in mouse models. Curr Protoc Immunol. 2020;131(1):e107. doi:10.1002/cpim.107.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7751762"
+        },
+        {
+          "citation": "Tweedell RE, Malireddi RKS, Kanneganti T-D. A comprehensive guide to studying inflammasome activation and cell death. Nat Protoc. 2020;15:3284–3333. doi:10.1038/s41596-020-0374-9.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7716618"
+        },
+        {
+          "citation": "Saller BS, Neuwirt E, Groß O. Methods to activate the NLRP3 inflammasome. Methods Mol Biol. 2023;2696:169–197. doi:10.1007/978-1-0716-3350-2_12.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/37578723/"
+        },
+        {
+          "citation": "protocols.io. Assaying NLRP3-mediated LDH and IL-1β release (iBMDMs). 2024.",
+          "link": "https://www.protocols.io/view/assaying-nlrp3-mediated-ldh-and-il-1-release-db2d2qa6.html"
+        }
+      ],
+      "word_file": "uploads/inflammasome-activation-assay.docx",
+      "pptx_file": "uploads/inflammasome-activation-assay.pptx",
+      "staged_dir": "review/2026-12-09/"
     },
     {
-     "citation": "Soneson C, Yao Y, Bratus-Neuenschwander A, et al. A comprehensive examination of Nanopore native RNA sequencing for characterization of complex transcriptomes. Nat Commun. 2019;10:3359.",
-     "link": "https://doi.org/10.1038/s41467-019-11272-z"
+      "title": "RT-PCR for Alternative Splicing Analysis",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-09",
+      "duration": "About 7 h (plus optional cycle titration)",
+      "summary": "Semi-quantitative RT-PCR for cassette-exon inclusion versus skipping: primer design, random-primed RT, cycle titration to stay in the exponential range, 2% agarose densitometry, percent inclusion, controls and troubleshooting.",
+      "keywords": "RT-PCR alternative splicing percent inclusion cassette exon skipping semi-quantitative PCR cDNA densitometry isoform",
+      "sources": [
+        {
+          "citation": "Harvey SE, Cheng C. Methods for characterization of alternative RNA splicing. Methods Mol Biol. 2016;1402:229–241.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4770877"
+        },
+        {
+          "citation": "Leparc GG, Mitra RD. A sensitive procedure to detect alternatively spliced mRNA in pooled-tissue samples. Nucleic Acids Res. 2007;35(21):e146.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2175357"
+        },
+        {
+          "citation": "Tokheim C, Park JW, Xing Y. PrimerSeq: design and visualization of RT-PCR primers for alternative splicing using RNA-seq data. Genomics Proteomics Bioinformatics. 2014;12(2):105–109.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4411361"
+        },
+        {
+          "citation": "Percifield R, Murphy D, Stoilov P. Medium throughput analysis of alternative splicing by fluorescently labeled RT-PCR. Methods Mol Biol. 2014;1126.",
+          "link": "https://rd.springer.com/protocol/10.1007/978-1-62703-980-2_22"
+        }
+      ],
+      "word_file": "uploads/rt-pcr-for-alternative-splicing-analysis.docx",
+      "pptx_file": "uploads/rt-pcr-for-alternative-splicing-analysis.pptx",
+      "staged_dir": "review/2026-12-09/"
+    },
+    {
+      "title": "In Vitro Cas9 Cleavage Assay",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-09",
+      "duration": "About 3 h (plus gel analysis)",
+      "summary": "Cell-free SpCas9 RNP cleavage assay: sgRNA and substrate preparation, 10:10:1 RNP-to-target ratio, 25 °C preincubation, 37 °C digestion, proteinase K stop, gel analysis, time courses, controls and troubleshooting.",
+      "keywords": "Cas9 in vitro cleavage assay sgRNA RNP guide validation proteinase K SpCas9 CRISPR agarose gel",
+      "sources": [
+        {
+          "citation": "Anders C, Jinek M. In vitro enzymology of Cas9. Methods Enzymol. 2014;546:1–20.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5074358"
+        },
+        {
+          "citation": "Nguyen GT, Raju A, Sashital DG. Analysis of metal-dependent DNA nicking activities by Cas endonucleases. Methods Enzymol. 2025;712:117–142.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879167"
+        },
+        {
+          "citation": "New England Biolabs. In vitro digestion of DNA with Cas9 Nuclease, S. pyogenes (M0386). NEB protocol.",
+          "link": "https://international.neb.com/protocols/2014/05/01/in-vitro-digestion-of-dna-with-cas9-nuclease-s-pyogenes-m0386"
+        }
+      ],
+      "word_file": "uploads/in-vitro-cas9-cleavage-assay.docx",
+      "pptx_file": "uploads/in-vitro-cas9-cleavage-assay.pptx",
+      "staged_dir": "review/2026-12-09/"
+    },
+    {
+      "title": "Circular Dichroism of Proteins",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-09",
+      "duration": "About 4 h (sample preparation, scans and analysis)",
+      "summary": "Far-UV CD of purified proteins: buffer and concentration requirements, nitrogen purge and CSA calibration, scan settings, baseline subtraction, mean residue ellipticity conversion, secondary structure estimation and thermal melts.",
+      "keywords": "circular dichroism CD spectroscopy protein secondary structure far-UV mean residue ellipticity BeStSel DichroWeb thermal melt",
+      "sources": [
+        {
+          "citation": "Greenfield NJ. Using circular dichroism spectra to estimate protein secondary structure. Nat Protoc. 2006;1:2876–2890.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/2728378"
+        },
+        {
+          "citation": "Micsonai A, Bulyáki É, Kardos J. BeStSel: from secondary structure analysis to protein fold prediction by circular dichroism spectroscopy. Methods Mol Biol. 2021;2199:175–189.",
+          "link": "https://link.springer.com/protocol/10.1007/978-1-0716-0892-0_11"
+        },
+        {
+          "citation": "Kelly SM, Jess TJ, Price NC. How to study proteins by circular dichroism. Biochim Biophys Acta. 2005;1751:119–139.",
+          "link": "https://www.doi.org/10.1016/J.BBAPAP.2005.06.005"
+        },
+        {
+          "citation": "Harvard Medical School Center for Macromolecular Interactions. Circular dichroism (CD): sample preparation and acquisition guidance.",
+          "link": "https://cmi.hms.harvard.edu/circular-dichroism.md"
+        }
+      ],
+      "word_file": "uploads/circular-dichroism-of-proteins.docx",
+      "pptx_file": "uploads/circular-dichroism-of-proteins.pptx",
+      "staged_dir": "review/2026-12-09/"
+    },
+    {
+      "title": "Image Analysis with ImageJ (Fiji)",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-09",
+      "duration": "About 2 h",
+      "summary": "Quantifying nuclei and background-corrected fluorescence (CTCF) in fixed-cell images with Fiji: setup, saturation check, segmentation, ROI measurement, background correction, macros and reporting.",
+      "keywords": "ImageJ Fiji image analysis fluorescence quantification CTCF thresholding particle analysis ROI Manager microscopy",
+      "sources": [
+        {
+          "citation": "Schindelin J, Arganda-Carreras I, Frise E, et al. Fiji: an open-source platform for biological-image analysis. Nat Methods. 2012;9:676–682.",
+          "link": "https://doi.org/10.1038/nmeth.2019"
+        },
+        {
+          "citation": "Schneider CA, Rasband WS, Eliceiri KW. NIH Image to ImageJ: 25 years of image analysis. Nat Methods. 2012;9:671–675.",
+          "link": "https://doi.org/10.1038/nmeth.2089"
+        },
+        {
+          "citation": "Rueden CT, Schindelin J, Hiner MC, et al. ImageJ2: ImageJ for the next generation of scientific image data. BMC Bioinformatics. 2017;18:529.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5708080"
+        },
+        {
+          "citation": "Schmied C, Nelson MS, Avilov S, et al. Community-developed checklists for publishing images and image analyses. Nat Methods. 2024;21:170–181.",
+          "link": "https://www.nature.com/articles/s41592-023-01987-9"
+        },
+        {
+          "citation": "UMBC Keith Porter Imaging Facility. Measuring fluorescence: determining fluorescence intensity and area in ImageJ/Fiji.",
+          "link": "https://kpif.umbc.edu/image-processing-resources/imagej-fiji/determining-fluorescence-intensity-and-area"
+        },
+        {
+          "citation": "The Open Lab Book. Measuring cell fluorescence using ImageJ.",
+          "link": "https://theolb.readthedocs.io/en/latest/imaging/measuring-cell-fluorescence-using-imagej.html"
+        }
+      ],
+      "word_file": "uploads/image-analysis-with-imagej-fiji.docx",
+      "pptx_file": "uploads/image-analysis-with-imagej-fiji.pptx",
+      "staged_dir": "review/2026-12-09/"
+    },
+    {
+      "title": "Drug Dose-Response Curves and IC50 Determination",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-09",
+      "duration": "About 5 days",
+      "summary": "A 72 h luminescent viability assay in 96-well plates with half-log serial dilutions, vehicle normalization, four-parameter logistic fitting, IC50 reporting and GR50 as a division-rate-corrected alternative.",
+      "keywords": "dose-response IC50 GR50 four-parameter logistic cell viability CellTiter-Glo serial dilution drug sensitivity",
+      "sources": [
+        {
+          "citation": "Hafner M, Niepel M, Chung M, Sorger PK. Growth rate inhibition metrics correct for confounders in measuring sensitivity to cancer drugs. Nat Methods. 2016;13:521–527.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4887336"
+        },
+        {
+          "citation": "Tonge PJ. Quantifying the interactions between biomolecules: guidelines for assay design and data analysis. ACS Infect Dis. 2019;5:796–808.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6570549"
+        },
+        {
+          "citation": "Lyles RH, Poindexter C, Evans A, Brown M, Cooper CR. Nonlinear model-based estimates of IC50 for studies involving continuous therapeutic dose-response data. Contemp Clin Trials. 2008;29:878–886.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2586183"
+        },
+        {
+          "citation": "Promega Corporation. CellTiter-Glo luminescent cell viability assay technical bulletin TB288.",
+          "link": "https://promega.com/resources/protocols/technical-bulletins/0/celltiter-glo-luminescent-cell-viability-assay-protocol"
+        }
+      ],
+      "word_file": "uploads/drug-dose-response-curves-and-ic50-determination.docx",
+      "pptx_file": "uploads/drug-dose-response-curves-and-ic50-determination.pptx",
+      "staged_dir": "review/2026-12-09/"
+    },
+    {
+      "title": "Culture Media Sterility Testing",
+      "category": "Microbiology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-09",
+      "duration": "14 days (plates: 3 days)",
+      "summary": "Batch release testing of bacterial and cell culture media: pH checks, FTM and SCDM broth incubation, agar plate checks, positive and negative controls, growth promotion and interpretation based on USP <71>.",
+      "keywords": "media sterility testing USP 71 fluid thioglycollate soybean casein digest growth promotion contamination quality control",
+      "sources": [
+        {
+          "citation": "United States Pharmacopeia. General chapter <71> Sterility tests (USP 32 edition, text mirror).",
+          "link": "https://www.drugfuture.com/pharmacopoeia/usp32/pub/data/v32270/usp32nf27s0_c71.html"
+        },
+        {
+          "citation": "Nanotechnology Characterization Laboratory. NCL Method STE-2.2: detection of bacterial contamination using Luria broth agar plates. Version 3, September 2020.",
+          "link": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-ste2.2"
+        },
+        {
+          "citation": "Sigma-Aldrich. Testing for bacteria in cell cultures (protocol).",
+          "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/cell-culture-and-cell-culture-analysis/mammalian-cell-culture/testing-for-bacteria"
+        },
+        {
+          "citation": "HiMedia Laboratories. Sterility testing media: USP <71> compliance overview.",
+          "link": "https://www.himedialabs.com/us/blog/post/sterility-testing-media-usp-71-compliance-overview/"
+        }
+      ],
+      "word_file": "uploads/culture-media-sterility-testing.docx",
+      "pptx_file": "uploads/culture-media-sterility-testing.pptx",
+      "staged_dir": "review/2026-12-09/"
+    },
+    {
+      "title": "Arabidopsis Genomic DNA Extraction",
+      "category": "Model Organisms",
+      "organism": "Plant",
+      "date": "2026-12-10",
+      "duration": "Quick prep: 30–40 min | CTAB prep: about 4 h",
+      "summary": "Two routes for isolating genomic DNA from Arabidopsis thaliana leaves: a quick Edwards-type prep for PCR genotyping and a CTAB/chloroform prep for cloning and sequencing, with an optional boiling sucrose prep.",
+      "keywords": "arabidopsis genomic DNA extraction CTAB Edwards buffer genotyping PCR plant leaf seedling",
+      "sources": [
+        {
+          "citation": "Ganguly DR, Wilson P, Estavillo G, Hou X, Pogson B. CTAB genomic DNA extraction from Arabidopsis leaf material (v3). protocols.io; 21 September 2022.",
+          "link": "https://www.protocols.io/view/ctab-genomic-dna-extraction-from-arabidopsis-leaf-buebntan.html"
+        },
+        {
+          "citation": "Berendzen K, Searle I, Ravenscroft D, et al. A rapid and versatile combined DNA/RNA extraction protocol and its application to the analysis of a novel DNA marker set polymorphic between Arabidopsis thaliana ecotypes Col-0 and Landsberg erecta. Plant Methods. 2005;1:4.",
+          "link": "https://link.springer.com/content/pdf/10.1186/1746-4811-1-4.pdf"
+        },
+        {
+          "citation": "ARC Centre of Excellence for Plant Success in Nature and Agriculture. DNA extraction (quick and dirty), LSOP08 version 1.1.",
+          "link": "https://www.plantsuccess.org/wp-content/uploads/2023/04/LSOP08-DNA-extraction.pdf"
+        },
+        {
+          "citation": "OpenWetWare. Arabidopsis gDNA isolation (revision of 23 February 2009).",
+          "link": "https://openwetware.org/wiki/Arabidopsis_gDNA_isolation"
+        },
+        {
+          "citation": "Edwards K, Johnstone C, Thompson C. A simple and rapid method for the preparation of plant genomic DNA for PCR analysis. Nucleic Acids Res. 1991;19(6):1349.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC333874"
+        }
+      ],
+      "word_file": "uploads/arabidopsis-genomic-dna-extraction.docx",
+      "pptx_file": "uploads/arabidopsis-genomic-dna-extraction.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Spatial Transcriptomics Sample Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-10",
+      "duration": "About 1 day (freezing, embedding, QC, sectioning)",
+      "summary": "Preparing fresh-frozen tissue for 10x Genomics Visium: isopentane freezing, OCT embedding, RNA integrity QC, cryosectioning at 10 µm, slide mounting, storage and transport.",
+      "keywords": "spatial transcriptomics Visium fresh frozen OCT cryosection RIN tissue preparation 10x Genomics",
+      "sources": [
+        {
+          "citation": "10x Genomics. Visium HD Fresh Frozen Tissue Preparation Handbook, CG000763 Rev D.",
+          "link": "https://cdn.10xgenomics.com/image/upload/v1746641747/support-documents/CG000763_VisiumHDFFTissuePrepHandbook_RevD.pdf"
+        },
+        {
+          "citation": "10x Genomics. Visium Spatial Protocols, Tissue Preparation Guide (Demonstrated Protocol), CG000240 Rev E (copy hosted by the University of Calgary).",
+          "link": "https://cumming.ucalgary.ca/sites/default/files/teams/392/PDFs/CG000240_Demonstrated_Protocol_VisiumSpatialProtocols_TissuePreparationGuide_RevE.pdf"
+        },
+        {
+          "citation": "Hahn N, Bens M, Kempfer M, Reißig C, Schmidl L, Geis C. Protecting RNA quality for spatial transcriptomics while improving immunofluorescent staining quality. Front Neurosci. 2023;17:1198154.",
+          "link": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1198154/pdf"
+        },
+        {
+          "citation": "EPFL Gene Expression Core Facility. Samples preparation guidelines for 10X Genomics Visium/VisiumHD, protocol vA.05.",
+          "link": "https://epfl.ch/research/facilities/gene-expression-core-facility/wp-content/uploads/2024/11/Guidelines-10XG-Visium-by-GECF-vA.05.pdf"
+        }
+      ],
+      "word_file": "uploads/spatial-transcriptomics-sample-preparation.docx",
+      "pptx_file": "uploads/spatial-transcriptomics-sample-preparation.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Mass Spectrometry Metabolite Extraction",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-10",
+      "duration": "About 4 h (plus drying)",
+      "summary": "Cold 80% methanol extraction of polar metabolites from adherent mammalian cells for LC-MS: quenching, freeze-thaw lysis, protein normalization, reconstitution, pooled QC and an optional MTBE lipid extraction.",
+      "keywords": "metabolomics metabolite extraction LC-MS methanol quenching HILIC adherent cells pooled QC",
+      "sources": [
+        {
+          "citation": "Mathews T; revised by Zacharias L. Extraction of Metabolome From Adherent Cell Lines (HILIC), SOP revised 25 April 2022. UT Southwestern.",
+          "link": "https://cri.utsw.edu/wp-content/uploads/2023/05/20220420_HILIC_Extraction-of-Metabolome-From-Adherent-Cell-Lines.pdf"
+        },
+        {
+          "citation": "Ser Z, Liu X, Tang NN, Locasale JW. Extraction parameters for metabolomics from cell extracts. Anal Biochem. 2015;475:22–28.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4397148"
+        },
+        {
+          "citation": "Lorenz MA, Burant CF, Kennedy RT. Reducing time and increasing sensitivity in sample preparation for adherent mammalian cell metabolomics. Anal Chem. 2011;83(9):3406–3414.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3094105"
+        },
+        {
+          "citation": "Sellick CA, Hansen R, Stephens GM, Goodacre R, Dickson AJ. Metabolite extraction from suspension-cultured mammalian cells for global metabolite profiling. Nat Protoc. 2011;6:1241–1249.",
+          "link": "https://www.nature.com/articles/nprot.2011.366.pdf"
+        },
+        {
+          "citation": "Alwaseem H. Sample preparation guideline for extraction of non-polar metabolites from adherent or suspension cell culture (two-phase, Matyash method), version 1.1.0, 24 November 2020. Proteomics Resource Center, Rockefeller University.",
+          "link": "https://www.rockefeller.edu/proteomics/uploads/www.rockefeller.edu/sites/216/2021/03/SOP_Metabolomics_SamplePrep_Cells_TwoPhase_matyash_11242020.docx.pdf"
+        }
+      ],
+      "word_file": "uploads/mass-spectrometry-metabolite-extraction.docx",
+      "pptx_file": "uploads/mass-spectrometry-metabolite-extraction.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "NF-kB Reporter Assay",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-10",
+      "duration": "About 3 days (6–7 h hands-on)",
+      "summary": "Dual-luciferase NF-κB reporter assay in HEK293 cells: co-transfection of pGL4.32 and a Renilla control with FuGENE HD, TNF-α stimulation, passive lysis, sequential firefly/Renilla readout and fold-induction analysis.",
+      "keywords": "NF-kB luciferase reporter dual-luciferase HEK293 TNF-alpha Renilla FuGENE pGL4.32 signaling",
+      "sources": [
+        {
+          "citation": "Promega. Dual-Luciferase® Reporter Assay System Technical Manual TM040.",
+          "link": "https://www.promega.com/-/media/files/resources/protocols/technical-manuals/0/dual-luciferase-reporter-assay-system-protocol.pdf"
+        },
+        {
+          "citation": "Molecular Devices. Monitor NF-κB activation with a sensitive dual-luciferase reporter assay (application note, HEK 293 cells).",
+          "link": "https://www.moleculardevices.com/applications/reporter-gene-assays/monitor-nf-kb-activation-sensitive-dual-luciferase-reporter-assay"
+        },
+        {
+          "citation": "Feles S, Diegeler S, Henschenmacher B, Baumstark-Khan C, Hellweg CE. Comparison of Dual-Luciferase Reporter Assay and a Stably Transfected NF-κB Reporter Cell Line for Detecting TNF-α and X-Ray-Induced Pathway Activation. Methods Protoc. 2026;9(6):164.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797557/"
+        },
+        {
+          "citation": "Promega. GloResponse™ NF-κB-RE-luc2P HEK293 Cell Line Technical Bulletin TB380.",
+          "link": "https://be.promega.com/-/media/files/resources/protocols/technical-bulletins/101/gloresponse-nf-kb-re-luc2p-hek293-cell-line-protocol.pdf"
+        }
+      ],
+      "word_file": "uploads/nf-kb-reporter-assay.docx",
+      "pptx_file": "uploads/nf-kb-reporter-assay.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "mRNA Half-Life Measurement with Actinomycin D",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-10",
+      "duration": "About 2 days (6–8 h on the assay day)",
+      "summary": "mRNA decay time course in cultured mammalian cells: actinomycin D transcription block, timed harvest, column RNA extraction, RT-qPCR with stable and labile controls, and exponential-decay half-life calculation.",
+      "keywords": "mRNA half-life actinomycin D mRNA decay stability RT-qPCR transcription inhibition",
+      "sources": [
+        {
+          "citation": "Qiu LQ, Lai WS, Stumpo DJ, Blackshear PJ. Measurement of mRNA Decay in Mouse Embryonic Fibroblasts. Bio-protocol. 2016;6(13):e1858.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431572"
+        },
+        {
+          "citation": "Lai WS, Arvola RM, Goldstrohm AC, Blackshear PJ. Inhibiting transcription in cultured metazoan cells with actinomycin D to monitor mRNA turnover. Methods. 2019;155:77–87.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6392460"
+        },
+        {
+          "citation": "Yang E, van Nimwegen E, Zavolan M, Rajewsky N, Schroeder M, Magnasco M, Darnell JE Jr. Decay rates of human mRNAs: correlation with functional characteristics and sequence attributes. Genome Res. 2003;13(8):1863–1872.",
+          "link": "https://genome.cshlp.org/content/13/8/1863"
+        }
+      ],
+      "word_file": "uploads/mrna-half-life-measurement-with-actinomycin-d.docx",
+      "pptx_file": "uploads/mrna-half-life-measurement-with-actinomycin-d.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Off-Target Analysis by Amplicon Sequencing",
+      "category": "Cloning & CRISPR",
+      "organism": "General Lab Methods",
+      "date": "2026-12-10",
+      "duration": "About 3 days + sequencing run",
+      "summary": "Deep targeted amplicon sequencing of CRISPR-Cas9 on- and off-target sites: site nomination, tailed-primer PCR, indexing, bead cleanup, MiSeq loading and CRISPResso2 indel quantification against mock controls.",
+      "keywords": "CRISPR off-target amplicon sequencing NGS indel CRISPResso2 GUIDE-seq MiSeq Cas9",
+      "sources": [
+        {
+          "citation": "Park SH, Lee CM, Bao G. Identification and Validation of CRISPR/Cas9 Off-target Activity in Hematopoietic Stem and Progenitor Cells. Methods Mol Biol. 2022;2429:281–306.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10972534"
+        },
+        {
+          "citation": "Tsai SQ, Zheng Z, Nguyen NT, et al. GUIDE-Seq enables genome-wide profiling of off-target cleavage by CRISPR-Cas nucleases. Nat Biotechnol. 2015;33(2):187–197.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4320685"
+        },
+        {
+          "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation (Part # 15044223 Rev. B), two-step amplicon library protocol as hosted by Harvard Medical School.",
+          "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
+        },
+        {
+          "citation": "Clement K, Rees H, Canver MC, et al. CRISPResso2 provides accurate and rapid genome editing sequence analysis. Nat Biotechnol. 2019;37(3):224–226.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6533916"
+        }
+      ],
+      "word_file": "uploads/off-target-analysis-by-amplicon-sequencing.docx",
+      "pptx_file": "uploads/off-target-analysis-by-amplicon-sequencing.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Dot Blot",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-10",
+      "duration": "About 3.5 h",
+      "summary": "Dot blot detection of proteins and peptides on nitrocellulose: sample spotting, blocking, primary and HRP-secondary antibody incubations, ECL detection, controls, standard curves, quantification and troubleshooting.",
+      "keywords": "dot blot nitrocellulose antibody screening ECL peptide standards semi-quantitative",
+      "sources": [
+        {
+          "citation": "Abcam. Dot blot protocol.",
+          "link": "https://www.abcam.com/en-us/technical-resources/protocols/dot-blot"
+        },
+        {
+          "citation": "R&D Systems (Bio-Techne). Dot blot protocol.",
+          "link": "https://www.rndsystems.com/resources/protocols/dot-blot-protocol"
+        },
+        {
+          "citation": "QIAGEN. Dot blots. In: Bench Guide, Protein Analysis.",
+          "link": "https://www.qiagen.com/qa/knowledge-and-support/knowledge-hub/bench-guide/protein/protein-analysis/dot-blots"
+        },
+        {
+          "citation": "Thermo Fisher Scientific. Optimizing antibody dilutions by dot blot (Technical note TR0024).",
+          "link": "https://documents.thermofisher.com/TFS-Assets/LSG/Application-Notes/TR0024-Optimize-Ab-dilutions.pdf"
+        }
+      ],
+      "word_file": "uploads/dot-blot.docx",
+      "pptx_file": "uploads/dot-blot.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Colocalization Analysis",
+      "category": "Imaging & Microscopy",
+      "organism": "General Lab Methods",
+      "date": "2026-12-10",
+      "duration": "About 4 h",
+      "summary": "Two-color colocalization analysis in Fiji: acquisition (Nyquist sampling, bleed-through controls), ROI selection, Pearson and Manders coefficients, Costes thresholding and randomization, controls and troubleshooting.",
+      "keywords": "colocalization Pearson Manders Costes Coloc 2 Fiji ImageJ confocal fluorescence microscopy",
+      "sources": [
+        {
+          "citation": "Dunn KW, Kamocka MM, McDonald JH. A practical guide to evaluating colocalization in biological microscopy. Am J Physiol Cell Physiol. 2011;300(4):C723–C742.",
+          "link": "https://doi.org/10.1152/ajpcell.00462.2010"
+        },
+        {
+          "citation": "Bolte S, Cordelières FP. A guided tour into subcellular colocalization analysis in light microscopy. J Microsc. 2006;224(3):213–232.",
+          "link": "https://doi.org/10.1111/j.1365-2818.2006.01706.x"
+        },
+        {
+          "citation": "ImageJ Wiki. Colocalization analysis (Coloc 2).",
+          "link": "https://imagej.net/Colocalization_Analysis"
+        },
+        {
+          "citation": "Adler J, Parmryd I. Colocalization analysis in fluorescence microscopy. Methods Mol Biol. 2013;931:97–109.",
+          "link": "https://doi.org/10.1007/978-1-62703-056-4_5"
+        },
+        {
+          "citation": "Biozentrum Imaging Core Facility (IMCF), University of Basel. Colocalisation analysis with deconvolution and JACoP in Fiji (course protocol, 2019).",
+          "link": "https://www.biozentrum.unibas.ch/fileadmin/redaktion/05_Facilities/01_Technology_Platforms/IMCF/presentations/2019_ColocalisationAnalysisComplete.pdf"
+        }
+      ],
+      "word_file": "uploads/colocalization-analysis.docx",
+      "pptx_file": "uploads/colocalization-analysis.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Hypoxia Treatment of Cells",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-10",
+      "duration": "About 6 h",
+      "summary": "Hypoxic (1–2% O₂) and CoCl₂ treatment of adherent mammalian cells, medium equilibration, 4 h exposure, rapid lysis in Laemmli buffer to preserve HIF-1α, controls and troubleshooting.",
+      "keywords": "hypoxia HIF-1α CoCl2 low oxygen chamber mammalian cells Laemmli lysis normoxia",
+      "sources": [
+        {
+          "citation": "Wenger RH, Kurtcuoglu V, Scholz CC, Marti HH, Hoogewijs D. Frequently asked questions in hypoxia research. Hypoxia (Auckl). 2015;3:35–43.",
+          "link": "https://doi.org/10.2147/HP.S92198"
+        },
+        {
+          "citation": "Martinez C-A, Cistulli PA, Cook KM. A cell culture model that mimics physiological tissue oxygenation using oxygen-permeable membranes. Bio-protocol. 2019;9(18):e3371.",
+          "link": "https://doi.org/10.21769/BioProtoc.3371"
+        },
+        {
+          "citation": "R&D Systems (Bio-Techne). Cellular response to hypoxia protocols.",
+          "link": "https://rndsystems.com/resources/protocols/cellular-response-hypoxia"
+        },
+        {
+          "citation": "Novus Biologicals (Bio-Techne). Protocol: Hypoxic and simulated-hypoxic cell lysate preparations (manual NB100-122).",
+          "link": "https://resources.bio-techne.com/products/documents/manual/Manual-NB100-122-36927627.pdf"
+        }
+      ],
+      "word_file": "uploads/hypoxia-treatment-of-cells.docx",
+      "pptx_file": "uploads/hypoxia-treatment-of-cells.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Bacterial Transformation of Plant Cells (Agrobacterium)",
+      "category": "Microbiology",
+      "organism": "Plant",
+      "date": "2026-12-10",
+      "duration": "About 3 months",
+      "summary": "Floral dip transformation of Arabidopsis with Agrobacterium: culture, 5% sucrose and Silwet L-77 dipping solution, humidity recovery, seed harvest and antibiotic selection of T1 transgenics.",
+      "keywords": "Agrobacterium tumefaciens floral dip Arabidopsis transformation Silwet L-77 T-DNA transgenic plants selection",
+      "sources": [
+        {
+          "citation": "Clough SJ, Bent AF. Floral dip: a simplified method for Agrobacterium-mediated transformation of Arabidopsis thaliana. Plant J. 1998;16(6):735–743.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/10069079/"
+        },
+        {
+          "citation": "Zhang X, Henriques R, Lin S-S, Niu Q-W, Chua N-H. Agrobacterium-mediated transformation of Arabidopsis thaliana using the floral dip method. Nat Protoc. 2006;1(2):641–646.",
+          "link": "https://www.nature.com/articles/nprot.2006.97"
+        },
+        {
+          "citation": "University of Wisconsin–Madison, Department of Plant Pathology. Simplified Arabidopsis transformation protocol (adapted from Clough and Bent).",
+          "link": "https://plantpath.wisc.edu/simplified-arabidopsis-transformation-protocol-2/"
+        }
+      ],
+      "word_file": "uploads/bacterial-transformation-of-plant-cells-agrobacterium.docx",
+      "pptx_file": "uploads/bacterial-transformation-of-plant-cells-agrobacterium.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "Plant Tissue Culture and Regeneration",
+      "category": "Model Organisms",
+      "organism": "Plant",
+      "date": "2026-12-10",
+      "duration": "About 10–12 weeks",
+      "summary": "Regeneration of Arabidopsis plants from root explants: sterile root culture, auxin-rich callus induction, cytokinin shoot induction, rooting and acclimation to soil.",
+      "keywords": "plant tissue culture callus regeneration Arabidopsis root explants auxin cytokinin shoot induction",
+      "sources": [
+        {
+          "citation": "Mathur J, Koncz C. Callus culture and regeneration. In: Martinez-Zapater JM, Salinas J, editors. Arabidopsis Protocols. Methods in Molecular Biology, vol 82. Totowa, NJ: Humana Press; 1998. p. 31–34. Protocol text as provided by the Max Planck Institute for Plant Breeding Research.",
+          "link": "https://www.mpipz.mpg.de/26121/Mathur_Callus_Culture.pdf"
+        },
+        {
+          "citation": "Lardon R, Geelen D. Natural variation in plant pluripotency and regeneration. Plants (Basel). 2020;9(10):1261.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7598583"
+        },
+        {
+          "citation": "Jeong YY, Lee HY, Kim SW, Noh YS, Seo PJ. Optimization of protoplast regeneration in the model plant Arabidopsis thaliana. Plant Methods. 2021;17:21.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7901198"
+        },
+        {
+          "citation": "Valvekens D, Van Montagu M, Van Lijsebettens M. Agrobacterium tumefaciens-mediated transformation of Arabidopsis thaliana root explants by using kanamycin selection. Proc Natl Acad Sci USA. 1988;85(15):5536–5540.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC281793"
+        }
+      ],
+      "word_file": "uploads/plant-tissue-culture-and-regeneration.docx",
+      "pptx_file": "uploads/plant-tissue-culture-and-regeneration.pptx",
+      "staged_dir": "review/2026-12-10/"
+    },
+    {
+      "title": "CRISPR Screen Deep Sequencing Analysis",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-10",
+      "duration": "About 3–4 days",
+      "summary": "Two-step PCR library preparation from genomic DNA of pooled CRISPR screens, Illumina sequencing depth and coverage, and MAGeCK count, test and mle analysis with QC thresholds.",
+      "keywords": "CRISPR screen sgRNA deep sequencing MAGeCK pooled screen library preparation coverage",
+      "sources": [
+        {
+          "citation": "Mathiowetz AJ, Roberts MA, Morgens DW, Olzmann JA, Li Z. Protocol for performing pooled CRISPR-Cas9 loss-of-function screens. STAR Protoc. 2023;4(2):102201.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068611"
+        },
+        {
+          "citation": "Joung J, Konermann S, Gootenberg JS, et al. Genome-scale CRISPR-Cas9 knockout and transcriptional activation screening. Nat Protoc. 2017;12(4):828–863.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/5526071"
+        },
+        {
+          "citation": "Wang B, Wang M, Zhang W, et al. Integrative analysis of pooled CRISPR genetic screens using MAGeCKFlute. Nat Protoc. 2019;14(3):756–780.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/30710114/"
+        },
+        {
+          "citation": "Li W, Xu H, Xiao T, et al. MAGeCK enables robust identification of essential genes from genome-scale CRISPR/Cas9 knockout screens. Genome Biol. 2014;15(12):554.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4290824"
+        }
+      ],
+      "word_file": "uploads/crispr-screen-deep-sequencing-analysis.docx",
+      "pptx_file": "uploads/crispr-screen-deep-sequencing-analysis.pptx",
+      "staged_dir": "review/2026-12-10/"
     }
-   ],
-   "word_file": "uploads/nanopore-direct-rna-sequencing.docx",
-   "pptx_file": "uploads/nanopore-direct-rna-sequencing.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "HPLC Sample Preparation",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-12-09",
-   "duration": "About 1–2 h",
-   "summary": "Preparing samples for HPLC: solvent choice, 0.1–1 mg/mL working concentration, acetonitrile precipitation of serum (2:1), centrifugation, SPE, 0.22 µm filtration, vial handling, blanks and troubleshooting.",
-   "keywords": "HPLC sample preparation filtration 0.22 µm protein precipitation acetonitrile solid-phase extraction injection solvent",
-   "sources": [
-    {
-     "citation": "University of Florida, Polymer Chemistry Characterization Laboratory. Sample Preparation – HPLC.",
-     "link": "https://pccl.chem.ufl.edu/sample-preparation-hplc/"
-    },
-    {
-     "citation": "Phenomenex. Guide to LC-MS sample preparation (knowledge center).",
-     "link": "https://www.phenomenex.com/resources/knowledge-center/hplc-knowledge-center/guide-to-prepare-lcms-sample-preparation"
-    },
-    {
-     "citation": "Merck (Sigma-Aldrich). Sample preparation for chromatographic purification (protocol, 2021).",
-     "link": "https://www.sigmaaldrich.com/NL/en/technical-documents/protocol/protein-biology/protein-purification/sample-preparation-chromatographic-purification"
-    },
-    {
-     "citation": "Lab Manager. HPLC sample prep: critical first steps in LC analysis.",
-     "link": "https://www.labmanager.com/hplc-sample-prep-critical-first-steps-in-lc-analysis-18008"
-    },
-    {
-     "citation": "Merrell K, Southwick K, Graves SW, Esplin MS, Lewis NE, Thulin CD. Analysis of low-abundance, low-molecular-weight serum proteins using mass spectrometry. J Biomol Tech. 2004;15(4):238–248.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2291707"
-    }
-   ],
-   "word_file": "uploads/hplc-sample-preparation.docx",
-   "pptx_file": "uploads/hplc-sample-preparation.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "Inflammasome Activation Assay",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-09",
-   "duration": "About 2 days (1 day to plate cells, 1 day for stimulation and readouts)",
-   "summary": "Two-signal NLRP3 inflammasome activation in mouse BMDMs: LPS priming, ATP or nigericin or crystal triggers, LDH pyroptosis assay, IL-1β ELISA, immunoblots, genotype and inhibitor controls.",
-   "keywords": "inflammasome NLRP3 BMDM LPS priming ATP nigericin IL-1β ELISA LDH pyroptosis caspase-1 gasdermin D",
-   "sources": [
-    {
-     "citation": "Guo H, Ting JP-Y. Inflammasome assays in vitro and in mouse models. Curr Protoc Immunol. 2020;131(1):e107. doi:10.1002/cpim.107.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7751762"
-    },
-    {
-     "citation": "Tweedell RE, Malireddi RKS, Kanneganti T-D. A comprehensive guide to studying inflammasome activation and cell death. Nat Protoc. 2020;15:3284–3333. doi:10.1038/s41596-020-0374-9.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7716618"
-    },
-    {
-     "citation": "Saller BS, Neuwirt E, Groß O. Methods to activate the NLRP3 inflammasome. Methods Mol Biol. 2023;2696:169–197. doi:10.1007/978-1-0716-3350-2_12.",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/37578723/"
-    },
-    {
-     "citation": "protocols.io. Assaying NLRP3-mediated LDH and IL-1β release (iBMDMs). 2024.",
-     "link": "https://www.protocols.io/view/assaying-nlrp3-mediated-ldh-and-il-1-release-db2d2qa6.html"
-    }
-   ],
-   "word_file": "uploads/inflammasome-activation-assay.docx",
-   "pptx_file": "uploads/inflammasome-activation-assay.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "RT-PCR for Alternative Splicing Analysis",
-   "category": "Molecular Biology",
-   "organism": "General Lab Methods",
-   "date": "2026-12-09",
-   "duration": "About 7 h (plus optional cycle titration)",
-   "summary": "Semi-quantitative RT-PCR for cassette-exon inclusion versus skipping: primer design, random-primed RT, cycle titration to stay in the exponential range, 2% agarose densitometry, percent inclusion, controls and troubleshooting.",
-   "keywords": "RT-PCR alternative splicing percent inclusion cassette exon skipping semi-quantitative PCR cDNA densitometry isoform",
-   "sources": [
-    {
-     "citation": "Harvey SE, Cheng C. Methods for characterization of alternative RNA splicing. Methods Mol Biol. 2016;1402:229–241.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4770877"
-    },
-    {
-     "citation": "Leparc GG, Mitra RD. A sensitive procedure to detect alternatively spliced mRNA in pooled-tissue samples. Nucleic Acids Res. 2007;35(21):e146.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2175357"
-    },
-    {
-     "citation": "Tokheim C, Park JW, Xing Y. PrimerSeq: design and visualization of RT-PCR primers for alternative splicing using RNA-seq data. Genomics Proteomics Bioinformatics. 2014;12(2):105–109.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4411361"
-    },
-    {
-     "citation": "Percifield R, Murphy D, Stoilov P. Medium throughput analysis of alternative splicing by fluorescently labeled RT-PCR. Methods Mol Biol. 2014;1126.",
-     "link": "https://rd.springer.com/protocol/10.1007/978-1-62703-980-2_22"
-    }
-   ],
-   "word_file": "uploads/rt-pcr-for-alternative-splicing-analysis.docx",
-   "pptx_file": "uploads/rt-pcr-for-alternative-splicing-analysis.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "In Vitro Cas9 Cleavage Assay",
-   "category": "Cloning & CRISPR",
-   "organism": "General Lab Methods",
-   "date": "2026-12-09",
-   "duration": "About 3 h (plus gel analysis)",
-   "summary": "Cell-free SpCas9 RNP cleavage assay: sgRNA and substrate preparation, 10:10:1 RNP-to-target ratio, 25 °C preincubation, 37 °C digestion, proteinase K stop, gel analysis, time courses, controls and troubleshooting.",
-   "keywords": "Cas9 in vitro cleavage assay sgRNA RNP guide validation proteinase K SpCas9 CRISPR agarose gel",
-   "sources": [
-    {
-     "citation": "Anders C, Jinek M. In vitro enzymology of Cas9. Methods Enzymol. 2014;546:1–20.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5074358"
-    },
-    {
-     "citation": "Nguyen GT, Raju A, Sashital DG. Analysis of metal-dependent DNA nicking activities by Cas endonucleases. Methods Enzymol. 2025;712:117–142.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879167"
-    },
-    {
-     "citation": "New England Biolabs. In vitro digestion of DNA with Cas9 Nuclease, S. pyogenes (M0386). NEB protocol.",
-     "link": "https://international.neb.com/protocols/2014/05/01/in-vitro-digestion-of-dna-with-cas9-nuclease-s-pyogenes-m0386"
-    }
-   ],
-   "word_file": "uploads/in-vitro-cas9-cleavage-assay.docx",
-   "pptx_file": "uploads/in-vitro-cas9-cleavage-assay.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "Circular Dichroism of Proteins",
-   "category": "Protein Analysis",
-   "organism": "General Lab Methods",
-   "date": "2026-12-09",
-   "duration": "About 4 h (sample preparation, scans and analysis)",
-   "summary": "Far-UV CD of purified proteins: buffer and concentration requirements, nitrogen purge and CSA calibration, scan settings, baseline subtraction, mean residue ellipticity conversion, secondary structure estimation and thermal melts.",
-   "keywords": "circular dichroism CD spectroscopy protein secondary structure far-UV mean residue ellipticity BeStSel DichroWeb thermal melt",
-   "sources": [
-    {
-     "citation": "Greenfield NJ. Using circular dichroism spectra to estimate protein secondary structure. Nat Protoc. 2006;1:2876–2890.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/2728378"
-    },
-    {
-     "citation": "Micsonai A, Bulyáki É, Kardos J. BeStSel: from secondary structure analysis to protein fold prediction by circular dichroism spectroscopy. Methods Mol Biol. 2021;2199:175–189.",
-     "link": "https://link.springer.com/protocol/10.1007/978-1-0716-0892-0_11"
-    },
-    {
-     "citation": "Kelly SM, Jess TJ, Price NC. How to study proteins by circular dichroism. Biochim Biophys Acta. 2005;1751:119–139.",
-     "link": "https://www.doi.org/10.1016/J.BBAPAP.2005.06.005"
-    },
-    {
-     "citation": "Harvard Medical School Center for Macromolecular Interactions. Circular dichroism (CD): sample preparation and acquisition guidance.",
-     "link": "https://cmi.hms.harvard.edu/circular-dichroism.md"
-    }
-   ],
-   "word_file": "uploads/circular-dichroism-of-proteins.docx",
-   "pptx_file": "uploads/circular-dichroism-of-proteins.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "Image Analysis with ImageJ (Fiji)",
-   "category": "Imaging & Microscopy",
-   "organism": "General Lab Methods",
-   "date": "2026-12-09",
-   "duration": "About 2 h",
-   "summary": "Quantifying nuclei and background-corrected fluorescence (CTCF) in fixed-cell images with Fiji: setup, saturation check, segmentation, ROI measurement, background correction, macros and reporting.",
-   "keywords": "ImageJ Fiji image analysis fluorescence quantification CTCF thresholding particle analysis ROI Manager microscopy",
-   "sources": [
-    {
-     "citation": "Schindelin J, Arganda-Carreras I, Frise E, et al. Fiji: an open-source platform for biological-image analysis. Nat Methods. 2012;9:676–682.",
-     "link": "https://doi.org/10.1038/nmeth.2019"
-    },
-    {
-     "citation": "Schneider CA, Rasband WS, Eliceiri KW. NIH Image to ImageJ: 25 years of image analysis. Nat Methods. 2012;9:671–675.",
-     "link": "https://doi.org/10.1038/nmeth.2089"
-    },
-    {
-     "citation": "Rueden CT, Schindelin J, Hiner MC, et al. ImageJ2: ImageJ for the next generation of scientific image data. BMC Bioinformatics. 2017;18:529.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5708080"
-    },
-    {
-     "citation": "Schmied C, Nelson MS, Avilov S, et al. Community-developed checklists for publishing images and image analyses. Nat Methods. 2024;21:170–181.",
-     "link": "https://www.nature.com/articles/s41592-023-01987-9"
-    },
-    {
-     "citation": "UMBC Keith Porter Imaging Facility. Measuring fluorescence: determining fluorescence intensity and area in ImageJ/Fiji.",
-     "link": "https://kpif.umbc.edu/image-processing-resources/imagej-fiji/determining-fluorescence-intensity-and-area"
-    },
-    {
-     "citation": "The Open Lab Book. Measuring cell fluorescence using ImageJ.",
-     "link": "https://theolb.readthedocs.io/en/latest/imaging/measuring-cell-fluorescence-using-imagej.html"
-    }
-   ],
-   "word_file": "uploads/image-analysis-with-imagej-fiji.docx",
-   "pptx_file": "uploads/image-analysis-with-imagej-fiji.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "Drug Dose-Response Curves and IC50 Determination",
-   "category": "Cell Culture",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-09",
-   "duration": "About 5 days",
-   "summary": "A 72 h luminescent viability assay in 96-well plates with half-log serial dilutions, vehicle normalization, four-parameter logistic fitting, IC50 reporting and GR50 as a division-rate-corrected alternative.",
-   "keywords": "dose-response IC50 GR50 four-parameter logistic cell viability CellTiter-Glo serial dilution drug sensitivity",
-   "sources": [
-    {
-     "citation": "Hafner M, Niepel M, Chung M, Sorger PK. Growth rate inhibition metrics correct for confounders in measuring sensitivity to cancer drugs. Nat Methods. 2016;13:521–527.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4887336"
-    },
-    {
-     "citation": "Tonge PJ. Quantifying the interactions between biomolecules: guidelines for assay design and data analysis. ACS Infect Dis. 2019;5:796–808.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6570549"
-    },
-    {
-     "citation": "Lyles RH, Poindexter C, Evans A, Brown M, Cooper CR. Nonlinear model-based estimates of IC50 for studies involving continuous therapeutic dose-response data. Contemp Clin Trials. 2008;29:878–886.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2586183"
-    },
-    {
-     "citation": "Promega Corporation. CellTiter-Glo luminescent cell viability assay technical bulletin TB288.",
-     "link": "https://promega.com/resources/protocols/technical-bulletins/0/celltiter-glo-luminescent-cell-viability-assay-protocol"
-    }
-   ],
-   "word_file": "uploads/drug-dose-response-curves-and-ic50-determination.docx",
-   "pptx_file": "uploads/drug-dose-response-curves-and-ic50-determination.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "Culture Media Sterility Testing",
-   "category": "Microbiology",
-   "organism": "General Lab Methods",
-   "date": "2026-12-09",
-   "duration": "14 days (plates: 3 days)",
-   "summary": "Batch release testing of bacterial and cell culture media: pH checks, FTM and SCDM broth incubation, agar plate checks, positive and negative controls, growth promotion and interpretation based on USP <71>.",
-   "keywords": "media sterility testing USP 71 fluid thioglycollate soybean casein digest growth promotion contamination quality control",
-   "sources": [
-    {
-     "citation": "United States Pharmacopeia. General chapter <71> Sterility tests (USP 32 edition, text mirror).",
-     "link": "https://www.drugfuture.com/pharmacopoeia/usp32/pub/data/v32270/usp32nf27s0_c71.html"
-    },
-    {
-     "citation": "Nanotechnology Characterization Laboratory. NCL Method STE-2.2: detection of bacterial contamination using Luria broth agar plates. Version 3, September 2020.",
-     "link": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-ste2.2"
-    },
-    {
-     "citation": "Sigma-Aldrich. Testing for bacteria in cell cultures (protocol).",
-     "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/cell-culture-and-cell-culture-analysis/mammalian-cell-culture/testing-for-bacteria"
-    },
-    {
-     "citation": "HiMedia Laboratories. Sterility testing media: USP <71> compliance overview.",
-     "link": "https://www.himedialabs.com/us/blog/post/sterility-testing-media-usp-71-compliance-overview/"
-    }
-   ],
-   "word_file": "uploads/culture-media-sterility-testing.docx",
-   "pptx_file": "uploads/culture-media-sterility-testing.pptx",
-   "staged_dir": "review/2026-12-09/"
-  },
-  {
-   "title": "Arabidopsis Genomic DNA Extraction",
-   "category": "Model Organisms",
-   "organism": "Plant",
-   "date": "2026-12-10",
-   "duration": "Quick prep: 30–40 min | CTAB prep: about 4 h",
-   "summary": "Two routes for isolating genomic DNA from Arabidopsis thaliana leaves: a quick Edwards-type prep for PCR genotyping and a CTAB/chloroform prep for cloning and sequencing, with an optional boiling sucrose prep.",
-   "keywords": "arabidopsis genomic DNA extraction CTAB Edwards buffer genotyping PCR plant leaf seedling",
-   "sources": [
-    {
-     "citation": "Ganguly DR, Wilson P, Estavillo G, Hou X, Pogson B. CTAB genomic DNA extraction from Arabidopsis leaf material (v3). protocols.io; 21 September 2022.",
-     "link": "https://www.protocols.io/view/ctab-genomic-dna-extraction-from-arabidopsis-leaf-buebntan.html"
-    },
-    {
-     "citation": "Berendzen K, Searle I, Ravenscroft D, et al. A rapid and versatile combined DNA/RNA extraction protocol and its application to the analysis of a novel DNA marker set polymorphic between Arabidopsis thaliana ecotypes Col-0 and Landsberg erecta. Plant Methods. 2005;1:4.",
-     "link": "https://link.springer.com/content/pdf/10.1186/1746-4811-1-4.pdf"
-    },
-    {
-     "citation": "ARC Centre of Excellence for Plant Success in Nature and Agriculture. DNA extraction (quick and dirty), LSOP08 version 1.1.",
-     "link": "https://www.plantsuccess.org/wp-content/uploads/2023/04/LSOP08-DNA-extraction.pdf"
-    },
-    {
-     "citation": "OpenWetWare. Arabidopsis gDNA isolation (revision of 23 February 2009).",
-     "link": "https://openwetware.org/wiki/Arabidopsis_gDNA_isolation"
-    },
-    {
-     "citation": "Edwards K, Johnstone C, Thompson C. A simple and rapid method for the preparation of plant genomic DNA for PCR analysis. Nucleic Acids Res. 1991;19(6):1349.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC333874"
-    }
-   ],
-   "word_file": "uploads/arabidopsis-genomic-dna-extraction.docx",
-   "pptx_file": "uploads/arabidopsis-genomic-dna-extraction.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "Spatial Transcriptomics Sample Preparation",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-12-10",
-   "duration": "About 1 day (freezing, embedding, QC, sectioning)",
-   "summary": "Preparing fresh-frozen tissue for 10x Genomics Visium: isopentane freezing, OCT embedding, RNA integrity QC, cryosectioning at 10 µm, slide mounting, storage and transport.",
-   "keywords": "spatial transcriptomics Visium fresh frozen OCT cryosection RIN tissue preparation 10x Genomics",
-   "sources": [
-    {
-     "citation": "10x Genomics. Visium HD Fresh Frozen Tissue Preparation Handbook, CG000763 Rev D.",
-     "link": "https://cdn.10xgenomics.com/image/upload/v1746641747/support-documents/CG000763_VisiumHDFFTissuePrepHandbook_RevD.pdf"
-    },
-    {
-     "citation": "10x Genomics. Visium Spatial Protocols, Tissue Preparation Guide (Demonstrated Protocol), CG000240 Rev E (copy hosted by the University of Calgary).",
-     "link": "https://cumming.ucalgary.ca/sites/default/files/teams/392/PDFs/CG000240_Demonstrated_Protocol_VisiumSpatialProtocols_TissuePreparationGuide_RevE.pdf"
-    },
-    {
-     "citation": "Hahn N, Bens M, Kempfer M, Reißig C, Schmidl L, Geis C. Protecting RNA quality for spatial transcriptomics while improving immunofluorescent staining quality. Front Neurosci. 2023;17:1198154.",
-     "link": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1198154/pdf"
-    },
-    {
-     "citation": "EPFL Gene Expression Core Facility. Samples preparation guidelines for 10X Genomics Visium/VisiumHD, protocol vA.05.",
-     "link": "https://epfl.ch/research/facilities/gene-expression-core-facility/wp-content/uploads/2024/11/Guidelines-10XG-Visium-by-GECF-vA.05.pdf"
-    }
-   ],
-   "word_file": "uploads/spatial-transcriptomics-sample-preparation.docx",
-   "pptx_file": "uploads/spatial-transcriptomics-sample-preparation.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "Mass Spectrometry Metabolite Extraction",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-12-10",
-   "duration": "About 4 h (plus drying)",
-   "summary": "Cold 80% methanol extraction of polar metabolites from adherent mammalian cells for LC-MS: quenching, freeze-thaw lysis, protein normalization, reconstitution, pooled QC and an optional MTBE lipid extraction.",
-   "keywords": "metabolomics metabolite extraction LC-MS methanol quenching HILIC adherent cells pooled QC",
-   "sources": [
-    {
-     "citation": "Mathews T; revised by Zacharias L. Extraction of Metabolome From Adherent Cell Lines (HILIC), SOP revised 25 April 2022. UT Southwestern.",
-     "link": "https://cri.utsw.edu/wp-content/uploads/2023/05/20220420_HILIC_Extraction-of-Metabolome-From-Adherent-Cell-Lines.pdf"
-    },
-    {
-     "citation": "Ser Z, Liu X, Tang NN, Locasale JW. Extraction parameters for metabolomics from cell extracts. Anal Biochem. 2015;475:22–28.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4397148"
-    },
-    {
-     "citation": "Lorenz MA, Burant CF, Kennedy RT. Reducing time and increasing sensitivity in sample preparation for adherent mammalian cell metabolomics. Anal Chem. 2011;83(9):3406–3414.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3094105"
-    },
-    {
-     "citation": "Sellick CA, Hansen R, Stephens GM, Goodacre R, Dickson AJ. Metabolite extraction from suspension-cultured mammalian cells for global metabolite profiling. Nat Protoc. 2011;6:1241–1249.",
-     "link": "https://www.nature.com/articles/nprot.2011.366.pdf"
-    },
-    {
-     "citation": "Alwaseem H. Sample preparation guideline for extraction of non-polar metabolites from adherent or suspension cell culture (two-phase, Matyash method), version 1.1.0, 24 November 2020. Proteomics Resource Center, Rockefeller University.",
-     "link": "https://www.rockefeller.edu/proteomics/uploads/www.rockefeller.edu/sites/216/2021/03/SOP_Metabolomics_SamplePrep_Cells_TwoPhase_matyash_11242020.docx.pdf"
-    }
-   ],
-   "word_file": "uploads/mass-spectrometry-metabolite-extraction.docx",
-   "pptx_file": "uploads/mass-spectrometry-metabolite-extraction.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "NF-kB Reporter Assay",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-10",
-   "duration": "About 3 days (6–7 h hands-on)",
-   "summary": "Dual-luciferase NF-κB reporter assay in HEK293 cells: co-transfection of pGL4.32 and a Renilla control with FuGENE HD, TNF-α stimulation, passive lysis, sequential firefly/Renilla readout and fold-induction analysis.",
-   "keywords": "NF-kB luciferase reporter dual-luciferase HEK293 TNF-alpha Renilla FuGENE pGL4.32 signaling",
-   "sources": [
-    {
-     "citation": "Promega. Dual-Luciferase® Reporter Assay System Technical Manual TM040.",
-     "link": "https://www.promega.com/-/media/files/resources/protocols/technical-manuals/0/dual-luciferase-reporter-assay-system-protocol.pdf"
-    },
-    {
-     "citation": "Molecular Devices. Monitor NF-κB activation with a sensitive dual-luciferase reporter assay (application note, HEK 293 cells).",
-     "link": "https://www.moleculardevices.com/applications/reporter-gene-assays/monitor-nf-kb-activation-sensitive-dual-luciferase-reporter-assay"
-    },
-    {
-     "citation": "Feles S, Diegeler S, Henschenmacher B, Baumstark-Khan C, Hellweg CE. Comparison of Dual-Luciferase Reporter Assay and a Stably Transfected NF-κB Reporter Cell Line for Detecting TNF-α and X-Ray-Induced Pathway Activation. Methods Protoc. 2026;9(6):164.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797557/"
-    },
-    {
-     "citation": "Promega. GloResponse™ NF-κB-RE-luc2P HEK293 Cell Line Technical Bulletin TB380.",
-     "link": "https://be.promega.com/-/media/files/resources/protocols/technical-bulletins/101/gloresponse-nf-kb-re-luc2p-hek293-cell-line-protocol.pdf"
-    }
-   ],
-   "word_file": "uploads/nf-kb-reporter-assay.docx",
-   "pptx_file": "uploads/nf-kb-reporter-assay.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "mRNA Half-Life Measurement with Actinomycin D",
-   "category": "Molecular Biology",
-   "organism": "General Lab Methods",
-   "date": "2026-12-10",
-   "duration": "About 2 days (6–8 h on the assay day)",
-   "summary": "mRNA decay time course in cultured mammalian cells: actinomycin D transcription block, timed harvest, column RNA extraction, RT-qPCR with stable and labile controls, and exponential-decay half-life calculation.",
-   "keywords": "mRNA half-life actinomycin D mRNA decay stability RT-qPCR transcription inhibition",
-   "sources": [
-    {
-     "citation": "Qiu LQ, Lai WS, Stumpo DJ, Blackshear PJ. Measurement of mRNA Decay in Mouse Embryonic Fibroblasts. Bio-protocol. 2016;6(13):e1858.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431572"
-    },
-    {
-     "citation": "Lai WS, Arvola RM, Goldstrohm AC, Blackshear PJ. Inhibiting transcription in cultured metazoan cells with actinomycin D to monitor mRNA turnover. Methods. 2019;155:77–87.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6392460"
-    },
-    {
-     "citation": "Yang E, van Nimwegen E, Zavolan M, Rajewsky N, Schroeder M, Magnasco M, Darnell JE Jr. Decay rates of human mRNAs: correlation with functional characteristics and sequence attributes. Genome Res. 2003;13(8):1863–1872.",
-     "link": "https://genome.cshlp.org/content/13/8/1863"
-    }
-   ],
-   "word_file": "uploads/mrna-half-life-measurement-with-actinomycin-d.docx",
-   "pptx_file": "uploads/mrna-half-life-measurement-with-actinomycin-d.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "Off-Target Analysis by Amplicon Sequencing",
-   "category": "Cloning & CRISPR",
-   "organism": "General Lab Methods",
-   "date": "2026-12-10",
-   "duration": "About 3 days + sequencing run",
-   "summary": "Deep targeted amplicon sequencing of CRISPR-Cas9 on- and off-target sites: site nomination, tailed-primer PCR, indexing, bead cleanup, MiSeq loading and CRISPResso2 indel quantification against mock controls.",
-   "keywords": "CRISPR off-target amplicon sequencing NGS indel CRISPResso2 GUIDE-seq MiSeq Cas9",
-   "sources": [
-    {
-     "citation": "Park SH, Lee CM, Bao G. Identification and Validation of CRISPR/Cas9 Off-target Activity in Hematopoietic Stem and Progenitor Cells. Methods Mol Biol. 2022;2429:281–306.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10972534"
-    },
-    {
-     "citation": "Tsai SQ, Zheng Z, Nguyen NT, et al. GUIDE-Seq enables genome-wide profiling of off-target cleavage by CRISPR-Cas nucleases. Nat Biotechnol. 2015;33(2):187–197.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4320685"
-    },
-    {
-     "citation": "Illumina. 16S Metagenomic Sequencing Library Preparation (Part # 15044223 Rev. B), two-step amplicon library protocol as hosted by Harvard Medical School.",
-     "link": "https://genome.med.harvard.edu/documents/libraryPrep/16SMetagenomicsLibraryPrepProtocol.pdf"
-    },
-    {
-     "citation": "Clement K, Rees H, Canver MC, et al. CRISPResso2 provides accurate and rapid genome editing sequence analysis. Nat Biotechnol. 2019;37(3):224–226.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6533916"
-    }
-   ],
-   "word_file": "uploads/off-target-analysis-by-amplicon-sequencing.docx",
-   "pptx_file": "uploads/off-target-analysis-by-amplicon-sequencing.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "Dot Blot",
-   "category": "Protein Analysis",
-   "organism": "General Lab Methods",
-   "date": "2026-12-10",
-   "duration": "About 3.5 h",
-   "summary": "Dot blot detection of proteins and peptides on nitrocellulose: sample spotting, blocking, primary and HRP-secondary antibody incubations, ECL detection, controls, standard curves, quantification and troubleshooting.",
-   "keywords": "dot blot nitrocellulose antibody screening ECL peptide standards semi-quantitative",
-   "sources": [
-    {
-     "citation": "Abcam. Dot blot protocol.",
-     "link": "https://www.abcam.com/en-us/technical-resources/protocols/dot-blot"
-    },
-    {
-     "citation": "R&D Systems (Bio-Techne). Dot blot protocol.",
-     "link": "https://www.rndsystems.com/resources/protocols/dot-blot-protocol"
-    },
-    {
-     "citation": "QIAGEN. Dot blots. In: Bench Guide, Protein Analysis.",
-     "link": "https://www.qiagen.com/qa/knowledge-and-support/knowledge-hub/bench-guide/protein/protein-analysis/dot-blots"
-    },
-    {
-     "citation": "Thermo Fisher Scientific. Optimizing antibody dilutions by dot blot (Technical note TR0024).",
-     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/Application-Notes/TR0024-Optimize-Ab-dilutions.pdf"
-    }
-   ],
-   "word_file": "uploads/dot-blot.docx",
-   "pptx_file": "uploads/dot-blot.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "Colocalization Analysis",
-   "category": "Imaging & Microscopy",
-   "organism": "General Lab Methods",
-   "date": "2026-12-10",
-   "duration": "About 4 h",
-   "summary": "Two-color colocalization analysis in Fiji: acquisition (Nyquist sampling, bleed-through controls), ROI selection, Pearson and Manders coefficients, Costes thresholding and randomization, controls and troubleshooting.",
-   "keywords": "colocalization Pearson Manders Costes Coloc 2 Fiji ImageJ confocal fluorescence microscopy",
-   "sources": [
-    {
-     "citation": "Dunn KW, Kamocka MM, McDonald JH. A practical guide to evaluating colocalization in biological microscopy. Am J Physiol Cell Physiol. 2011;300(4):C723–C742.",
-     "link": "https://doi.org/10.1152/ajpcell.00462.2010"
-    },
-    {
-     "citation": "Bolte S, Cordelières FP. A guided tour into subcellular colocalization analysis in light microscopy. J Microsc. 2006;224(3):213–232.",
-     "link": "https://doi.org/10.1111/j.1365-2818.2006.01706.x"
-    },
-    {
-     "citation": "ImageJ Wiki. Colocalization analysis (Coloc 2).",
-     "link": "https://imagej.net/Colocalization_Analysis"
-    },
-    {
-     "citation": "Adler J, Parmryd I. Colocalization analysis in fluorescence microscopy. Methods Mol Biol. 2013;931:97–109.",
-     "link": "https://doi.org/10.1007/978-1-62703-056-4_5"
-    },
-    {
-     "citation": "Biozentrum Imaging Core Facility (IMCF), University of Basel. Colocalisation analysis with deconvolution and JACoP in Fiji (course protocol, 2019).",
-     "link": "https://www.biozentrum.unibas.ch/fileadmin/redaktion/05_Facilities/01_Technology_Platforms/IMCF/presentations/2019_ColocalisationAnalysisComplete.pdf"
-    }
-   ],
-   "word_file": "uploads/colocalization-analysis.docx",
-   "pptx_file": "uploads/colocalization-analysis.pptx",
-   "staged_dir": "review/2026-12-10/"
-  },
-  {
-   "title": "Hypoxia Treatment of Cells",
-   "category": "Cell Culture",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-10",
-   "duration": "About 6 h",
-   "summary": "Hypoxic (1–2% O₂) and CoCl₂ treatment of adherent mammalian cells, medium equilibration, 4 h exposure, rapid lysis in Laemmli buffer to preserve HIF-1α, controls and troubleshooting.",
-   "keywords": "hypoxia HIF-1α CoCl2 low oxygen chamber mammalian cells Laemmli lysis normoxia",
-   "sources": [
-    {
-     "citation": "Wenger RH, Kurtcuoglu V, Scholz CC, Marti HH, Hoogewijs D. Frequently asked questions in hypoxia research. Hypoxia (Auckl). 2015;3:35–43.",
-     "link": "https://doi.org/10.2147/HP.S92198"
-    },
-    {
-     "citation": "Martinez C-A, Cistulli PA, Cook KM. A cell culture model that mimics physiological tissue oxygenation using oxygen-permeable membranes. Bio-protocol. 2019;9(18):e3371.",
-     "link": "https://doi.org/10.21769/BioProtoc.3371"
-    },
-    {
-     "citation": "R&D Systems (Bio-Techne). Cellular response to hypoxia protocols.",
-     "link": "https://rndsystems.com/resources/protocols/cellular-response-hypoxia"
-    },
-    {
-     "citation": "Novus Biologicals (Bio-Techne). Protocol: Hypoxic and simulated-hypoxic cell lysate preparations (manual NB100-122).",
-     "link": "https://resources.bio-techne.com/products/documents/manual/Manual-NB100-122-36927627.pdf"
-    }
-   ],
-   "word_file": "uploads/hypoxia-treatment-of-cells.docx",
-   "pptx_file": "uploads/hypoxia-treatment-of-cells.pptx",
-   "staged_dir": "review/2026-12-10/"
-  }
- ]
+  ]
 }
