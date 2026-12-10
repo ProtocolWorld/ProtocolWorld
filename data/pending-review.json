@@ -1021,6 +1021,108 @@
    "word_file": "uploads/cytometry-by-time-of-flight-cytof-sample-preparation.docx",
    "pptx_file": "uploads/cytometry-by-time-of-flight-cytof-sample-preparation.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "RNA Immunoprecipitation (RIP)",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "2 days (2 h + 6–7 h)",
+   "summary": "Native RIP from cultured mammalian cells: PEB lysis, antibody–Protein A/G bead capture, five washes, on-bead DNase, proteinase K elution, TRIzol RNA recovery, RT-qPCR enrichment over IgG and input.",
+   "keywords": "RIP RNA-binding protein immunoprecipitation RT-qPCR NT2 buffer isotype IgG TRIzol proteinase K ribonucleoprotein",
+   "sources": [
+    {
+     "citation": "Martindale J, Gorospe M, Idda ML. Ribonucleoprotein immunoprecipitation (RIP) analysis. Bio-protocol. 2020;10(2):e3488.",
+     "link": "https://bio-protocol.org/e3488"
+    },
+    {
+     "citation": "Fuentes-Iglesias A, Garcia-Outeiral V, Pardavila JA, Wang J, Fidalgo M, Guallar D. An optimized immunoprecipitation protocol for assessing protein–RNA interactions in vitro. STAR Protocols. 2020;1(2):100093.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7521669"
+    },
+    {
+     "citation": "Mukherjee P, Kurup RR, Hundley HA. RNA immunoprecipitation to identify in vivo targets of RNA editing and modifying enzymes. Methods in Enzymology. 2021;658:137–160.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8495627"
+    },
+    {
+     "citation": "Abcam. RNA immunoprecipitation protocol (technical resources).",
+     "link": "https://www.abcam.com/en-us/technical-resources/protocols/rna-immunoprecipitation"
+    }
+   ],
+   "word_file": "uploads/rna-immunoprecipitation-rip.docx",
+   "pptx_file": "uploads/rna-immunoprecipitation-rip.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Cre-lox Recombination",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 3–4 months breeding; 5-day dosing",
+   "summary": "Mouse Cre-lox conditional knockout: two-generation breeding, genotyping, tamoxifen CreERT2 induction (20 mg/mL corn oil, 5 days), controls, germline recombination pitfalls and recombination PCR.",
+   "keywords": "Cre-lox loxP floxed CreERT2 tamoxifen conditional knockout mouse breeding genotyping recombination",
+   "sources": [
+    {
+     "citation": "Kim H, Kim M, Im S-K, Fang S. Mouse Cre-LoxP system: general principles to determine tissue-specific roles of target genes. Laboratory Animal Research. 2018;34(4):147–159.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6333611"
+    },
+    {
+     "citation": "The Jackson Laboratory. Cre-lox breeding (JAX Blog; Technical Information Services).",
+     "link": "https://www.jax.org/news-and-insights/jax-blog/2011/september/cre-lox-breeding"
+    },
+    {
+     "citation": "Taconic Biosciences. Cre/loxP recombination system: applications, best practices, and breeding strategies.",
+     "link": "https://www.taconic.com/resources/creloxp-recombination-system-applications-best-practices-breeding-strategies"
+    },
+    {
+     "citation": "The Jackson Laboratory. Intraperitoneal injection of tamoxifen for inducible Cre-driver lines (Cre Repository).",
+     "link": "https://www.jax.org/research-and-faculty/resources/cre-repository/tamoxifen"
+    },
+    {
+     "citation": "Yoshinobu K, Araki M, Morita A, et al. Tamoxifen feeding method is suitable for efficient conditional knockout. Experimental Animals. 2021;70(1):91–100.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7887626"
+    },
+    {
+     "citation": "Kumar R, Mao Y, Patial S, Saini Y. Induction of whole-body gene deletion via R26-regulated tamoxifen-inducible Cre recombinase activity. Frontiers in Pharmacology. 2022;13:1018798.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9772612"
+    }
+   ],
+   "word_file": "uploads/cre-lox-recombination.docx",
+   "pptx_file": "uploads/cre-lox-recombination.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Subcellular Fractionation",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 4–5 h",
+   "summary": "Differential-centrifugation fractionation of cultured cells into nuclear, mitochondrial, membrane and cytosolic fractions with sucrose/HEPES buffer, needle shearing, marker-protein purity checks.",
+   "keywords": "subcellular fractionation nuclei mitochondria cytosol membrane differential centrifugation Western blot markers",
+   "sources": [
+    {
+     "citation": "Abcam. Subcellular fractionation protocol (technical resources).",
+     "link": "https://www.abcam.com/en-us/technical-resources/protocols/subcellular-fractionation"
+    },
+    {
+     "citation": "Yu Z, Huang Z, Lung ML. Subcellular fractionation of cultured human cell lines. Bio-protocol. 2013;3(9):e754.",
+     "link": "https://bio-protocol.org/e754"
+    },
+    {
+     "citation": "Baghirova S, Hughes BG, Hendzel MJ, Schulz R. Sequential fractionation and isolation of subcellular proteins from tissue or cultured cells. MethodsX. 2015;2:440–445.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4678309"
+    },
+    {
+     "citation": "Labome. Subcellular fractionation (method overview).",
+     "link": "https://www.labome.com/method/Subcellular-Fractionation.html"
+    },
+    {
+     "citation": "Williamson CD, Wong DS, Bozidis P, Zhang A, Colberg-Poley AM. Isolation of endoplasmic reticulum, mitochondria, and mitochondria-associated membrane and detergent resistant membrane fractions from transfected cells and from human cytomegalovirus-infected primary fibroblasts. Current Protocols in Cell Biology. 2015;68:3.27.1–3.27.33.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4607254"
+    }
+   ],
+   "word_file": "uploads/subcellular-fractionation.docx",
+   "pptx_file": "uploads/subcellular-fractionation.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }
