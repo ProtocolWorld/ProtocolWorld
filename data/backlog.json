@@ -2728,19 +2728,19 @@
   {
    "title": "Cell Line Authentication by STR Profiling",
    "category": "Cell Culture",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Agrobacterium Electroporation",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Plant"
   },
   {
    "title": "Maize Pollination and Crossing",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Plant"
   },
   {

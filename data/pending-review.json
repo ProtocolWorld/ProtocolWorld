@@ -829,6 +829,96 @@
    "word_file": "uploads/quantification-of-fluorescence-intensity.docx",
    "pptx_file": "uploads/quantification-of-fluorescence-intensity.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Cell Line Authentication by STR Profiling",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-10",
+   "duration": "About 1 day",
+   "summary": "Short tandem repeat (STR) authentication of human cell lines: DNA extraction, multiplex PCR with 2800M and negative controls, capillary electrophoresis, Tanabe percent-match scoring (≥ 80% same donor) and CLASTR/Cellosaurus comparison.",
+   "keywords": "cell line authentication STR profiling short tandem repeat Cellosaurus CLASTR Tanabe contamination HeLa",
+   "sources": [
+    {
+     "citation": "Almeida JL, Cole KD, Plant AL. Standards for cell line authentication and beyond. PLoS Biol. 2016;14(6):e1002476.",
+     "link": "https://doi.org/10.1371/journal.pbio.1002476"
+    },
+    {
+     "citation": "Souren NY, Fusenig NE, Heck S, Dirks WG, Capes-Davis A, Bianchini F, Plass C. Cell line authentication: a necessity for reproducible biomedical research. EMBO J. 2022.",
+     "link": "https://doi.org/10.15252/embj.2022111307"
+    },
+    {
+     "citation": "Capes-Davis A, Reid YA, Kline MC, et al. Match criteria for human cell line authentication: where do we draw the line? Int J Cancer. 2013;132:2510–2519.",
+     "link": "https://research.pathology.wisc.edu/wp-content/uploads/sites/510/2019/01/match-criteria-for-human-cell-line-authentication.pdf"
+    },
+    {
+     "citation": "Promega Corporation. GenePrint 10 System for Use on the Applied Biosystems Genetic Analyzers, Technical Manual TM392 (rev. 7/22).",
+     "link": "https://www.promega.co.uk/-/media/files/resources/protocols/technical-manuals/101/geneprint-10-system-protocol.pdf"
+    },
+    {
+     "citation": "Cellosaurus. CLASTR: Cell Line Authentication using STR, help page.",
+     "link": "https://www.cellosaurus.org/str-search/help.html"
+    },
+    {
+     "citation": "DSMZ. Authentication of cell lines (STR typing of human cell lines).",
+     "link": "https://www.dsmz.de/collection/catalogue/human-and-animal-cell-lines/identity-control/authentication-of-cell-lines"
+    }
+   ],
+   "word_file": "uploads/cell-line-authentication-by-str-profiling.docx",
+   "pptx_file": "uploads/cell-line-authentication-by-str-profiling.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Agrobacterium Electroporation",
+   "category": "Microbiology",
+   "organism": "Plant",
+   "date": "2026-12-10",
+   "duration": "2 days + 4 h",
+   "summary": "Preparation of electrocompetent Agrobacterium tumefaciens (GV3101, EHA105, LBA4404) with ice-cold 10% glycerol washes, electroporation at 2.5 kV, 25 µF, 400 Ω in 2 mm cuvettes, SOC recovery, selection and colony PCR verification.",
+   "keywords": "Agrobacterium tumefaciens electroporation electrocompetent cells GV3101 EHA105 binary vector plant transformation",
+   "sources": [
+    {
+     "citation": "Kámán-Tóth E, Pogány M, Dankó T, Szatmári Á, Bozsó Z. A simplified and efficient Agrobacterium tumefaciens electroporation method. 3 Biotech. 2018;8(3):148.",
+     "link": "https://doi.org/10.1007/s13205-018-1171-9"
+    },
+    {
+     "citation": "Pikaard Lab, Indiana University. Growth and storage of Agrobacterium tumefaciens (competent cell preparation and electroporation).",
+     "link": "https://pikaard.lab.indiana.edu/protocols/protocols/agrobacterium-growth-and-transformation.html"
+    },
+    {
+     "citation": "Eppendorf. Cell Technology Protocol No. 4308 915.502: Agrobacterium tumefaciens (12/2001).",
+     "link": "https://www.eppendorf.com/product-media/doc/en/045137_Protocol/Eppendorf_Cell-Technology_Protocol_Agrobacterium-tumefaciens_Protocol-No-4308-915502-Agrobacterium-tumefaciens.pdf"
+    }
+   ],
+   "word_file": "uploads/agrobacterium-electroporation.docx",
+   "pptx_file": "uploads/agrobacterium-electroporation.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Maize Pollination and Crossing",
+   "category": "Model Organisms",
+   "organism": "Plant",
+   "date": "2026-12-10",
+   "duration": "5–6 weeks",
+   "summary": "Controlled self- and cross-pollination of maize: shoot and tassel bagging, silk trimming, morning pollen collection, pollination and stapled bags, ear inspection, harvest at the black layer and drying to 12–13% moisture.",
+   "keywords": "maize Zea mays pollination crossing selfing shoot bag tassel bag silk seed harvest",
+   "sources": [
+    {
+     "citation": "Schnable Lab, Iowa State University. Controlled pollination of maize.",
+     "link": "https://schnablelab.plantgenomics.iastate.edu/resources/pollination"
+    },
+    {
+     "citation": "Donald Danforth Plant Science Center. Maize protocol (growth, pollination and harvest), 2024.",
+     "link": "https://www.danforthcenter.org/wp-content/uploads/2024/10/Maize-protocol-DDPSC-Website.pdf"
+    },
+    {
+     "citation": "International Institute of Tropical Agriculture (IITA). Maize crossing block, standard operating procedure IITA-MZ-SOP01.",
+     "link": "https://data.iita.org/dataset/eb5a36d3-99b9-419e-8341-c477a2d1104c/resource/4d5edcc9-a387-4dd5-bb3a-b87e1816d547/download/iita-maize-sop01-crossing-block.docx.pdf"
+    }
+   ],
+   "word_file": "uploads/maize-pollination-and-crossing.docx",
+   "pptx_file": "uploads/maize-pollination-and-crossing.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }
