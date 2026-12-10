@@ -735,6 +735,100 @@
    "word_file": "uploads/polysome-profiling.docx",
    "pptx_file": "uploads/polysome-profiling.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "MoClo Modular Cloning",
+   "category": "Cloning & CRISPR",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-10",
+   "duration": "About 3 days (1 day per assembly level)",
+   "summary": "Hierarchical Golden Gate (MoClo) assembly: Level 0 BpiI parts, Level 1 BsaI transcription units, Level 2 multigene constructs; 20 µL one-pot reactions, thermocycling, E. coli transformation, antibiotic and blue/white or red/white selection, verification.",
+   "keywords": "MoClo Golden Gate modular cloning BsaI BpiI Level 0 Level 1 Level 2 type IIS assembly E. coli",
+   "sources": [
+    {
+     "citation": "Weber E, Engler C, Gruetzner R, Werner S, Marillonnet S. A modular cloning system for standardized assembly of multigene constructs. PLoS ONE. 2011;6(2):e16765.",
+     "link": "https://doi.org/10.1371/journal.pone.0016765"
+    },
+    {
+     "citation": "Addgene. Modular Cloning (MoClo) Guide.",
+     "link": "https://www.addgene.org/cloning/moclo/"
+    },
+    {
+     "citation": "The Sainsbury Laboratory Synthetic Biology Group. Golden Gate/MoClo protocol (short and long protocols, Level 0–P).",
+     "link": "https://synbio.tsl.ac.uk/uploads/a94d80d88a4d03acbe8b53da74fdcf49.pdf"
+    },
+    {
+     "citation": "Haddock TL, Densmore DM, et al. BBF RFC 94: Type IIS assembly for bacterial transcriptional units. BioBricks Foundation; 2015.",
+     "link": "https://core.ac.uk/download/78063522.pdf"
+    }
+   ],
+   "word_file": "uploads/moclo-modular-cloning.docx",
+   "pptx_file": "uploads/moclo-modular-cloning.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Far-Western Blot",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "2–3 days",
+   "summary": "Far-western blot for direct protein–protein binding: SDS-PAGE, PVDF transfer, guanidine-HCl renaturation series (6 M to 0 M), milk blocking, bait incubation, antibody detection, ECL and prey normalization with controls.",
+   "keywords": "far-western blot protein-protein interaction bait prey PVDF guanidine renaturation ECL",
+   "sources": [
+    {
+     "citation": "Peng J, Ramatchandirin B, Pearah A, He L. Far-western blotting detection of the binding of insulin receptor substrate to the insulin receptor. Bio-protocol. 2023;13(4):e4619.",
+     "link": "https://doi.org/10.21769/BioProtoc.4619"
+    },
+    {
+     "citation": "Melo MM, Phillippi ES, Schultz ML, Shen SQ, El-Shanti H. Quantifying cytoskeletal protein interactions with far Western blotting. Front Mol Biosci. 2026;13:1761723.",
+     "link": "https://doi.org/10.3389/fmolb.2026.1761723"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Far-western blot analysis (Pierce protein methods).",
+     "link": "https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/far-western-blot-analysis.html"
+    },
+    {
+     "citation": "Wu Y, Li Q, Chen XZ. Detecting protein–protein interactions by far western blotting. Nat Protoc. 2007;2:3278–3284.",
+     "link": "https://doi.org/10.1038/nprot.2007.459"
+    },
+    {
+     "citation": "Einarson MB, Pugacheva EN, Orlinick JR. Far western: probing membranes. Cold Spring Harb Protoc. 2007;2007(8):pdb.prot4759.",
+     "link": "https://doi.org/10.1101/pdb.prot4759"
+    }
+   ],
+   "word_file": "uploads/far-western-blot.docx",
+   "pptx_file": "uploads/far-western-blot.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Quantification of Fluorescence Intensity",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 2–4 h per image set",
+   "summary": "Fiji/ImageJ quantification of fluorescence intensity: acquisition without saturation, ROI Manager measurements, background subtraction, CTCF = IntDen − (area × mean background), normalization and replicate statistics.",
+   "keywords": "fluorescence intensity quantification ImageJ Fiji CTCF background subtraction microscopy",
+   "sources": [
+    {
+     "citation": "Waters JC. Accuracy and precision in quantitative fluorescence microscopy. J Cell Biol. 2009;185(7):1135–1148.",
+     "link": "https://doi.org/10.1083/jcb.200903097"
+    },
+    {
+     "citation": "Fitzpatrick M. Measuring cell fluorescence using ImageJ. The Open Lab Book (2014).",
+     "link": "https://theolb.readthedocs.io/en/latest/imaging/measuring-cell-fluorescence-using-imagej.html"
+    },
+    {
+     "citation": "McCloy RA, Rogers S, Caldon CE, Lorca T, Castro A, Burgess A. Partial inhibition of Cdk1 in G2 phase overrides the SAC and decouples mitotic events. Cell Cycle. 2014;13(9):1400–1412.",
+     "link": "https://doi.org/10.4161/cc.28401"
+    },
+    {
+     "citation": "Schindelin J, Arganda-Carreras I, Frise E, et al. Fiji: an open-source platform for biological-image analysis. Nat Methods. 2012;9(7):676–682.",
+     "link": "https://doi.org/10.1038/nmeth.2019"
+    }
+   ],
+   "word_file": "uploads/quantification-of-fluorescence-intensity.docx",
+   "pptx_file": "uploads/quantification-of-fluorescence-intensity.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }
