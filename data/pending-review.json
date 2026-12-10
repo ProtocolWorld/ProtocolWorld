@@ -277,6 +277,104 @@
    "word_file": "uploads/culture-media-sterility-testing.docx",
    "pptx_file": "uploads/culture-media-sterility-testing.pptx",
    "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Arabidopsis Genomic DNA Extraction",
+   "category": "Model Organisms",
+   "organism": "Plant",
+   "date": "2026-12-10",
+   "duration": "Quick prep: 30–40 min | CTAB prep: about 4 h",
+   "summary": "Two routes for isolating genomic DNA from Arabidopsis thaliana leaves: a quick Edwards-type prep for PCR genotyping and a CTAB/chloroform prep for cloning and sequencing, with an optional boiling sucrose prep.",
+   "keywords": "arabidopsis genomic DNA extraction CTAB Edwards buffer genotyping PCR plant leaf seedling",
+   "sources": [
+    {
+     "citation": "Ganguly DR, Wilson P, Estavillo G, Hou X, Pogson B. CTAB genomic DNA extraction from Arabidopsis leaf material (v3). protocols.io; 21 September 2022.",
+     "link": "https://www.protocols.io/view/ctab-genomic-dna-extraction-from-arabidopsis-leaf-buebntan.html"
+    },
+    {
+     "citation": "Berendzen K, Searle I, Ravenscroft D, et al. A rapid and versatile combined DNA/RNA extraction protocol and its application to the analysis of a novel DNA marker set polymorphic between Arabidopsis thaliana ecotypes Col-0 and Landsberg erecta. Plant Methods. 2005;1:4.",
+     "link": "https://link.springer.com/content/pdf/10.1186/1746-4811-1-4.pdf"
+    },
+    {
+     "citation": "ARC Centre of Excellence for Plant Success in Nature and Agriculture. DNA extraction (quick and dirty), LSOP08 version 1.1.",
+     "link": "https://www.plantsuccess.org/wp-content/uploads/2023/04/LSOP08-DNA-extraction.pdf"
+    },
+    {
+     "citation": "OpenWetWare. Arabidopsis gDNA isolation (revision of 23 February 2009).",
+     "link": "https://openwetware.org/wiki/Arabidopsis_gDNA_isolation"
+    },
+    {
+     "citation": "Edwards K, Johnstone C, Thompson C. A simple and rapid method for the preparation of plant genomic DNA for PCR analysis. Nucleic Acids Res. 1991;19(6):1349.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC333874"
+    }
+   ],
+   "word_file": "uploads/arabidopsis-genomic-dna-extraction.docx",
+   "pptx_file": "uploads/arabidopsis-genomic-dna-extraction.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Spatial Transcriptomics Sample Preparation",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 1 day (freezing, embedding, QC, sectioning)",
+   "summary": "Preparing fresh-frozen tissue for 10x Genomics Visium: isopentane freezing, OCT embedding, RNA integrity QC, cryosectioning at 10 µm, slide mounting, storage and transport.",
+   "keywords": "spatial transcriptomics Visium fresh frozen OCT cryosection RIN tissue preparation 10x Genomics",
+   "sources": [
+    {
+     "citation": "10x Genomics. Visium HD Fresh Frozen Tissue Preparation Handbook, CG000763 Rev D.",
+     "link": "https://cdn.10xgenomics.com/image/upload/v1746641747/support-documents/CG000763_VisiumHDFFTissuePrepHandbook_RevD.pdf"
+    },
+    {
+     "citation": "10x Genomics. Visium Spatial Protocols, Tissue Preparation Guide (Demonstrated Protocol), CG000240 Rev E (copy hosted by the University of Calgary).",
+     "link": "https://cumming.ucalgary.ca/sites/default/files/teams/392/PDFs/CG000240_Demonstrated_Protocol_VisiumSpatialProtocols_TissuePreparationGuide_RevE.pdf"
+    },
+    {
+     "citation": "Hahn N, Bens M, Kempfer M, Reißig C, Schmidl L, Geis C. Protecting RNA quality for spatial transcriptomics while improving immunofluorescent staining quality. Front Neurosci. 2023;17:1198154.",
+     "link": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1198154/pdf"
+    },
+    {
+     "citation": "EPFL Gene Expression Core Facility. Samples preparation guidelines for 10X Genomics Visium/VisiumHD, protocol vA.05.",
+     "link": "https://epfl.ch/research/facilities/gene-expression-core-facility/wp-content/uploads/2024/11/Guidelines-10XG-Visium-by-GECF-vA.05.pdf"
+    }
+   ],
+   "word_file": "uploads/spatial-transcriptomics-sample-preparation.docx",
+   "pptx_file": "uploads/spatial-transcriptomics-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Mass Spectrometry Metabolite Extraction",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 4 h (plus drying)",
+   "summary": "Cold 80% methanol extraction of polar metabolites from adherent mammalian cells for LC-MS: quenching, freeze-thaw lysis, protein normalization, reconstitution, pooled QC and an optional MTBE lipid extraction.",
+   "keywords": "metabolomics metabolite extraction LC-MS methanol quenching HILIC adherent cells pooled QC",
+   "sources": [
+    {
+     "citation": "Mathews T; revised by Zacharias L. Extraction of Metabolome From Adherent Cell Lines (HILIC), SOP revised 25 April 2022. UT Southwestern.",
+     "link": "https://cri.utsw.edu/wp-content/uploads/2023/05/20220420_HILIC_Extraction-of-Metabolome-From-Adherent-Cell-Lines.pdf"
+    },
+    {
+     "citation": "Ser Z, Liu X, Tang NN, Locasale JW. Extraction parameters for metabolomics from cell extracts. Anal Biochem. 2015;475:22–28.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4397148"
+    },
+    {
+     "citation": "Lorenz MA, Burant CF, Kennedy RT. Reducing time and increasing sensitivity in sample preparation for adherent mammalian cell metabolomics. Anal Chem. 2011;83(9):3406–3414.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3094105"
+    },
+    {
+     "citation": "Sellick CA, Hansen R, Stephens GM, Goodacre R, Dickson AJ. Metabolite extraction from suspension-cultured mammalian cells for global metabolite profiling. Nat Protoc. 2011;6:1241–1249.",
+     "link": "https://www.nature.com/articles/nprot.2011.366.pdf"
+    },
+    {
+     "citation": "Alwaseem H. Sample preparation guideline for extraction of non-polar metabolites from adherent or suspension cell culture (two-phase, Matyash method), version 1.1.0, 24 November 2020. Proteomics Resource Center, Rockefeller University.",
+     "link": "https://www.rockefeller.edu/proteomics/uploads/www.rockefeller.edu/sites/216/2021/03/SOP_Metabolomics_SamplePrep_Cells_TwoPhase_matyash_11242020.docx.pdf"
+    }
+   ],
+   "word_file": "uploads/mass-spectrometry-metabolite-extraction.docx",
+   "pptx_file": "uploads/mass-spectrometry-metabolite-extraction.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }

@@ -2620,19 +2620,19 @@
   {
    "title": "Arabidopsis Genomic DNA Extraction",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Plant"
   },
   {
    "title": "Spatial Transcriptomics Sample Preparation",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Mass Spectrometry Metabolite Extraction",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
