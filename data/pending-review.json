@@ -179,6 +179,104 @@
    "word_file": "uploads/circular-dichroism-of-proteins.docx",
    "pptx_file": "uploads/circular-dichroism-of-proteins.pptx",
    "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Image Analysis with ImageJ (Fiji)",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "About 2 h",
+   "summary": "Quantifying nuclei and background-corrected fluorescence (CTCF) in fixed-cell images with Fiji: setup, saturation check, segmentation, ROI measurement, background correction, macros and reporting.",
+   "keywords": "ImageJ Fiji image analysis fluorescence quantification CTCF thresholding particle analysis ROI Manager microscopy",
+   "sources": [
+    {
+     "citation": "Schindelin J, Arganda-Carreras I, Frise E, et al. Fiji: an open-source platform for biological-image analysis. Nat Methods. 2012;9:676–682.",
+     "link": "https://doi.org/10.1038/nmeth.2019"
+    },
+    {
+     "citation": "Schneider CA, Rasband WS, Eliceiri KW. NIH Image to ImageJ: 25 years of image analysis. Nat Methods. 2012;9:671–675.",
+     "link": "https://doi.org/10.1038/nmeth.2089"
+    },
+    {
+     "citation": "Rueden CT, Schindelin J, Hiner MC, et al. ImageJ2: ImageJ for the next generation of scientific image data. BMC Bioinformatics. 2017;18:529.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5708080"
+    },
+    {
+     "citation": "Schmied C, Nelson MS, Avilov S, et al. Community-developed checklists for publishing images and image analyses. Nat Methods. 2024;21:170–181.",
+     "link": "https://www.nature.com/articles/s41592-023-01987-9"
+    },
+    {
+     "citation": "UMBC Keith Porter Imaging Facility. Measuring fluorescence: determining fluorescence intensity and area in ImageJ/Fiji.",
+     "link": "https://kpif.umbc.edu/image-processing-resources/imagej-fiji/determining-fluorescence-intensity-and-area"
+    },
+    {
+     "citation": "The Open Lab Book. Measuring cell fluorescence using ImageJ.",
+     "link": "https://theolb.readthedocs.io/en/latest/imaging/measuring-cell-fluorescence-using-imagej.html"
+    }
+   ],
+   "word_file": "uploads/image-analysis-with-imagej-fiji.docx",
+   "pptx_file": "uploads/image-analysis-with-imagej-fiji.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Drug Dose-Response Curves and IC50 Determination",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-09",
+   "duration": "About 5 days",
+   "summary": "A 72 h luminescent viability assay in 96-well plates with half-log serial dilutions, vehicle normalization, four-parameter logistic fitting, IC50 reporting and GR50 as a division-rate-corrected alternative.",
+   "keywords": "dose-response IC50 GR50 four-parameter logistic cell viability CellTiter-Glo serial dilution drug sensitivity",
+   "sources": [
+    {
+     "citation": "Hafner M, Niepel M, Chung M, Sorger PK. Growth rate inhibition metrics correct for confounders in measuring sensitivity to cancer drugs. Nat Methods. 2016;13:521–527.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4887336"
+    },
+    {
+     "citation": "Tonge PJ. Quantifying the interactions between biomolecules: guidelines for assay design and data analysis. ACS Infect Dis. 2019;5:796–808.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6570549"
+    },
+    {
+     "citation": "Lyles RH, Poindexter C, Evans A, Brown M, Cooper CR. Nonlinear model-based estimates of IC50 for studies involving continuous therapeutic dose-response data. Contemp Clin Trials. 2008;29:878–886.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2586183"
+    },
+    {
+     "citation": "Promega Corporation. CellTiter-Glo luminescent cell viability assay technical bulletin TB288.",
+     "link": "https://promega.com/resources/protocols/technical-bulletins/0/celltiter-glo-luminescent-cell-viability-assay-protocol"
+    }
+   ],
+   "word_file": "uploads/drug-dose-response-curves-and-ic50-determination.docx",
+   "pptx_file": "uploads/drug-dose-response-curves-and-ic50-determination.pptx",
+   "staged_dir": "review/2026-12-09/"
+  },
+  {
+   "title": "Culture Media Sterility Testing",
+   "category": "Microbiology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-09",
+   "duration": "14 days (plates: 3 days)",
+   "summary": "Batch release testing of bacterial and cell culture media: pH checks, FTM and SCDM broth incubation, agar plate checks, positive and negative controls, growth promotion and interpretation based on USP <71>.",
+   "keywords": "media sterility testing USP 71 fluid thioglycollate soybean casein digest growth promotion contamination quality control",
+   "sources": [
+    {
+     "citation": "United States Pharmacopeia. General chapter <71> Sterility tests (USP 32 edition, text mirror).",
+     "link": "https://www.drugfuture.com/pharmacopoeia/usp32/pub/data/v32270/usp32nf27s0_c71.html"
+    },
+    {
+     "citation": "Nanotechnology Characterization Laboratory. NCL Method STE-2.2: detection of bacterial contamination using Luria broth agar plates. Version 3, September 2020.",
+     "link": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-ste2.2"
+    },
+    {
+     "citation": "Sigma-Aldrich. Testing for bacteria in cell cultures (protocol).",
+     "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/cell-culture-and-cell-culture-analysis/mammalian-cell-culture/testing-for-bacteria"
+    },
+    {
+     "citation": "HiMedia Laboratories. Sterility testing media: USP <71> compliance overview.",
+     "link": "https://www.himedialabs.com/us/blog/post/sterility-testing-media-usp-71-compliance-overview/"
+    }
+   ],
+   "word_file": "uploads/culture-media-sterility-testing.docx",
+   "pptx_file": "uploads/culture-media-sterility-testing.pptx",
+   "staged_dir": "review/2026-12-09/"
   }
  ]
 }

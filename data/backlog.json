@@ -2602,19 +2602,19 @@
   {
    "title": "Image Analysis with ImageJ (Fiji)",
    "category": "Imaging & Microscopy",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Drug Dose-Response Curves and IC50 Determination",
    "category": "Cell Culture",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Culture Media Sterility Testing",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
