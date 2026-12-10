@@ -641,6 +641,100 @@
    "word_file": "uploads/crispr-screen-deep-sequencing-analysis.docx",
    "pptx_file": "uploads/crispr-screen-deep-sequencing-analysis.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Sucrose Gradient Ultracentrifugation",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 1 day + overnight gradients",
+   "summary": "Rate-zonal separation of ribonucleoprotein particles, ribosomal subunits and native protein complexes on linear sucrose gradients: gradient building, loading, spin conditions for SW 41 Ti and SW 55 Ti, fractionation and analysis.",
+   "keywords": "sucrose gradient ultracentrifugation rate-zonal sedimentation protein complexes ribosome fractionation SW41 density gradient",
+   "sources": [
+    {
+     "citation": "Fernandez-Martinez J, LaCava J, Rout MP. Density gradient ultracentrifugation of native complexes after affinity capture. Cold Spring Harb Protoc. 2016;2016(7):pdb.prot087957.",
+     "link": "https://cshprotocols.cshlp.org/content/2016/7/pdb.prot087957"
+    },
+    {
+     "citation": "Panda AC, Martindale JL, Gorospe M. Polysome fractionation to analyze mRNA distribution profiles. Bio-protocol. 2017;7(3):e2126.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431591"
+    },
+    {
+     "citation": "OpenWetWare. Rate zonal centrifugation (protocol page, last edited 11 May 2017).",
+     "link": "https://openwetware.org/wiki/Rate_Zonal_Centrifugation"
+    },
+    {
+     "citation": "Faye MD, Graber TE, Holcik M. Assessment of selective mRNA translation in mammalian cells by polysome profiling. J Vis Exp. 2014;(92):e52295.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4353390"
+    },
+    {
+     "citation": "Sinha NK, Beckmann R, Green R. RNase A treatment. Bio-protocol Preprint. 2023; prep2409 (sucrose gradient and protein recovery by TCA precipitation).",
+     "link": "https://bio-protocol.org/prep2409"
+    }
+   ],
+   "word_file": "uploads/sucrose-gradient-ultracentrifugation.docx",
+   "pptx_file": "uploads/sucrose-gradient-ultracentrifugation.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Interferon Response Assay",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-10",
+   "duration": "About 3–4 days",
+   "summary": "Quantifying type I interferon signaling in mammalian cells with an ISRE dual-luciferase reporter, ISG RT-qPCR and phospho-STAT1 immunoblot, with STAT1-null and IFNAR2-blocking controls and acceptance criteria.",
+   "keywords": "interferon response ISRE luciferase ISG qPCR STAT1 phosphorylation IFN-beta OAS1 JAK STAT",
+   "sources": [
+    {
+     "citation": "Hirschenberger M, Hayn M, Laliberté A, Koepke L, Kirchhoff F, Sparrer KMJ. Luciferase reporter assays to monitor interferon signaling modulation by SARS-CoV-2 proteins. STAR Protoc. 2021;2(4):100781.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8361205"
+    },
+    {
+     "citation": "Patel DA, Patel AC, Nolan WC, Zhang Y, Holtzman MJ. High throughput screening for small molecule enhancers of the interferon signaling pathway to drive next-generation antiviral drug discovery. PLoS ONE. 2012;7(5):e36594.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3344904"
+    },
+    {
+     "citation": "Cheon H, Stark GR. Unphosphorylated STAT1 prolongs the expression of interferon-induced immune regulatory genes. Proc Natl Acad Sci USA. 2009;106(23):9373–9378.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2688000"
+    },
+    {
+     "citation": "Lulla V, Merits A, Lulla A. IFN-α/β detection assay using sensor cell lines. Bio-protocol. 2014;4(10):e1130.",
+     "link": "https://bio-protocol.org/e1130"
+    }
+   ],
+   "word_file": "uploads/interferon-response-assay.docx",
+   "pptx_file": "uploads/interferon-response-assay.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Polysome Profiling",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 3 days",
+   "summary": "Cycloheximide-arrested lysates resolved on 10–50% sucrose gradients to separate 40S, 60S, 80S and polysomes, with A254 profiling, fraction RNA extraction, RT-qPCR and EDTA dissociation controls.",
+   "keywords": "polysome profiling translation sucrose gradient ribosome cycloheximide mRNA distribution RT-qPCR monosome",
+   "sources": [
+    {
+     "citation": "Panda AC, Martindale JL, Gorospe M. Polysome fractionation to analyze mRNA distribution profiles. Bio-protocol. 2017;7(3):e2126.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431591"
+    },
+    {
+     "citation": "Faye MD, Graber TE, Holcik M. Assessment of selective mRNA translation in mammalian cells by polysome profiling. J Vis Exp. 2014;(92):e52295.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4353390"
+    },
+    {
+     "citation": "OpenWetWare. Rate zonal centrifugation (protocol page, last edited 11 May 2017).",
+     "link": "https://openwetware.org/wiki/Rate_Zonal_Centrifugation"
+    },
+    {
+     "citation": "Sinha NK, Beckmann R, Green R. RNase A treatment. Bio-protocol Preprint. 2023; prep2409 (10–50% sucrose gradients, SW 41 spin at 40,000 rpm for 105 min).",
+     "link": "https://bio-protocol.org/prep2409"
+    }
+   ],
+   "word_file": "uploads/polysome-profiling.docx",
+   "pptx_file": "uploads/polysome-profiling.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }
