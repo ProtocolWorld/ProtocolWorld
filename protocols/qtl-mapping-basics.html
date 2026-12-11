@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QTL Mapping Basics – Protocol | Protocol World</title>
+<meta name="description" content="QTL mapping in an experimental cross with R/qtl: data QC (duplicates, segregation distortion, marker order, genotyping errors), interval mapping by EM or…">
+<link rel="canonical" href="https://protocolworld.github.io/ProtocolWorld/protocols/qtl-mapping-basics.html">
+<link rel="icon" type="image/png" sizes="48x48" href="https://protocolworld.github.io/ProtocolWorld/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"><link rel="apple-touch-icon" href="https://protocolworld.github.io/ProtocolWorld/assets/apple-touch-icon.png"><meta name="theme-color" content="#7d1428"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Protocol World"><meta property="og:locale" content="en_US"><meta property="og:title" content="QTL Mapping Basics – Protocol | Protocol World"><meta property="og:description" content="QTL mapping in an experimental cross with R/qtl: data QC (duplicates, segregation distortion, marker order, genotyping errors), interval mapping by EM or…"><meta property="og:url" content="https://protocolworld.github.io/ProtocolWorld/protocols/qtl-mapping-basics.html"><meta property="og:image" content="https://protocolworld.github.io/ProtocolWorld/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="QTL Mapping Basics – Protocol | Protocol World"><meta name="twitter:description" content="QTL mapping in an experimental cross with R/qtl: data QC (duplicates, segregation distortion, marker order, genotyping errors), interval mapping by EM or…"><meta name="twitter:image" content="https://protocolworld.github.io/ProtocolWorld/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "QTL Mapping Basics", "name": "QTL Mapping Basics", "description": "QTL mapping in an experimental cross with R/qtl: data QC (duplicates, segregation distortion, marker order, genotyping errors), interval mapping by EM or Haley–Knott, permutation thresholds, 1.5-LOD and Bayes intervals, effect plots and multiple-QTL models.", "abstract": "QTL mapping in an experimental cross with R/qtl: data QC (duplicates, segregation distortion, marker order, genotyping errors), interval mapping by EM or Haley–Knott, permutation thresholds, 1.5-LOD and Bayes intervals, effect plots and multiple-QTL models.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "keywords": "QTL mapping R/qtl LOD permutation interval mapping Haley-Knott F2 backcross genome scan fitqtl", "url": "https://protocolworld.github.io/ProtocolWorld/protocols/qtl-mapping-basics.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://protocolworld.github.io/ProtocolWorld/protocols/qtl-mapping-basics.html"}, "inLanguage": "en", "isAccessibleForFree": true, "image": "https://protocolworld.github.io/ProtocolWorld/assets/og-image.png", "articleSection": "Genomics & Sequencing", "author": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/", "logo": {"@type": "ImageObject", "url": "https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"}}, "publisher": {"@type": "Organization", "name": "Protocol World", "url": "https://protocolworld.github.io/ProtocolWorld/", "logo": {"@type": "ImageObject", "url": "https://protocolworld.github.io/ProtocolWorld/assets/favicon-192.png"}}, "encoding": [{"@type": "MediaObject", "contentUrl": "https://protocolworld.github.io/ProtocolWorld/uploads/qtl-mapping-basics.docx", "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}, {"@type": "MediaObject", "contentUrl": "https://protocolworld.github.io/ProtocolWorld/uploads/qtl-mapping-basics.pptx", "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}], "citation": ["Broman KW. R/qtl tutorial. University of Wisconsin–Madison; 30 November 2012.", "Broman KW, Wu H, Sen S, Churchill GA. R/qtl: QTL mapping in experimental crosses. Bioinformatics. 2003;19(7):889–890.", "Churchill GA, Doerge RW. Empirical threshold values for quantitative trait mapping. Genetics. 1994;138(3):963–971.", "Broman KW, Sen S. A Guide to QTL Mapping with R/qtl. New York: Springer; 2009.", "Lovell JT. QTL Mapping Tutorial (qtlTools tutorials). 2017.", "Yandell. R/qtl and R/qtlbim tutorials (QTL 2 tutorial slides, SISG Seattle). 2008."]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Protocol World", "item": "https://protocolworld.github.io/ProtocolWorld/"}, {"@type": "ListItem", "position": 2, "name": "All protocols", "item": "https://protocolworld.github.io/ProtocolWorld/protocols/"}, {"@type": "ListItem", "position": 3, "name": "QTL Mapping Basics", "item": "https://protocolworld.github.io/ProtocolWorld/protocols/qtl-mapping-basics.html"}]}</script><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap');:root{--crimson:#7d1428;--crimson-d:#450a16;--gold:#c9983a;--gold-d:#8a6118;--ink:#1b1416;--muted:#6b5f62;--paper:#fbf8f3;--line:#eadfce}*{box-sizing:border-box}body{margin:0;font:16.5px/1.7 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}.top{position:sticky;top:0;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5vw;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.top a{color:var(--crimson-d);font-weight:600;text-decoration:none}.top a:hover{color:var(--crimson)}main{max-width:860px;margin:0 auto;padding:34px 5vw 70px}h1{font:700 clamp(2rem,5vw,3rem)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--crimson-d);margin:8px 0 10px}h2{font:700 1.7rem/1.2 'Cormorant Garamond',Georgia,serif;color:var(--crimson);margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:2px solid var(--line)}h3{font-size:1.1rem;color:var(--crimson-d);margin:1.4rem 0 .4rem}a{color:var(--crimson)}p{margin:.6rem 0}li{margin:.45rem 0}ol,ul{padding-left:1.4rem}ol li::marker{color:var(--crimson);font-weight:700}.meta{color:var(--muted);margin:0 0 6px}.sum{font-size:1.1rem;color:#3a2f32}.tags span{display:inline-block;background:#f6ecd8;color:var(--gold-d);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px}.dl{margin:18px 0 6px}.dl a,.dl button{display:inline-block;margin:0 8px 8px 0;padding:.55rem 1rem;border:1px solid var(--crimson);border-radius:10px;text-decoration:none;font:600 .92rem Inter,sans-serif;color:var(--crimson);background:#fff;cursor:pointer}.dl a:hover,.dl button:hover{background:var(--crimson);color:#fff}.tw{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th{background:var(--crimson);color:#fff;text-align:left}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#faf3f4}.crumb{font-size:.85rem;color:var(--muted)}.src li{word-break:break-word}@media print{.top,.dl{display:none}body{background:#fff}}</style></head><body>
+<div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
+<main><nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Protocols</a> › QTL Mapping Basics</nav><p class="tags"><span>Genomics &amp; Sequencing</span><span></span></p>
+<h1>QTL Mapping Basics</h1>
+<p class="meta">1–2 days of analysis (after phenotyping and genotyping) · 2026-12-11</p>
+<p class="sum">QTL mapping in an experimental cross with R/qtl: data QC (duplicates, segregation distortion, marker order, genotyping errors), interval mapping by EM or Haley–Knott, permutation thresholds, 1.5-LOD and Bayes intervals, effect plots and multiple-QTL models.</p>
+<p class="dl"><a href="../uploads/qtl-mapping-basics.docx" download>⬇ Word (.docx)</a><a href="../uploads/qtl-mapping-basics.pptx" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<h2>Purpose</h2>
+<p>To locate genomic regions (quantitative trait loci, QTL) that explain variation in a quantitative trait in an experimental cross, using genotype and phenotype data analyzed with the R/qtl package.</p>
+<h2>Principle</h2>
+<p>In a cross between inbred parents, each offspring inherits a mosaic of parental chromosome segments. If a marker lies near a gene that affects the trait, offspring with different marker genotypes differ in mean phenotype. Interval mapping calculates a LOD score (log10 likelihood ratio of a model with a QTL versus no QTL) at each position along the genetic map, using genotype probabilities between markers [1][2]. Because thousands of positions are tested, the significance threshold is set by permutation: phenotypes are shuffled among individuals, the genome is rescanned, and the maximum LOD of each shuffle is recorded [3]. Peaks above the threshold are reported with support or Bayes intervals and their effects estimated in a multiple-QTL model [1][4].</p>
+<h2>Materials and reagents</h2>
+<div class="tw"><table><tr><th>Item</th><th>Details</th></tr><tr><td>Mapping population</td><td>Backcross, F2 intercross or recombinant inbred lines from two inbred parents; a few hundred individuals is typical (the tutorial examples use 163 F2 mice and 250 backcross mice) [1][6]</td></tr><tr><td>Phenotype data</td><td>One row per individual; check for outliers and batch effects, and transform (for example log or rank) if the distribution is strongly skewed [1]</td></tr><tr><td>Genotype data</td><td>SNP, SSR or sequencing-based markers scored in every individual, with marker names, chromosomes and genetic positions in cM</td></tr><tr><td>Data file</td><td>Comma-delimited CSV in R/qtl format: marker names in row 1, chromosome in row 2, position (cM) in row 3, then one row per individual [1]</td></tr><tr><td>Software</td><td>R (current release) and the CRAN package qtl; optional RStudio. Install with install.packages(&quot;qtl&quot;) [2][4]</td></tr><tr><td>Covariates</td><td>Sex, batch, or cross direction, recorded for each individual if they affect the trait [5]</td></tr></table></div>
+<h2>Equipment</h2>
+<ul>
+<li>Computer with 8 GB RAM or more</li>
+<li>R and the qtl package</li>
+<li>Text or spreadsheet editor</li>
+<li>Map-building software (optional)</li>
+</ul>
+<h2>Procedure</h2>
+<ol>
+<li>Plan the cross and collect phenotypes. Record the trait the same way for every individual and note sex, batch and date as covariates [1][4].  (weeks to months)</li>
+<li>Genotype all individuals and parents with polymorphic markers. Keep individuals and markers with a high call rate and drop those with excess missing data [1].  (variable)</li>
+<li>Assemble the CSV file (markers in columns, individuals in rows). Load it with read.cross(), giving the genotype codes and allele labels, then run summary() and plot() to check it [1].  (30 min)</li>
+<li>Check for duplicate samples with comparegeno(). Remove one or both of any pair sharing more than 90% of genotypes, since this suggests a sample mix-up or a clone [1].  (10 min)</li>
+<li>Test segregation distortion with geno.table() (χ² against the expected ratio, 1:2:1 in an F2) using a Bonferroni-adjusted cutoff. Inspect flagged markers before dropping them [1].  (10 min)</li>
+<li>Check marker order with est.rf(), plotRF() and est.map(). Fix misplaced markers with ripple() or movemarker(), and flag individuals with too many crossovers using countXO() [1].  (1 h)</li>
+<li>Find likely genotyping errors with calc.errorlod() and top.errorlod(). Verify the flagged genotypes against raw data and set the unverified ones to missing [1][6].  (30 min)</li>
+<li>Calculate genotype probabilities on a 1 cM grid with calc.genoprob(). Use sim.geno() as well if you plan to use imputation or if map gaps are large [1][5].  (5 min)</li>
+<li>Run the single-QTL genome scan with scanone(). Use the default EM interval mapping, or method=&quot;hk&quot; (Haley–Knott regression) for speed, and plot the LOD curves by chromosome [1][2].  (5–30 min)</li>
+<li>Set the threshold with scanone(n.perm=1000) or more. Take the 95th percentile of the genome-wide maximum LOD (α = 0.05) via summary(); also report α = 0.20 for suggestive peaks [1][3][5].  (10–60 min)</li>
+<li>For each peak above the threshold, report the position, LOD score and p-value. Estimate the interval with lodint() (1.5-LOD drop) and bayesint() (95% credible interval) [1].  (15 min)</li>
+<li>Examine the effects: plotPXG() to show phenotypes by genotype at the peak marker, and effectplot() to show group means. Report additive and dominance effects in trait units [1].  (15 min)</li>
+<li>If several peaks exist, run scantwo(), then build a joint model with makeqtl() and fitqtl(). Refine positions with refineqtl() and look for more QTL with addqtl() or stepwiseqtl() [1][6].  (1–3 h)</li>
+<li>Read the fitqtl summary for each QTL&#x27;s percent variance explained and the drop-one ANOVA p-values. Add covariates with addcovar (and intcovar for interactions) if they matter [5][6].  (20 min)</li>
+<li>Convert the intervals to physical coordinates on the reference genome, list the genes and variants inside, and plan validation (fine-mapping, near-isogenic lines, or gene editing).</li>
+</ol>
+<h2>Command reference</h2>
+<h3>Load data and check quality</h3>
+<p>library(qtl)
+cross &lt;- read.cross(&quot;csv&quot;, &quot;.&quot;, &quot;mycross.csv&quot;, genotypes=c(&quot;AA&quot;,&quot;AB&quot;,&quot;BB&quot;), alleles=c(&quot;A&quot;,&quot;B&quot;))
+summary(cross); plot(cross)
+cg &lt;- comparegeno(cross); diag(cg) &lt;- NA
+which(cg &gt; 0.9, arr.ind=TRUE)
+gt &lt;- geno.table(cross)
+gt[gt$P.value &lt; 0.05/totmar(cross), ]
+cross &lt;- calc.errorlod(cross, error.prob=0.01)
+top.errorlod(cross)</p>
+<h3>Genome scan and permutation threshold</h3>
+<p>cross &lt;- calc.genoprob(cross, step=1)
+out.em &lt;- scanone(cross, pheno.col=1)
+out.hk &lt;- scanone(cross, pheno.col=1, method=&quot;hk&quot;)
+plot(out.em, out.hk)
+operm &lt;- scanone(cross, pheno.col=1, method=&quot;hk&quot;, n.perm=1000)
+summary(operm, alpha=c(0.05, 0.20))
+summary(out.hk, perms=operm, alpha=0.05, pvalues=TRUE)</p>
+<h3>Intervals, effects and multiple-QTL model</h3>
+<p>lodint(out.hk, chr=7, drop=1.5)
+bayesint(out.hk, chr=7, prob=0.95)
+mar &lt;- find.marker(cross, chr=7, pos=47.5)
+plotPXG(cross, marker=mar)
+cross &lt;- sim.geno(cross, n.draws=64, step=1)
+effectplot(cross, mname1=mar)
+qtl &lt;- makeqtl(cross, chr=c(7,15), pos=c(47.5,20))
+fit &lt;- fitqtl(cross, pheno.col=1, qtl=qtl, formula=y~Q1+Q2, get.ests=TRUE)
+summary(fit)</p>
+<h2>Pause points</h2>
+<ul>
+<li>After step 3: save the cross object with save() so the data need not be reloaded.</li>
+<li>After step 10: save the permutation results (operm) to a file, since long permutation runs are the slowest step.</li>
+</ul>
+<h2>Expected results</h2>
+<ul>
+<li>A genome-wide LOD plot with one or more peaks that cross the permutation-derived 5% threshold (in the backcross example of [6] the 5% level was about 2.8 and the 1% level about 3.8 LOD; your values will differ).</li>
+<li>A table of QTL with chromosome, peak position (cM), LOD, interval, additive effect and percent variance explained.</li>
+<li>Effect plots showing a clear, consistent difference in mean phenotype between genotype classes at significant peaks.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Permutation test: shuffled phenotypes define the null distribution of the maximum LOD [3]</li>
+<li>Rerun the scan with a second method (EM versus Haley–Knott) and compare peak positions [1][6]</li>
+<li>Scan a trait known to map to a particular locus, if available, to confirm the pipeline</li>
+<li>Check that results do not depend on a few outlier individuals by repeating the scan after removing them</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tw"><table><tr><th>Problem</th><th>Likely cause</th><th>Solution</th></tr><tr><td>read.cross() reports errors or wrong marker counts</td><td>CSV rows for chromosome or position are missing, or genotype codes do not match</td><td>Check the three header rows and the genotypes and alleles arguments [1]</td></tr><tr><td>Many peaks on every chromosome</td><td>Unmodeled covariates, strong population structure, or a skewed phenotype</td><td>Add covariates, transform the trait, and check for batch effects [1][5]</td></tr><tr><td>Peak at a gap or chromosome end</td><td>Sparse markers or genotyping errors</td><td>Check error LOD scores, add markers, and use sim.geno()-based imputation [1][5]</td></tr><tr><td>Threshold varies between permutation runs</td><td>Too few permutations</td><td>Use at least 1000 permutations, and more for the final analysis [1][6]</td></tr><tr><td>Very wide intervals</td><td>Small population or few recombinations</td><td>Increase population size or add recombinant lines for fine-mapping [4]</td></tr></table></div>
+<h2>Safety and waste</h2>
+<ul>
+<li>This is a computational protocol with no special hazards beyond the wet-lab steps that produce the genotype and phenotype data; follow your institution&#x27;s animal-care or plant-handling rules.</li>
+<li>Keep genotype and phenotype files in secure, backed-up storage, and keep the R script and package versions so the analysis can be reproduced.</li>
+</ul>
+<h2>References</h2><ol class="src"><li>Broman KW. R/qtl tutorial. University of Wisconsin–Madison; 30 November 2012. <a href="https://kbroman.org/teaching_misc/Hyderabad/rqtltour3.pdf" rel="noopener">https://kbroman.org/teaching_misc/Hyderabad/rqtltour3.pdf</a></li><li>Broman KW, Wu H, Sen S, Churchill GA. R/qtl: QTL mapping in experimental crosses. Bioinformatics. 2003;19(7):889–890. <a href="https://doi.org/10.1093/bioinformatics/btg112" rel="noopener">https://doi.org/10.1093/bioinformatics/btg112</a></li><li>Churchill GA, Doerge RW. Empirical threshold values for quantitative trait mapping. Genetics. 1994;138(3):963–971. <a href="https://doi.org/10.1093/genetics/138.3.963" rel="noopener">https://doi.org/10.1093/genetics/138.3.963</a></li><li>Broman KW, Sen S. A Guide to QTL Mapping with R/qtl. New York: Springer; 2009. <a href="https://doi.org/10.1007/978-0-387-92125-9" rel="noopener">https://doi.org/10.1007/978-0-387-92125-9</a></li><li>Lovell JT. QTL Mapping Tutorial (qtlTools tutorials). 2017. <a href="https://rdrr.io/github/jtlovell/qtlToolsTutorials/f/inst/doc/qtlMapping.pdf" rel="noopener">https://rdrr.io/github/jtlovell/qtlToolsTutorials/f/inst/doc/qtlMapping.pdf</a></li><li>Yandell. R/qtl and R/qtlbim tutorials (QTL 2 tutorial slides, SISG Seattle). 2008. <a href="https://pages.stat.wisc.edu/~yandell/talk/sisg/seattle2008/bsytutorqtl.pdf" rel="noopener">https://pages.stat.wisc.edu/~yandell/talk/sisg/seattle2008/bsytutorqtl.pdf</a></li></ol></main></body></html>

@@ -2566,325 +2566,325 @@
   {
    "title": "Nanopore Direct RNA Sequencing",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "HPLC Sample Preparation",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Inflammasome Activation Assay",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "RT-PCR for Alternative Splicing Analysis",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "In Vitro Cas9 Cleavage Assay",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Circular Dichroism of Proteins",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Image Analysis with ImageJ (Fiji)",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Drug Dose-Response Curves and IC50 Determination",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Culture Media Sterility Testing",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Arabidopsis Genomic DNA Extraction",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Plant"
   },
   {
    "title": "Spatial Transcriptomics Sample Preparation",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Mass Spectrometry Metabolite Extraction",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "NF-kB Reporter Assay",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "mRNA Half-Life Measurement with Actinomycin D",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Off-Target Analysis by Amplicon Sequencing",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Dot Blot",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Colocalization Analysis",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Hypoxia Treatment of Cells",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Bacterial Transformation of Plant Cells (Agrobacterium)",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Plant"
   },
   {
    "title": "Plant Tissue Culture and Regeneration",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Plant"
   },
   {
    "title": "CRISPR Screen Deep Sequencing Analysis",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Sucrose Gradient Ultracentrifugation",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Interferon Response Assay",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Polysome Profiling",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "MoClo Modular Cloning",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Far-Western Blot",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Quantification of Fluorescence Intensity",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cell Line Authentication by STR Profiling",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Agrobacterium Electroporation",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "Plant"
   },
   {
    "title": "Maize Pollination and Crossing",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Plant"
   },
   {
    "title": "GWAS Sample Preparation Basics",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Density Gradient Centrifugation",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cytometry by Time of Flight (CyTOF) Sample Preparation",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "RNA Immunoprecipitation (RIP)",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cre-lox Recombination",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Subcellular Fractionation",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Light-Sheet Microscopy Sample Mounting",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cell Lysis for Downstream Assays",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Phage Display Biopanning",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Maize DNA Extraction and Genotyping",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Plant"
   },
   {
    "title": "QTL Mapping Basics",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Protein-Protein Binding by Bio-Layer Interferometry",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Immunoprecipitation of Antigen-Antibody Complexes",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Nuclear and Cytoplasmic RNA Fractionation",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Flp-FRT Recombination",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Nuclear Extract Preparation",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Tissue Clearing (CLARITY and iDISCO)",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cell Transfection Efficiency Assessment",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Oxidase and Catalase Tests",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Neurospora Culture and Crossing",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Other Organisms"
   },
   {
    "title": "Gene Ontology Enrichment Analysis",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Fluorescent Labeling of Proteins",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Western Blot for Immune Signaling Proteins",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Nascent RNA Labeling with 4sU or EU",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
