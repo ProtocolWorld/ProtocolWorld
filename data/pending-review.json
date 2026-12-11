@@ -1,3 +1,98 @@
 {
- "pending": []
+ "pending": [
+  {
+   "title": "Seamless Cloning Primer Design Workflow",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "2 days",
+   "summary": "Design overlap primers, prepare vector and inserts, and assemble fragments in one scarless NEBuilder HiFi, Gibson or In-Fusion reaction, with overlap lengths, molar ratios, incubation, transformation and troubleshooting.",
+   "keywords": "seamless cloning Gibson assembly NEBuilder HiFi In-Fusion primer design overlap homology fragment assembly",
+   "sources": [
+    {
+     "citation": "New England Biolabs. Optimization Tips for NEBuilder HiFi DNA Assembly and NEB Gibson Assembly (usage guidelines).",
+     "link": "https://www.neb.com/en-us/tools-and-resources/usage-guidelines/optimization-tips-for-nebuilder-hifi-dna-assembly-and-neb-gibson-assembly"
+    },
+    {
+     "citation": "New England Biolabs. NEBuilder HiFi DNA Assembly Reaction Protocol (E2621).",
+     "link": "https://www.neb.com/en/protocols/2014/11/26/nebuilder-hifi-dna-assembly-reaction-protocol?pdf=true"
+    },
+    {
+     "citation": "Takara Bio. In-Fusion Cloning tips and FAQs (learning center).",
+     "link": "https://takarabio.com/learning-centers/cloning/in-fusion-cloning-faqs"
+    },
+    {
+     "citation": "Gibson DG, Young L, Chuang R-Y, Venter JC, Hutchison CA, Smith HO. Enzymatic assembly of DNA molecules up to several hundred kilobases. Nat Methods. 2009;6:343–345. doi:10.1038/nmeth.1318.",
+     "link": "https://doi.org/10.1038/nmeth.1318"
+    },
+    {
+     "citation": "Gibson DG. Enzymatic assembly of overlapping DNA fragments. Methods Enzymol. 2011;498:349–361. doi:10.1016/B978-0-12-385120-8.00015-2.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149801"
+    },
+    {
+     "citation": "Addgene. Gibson Assembly (protocol page).",
+     "link": "https://www.addgene.org/protocols/gibson-assembly"
+    }
+   ],
+   "word_file": "uploads/seamless-cloning-primer-design-workflow.docx",
+   "pptx_file": "uploads/seamless-cloning-primer-design-workflow.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Membrane Protein Extraction",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "1.5 h (A) or 6 h (B)",
+   "summary": "Two routes to membrane proteins from cultured mammalian cells: a 1.5 h detergent phase-separation kit method and a differential-centrifugation plus detergent-solubilization workflow, with detergent choice, CMC values, controls and troubleshooting.",
+   "keywords": "membrane protein extraction solubilization detergent DDM CHAPS ultracentrifugation Mem-PER subcellular fractionation",
+   "sources": [
+    {
+     "citation": "Thermo Fisher Scientific. Mem-PER Eukaryotic Membrane Protein Extraction Reagent Kit, instructions (cat. 89826).",
+     "link": "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/MAN0011435_MemPER_EukaryMembProteinExtractReag_UG.pdf"
+    },
+    {
+     "citation": "Abcam. Subcellular fractionation protocol.",
+     "link": "https://www.abcam.com/en-us/technical-resources/protocols/subcellular-fractionation"
+    },
+    {
+     "citation": "Merck/Sigma-Aldrich. Solubilization of membrane proteins (technical protocol).",
+     "link": "https://www.sigmaaldrich.com/technical-documents/protocol/protein-biology/protein-purification/solubilization"
+    },
+    {
+     "citation": "Ratkeviciute G, Cooper BF, Knowles TJ. Methods for the solubilisation of membrane proteins: the micelle-aneous world of membrane protein solubilisation. Biochem Soc Trans. 2021. doi:10.1042/BST20210181.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8421053"
+    }
+   ],
+   "word_file": "uploads/membrane-protein-extraction.docx",
+   "pptx_file": "uploads/membrane-protein-extraction.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Proximity Ligation Assay (PLA)",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "1–2 days",
+   "summary": "In situ Duolink proximity ligation assay for protein–protein interactions in fixed cells: fixation, antibody and probe conditions, ligation and rolling-circle amplification, imaging, controls and quantification.",
+   "keywords": "proximity ligation assay PLA Duolink protein interaction in situ rolling circle amplification imaging",
+   "sources": [
+    {
+     "citation": "Merck/Sigma-Aldrich. Duolink PLA fluorescence user manual (protocol).",
+     "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/protein-and-nucleic-acid-interactions/duolink-fluorescence-user-manual"
+    },
+    {
+     "citation": "Hegazy M, Cohen-Barak E, Koetsier JL, Najor NA, Arvanitis C, Sprecher E, Green KJ, Godsel LM. Proximity ligation assay for detecting protein–protein interactions and protein modifications in cells and tissues in situ. Curr Protoc Cell Biol. 2020;89(1):e115. doi:10.1002/cpcb.115.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8041061"
+    },
+    {
+     "citation": "Söderberg O, Gullberg M, Jarvius M, et al. Direct observation of individual endogenous protein complexes in situ by proximity ligation. Nat Methods. 2006;3:995–1000. doi:10.1038/nmeth947.",
+     "link": "https://doi.org/10.1038/nmeth947"
+    }
+   ],
+   "word_file": "uploads/proximity-ligation-assay-pla.docx",
+   "pptx_file": "uploads/proximity-ligation-assay-pla.pptx",
+   "staged_dir": "review/2026-12-11/"
+  }
+ ]
 }
