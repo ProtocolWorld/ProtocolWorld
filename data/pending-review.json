@@ -1123,6 +1123,108 @@
    "word_file": "uploads/subcellular-fractionation.docx",
    "pptx_file": "uploads/subcellular-fractionation.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Light-Sheet Microscopy Sample Mounting",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-10",
+   "duration": "About 1.5 h (plus imaging)",
+   "summary": "Mounting live zebrafish embryos in methylcellulose-coated FEP tubes with 0.1% agarose, tricaine and an agarose plug, plus capillary agarose embedding for fixed samples, beads and cysts for light-sheet imaging.",
+   "keywords": "light-sheet SPIM sample mounting zebrafish FEP tube agarose capillary tricaine methylcellulose refractive index",
+   "sources": [
+    {
+     "citation": "Weber M, Mickoleit M, Huisken J. Multilayer mounting for long-term light sheet microscopy of zebrafish. J Vis Exp. 2014;(84):e51119.",
+     "link": "https://doi.org/10.3791/51119"
+    },
+    {
+     "citation": "Kaufmann A, Mickoleit M, Weber M, Huisken J. Multilayer mounting enables long-term imaging of zebrafish development in a light sheet microscope. Development. 2012;139(17):3242–3247.",
+     "link": "https://doi.org/10.1242/dev.082586"
+    },
+    {
+     "citation": "Schlaeppi A, Graves A, Weber M, Huisken J. Light sheet microscopy of fast cardiac dynamics in zebrafish embryos. J Vis Exp. 2021;(174):e62741.",
+     "link": "https://doi.org/10.3791/62741"
+    },
+    {
+     "citation": "Carl Zeiss Microscopy. Lightsheet Z.1 sample preparation guide (white paper; copy hosted by McGill University IQBI).",
+     "link": "https://www.mcgill.ca/iqbi/files/iqbi/en_41_011_058_lightsheetz1_sample-preparation.pdf"
+    }
+   ],
+   "word_file": "uploads/light-sheet-microscopy-sample-mounting.docx",
+   "pptx_file": "uploads/light-sheet-microscopy-sample-mounting.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Cell Lysis for Downstream Assays",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-10",
+   "duration": "About 1.5 h",
+   "summary": "RIPA and NP-40 lysis of adherent or suspension mammalian cells with inhibitors, brief sonication, clarification and protein quantification for Western blot, ELISA or immunoprecipitation.",
+   "keywords": "cell lysis RIPA NP-40 lysate protease phosphatase inhibitors sonication BCA Western blot ELISA immunoprecipitation",
+   "sources": [
+    {
+     "citation": "Bednarska I, Malycheva D, Alvarado Kristensson M. Complete solubilization of mammalian cells in lysates. MethodsX. 2024;13:102860.",
+     "link": "https://doi.org/10.1016/j.mex.2024.102860"
+    },
+    {
+     "citation": "Fortis Life Sciences. Cell lysate preparation: RIPA buffer method (antibody protocol).",
+     "link": "https://www.fortislife.com/protocols/antibody-protocols/cell-lysate-preparation-ripa-method"
+    },
+    {
+     "citation": "AAT Bioquest. Example protocol: cell lysis for downstream protein research. Updated October 2025.",
+     "link": "https://www.aatbio.com/resources/application-notes/example-protocol-cell-lysis-for-downstream-protein-research"
+    },
+    {
+     "citation": "Buchmuller BC. SOP0002: Whole cell lysates from tissue culture cells (Rev. 250222; CC BY-SA 4.0).",
+     "link": "https://benjbuch.github.io/assets/protocols/pdf/sop_0002-v1-whole_cell_extraction_mammalian_cells.pdf"
+    },
+    {
+     "citation": "DeCaprio J, Kohl TO. Detergent lysis of tissue culture cells for immunoprecipitation. Cold Spring Harb Protoc. 2017;2017(12):pdb.prot098558.",
+     "link": "https://doi.org/10.1101/pdb.prot098558"
+    },
+    {
+     "citation": "Harlow E, Lane D. Lysing tissue-culture cells for immunoprecipitation. Cold Spring Harb Protoc. 2006;2006(4):pdb.prot4531.",
+     "link": "https://doi.org/10.1101/pdb.prot4531"
+    }
+   ],
+   "word_file": "uploads/cell-lysis-for-downstream-assays.docx",
+   "pptx_file": "uploads/cell-lysis-for-downstream-assays.pptx",
+   "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Phage Display Biopanning",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-10",
+   "duration": "3 rounds over about 6–8 days",
+   "summary": "Three-round surface biopanning of an M13 peptide library on an immobilized target with TBST washes of rising stringency, acid or competitive elution, ER2738 titering and amplification, PEG precipitation and plaque sequencing.",
+   "keywords": "phage display biopanning M13 library ER2738 PEG precipitation panning elution titer plaque sequencing",
+   "sources": [
+    {
+     "citation": "New England Biolabs. Ph.D. Phage Display Libraries instruction manual, v5.0 (E8100, E8101, E8110, E8111, E8120), including surface panning protocol.",
+     "link": "https://neb.com/en/-/media/nebus/files/manuals/manuale8100_e8101_e8110_e8111_e8120"
+    },
+    {
+     "citation": "Goodyear CS, Silverman GJ. Phage-display methodology for the study of protein–protein interactions: stage 2, panning. Cold Spring Harb Protoc. 2008;2008(8):pdb.prot5021.",
+     "link": "https://doi.org/10.1101/pdb.prot5021"
+    },
+    {
+     "citation": "Alfaleh MA, Alsaab HO, Mahmoud AB, Alkayyal AA, Jones ML, Mahler SM, Hashem AM. Phage display derived monoclonal antibodies: from bench to bedside. Front Immunol. 2020;11:1986.",
+     "link": "https://doi.org/10.3389/fimmu.2020.01986"
+    },
+    {
+     "citation": "Liu Z, Kim D, Kang S, Jung JU. A detailed protocol for constructing a human single-chain variable fragment (scFv) library and downstream screening via phage display. Methods Protoc. 2024;7(1):13.",
+     "link": "https://doi.org/10.3390/mps7010013"
+    },
+    {
+     "citation": "Yang H, Chae J, Kim H, Noh J, Chung J. Selection of antigen binders from a chicken single-chain variable fragment library. Cold Spring Harb Protoc. 2025;2025(8):pdb.prot108211.",
+     "link": "https://doi.org/10.1101/pdb.prot108211"
+    }
+   ],
+   "word_file": "uploads/phage-display-biopanning.docx",
+   "pptx_file": "uploads/phage-display-biopanning.pptx",
+   "staged_dir": "review/2026-12-10/"
   }
  ]
 }
