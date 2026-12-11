@@ -93,6 +93,120 @@
    "word_file": "uploads/proximity-ligation-assay-pla.docx",
    "pptx_file": "uploads/proximity-ligation-assay-pla.pptx",
    "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Cell Culture Contamination Troubleshooting",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-11",
+   "duration": "1–2 h assessment; 3–6 weeks if a rescue is attempted",
+   "summary": "Recognizing, containing and eliminating bacterial, fungal and mycoplasma contamination in mammalian cell cultures: classification by appearance, mycoplasma testing, discard versus antibiotic rescue, source tracing and prevention.",
+   "keywords": "cell culture contamination bacteria yeast mold mycoplasma PCR Hoechst antibiotic rescue quarantine prevention",
+   "sources": [
+    {
+     "citation": "Sigma-Aldrich (Merck). Cell culture troubleshooting: contamination. Technical article.",
+     "link": "https://sigmaaldrich.com/technical-documents/articles/biology/cell-culture/cell-culture-troubleshooting-contamination.html"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Cell culture contamination. Gibco Cell Culture Basics.",
+     "link": "https://www.thermofisher.com/us/en/home/references/gibco-cell-culture-basics/biological-contamination"
+    },
+    {
+     "citation": "QIAGEN. Contamination of animal cell cultures. Bench guide, animal cell culture.",
+     "link": "https://www.qiagen.com/ai/knowledge-and-support/knowledge-hub/bench-guide/animal-cell-culture/contamination/contamination"
+    },
+    {
+     "citation": "Leibniz Institute DSMZ. Mycoplasma detection and eradication. Quality control of human and animal cell lines.",
+     "link": "https://www.dsmz.de/collection/catalogue/human-and-animal-cell-lines/quality-control/mycoplasma-detection-and-eradication"
+    },
+    {
+     "citation": "Drexler HG, Uphoff CC. Mycoplasma contamination of cell cultures: incidence, sources, effects, detection, elimination, prevention. Cytotechnology. 2002;39(2):75–90.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463982"
+    },
+    {
+     "citation": "Uphoff CC, Drexler HG. Detection of mycoplasma contaminations. In: Basic Cell Culture Protocols, Methods in Molecular Biology vol. 946. Humana Press; 2013.",
+     "link": "https://link.springer.com/doi/10.1007/978-1-62703-128-8_1"
+    }
+   ],
+   "word_file": "uploads/cell-culture-contamination-troubleshooting.docx",
+   "pptx_file": "uploads/cell-culture-contamination-troubleshooting.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Biochemical Identification Tests",
+   "category": "Microbiology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "2 days (18–48 h incubation)",
+   "summary": "Standard biochemical test panel for identifying pure bacterial isolates: catalase, oxidase, TSI, SIM/indole, MR-VP, citrate, urease and nitrate, with media, reagents, controls and interpretation.",
+   "keywords": "biochemical tests bacterial identification catalase oxidase indole IMViC citrate urease TSI nitrate Enterobacteriaceae",
+   "sources": [
+    {
+     "citation": "MacWilliams MP. Citrate test protocol. American Society for Microbiology; 2009 (© 2016).",
+     "link": "https://asm.org/getcontentasset/7fdfc7a3-9ba3-4d00-8e03-f067135e2c93/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/citrate-test-protocol.pdf?language=en-US"
+    },
+    {
+     "citation": "Nova Scotia Community College. Appendix A, MLTD 2103 Clinical Microbiology II test procedures. In: Clinical Microbiology Laboratory Manual; 2022.",
+     "link": "https://pressbooks.nscc.ca/mltd2023lab/?p=56"
+    },
+    {
+     "citation": "Raymond J, Boorse G, Mason A. Identification of Enterobacteriaceae. In: Red Mountain Microbiology; 2022.",
+     "link": "https://open.maricopa.edu/redmountainmicro/chapter/identification-of-enterobacteriaceae/"
+    },
+    {
+     "citation": "Pakpour N, Horgan S. Lab 11: Biochemical tests (Day 2). In: General Microbiology Lab Manual. LibreTexts.",
+     "link": "https://bio.libretexts.org/Learning_Objects/Laboratory_Experiments/Microbiology_Labs/Book%3A_General_Microbiology_Lab_Manual_(Pakpour_and_Horgan)/Lab_11%3A_Biochemical_Tests_(Day_2)"
+    },
+    {
+     "citation": "Cleveland JL, Binks AP, LeClair RJ. Appendix A: Bacteriology resource. In: Microbiology, Pharmacology, and Immunology for Pre-Clinical Students; 2025.",
+     "link": "https://pressbooks.lib.vt.edu/micropharmimmuno/back-matter/bacteriology-resource/"
+    },
+    {
+     "citation": "American Society for Microbiology. Urease test. ASM Education; 2019.",
+     "link": "https://asm.org/protocols/urease-test"
+    }
+   ],
+   "word_file": "uploads/biochemical-identification-tests.docx",
+   "pptx_file": "uploads/biochemical-identification-tests.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Planarian Maintenance and Regeneration Assays",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-11",
+   "duration": "2–3 weeks (plus 5–7 days of starvation)",
+   "summary": "Husbandry of the asexual planarian Schmidtea mediterranea and a head-regeneration assay with daily imaging and blastema growth quantification in Fiji.",
+   "keywords": "planarian Schmidtea mediterranea husbandry regeneration blastema amputation neoblast Fiji model organism",
+   "sources": [
+    {
+     "citation": "Sousa ND, Adell T. Maintenance of Schmidtea mediterranea in the laboratory. Bio-protocol. 2018;8(19):e3040.",
+     "link": "https://bio-protocol.org/e3040"
+    },
+    {
+     "citation": "Shiroor DA, Bohr TE, Adler CE. Chemical amputation and regeneration of the pharynx in the planarian Schmidtea mediterranea. J Vis Exp. 2018;(133):57168.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5933253"
+    },
+    {
+     "citation": "Campillo N, Ireland D, Patel Y, Collins E-MS. A simple method for quantifying blastema growth in regenerating planarians. Curr Protoc. 2023;3(3):e684.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10558012"
+    },
+    {
+     "citation": "Guedelhoefer OC IV, Sánchez Alvarado A. Planarian immobilization, partial irradiation, and tissue transplantation. J Vis Exp. 2012;(66):4015.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3476761"
+    },
+    {
+     "citation": "Merryman MS, Sánchez Alvarado A, Jenkin JC. Culturing planarians in the laboratory. In: Rink JC, editor. Planarian Regeneration. Methods in Molecular Biology, vol. 1774. Humana Press; 2018. p. 241–258.",
+     "link": "https://link.springer.com/protocol/10.1007/978-1-4939-7802-1_5"
+    },
+    {
+     "citation": "Reddien PW, Bermange AL, Murfitt KJ, Jennings JR, Sánchez Alvarado A. Identification of genes needed for regeneration, stem cell function, and tissue homeostasis by systematic gene perturbation in planaria. Dev Cell. 2005;8(5):635–649.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2267917"
+    }
+   ],
+   "word_file": "uploads/planarian-maintenance-and-regeneration-assays.docx",
+   "pptx_file": "uploads/planarian-maintenance-and-regeneration-assays.pptx",
+   "staged_dir": "review/2026-12-11/"
   }
  ]
 }

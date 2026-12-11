@@ -2908,19 +2908,19 @@
   {
    "title": "Cell Culture Contamination Troubleshooting",
    "category": "Cell Culture",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Biochemical Identification Tests",
    "category": "Microbiology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Planarian Maintenance and Regeneration Assays",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Other Organisms"
   },
   {
