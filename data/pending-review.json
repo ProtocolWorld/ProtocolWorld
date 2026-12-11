@@ -313,6 +313,96 @@
       "word_file": "uploads/lps-stimulation-of-macrophages.docx",
       "pptx_file": "uploads/lps-stimulation-of-macrophages.pptx",
       "staged_dir": "review/2026-12-11/"
+    },
+    {
+      "title": "ChIP-qPCR",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-11",
+      "duration": "3 days",
+      "summary": "Crosslinked chromatin immunoprecipitation of histone marks or DNA-binding proteins from cultured cells, with sonication, IP, washes, DNA recovery and SYBR qPCR percent-input analysis.",
+      "keywords": "ChIP qPCR chromatin immunoprecipitation histone H3K27ac formaldehyde sonication percent input antibody enrichment",
+      "sources": [
+        {
+          "citation": "Lee JB, Keung AJ. Chromatin immunoprecipitation in human and yeast cells. Methods Mol Biol. 2018;1767:257–269.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5987192"
+        },
+        {
+          "citation": "Kuhn A, Østergaard L. Chromatin immunoprecipitation (ChIP) to assess histone marks in auxin-treated Arabidopsis thaliana inflorescence tissue. Bio-protocol. 2020;10(23):e3832.",
+          "link": "https://bio-protocol.org/e3832"
+        },
+        {
+          "citation": "Greulich F, Mechtidou A, Horn T, Uhlenhaut NH. Protocol for using heterologous spike-ins to normalize for technical variation in chromatin immunoprecipitation. STAR Protoc. 2021;2(3):100609.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8220248"
+        }
+      ],
+      "word_file": "uploads/chip-qpcr.docx",
+      "pptx_file": "uploads/chip-qpcr.pptx",
+      "staged_dir": "review/2026-12-11/"
+    },
+    {
+      "title": "Colony Lift Hybridization Screening",
+      "category": "Cloning & CRISPR",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-11",
+      "duration": "3–4 days",
+      "summary": "Lift E. coli colonies onto membranes, lyse, denature and fix DNA, hybridize with a labeled probe, wash, detect, and recover positive clones from the master plate.",
+      "keywords": "colony lift hybridization screening nitrocellulose nylon membrane probe 32P DIG library Grunstein Hogness",
+      "sources": [
+        {
+          "citation": "Grunstein M, Hogness DS. Colony hybridization: a method for the isolation of cloned DNAs that contain a specific gene. Proc Natl Acad Sci USA. 1975;72(10):3961–3965.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC433117"
+        },
+        {
+          "citation": "Protocol Online. Screening colonies by hybridization with radiolabeled probe (laboratory protocol).",
+          "link": "https://protocol-online.org/cgi-bin/prot/view_cache.cgi?ID=2750"
+        },
+        {
+          "citation": "Lawrence J (Eric Kofoid, contact). DNA transfer: plaque/colony lift. Roth Lab protocols, University of California, Davis. Updated 12 Dec 2024.",
+          "link": "https://rothlab.ucdavis.edu/protocols/S10.shtml"
+        },
+        {
+          "citation": "Murphy Lab, Emory University School of Medicine. Colony hybridization (laboratory protocol, PDF).",
+          "link": "https://med.emory.edu/departments/pharmacology-chemical-biology/murphy-lab/docs-images/colony_hybridization.pdf"
+        },
+        {
+          "citation": "Hart SM, Basu C. Optimization of a digoxigenin-based immunoassay system for gene detection in Arabidopsis thaliana. J Biomol Tech. 2009;20(2):96–100.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2685603"
+        }
+      ],
+      "word_file": "uploads/colony-lift-hybridization-screening.docx",
+      "pptx_file": "uploads/colony-lift-hybridization-screening.pptx",
+      "staged_dir": "review/2026-12-11/"
+    },
+    {
+      "title": "Protein Ubiquitination Assay",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-11",
+      "duration": "3 days",
+      "summary": "Detect ubiquitination of a target in HEK293T cells with tagged ubiquitin, MG132, NEM, SDS-denaturing immunoprecipitation or Ni-NTA pull-down, and immunoblot.",
+      "keywords": "ubiquitination assay ubiquitin MG132 NEM denaturing immunoprecipitation Ni-NTA His-ubiquitin western blot proteasome",
+      "sources": [
+        {
+          "citation": "Emmerich CH, Cohen P. Optimising methods for the preservation, capture and identification of ubiquitin chains and ubiquitylated proteins by immunoblotting. Biochem Biophys Res Commun. 2015;466(1):1–14.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4709362"
+        },
+        {
+          "citation": "Feng D, Gao B. Ubiquitination assay. Bio-protocol Preprint. 2022 (posted 22 March 2022).",
+          "link": "https://bio-protocol.org/prep1594"
+        },
+        {
+          "citation": "Choo YS, Zhang Z. Detection of protein ubiquitination. J Vis Exp. 2009;(30):1293.",
+          "link": "https://www.jove.com/t/1293/detection-of-protein-ubiquitination"
+        },
+        {
+          "citation": "Mark KG, Loveless TB, Toczyski DP. Isolation of ubiquitinated substrates by tandem affinity purification of E3 ligase–polyubiquitin-binding domain fusions (ligase traps). Nat Protoc. 2016;11(2):291–301.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6499077"
+        }
+      ],
+      "word_file": "uploads/protein-ubiquitination-assay.docx",
+      "pptx_file": "uploads/protein-ubiquitination-assay.pptx",
+      "staged_dir": "review/2026-12-11/"
     }
   ]
 }
