@@ -2818,19 +2818,19 @@
   {
    "title": "Immunoprecipitation of Antigen-Antibody Complexes",
    "category": "Immunology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Nuclear and Cytoplasmic RNA Fractionation",
    "category": "Molecular Biology",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Flp-FRT Recombination",
    "category": "Cloning & CRISPR",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {

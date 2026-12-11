@@ -1319,6 +1319,112 @@
    "word_file": "uploads/protein-protein-binding-by-bio-layer-interferometry.docx",
    "pptx_file": "uploads/protein-protein-binding-by-bio-layer-interferometry.pptx",
    "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Immunoprecipitation of Antigen-Antibody Complexes",
+   "category": "Immunology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-11",
+   "duration": "About 5 h hands-on, plus overnight antibody incubation",
+   "summary": "Native-lysis immunoprecipitation from mammalian cells: lysis, pre-clearing, antibody capture on protein A/G beads, washes and SDS elution, with input, isotype IgG and bead-only controls and heavy-chain troubleshooting.",
+   "keywords": "immunoprecipitation IP co-IP protein A protein G beads antibody lysate isotype control western blot",
+   "sources": [
+    {
+     "citation": "Harlow E, Lane D. Immunoprecipitation: purifying the immune complexes. Cold Spring Harb Protoc. 2006;2006(4):pdb.prot4536.",
+     "link": "https://cshprotocols.cshlp.org/content/2006/4/pdb.prot4536.abstract"
+    },
+    {
+     "citation": "R&D Systems. Immunoprecipitation protocol (technical guide).",
+     "link": "https://www.rndsystems.com/resources/protocols/immunoprecipitation"
+    },
+    {
+     "citation": "Li S (BioLegend). Immunoprecipitation Protocol V.3. protocols.io. 2019. doi:10.17504/protocols.io.98qh9vw.",
+     "link": "https://www.protocols.io/view/immunoprecipitation-protocol-98qh9vw.pdf"
+    },
+    {
+     "citation": "Bonham K. Immunoprecipitation / coimmunoprecipitation (IP / Co-IP). protocols.io. 2014. doi:10.17504/protocols.io.ccisud.",
+     "link": "https://www.protocols.io/view/Immunoprecipitation-coimmunoiprecipitation-IP-Co-I-b88sud.html"
+    },
+    {
+     "citation": "Cell Signaling Technology. Immunoprecipitation protocol (native protein).",
+     "link": "https://www.cellsignal.com/learn-and-support/protocols/protocol-ip-native-protein"
+    },
+    {
+     "citation": "Cell Signaling Technology. Immunoprecipitation troubleshooting guide.",
+     "link": "https://www.cellsignal.com/learn-and-support/troubleshooting/ip-troubleshooting-guide"
+    }
+   ],
+   "word_file": "uploads/immunoprecipitation-of-antigen-antibody-complexes.docx",
+   "pptx_file": "uploads/immunoprecipitation-of-antigen-antibody-complexes.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Nuclear and Cytoplasmic RNA Fractionation",
+   "category": "Molecular Biology",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "About 3 h for fractionation and RNA isolation (plus 1 h for DNase and quality control)",
+   "summary": "NP-40 and sucrose-cushion separation of cytoplasm from nuclei in cultured cells, optional nucleoplasm/chromatin split, TRIzol and column RNA isolation, with MALAT1/GAPDH and western marker checks.",
+   "keywords": "nuclear cytoplasmic RNA fractionation NP-40 sucrose cushion TRIzol MALAT1 subcellular RNA localization chromatin",
+   "sources": [
+    {
+     "citation": "Mayer A, Churchman LS. A detailed protocol for subcellular RNA sequencing (subRNA-seq). Curr Protoc Mol Biol. 2017;120:4.29.1–4.29.18. doi:10.1002/cpmb.44.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5669054"
+    },
+    {
+     "citation": "Rio DC, Ares M Jr, Hannon GJ, Nilsen TW. Preparation of cytoplasmic and nuclear RNA from tissue culture cells. Cold Spring Harb Protoc. 2010;2010(6):pdb.prot5441. doi:10.1101/pdb.prot5441.",
+     "link": "https://www.cruk.cam.ac.uk/publications/preparation-of-cytoplasmic-and-nuclear-rna-from-tissue-culture-cells/"
+    },
+    {
+     "citation": "Tan K-E, Ea C-K, Lim Y-Y. Subcellular fractionation and RNA extraction. Bio-protocol Preprint. 2023; bio-protocol.org/prep2134.",
+     "link": "https://bio-protocol.org/prep2134"
+    },
+    {
+     "citation": "Gagnon KT, Li L, Janowski BA, Corey DR. Analysis of nuclear RNA interference in human cells by subcellular fractionation and Argonaute loading. Nat Protoc. 2014;9(9):2045–2060. doi:10.1038/nprot.2014.135.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4251768"
+    }
+   ],
+   "word_file": "uploads/nuclear-and-cytoplasmic-rna-fractionation.docx",
+   "pptx_file": "uploads/nuclear-and-cytoplasmic-rna-fractionation.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Flp-FRT Recombination",
+   "category": "Cloning & CRISPR",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "About 3 weeks (2 days of transfection, then 2–3 weeks of selection and screening)",
+   "summary": "Flp-In site-specific integration in mammalian cells: pOG44 and pcDNA5/FRT co-transfection at 9:1, hygromycin selection, Zeocin and lacZ screening, tetracycline induction, with notes on Drosophila FLP/FRT use.",
+   "keywords": "Flp FRT recombinase Flp-In pOG44 pcDNA5/FRT hygromycin isogenic stable cell line site-specific recombination",
+   "sources": [
+    {
+     "citation": "O'Gorman S, Fox DT, Wahl GM. Recombinase-mediated gene activation and site-specific integration in mammalian cells. Science. 1991;251(4999):1351–1355. doi:10.1126/science.1900642.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/1900642"
+    },
+    {
+     "citation": "Golic MM, Rong YS, Petersen RB, Lindquist SL, Golic KG. FLP-mediated DNA mobilization to specific target sites in Drosophila chromosomes. Nucleic Acids Res. 1997;25(18):3665–3671. doi:10.1093/nar/25.18.3665.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC146935/"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Flp-In system for generating constitutive expression cell lines (protocol).",
+     "link": "https://www.thermofisher.com/us/en/home/references/protocols/proteins-expression-isolation-and-analysis/protein-expression-protocol/flp-in-system-for-generating-constitutive-expression-cell-lines"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Generation of isogenic expression cell lines using the Flp-In T-REx system (protocol).",
+     "link": "https://www.thermofisher.com/jp/en/home/references/protocols/proteins-expression-isolation-and-analysis/protein-expression-protocol/generation-of-isogenic-expression-cell-lines-using-flp-in-t-rex-system"
+    },
+    {
+     "citation": "Manivannan SN, Pandey P, Nagarkar-Jaiswal S. Flip-flop mediated conditional gene inactivation in Drosophila. Bio-protocol. 2019;9(3):e3157. doi:10.21769/BioProtoc.3157.",
+     "link": "https://bio-protocol.org/e3157"
+    },
+    {
+     "citation": "Weasner BM, Zhu J, Kumar JP. FLPing genes on and off in Drosophila. In: Eroshenko N, ed. Site-Specific Recombinases. Methods Mol Biol. 2017;1642. doi:10.1007/978-1-4939-7169-5_13.",
+     "link": "https://dx.doi.org/10.1007/978-1-4939-7169-5_13"
+    }
+   ],
+   "word_file": "uploads/flp-frt-recombination.docx",
+   "pptx_file": "uploads/flp-frt-recombination.pptx",
+   "staged_dir": "review/2026-12-11/"
   }
  ]
 }
