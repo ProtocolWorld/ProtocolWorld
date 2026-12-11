@@ -2800,19 +2800,19 @@
   {
    "title": "Maize DNA Extraction and Genotyping",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Plant"
   },
   {
    "title": "QTL Mapping Basics",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Protein-Protein Binding by Bio-Layer Interferometry",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {

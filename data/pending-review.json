@@ -1225,6 +1225,100 @@
    "word_file": "uploads/phage-display-biopanning.docx",
    "pptx_file": "uploads/phage-display-biopanning.pptx",
    "staged_dir": "review/2026-12-10/"
+  },
+  {
+   "title": "Maize DNA Extraction and Genotyping",
+   "category": "Model Organisms",
+   "organism": "Plant",
+   "date": "2026-12-11",
+   "duration": "About 4 h extraction (24 samples) + 3 h PCR and gel",
+   "summary": "Maize DNA extraction by CTAB from young leaf (about 100 mg): 65 °C lysis with PVP, two chloroform:isoamyl alcohol extractions, isopropanol precipitation, RNase A treatment, quality checks, and PCR marker genotyping of parents, F1 and progeny with an ITS amplification control.",
+   "keywords": "maize Zea mays CTAB DNA extraction leaf PCR genotyping marker F1 ITS chloroform isopropanol RNase",
+   "sources": [
+    {
+     "citation": "Abdel-Latif A, Osman G. Comparison of three genomic DNA extraction methods to obtain high DNA quality from maize. Plant Methods. 2017;13:1.",
+     "link": "https://doi.org/10.1186/s13007-016-0152-4"
+    },
+    {
+     "citation": "International Institute of Tropical Agriculture (IITA). Standard Operating Procedure (SOP) for Maize Genotyping, IITA-MZ-SOP04-01. 2022.",
+     "link": "https://data.iita.org/dataset/4fe7c1eb-6f64-4271-ba44-4f0c5b84665b/resource/6594a430-be2b-4d21-bce8-4ac7b79b8be0/download/iita-maize-sop04-genotyping.docx.pdf"
+    },
+    {
+     "citation": "A simple and efficient CTAB plate-based protocol for genomic DNA extraction from crop plants. bioRxiv preprint. 2026.",
+     "link": "https://www.biorxiv.org/content/10.64898/2026.01.06.697759.full.pdf"
+    }
+   ],
+   "word_file": "uploads/maize-dna-extraction-and-genotyping.docx",
+   "pptx_file": "uploads/maize-dna-extraction-and-genotyping.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "QTL Mapping Basics",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "1–2 days of analysis (after phenotyping and genotyping)",
+   "summary": "QTL mapping in an experimental cross with R/qtl: data QC (duplicates, segregation distortion, marker order, genotyping errors), interval mapping by EM or Haley–Knott, permutation thresholds, 1.5-LOD and Bayes intervals, effect plots and multiple-QTL models.",
+   "keywords": "QTL mapping R/qtl LOD permutation interval mapping Haley-Knott F2 backcross genome scan fitqtl",
+   "sources": [
+    {
+     "citation": "Broman KW. R/qtl tutorial. University of Wisconsin–Madison; 30 November 2012.",
+     "link": "https://kbroman.org/teaching_misc/Hyderabad/rqtltour3.pdf"
+    },
+    {
+     "citation": "Broman KW, Wu H, Sen S, Churchill GA. R/qtl: QTL mapping in experimental crosses. Bioinformatics. 2003;19(7):889–890.",
+     "link": "https://doi.org/10.1093/bioinformatics/btg112"
+    },
+    {
+     "citation": "Churchill GA, Doerge RW. Empirical threshold values for quantitative trait mapping. Genetics. 1994;138(3):963–971.",
+     "link": "https://doi.org/10.1093/genetics/138.3.963"
+    },
+    {
+     "citation": "Broman KW, Sen S. A Guide to QTL Mapping with R/qtl. New York: Springer; 2009.",
+     "link": "https://doi.org/10.1007/978-0-387-92125-9"
+    },
+    {
+     "citation": "Lovell JT. QTL Mapping Tutorial (qtlTools tutorials). 2017.",
+     "link": "https://rdrr.io/github/jtlovell/qtlToolsTutorials/f/inst/doc/qtlMapping.pdf"
+    },
+    {
+     "citation": "Yandell. R/qtl and R/qtlbim tutorials (QTL 2 tutorial slides, SISG Seattle). 2008.",
+     "link": "https://pages.stat.wisc.edu/~yandell/talk/sisg/seattle2008/bsytutorqtl.pdf"
+    }
+   ],
+   "word_file": "uploads/qtl-mapping-basics.docx",
+   "pptx_file": "uploads/qtl-mapping-basics.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Protein-Protein Binding by Bio-Layer Interferometry",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "About 3 h per run, plus 2 h for ligand biotinylation",
+   "summary": "Bio-layer interferometry on an Octet instrument with streptavidin sensors: ligand biotinylation, loading to about 0.7–1.5 nm, association and dissociation steps, reference subtraction and global 1:1 fitting for kon, koff and KD.",
+   "keywords": "bio-layer interferometry BLI Octet streptavidin biosensor kinetics KD association dissociation biotinylation",
+   "sources": [
+    {
+     "citation": "Biolayer interferometry for measuring the kinetics of protein–protein interactions and nanobody binding. Nat Protoc. 2025;20(4):861–883.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/39572731/"
+    },
+    {
+     "citation": "Noy-Porat T, Alcalay R, Mechaly A, Peretz E, Makdasi E, Rosenfeld R, Mazor O. Characterization of antibody–antigen interactions using biolayer interferometry. STAR Protoc. 2021;2(4):100836.",
+     "link": "https://doi.org/10.1016/j.xpro.2021.100836"
+    },
+    {
+     "citation": "ForteBio (Pall). Application Note 14: Biomolecular Binding Kinetics on Octet.",
+     "link": "https://www.doe-mbi.ucla.edu/wp-content/uploads/2020/01/Application-Note-14-Biomolecular-Binding-Kinetics-on-Octet.pdf"
+    },
+    {
+     "citation": "Bio-protocol. 2026;16(10):e5689. Biolayer interferometry of a biotinylated peptide ligand binding to an oligosaccharide analyte on an Octet RED96.",
+     "link": "https://bio-protocol.org/e5689"
+    }
+   ],
+   "word_file": "uploads/protein-protein-binding-by-bio-layer-interferometry.docx",
+   "pptx_file": "uploads/protein-protein-binding-by-bio-layer-interferometry.pptx",
+   "staged_dir": "review/2026-12-11/"
   }
  ]
 }
