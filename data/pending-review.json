@@ -1425,6 +1425,115 @@
    "word_file": "uploads/flp-frt-recombination.docx",
    "pptx_file": "uploads/flp-frt-recombination.pptx",
    "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Nuclear Extract Preparation",
+   "category": "Protein Analysis",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "1 day (about 9–10 h)",
+   "summary": "Prepare transcriptionally and splicing-competent nuclear extract from cultured mammalian cells (HeLa S3) by hypotonic swelling, Dounce lysis, high-salt extraction of nuclei and dialysis, in the classic Dignam format.",
+   "keywords": [
+    "nuclear extract",
+    "Dignam",
+    "HeLa",
+    "hypotonic lysis",
+    "Dounce homogenizer",
+    "dialysis",
+    "in vitro transcription",
+    "splicing"
+   ],
+   "sources": [
+    {
+     "citation": "Carey MF, Peterson CL, Smale ST. Dignam and Roeder nuclear extract preparation. Cold Spring Harb Protoc. 2009;2009(12):pdb.prot5330. doi:10.1101/pdb.prot5330.",
+     "link": "https://cshprotocols.cshlp.org/content/2009/12/pdb.prot5330"
+    },
+    {
+     "citation": "Webb C-HT, Hertel KJ. Preparation of splicing competent nuclear extracts. Methods Mol Biol. 2014;1126:117–121. doi:10.1007/978-1-62703-980-2_8.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4501576"
+    },
+    {
+     "citation": "Contreras X, Kiernan R. High salt nuclear extract preparation (adapted from Dignam et al., 1983). protocols.io. 2018. doi:10.17504/protocols.io.kh2ct8e.",
+     "link": "https://www.protocols.io/view/high-salt-nuclear-extract-preparation-kh2ct8e.html"
+    }
+   ],
+   "word_file": "uploads/nuclear-extract-preparation.docx",
+   "pptx_file": "uploads/nuclear-extract-preparation.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Tissue Clearing (CLARITY and iDISCO)",
+   "category": "Imaging & Microscopy",
+   "organism": "General Lab Methods",
+   "date": "2026-12-11",
+   "duration": "iDISCO+: about 4 weeks | CLARITY: about 2–3 weeks",
+   "summary": "Two routes to a transparent, immunolabeled mouse brain for light-sheet imaging: solvent-based iDISCO+ (methanol, dichloromethane, dibenzyl ether) and hydrogel-based passive CLARITY (acrylamide hydrogel, SDS clearing, refractive-index matching).",
+   "keywords": [
+    "tissue clearing",
+    "CLARITY",
+    "iDISCO+",
+    "light-sheet microscopy",
+    "whole-brain imaging",
+    "hydrogel",
+    "dibenzyl ether",
+    "SDS clearing"
+   ],
+   "sources": [
+    {
+     "citation": "Renier N, Adams EL, Kirst C, et al. Mapping of brain activity by automated volume analysis of immediate early genes. Cell. 2016;165(7):1789–1802. doi:10.1016/j.cell.2016.05.007.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4912438"
+    },
+    {
+     "citation": "Tomer R, Ye L, Hsueh B, Deisseroth K. Advanced CLARITY for rapid and high-resolution imaging of intact tissues. Nat Protoc. 2014;9(7):1682–1697. doi:10.1038/nprot.2014.123.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4096681"
+    },
+    {
+     "citation": "Negwer M. tdTomato iDISCO protocol. protocols.io. doi:10.17504/protocols.io.36wgq77m5vk5/v1.",
+     "link": "https://www.protocols.io/view/tdtomato-idisco-protocol-b4riqv4e.html"
+    },
+    {
+     "citation": "Vieites Prado A. iDISCO+: why, how and troubleshooting. iDISCO Tissue Clearing Workshop, Rockefeller Kavli Institute, April 2023. UNC Microscopy Services Laboratory.",
+     "link": "https://www.med.unc.edu/microscopy/wp-content/uploads/sites/1393/2023/11/PPT-iDISCOandTrubleshooting-comp_pdf.pdf"
+    }
+   ],
+   "word_file": "uploads/tissue-clearing-clarity-and-idisco.docx",
+   "pptx_file": "uploads/tissue-clearing-clarity-and-idisco.pptx",
+   "staged_dir": "review/2026-12-11/"
+  },
+  {
+   "title": "Cell Transfection Efficiency Assessment",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-11",
+   "duration": "3 days (about 4 h hands-on)",
+   "summary": "Measure how well a plasmid is delivered and expressed in adherent mammalian cells (HEK293T example): lipid transfection of a fluorescent reporter, microscopy check, and flow cytometry for percent positive cells, signal intensity and viability.",
+   "keywords": [
+    "transfection efficiency",
+    "GFP reporter",
+    "flow cytometry",
+    "Lipofectamine",
+    "HEK293T",
+    "viability",
+    "reagent optimization",
+    "luciferase"
+   ],
+   "sources": [
+    {
+     "citation": "Homann S, Hofmann C, Gorin AM, et al. A novel rapid and reproducible flow cytometric method for optimization of transfection efficiency in cells. PLoS One. 2017;12(9):e0182941. doi:10.1371/journal.pone.0182941.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5580984"
+    },
+    {
+     "citation": "Thermo Fisher Scientific. Transfection protocol for GCT cells using Lipofectamine 3000 reagent (24-well format). Thermo Fisher protocols library.",
+     "link": "https://www.thermofisher.com/ar/es/home/references/protocols/cell-culture/transfection-protocol/gct-cells-protocol.html"
+    },
+    {
+     "citation": "Schagat T, Kopish K. Optimize transfection of cultured cells. Promega Notes.",
+     "link": "https://promega.com/resources/pubhub/optimize-transfection-of-cultured-cells"
+    }
+   ],
+   "word_file": "uploads/cell-transfection-efficiency-assessment.docx",
+   "pptx_file": "uploads/cell-transfection-efficiency-assessment.pptx",
+   "staged_dir": "review/2026-12-11/"
   }
  ]
 }
