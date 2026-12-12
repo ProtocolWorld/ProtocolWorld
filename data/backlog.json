@@ -2998,20 +2998,20 @@
   {
    "title": "Serum Collection and Storage",
    "category": "Immunology",
-   "status": "pending",
+   "status": "staged",
    "organism": "Mammalian Cells"
   },
   {
    "title": "C. elegans Dauer Formation Assay",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Drosophila Embryo In Situ Hybridization",
    "category": "Imaging & Microscopy",
    "organism": "Drosophila",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Mouse Perfusion and Brain Fixation",
