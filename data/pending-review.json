@@ -1,384 +1,486 @@
 {
- "pending": [
-  {
-   "title": "Sea Urchin Embryo Culture",
-   "category": "Model Organisms",
-   "organism": "Other Organisms",
-   "date": "2026-12-12",
-   "duration": "3 h + 2–3 days culture",
-   "summary": "Collect gametes from Strongylocentrotus purpuratus or Lytechinus pictus by KCl injection, dejelly and fertilize eggs with dilute sperm, and culture embryos at 12–20 °C to pluteus larvae.",
-   "keywords": "sea urchin embryo culture spawning KCl fertilization dejellying Strongylocentrotus purpuratus Lytechinus pictus pluteus FSW",
-   "sources": [
+  "pending": [
     {
-     "citation": "Nesbit KT, Fleming T, Batzel G, Pouv A, Rosenblatt HD, Pace DA, Hamdoun A, Lyons DC. The painted sea urchin, Lytechinus pictus, as a genetically-enabled developmental model. Methods Cell Biol. 2019;150:105–123.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6487866"
+      "title": "Sea Urchin Embryo Culture",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-12",
+      "duration": "3 h + 2–3 days culture",
+      "summary": "Collect gametes from Strongylocentrotus purpuratus or Lytechinus pictus by KCl injection, dejelly and fertilize eggs with dilute sperm, and culture embryos at 12–20 °C to pluteus larvae.",
+      "keywords": "sea urchin embryo culture spawning KCl fertilization dejellying Strongylocentrotus purpuratus Lytechinus pictus pluteus FSW",
+      "sources": [
+        {
+          "citation": "Nesbit KT, Fleming T, Batzel G, Pouv A, Rosenblatt HD, Pace DA, Hamdoun A, Lyons DC. The painted sea urchin, Lytechinus pictus, as a genetically-enabled developmental model. Methods Cell Biol. 2019;150:105–123.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6487866"
+        },
+        {
+          "citation": "Stepicheva NA, Song JL. High throughput microinjections of sea urchin zygotes. J Vis Exp. 2014;(83):50841. doi:10.3791/50841.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4089436"
+        },
+        {
+          "citation": "Epel D, Vacquier VD, Peeler M, Miller P, Patton C. Sea urchin gametes in the teaching laboratory: good experiments and good experiences. Methods Cell Biol. 2004;74:797–823.",
+          "link": "https://depts.washington.edu/i2sea/docs/Epel_etal_2004_urchins_in_classroom.pdf"
+        },
+        {
+          "citation": "Moreno B, DiCorato A, Park A, Mobilia K, Knapp R, Bleher R, Wilke C, Alvares K, Joester D. Culture of and experiments with sea urchin embryo primary mesenchyme cells. Methods Cell Biol. 2019;150:293–330.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8273911"
+        },
+        {
+          "citation": "Sea Urchin Embryology (SUE) teaching site, “Gametes” page. depts.washington.edu/embryology (accessed 2026).",
+          "link": "https://depts.washington.edu/embryology/index.php?id=gametes"
+        }
+      ],
+      "word_file": "uploads/sea-urchin-embryo-culture.docx",
+      "pptx_file": "uploads/sea-urchin-embryo-culture.pptx",
+      "staged_dir": "review/2026-12-12/"
     },
     {
-     "citation": "Stepicheva NA, Song JL. High throughput microinjections of sea urchin zygotes. J Vis Exp. 2014;(83):50841. doi:10.3791/50841.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4089436"
+      "title": "Multiple Sequence Alignment and Phylogenetics",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-12",
+      "duration": "2–4 h",
+      "summary": "Align homologous sequences with MAFFT, optionally trim with trimAl, and infer a maximum-likelihood tree with IQ-TREE using ModelFinder and ultrafast bootstrap support.",
+      "keywords": "multiple sequence alignment phylogenetics MAFFT trimAl IQ-TREE ModelFinder ultrafast bootstrap maximum likelihood tree",
+      "sources": [
+        {
+          "citation": "Katoh K, Standley DM. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Mol Biol Evol. 2013;30(4):772–780. doi:10.1093/molbev/mst010.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603318"
+        },
+        {
+          "citation": "Minh BQ, Schmidt HA, Chernomor O, Schrempf D, Woodhams MD, von Haeseler A, Lanfear R. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. Mol Biol Evol. 2020;37(5):1530–1534. doi:10.1093/molbev/msaa015.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7182206"
+        },
+        {
+          "citation": "Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. ModelFinder: fast model selection for accurate phylogenetic estimates. Nat Methods. 2017;14(6):587–589. doi:10.1038/nmeth.4285.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5453245"
+        },
+        {
+          "citation": "Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. UFBoot2: improving the ultrafast bootstrap approximation. Mol Biol Evol. 2018;35(2):518–522. doi:10.1093/molbev/msx281.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850222"
+        },
+        {
+          "citation": "O'Halloran D. A practical guide to phylogenetics for nonexperts. J Vis Exp. 2014;(84):50975. doi:10.3791/50975.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116784"
+        },
+        {
+          "citation": "Capella-Gutiérrez S, Silla-Martínez JM, Gabaldón T. trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses. Bioinformatics. 2009;25(15):1972–1973. doi:10.1093/bioinformatics/btp348.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/19505945/"
+        },
+        {
+          "citation": "Xiang CY, Gao F, Jakovlić I, Lei HP, Hu Y, Zhang H, Zou H, Wang GT, Zhang D. Using PhyloSuite for molecular phylogeny and tree-based analyses. iMeta. 2023;2(1):e87. doi:10.1002/imt2.87.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989932"
+        }
+      ],
+      "word_file": "uploads/multiple-sequence-alignment-and-phylogenetics.docx",
+      "pptx_file": "uploads/multiple-sequence-alignment-and-phylogenetics.pptx",
+      "staged_dir": "review/2026-12-12/"
     },
     {
-     "citation": "Epel D, Vacquier VD, Peeler M, Miller P, Patton C. Sea urchin gametes in the teaching laboratory: good experiments and good experiences. Methods Cell Biol. 2004;74:797–823.",
-     "link": "https://depts.washington.edu/i2sea/docs/Epel_etal_2004_urchins_in_classroom.pdf"
+      "title": "Spectrophotometer Calibration and Use",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-12",
+      "duration": "1–1.5 h (full check)",
+      "summary": "Verify wavelength accuracy, photometric accuracy, linearity, stray light and resolution of a UV-Vis spectrophotometer with holmium, dichromate and cutoff-solution standards, and use it correctly.",
+      "keywords": "spectrophotometer calibration UV-Vis holmium oxide potassium dichromate stray light photometric accuracy wavelength accuracy cuvette",
+      "sources": [
+        {
+          "citation": "Agilent Technologies. Pharmaceutical analysis using UV-Vis: compliance with USP Chapter <857> and European Pharmacopoeia (Ph. Eur. Chapter 2.2.25). Application note 5994-1188EN; 2020.",
+          "link": "https://agilent.com/cs/library/applications/application_pharmacopeia_uv-vis_cary3500-5994-1188en_us_agilent.pdf"
+        },
+        {
+          "citation": "Reule AG. Errors in spectrophotometry and calibration procedures to avoid them. J Res Natl Bur Stand A Phys Chem. 1976;80A(4):625. doi:10.6028/jres.080A.060.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293527"
+        },
+        {
+          "citation": "Bradley C. Validating photometric accuracy and stray light in UV-Vis spectrophotometers. Lab Manager.",
+          "link": "https://www.labmanager.com/validating-photometric-accuracy-and-stray-light-in-uv-vis-spectrophotometers-35081"
+        },
+        {
+          "citation": "Pharmaguideline. Calibration of UV/visible spectrophotometer. Pharmaguideline (technical review by A. Choudhary).",
+          "link": "https://pharmaguideline.com/2010/05/calibration-of-uv-visible.html"
+        }
+      ],
+      "word_file": "uploads/spectrophotometer-calibration-and-use.docx",
+      "pptx_file": "uploads/spectrophotometer-calibration-and-use.pptx",
+      "staged_dir": "review/2026-12-12/"
     },
     {
-     "citation": "Moreno B, DiCorato A, Park A, Mobilia K, Knapp R, Bleher R, Wilke C, Alvares K, Joester D. Culture of and experiments with sea urchin embryo primary mesenchyme cells. Methods Cell Biol. 2019;150:293–330.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8273911"
+      "title": "Serum Collection and Storage",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-12",
+      "duration": "About 3 h",
+      "summary": "Clot, spin and aliquot whole blood into cell-free serum and bank it at −80 °C in single-use vials, with timing, hemolysis checks and freeze–thaw precautions.",
+      "keywords": "serum collection storage blood clotting centrifugation aliquot hemolysis freeze-thaw biobank −80 °C",
+      "sources": [
+        {
+          "citation": "Tuck MK, Chan DW, Chia D, et al. Standard operating procedures for serum and plasma collection: Early Detection Research Network consensus statement. J Proteome Res. 2009;8(1):113–117. doi:10.1021/pr800545q.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655764"
+        },
+        {
+          "citation": "UT Health San Antonio Biospecimen Core. Standard operating procedure: serum collection and banking. 2022.",
+          "link": "https://wp.uthscsa.edu/biospecimen-core/wp-content/uploads/sites/196/2022/08/SOP-Serum-Collection_Banking.pdf"
+        },
+        {
+          "citation": "University of Virginia, Ligand Assay and Analysis Core. Sample processing and storage.",
+          "link": "https://med.virginia.edu/clinical/pediatrics/research-in-reproduction/ligand-assay-analysis-core/sample-processing-and-storage"
+        },
+        {
+          "citation": "Lee JE, Kim SY, Shin SY. Effect of repeated freezing and thawing on biomarker stability in plasma and serum samples. Osong Public Health Res Perspect. 2015;6(6):357–362. doi:10.1016/j.phrp.2015.11.005.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4700770"
+        }
+      ],
+      "word_file": "uploads/serum-collection-and-storage.docx",
+      "pptx_file": "uploads/serum-collection-and-storage.pptx",
+      "staged_dir": "review/2026-12-12/"
     },
     {
-     "citation": "Sea Urchin Embryology (SUE) teaching site, “Gametes” page. depts.washington.edu/embryology (accessed 2026).",
-     "link": "https://depts.washington.edu/embryology/index.php?id=gametes"
+      "title": "C. elegans Dauer Formation Assay",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-12",
+      "duration": "4–5 days",
+      "summary": "Score pheromone-induced dauer formation in C. elegans on peptone-free ascaroside plates with heat-killed OP50 at 25 °C, and confirm dauers by morphology and 1% SDS resistance.",
+      "keywords": "C. elegans dauer formation ascaroside pheromone ascr#2 SDS resistance daf-2 heat-killed OP50 larval arrest",
+      "sources": [
+        {
+          "citation": "Nika L, Gibson T, Konkus R, Karp X. Fluorescent beads are a versatile tool for staging Caenorhabditis elegans in different life histories. G3 (Bethesda). 2016;6(7):1923–1933. doi:10.1534/g3.116.030163.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4938646"
+        },
+        {
+          "citation": "Lee KE, Cho JH, Song HO. Calumenin, a Ca²⁺ binding protein, is required for dauer formation in Caenorhabditis elegans. Biology (Basel). 2023;12(3):464. doi:10.3390/biology12030464.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044922/"
+        },
+        {
+          "citation": "Androwski RJ, Flatt KM, Schroeder NE. Phenotypic plasticity and remodeling in the stress-induced C. elegans dauer. Wiley Interdiscip Rev Dev Biol. 2017;6(5):e278. doi:10.1002/wdev.278.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5626018"
+        },
+        {
+          "citation": "Wolkow CA, Hall DH. Introduction to the dauer larva, overview. In: WormAtlas. 2015. doi:10.3908/wormatlas.3.10.",
+          "link": "https://wormatlas.org/dauer/introduction/mainframe.htm?mobify=0"
+        }
+      ],
+      "word_file": "uploads/c-elegans-dauer-formation-assay.docx",
+      "pptx_file": "uploads/c-elegans-dauer-formation-assay.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Drosophila Embryo In Situ Hybridization",
+      "category": "Imaging & Microscopy",
+      "organism": "Drosophila",
+      "date": "2026-12-12",
+      "duration": "3 days",
+      "summary": "Fix Drosophila embryos, hybridize a DIG-labeled antisense RNA probe at 56 °C and detect it by tyramide signal amplification to map mRNA expression patterns.",
+      "keywords": "Drosophila embryo in situ hybridization FISH DIG RNA probe tyramide signal amplification formaldehyde heptane proteinase K",
+      "sources": [
+        {
+          "citation": "Legendre F, Cody N, Iampietro C, et al. Whole mount RNA fluorescent in situ hybridization of Drosophila embryos. J Vis Exp. 2013;(71):50057. doi:10.3791/50057.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3596893"
+        },
+        {
+          "citation": "Lécuyer E, Nećakov AS, Cáceres L, Krause HM. High-resolution fluorescent in situ hybridization of Drosophila embryos and tissues. CSH Protoc. 2008;2008(6):pdb.prot5019. doi:10.1101/pdb.prot5019.",
+          "link": "https://cshprotocols.cshlp.org/content/2008/6/pdb.prot5019.short"
+        },
+        {
+          "citation": "Krause Lab, University of Toronto. Single FISH protocol (Drosophila embryos).",
+          "link": "https://krauselab.ccbr.utoronto.ca/file/Insitu_hybridization.html"
+        },
+        {
+          "citation": "Lécuyer E, Parthasarathy N, Krause HM. Fluorescent in situ hybridization protocols in Drosophila embryos and tissues. In: Dahmann C, ed. Drosophila: Methods and Protocols. Methods in Molecular Biology. Totowa, NJ: Humana Press; 2008:289–302 (chapter 18).",
+          "link": "https://fly-fish.ccbr.utoronto.ca/static/pdf/lecuyer-et-al-2008.pdf"
+        }
+      ],
+      "word_file": "uploads/drosophila-embryo-in-situ-hybridization.docx",
+      "pptx_file": "uploads/drosophila-embryo-in-situ-hybridization.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Mouse Perfusion and Brain Fixation",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-12",
+      "duration": "2–3 h + overnight post-fixation",
+      "summary": "Perfuse anesthetized mice through the left ventricle with cold heparinized saline and 4% PFA, then dissect, post-fix and cryoprotect the brain for histology and immunostaining.",
+      "keywords": "mouse transcardiac perfusion brain fixation paraformaldehyde heparinized saline pentobarbital post-fixation sucrose cryoprotection immunohistochemistry",
+      "sources": [
+        {
+          "citation": "Wu J, Cai Y, Wu X, Ying Y, Tai Y, He M. Transcardiac perfusion of the mouse for brain tissue dissection and fixation. Bio-protocol. 2021;11(5):e3988. doi:10.21769/BioProtoc.3988.",
+          "link": "https://bio-protocol.org/e3988"
+        },
+        {
+          "citation": "NeuroMab Facility, UC Davis. Mouse perfusion protocol for immunohistochemistry (updated 2020).",
+          "link": "https://neuromab.ucdavis.edu/files/NeuroMab%20mouse%20perfusion%20protocol%200320.pdf"
+        },
+        {
+          "citation": "Gage GJ, Kipke DR, Shain W. Whole animal perfusion fixation for rodents. J Vis Exp. 2012;(65):3564. doi:10.3791/3564.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3476408"
+        }
+      ],
+      "word_file": "uploads/mouse-perfusion-and-brain-fixation.docx",
+      "pptx_file": "uploads/mouse-perfusion-and-brain-fixation.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Arabidopsis Seed Germination Assay",
+      "category": "Model Organisms",
+      "organism": "Plant",
+      "date": "2026-12-12",
+      "duration": "5–7 days (about 3 h hands-on)",
+      "summary": "Sterilize, stratify and score Arabidopsis seeds on MS medium with or without ABA, GA3, NaCl or mannitol to compare germination of genotypes by radicle emergence.",
+      "keywords": "Arabidopsis seed germination assay MS medium stratification radicle emergence ABA GA3 NaCl mannitol seed sterilization",
+      "sources": [
+        {
+          "citation": "Zhong C, Xu H, Ye S, Zhang S, Wang X. Arabidopsis seed germination assay with gibberellic acid. Bio-protocol. 2016;6(22):e2005. doi:10.21769/BioProtoc.2005.",
+          "link": "https://bio-protocol.org/e2005"
+        },
+        {
+          "citation": "Bao Y, Song WM, Pan J, et al. Overexpression of the NDR1/HIN1-like gene NHL6 modifies seed germination in response to abscisic acid and abiotic stresses in Arabidopsis. PLoS One. 2016;11(2):e0148572. doi:10.1371/journal.pone.0148572.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4744021/"
+        },
+        {
+          "citation": "Ikeya S, Aoyanagi T, Ishizuka I, Takeuchi A, Kozaki A. Nitrate promotes germination under inhibition by NaCl or high concentration of glucose. Plants (Basel). 2020;9(6):707. doi:10.3390/plants9060707.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7355496/"
+        }
+      ],
+      "word_file": "uploads/arabidopsis-seed-germination-assay.docx",
+      "pptx_file": "uploads/arabidopsis-seed-germination-assay.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Yeast Gene Deletion by PCR-Based Homologous Recombination",
+      "category": "Cloning & CRISPR",
+      "organism": "Yeast",
+      "date": "2026-12-12",
+      "duration": "4–5 days (about 6 h hands-on)",
+      "summary": "Amplify a kanMX4, natMX4 or hphMX4 cassette with 45-nt gene flanks, transform S. cerevisiae by LiAc/ssDNA/PEG and verify the deletion by drug selection and colony PCR.",
+      "keywords": "yeast gene deletion PCR homologous recombination kanMX natMX hphMX lithium acetate PEG transformation colony PCR Saccharomyces cerevisiae",
+      "sources": [
+        {
+          "citation": "Goldstein AL, McCusker JH. Three new dominant drug resistance cassettes for gene disruption in Saccharomyces cerevisiae. Yeast. 1999;15(14):1541–1553. doi:10.1002/(SICI)1097-0061(199910)15:14<1541::AID-YEA476>3.0.CO;2-K.",
+          "link": "https://scholars.duke.edu/publication/645231"
+        },
+        {
+          "citation": "New York University School of Medicine, Department of Biochemistry. Gene deletion with drug resistant cassettes (laboratory protocol).",
+          "link": "https://med.nyu.edu/klein/genedeletion.html"
+        },
+        {
+          "citation": "Kawai S, Hashimoto W, Murata K. Transformation of Saccharomyces cerevisiae and other fungi: methods and possible underlying mechanism. Bioeng Bugs. 2010;1(6):395–403. doi:10.4161/bbug.1.6.13257.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056089"
+        },
+        {
+          "citation": "Laboratory protocol: Modified yeast transformation for KO, pCORE integration (PDF hosted by the Auble laboratory, University of Virginia, 2021).",
+          "link": "https://aublelab.faculty.virginia.edu/sites/g/files/jsddwu621/files/2021-01/Yeast_transform_for_integration.pdf"
+        },
+        {
+          "citation": "Janke C, Magiera MM, Rathfelder N, et al. A versatile toolbox for PCR-based tagging of yeast genes: new fluorescent proteins, more markers and promoter substitution cassettes. Yeast. 2004;21(11):947–962. doi:10.1002/yea.1142.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/15334558/"
+        },
+        {
+          "citation": "Dahlquist K. Colony PCR protocol for genotyping strains from the yeast deletion collection. protocols.io. doi:10.17504/protocols.io.4r3l2r2zxv1y/v1.",
+          "link": "https://www.protocols.io/view/colony-pcr-protocol-for-genotyping-strains-from-th-h22pb8gdp.pdf"
+        }
+      ],
+      "word_file": "uploads/yeast-gene-deletion-by-pcr-based-homologous-recombination.docx",
+      "pptx_file": "uploads/yeast-gene-deletion-by-pcr-based-homologous-recombination.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "E. coli Protein Induction with IPTG",
+      "category": "Protein Analysis",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-12",
+      "duration": "2 days (about 4 h hands-on)",
+      "summary": "Grow BL21(DE3) to OD600 0.6, run a small IPTG and temperature matrix with time-course samples, check solubility by SDS-PAGE, then scale up the best condition.",
+      "keywords": "IPTG induction E. coli BL21(DE3) pET T7 recombinant protein expression solubility SDS-PAGE inclusion bodies",
+      "sources": [
+        {
+          "citation": "QIAGEN. Growing expression cultures. In: The QIAexpressionist / Bench Guide, Protein expression and purification.",
+          "link": "https://www.qiagen.com/sb/knowledge-and-support/knowledge-hub/bench-guide/protein/protein-expression-and-purification/growing-expression-cultures"
+        },
+        {
+          "citation": "Wolfson Centre for Applied Structural Biology, Hebrew University of Jerusalem. Calibration of induction conditions in E. coli (laboratory protocol).",
+          "link": "https://wolfson.huji.ac.il/expression/procedures/bacterial/Induction.Condition.Callib.new.htm"
+        },
+        {
+          "citation": "Wang laboratory, San José State University. Protein expression in E. coli using BL21(DE3) (laboratory protocol, PDF).",
+          "link": "https://www.sjsu.edu/wang/docs/Protein%20Expression%20in%20E%20coli.pdf"
+        },
+        {
+          "citation": "Rosano GL, Ceccarelli EA. Recombinant protein expression in Escherichia coli: advances and challenges. Front Microbiol. 2014;5:172. doi:10.3389/fmicb.2014.00172.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4029002/"
+        }
+      ],
+      "word_file": "uploads/e-coli-protein-induction-with-iptg.docx",
+      "pptx_file": "uploads/e-coli-protein-induction-with-iptg.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Zebrafish Morpholino Knockdown",
+      "category": "Cloning & CRISPR",
+      "organism": "Zebrafish",
+      "date": "2026-12-12",
+      "duration": "4–5 days (about 4 h hands-on)",
+      "summary": "Dissolve and calibrate a morpholino, inject a dose series into one-cell zebrafish embryos, and score phenotypes against control MO, p53 co-injection, a second MO and mRNA rescue.",
+      "keywords": "zebrafish morpholino knockdown microinjection one-cell stage antisense oligonucleotide p53 control rescue dose response",
+      "sources": [
+        {
+          "citation": "Yuan S, Sun Z. Microinjection of mRNA and morpholino antisense oligonucleotides in zebrafish embryos. J Vis Exp. 2009;(27):1113. doi:10.3791/1113.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762915"
+        },
+        {
+          "citation": "Stainier DYR, Raz E, Lawson ND, et al. Guidelines for morpholino use in zebrafish. PLoS Genet. 2017;13(10):e1007000. doi:10.1371/journal.pgen.1007000.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5648102"
+        },
+        {
+          "citation": "Bedell VM, Westcot SE, Ekker SC. Lessons from morpholino-based screening in zebrafish. Brief Funct Genomics. 2011;10(4). doi:10.1093/bfgp/elr021.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3144740"
+        },
+        {
+          "citation": "Gerety SS, Wilkinson DG. Morpholino artifacts provide pitfalls and reveal a novel role for pro-apoptotic genes in hindbrain boundary development. Dev Biol. 2011. doi:10.1016/j.ydbio.2010.11.030.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3111810"
+        }
+      ],
+      "word_file": "uploads/zebrafish-morpholino-knockdown.docx",
+      "pptx_file": "uploads/zebrafish-morpholino-knockdown.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "HEK293T Cell Culture and Transfection",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-12",
+      "duration": "4 days (about 3 h hands-on)",
+      "summary": "Thaw, passage and bank HEK293T cells, then transfect them with plasmid DNA by PEI (10 cm dish) or Lipofectamine 2000 (12-well plate) and assess expression after 24–48 h.",
+      "keywords": "HEK293T cell culture passaging transfection polyethylenimine PEI Lipofectamine 2000 plasmid DNA GFP mammalian cells",
+      "sources": [
+        {
+          "citation": "American Type Culture Collection. 293T [HEK-293T] (ATCC CRL-3216): product and culture method.",
+          "link": "https://www.atcc.org/products/CRL-3216"
+        },
+        {
+          "citation": "Li H, Hockemeyer D. Culture and transfection of HEK293T cells. protocols.io. 2022. doi:10.17504/protocols.io.eq2lynkzpvx9/v1.",
+          "link": "https://www.protocols.io/view/culture-and-transfection-of-hek293t-cells-cd3bs8in.html"
+        },
+        {
+          "citation": "Addgene. Transfection protocol: polyethylenimine (PEI) transfection of HEK293T cells.",
+          "link": "https://www.addgene.org/protocols/transfection"
+        },
+        {
+          "citation": "Horizon Discovery. TLA-HEK293T cell line manual (Dharmacon).",
+          "link": "https://horizondiscovery.com/-/media/Files/Horizon/resources/Technical-Manuals/tla-hek293t-cell-line-manual.pdf"
+        },
+        {
+          "citation": "Cortez laboratory, Vanderbilt University. PEI transfection (laboratory protocol).",
+          "link": "https://lab.vanderbilt.edu/cortez-lab/pei-transfection"
+        }
+      ],
+      "word_file": "uploads/hek293t-cell-culture-and-transfection.docx",
+      "pptx_file": "uploads/hek293t-cell-culture-and-transfection.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Dictyostelium Culture and Development Assay",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-12",
+      "duration": "About 3 days (3–4 h hands-on)",
+      "summary": "Grow Dictyostelium discoideum amoebae axenically in HL5 or on bacteria, wash them free of nutrients and plate them on KK2 agar to follow starvation-induced aggregation, slug and fruiting-body formation over 24 h at 22 °C.",
+      "keywords": "Dictyostelium discoideum slime mold axenic HL5 KK2 agar development aggregation cAMP fruiting body spores starvation Ax2",
+      "sources": [
+        {
+          "citation": "Fey P, Kowal AS, Gaudet P, et al. Protocols for growth and development of Dictyostelium discoideum. Nat Protoc. 2007;2:1307–1316. doi:10.1038/nprot.2007.178.",
+          "link": "https://www.nature.com/articles/nprot.2007.178"
+        },
+        {
+          "citation": "Katoh M, Chen G, Roberge E, Shaulsky G, Kuspa A. Developmental commitment in Dictyostelium discoideum. Eukaryot Cell. 2007;6(11):2038–2045. doi:10.1128/EC.00223-07.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2168402"
+        },
+        {
+          "citation": "Hirst J, Kay RR, Traynor D. Dictyostelium cultivation, transfection, microscopy and fractionation. Bio-protocol. 2015;5(11):e1485. doi:10.21769/BioProtoc.1485.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4497802"
+        },
+        {
+          "citation": "Dictyostelium Growth (protocol notes on growth media, cell densities and bacterial lawns; PDF hosted by Bauhaus-Universität Weimar).",
+          "link": "https://www.uni-weimar.de/kunst-und-gestaltung/wiki/images/Dictyostelium_Growth.pdf"
+        },
+        {
+          "citation": "Moore J. Dictyostelium lab preparation protocols. Pomona College.",
+          "link": "https://pages.pomona.edu/~jm014747/teaching/dictyprep.html"
+        }
+      ],
+      "word_file": "uploads/dictyostelium-culture-and-development-assay.docx",
+      "pptx_file": "uploads/dictyostelium-culture-and-development-assay.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "C. elegans Paraquat Oxidative Stress Survival Assay",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-12",
+      "duration": "About 3 weeks (6–8 h hands-on)",
+      "summary": "Measure chronic oxidative stress resistance of adult C. elegans on NGM plates with 4 mM paraquat and FUdR, scoring survival daily and comparing strains by Kaplan–Meier curves and the log-rank test.",
+      "keywords": "C. elegans paraquat methyl viologen oxidative stress survival assay FUdR sod-1 isp-1 log-rank Kaplan-Meier",
+      "sources": [
+        {
+          "citation": "Senchuk MM, Dues DJ, Van Raamsdonk JM. Measuring oxidative stress in Caenorhabditis elegans: paraquat and juglone sensitivity assays. Bio-protocol. 2017;7(1):e2086. doi:10.21769/BioProtoc.2086.",
+          "link": "https://bio-protocol.org/e2086"
+        },
+        {
+          "citation": "Dues DJ, Andrews EK, Schaar CE, Bergsma AL, Senchuk MM, Van Raamsdonk JM. Aging causes decreased resistance to multiple stresses and a failure to activate specific stress response pathways. Aging. 2016. doi:10.18632/aging.100939.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4925828"
+        },
+        {
+          "citation": "Ewald CY, Hourihan JM, Blackwell TK. Oxidative stress assays (arsenite and tBHP) in Caenorhabditis elegans. Bio-protocol. 2017;7(13):e2365. doi:10.21769/BioProtoc.2365.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809133"
+        },
+        {
+          "citation": "Yoon DS, Lee M-H, Cha DS. Measurement of intracellular ROS in Caenorhabditis elegans using 2′,7′-dichlorodihydrofluorescein diacetate. Bio-protocol. 2018;8(6):e2774. doi:10.21769/BioProtoc.2774.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5937271"
+        }
+      ],
+      "word_file": "uploads/c-elegans-paraquat-oxidative-stress-survival-assay.docx",
+      "pptx_file": "uploads/c-elegans-paraquat-oxidative-stress-survival-assay.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Drosophila Genomic DNA Extraction and Genotyping",
+      "category": "Molecular Biology",
+      "organism": "Drosophila",
+      "date": "2026-12-12",
+      "duration": "About 4 h (1 h DNA prep, 3 h PCR and gel)",
+      "summary": "Prepare PCR-ready genomic DNA from a single fly by proteinase K squish prep, or non-lethally from wings or legs, then genotype by PCR and agarose gel.",
+      "keywords": "Drosophila melanogaster genomic DNA single fly squish prep proteinase K non-lethal genotyping PCR wings legs",
+      "sources": [
+        {
+          "citation": "Orgogozo V. Quick genomic DNA prep for single flies (Gloor-based protocol page).",
+          "link": "https://www.normalesup.org/~vorgogoz/protocols/genomicDNA-Gloor.html"
+        },
+        {
+          "citation": "Carvalho GB, Ja WW, Benzer S. Non-lethal genotyping of single Drosophila. BioTechniques. 2009;46(4):312–314. doi:10.2144/000113088.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2793178"
+        },
+        {
+          "citation": "Tao R, Zirin J. Genotyping sgRNA flies with pCFD4 and pCFD3 inserts (crude genomic DNA prep). Harvard Medical School Drosophila RNAi Screening Center.",
+          "link": "https://fgr.hms.harvard.edu/file_url/556"
+        },
+        {
+          "citation": "Single-fly DNA prep for PCR. Science Gateway protocol page.",
+          "link": "https://sciencegateway.org/protocols/cellbio/fly/fpcr.htm"
+        },
+        {
+          "citation": "Colton L, Clark JB. Comparison of DNA isolation methods and storage conditions for successful amplification of Drosophila genes using PCR. Drosophila Information Service. 2001;84:180–182.",
+          "link": "https://www.ou.edu/journals/dis/DIS84/Tec8%20Colton/Colton.htm"
+        },
+        {
+          "citation": "Huang AM, Rehm EJ, Rubin GM. Quick preparation of genomic DNA from Drosophila. Cold Spring Harb Protoc. 2009;2009(4):pdb.prot5198. doi:10.1101/pdb.prot5198.",
+          "link": "https://cshprotocols.cshlp.org/content/2009/4/pdb.prot5198.short"
+        }
+      ],
+      "word_file": "uploads/drosophila-genomic-dna-extraction-and-genotyping.docx",
+      "pptx_file": "uploads/drosophila-genomic-dna-extraction-and-genotyping.pptx",
+      "staged_dir": "review/2026-12-12/"
     }
-   ],
-   "word_file": "uploads/sea-urchin-embryo-culture.docx",
-   "pptx_file": "uploads/sea-urchin-embryo-culture.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Multiple Sequence Alignment and Phylogenetics",
-   "category": "Genomics & Sequencing",
-   "organism": "General Lab Methods",
-   "date": "2026-12-12",
-   "duration": "2–4 h",
-   "summary": "Align homologous sequences with MAFFT, optionally trim with trimAl, and infer a maximum-likelihood tree with IQ-TREE using ModelFinder and ultrafast bootstrap support.",
-   "keywords": "multiple sequence alignment phylogenetics MAFFT trimAl IQ-TREE ModelFinder ultrafast bootstrap maximum likelihood tree",
-   "sources": [
-    {
-     "citation": "Katoh K, Standley DM. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Mol Biol Evol. 2013;30(4):772–780. doi:10.1093/molbev/mst010.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603318"
-    },
-    {
-     "citation": "Minh BQ, Schmidt HA, Chernomor O, Schrempf D, Woodhams MD, von Haeseler A, Lanfear R. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. Mol Biol Evol. 2020;37(5):1530–1534. doi:10.1093/molbev/msaa015.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7182206"
-    },
-    {
-     "citation": "Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. ModelFinder: fast model selection for accurate phylogenetic estimates. Nat Methods. 2017;14(6):587–589. doi:10.1038/nmeth.4285.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5453245"
-    },
-    {
-     "citation": "Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. UFBoot2: improving the ultrafast bootstrap approximation. Mol Biol Evol. 2018;35(2):518–522. doi:10.1093/molbev/msx281.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850222"
-    },
-    {
-     "citation": "O'Halloran D. A practical guide to phylogenetics for nonexperts. J Vis Exp. 2014;(84):50975. doi:10.3791/50975.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116784"
-    },
-    {
-     "citation": "Capella-Gutiérrez S, Silla-Martínez JM, Gabaldón T. trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses. Bioinformatics. 2009;25(15):1972–1973. doi:10.1093/bioinformatics/btp348.",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/19505945/"
-    },
-    {
-     "citation": "Xiang CY, Gao F, Jakovlić I, Lei HP, Hu Y, Zhang H, Zou H, Wang GT, Zhang D. Using PhyloSuite for molecular phylogeny and tree-based analyses. iMeta. 2023;2(1):e87. doi:10.1002/imt2.87.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989932"
-    }
-   ],
-   "word_file": "uploads/multiple-sequence-alignment-and-phylogenetics.docx",
-   "pptx_file": "uploads/multiple-sequence-alignment-and-phylogenetics.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Spectrophotometer Calibration and Use",
-   "category": "Biochemistry",
-   "organism": "General Lab Methods",
-   "date": "2026-12-12",
-   "duration": "1–1.5 h (full check)",
-   "summary": "Verify wavelength accuracy, photometric accuracy, linearity, stray light and resolution of a UV-Vis spectrophotometer with holmium, dichromate and cutoff-solution standards, and use it correctly.",
-   "keywords": "spectrophotometer calibration UV-Vis holmium oxide potassium dichromate stray light photometric accuracy wavelength accuracy cuvette",
-   "sources": [
-    {
-     "citation": "Agilent Technologies. Pharmaceutical analysis using UV-Vis: compliance with USP Chapter <857> and European Pharmacopoeia (Ph. Eur. Chapter 2.2.25). Application note 5994-1188EN; 2020.",
-     "link": "https://agilent.com/cs/library/applications/application_pharmacopeia_uv-vis_cary3500-5994-1188en_us_agilent.pdf"
-    },
-    {
-     "citation": "Reule AG. Errors in spectrophotometry and calibration procedures to avoid them. J Res Natl Bur Stand A Phys Chem. 1976;80A(4):625. doi:10.6028/jres.080A.060.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293527"
-    },
-    {
-     "citation": "Bradley C. Validating photometric accuracy and stray light in UV-Vis spectrophotometers. Lab Manager.",
-     "link": "https://www.labmanager.com/validating-photometric-accuracy-and-stray-light-in-uv-vis-spectrophotometers-35081"
-    },
-    {
-     "citation": "Pharmaguideline. Calibration of UV/visible spectrophotometer. Pharmaguideline (technical review by A. Choudhary).",
-     "link": "https://pharmaguideline.com/2010/05/calibration-of-uv-visible.html"
-    }
-   ],
-   "word_file": "uploads/spectrophotometer-calibration-and-use.docx",
-   "pptx_file": "uploads/spectrophotometer-calibration-and-use.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Serum Collection and Storage",
-   "category": "Immunology",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-12",
-   "duration": "About 3 h",
-   "summary": "Clot, spin and aliquot whole blood into cell-free serum and bank it at −80 °C in single-use vials, with timing, hemolysis checks and freeze–thaw precautions.",
-   "keywords": "serum collection storage blood clotting centrifugation aliquot hemolysis freeze-thaw biobank −80 °C",
-   "sources": [
-    {
-     "citation": "Tuck MK, Chan DW, Chia D, et al. Standard operating procedures for serum and plasma collection: Early Detection Research Network consensus statement. J Proteome Res. 2009;8(1):113–117. doi:10.1021/pr800545q.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655764"
-    },
-    {
-     "citation": "UT Health San Antonio Biospecimen Core. Standard operating procedure: serum collection and banking. 2022.",
-     "link": "https://wp.uthscsa.edu/biospecimen-core/wp-content/uploads/sites/196/2022/08/SOP-Serum-Collection_Banking.pdf"
-    },
-    {
-     "citation": "University of Virginia, Ligand Assay and Analysis Core. Sample processing and storage.",
-     "link": "https://med.virginia.edu/clinical/pediatrics/research-in-reproduction/ligand-assay-analysis-core/sample-processing-and-storage"
-    },
-    {
-     "citation": "Lee JE, Kim SY, Shin SY. Effect of repeated freezing and thawing on biomarker stability in plasma and serum samples. Osong Public Health Res Perspect. 2015;6(6):357–362. doi:10.1016/j.phrp.2015.11.005.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4700770"
-    }
-   ],
-   "word_file": "uploads/serum-collection-and-storage.docx",
-   "pptx_file": "uploads/serum-collection-and-storage.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "C. elegans Dauer Formation Assay",
-   "category": "Model Organisms",
-   "organism": "C. elegans",
-   "date": "2026-12-12",
-   "duration": "4–5 days",
-   "summary": "Score pheromone-induced dauer formation in C. elegans on peptone-free ascaroside plates with heat-killed OP50 at 25 °C, and confirm dauers by morphology and 1% SDS resistance.",
-   "keywords": "C. elegans dauer formation ascaroside pheromone ascr#2 SDS resistance daf-2 heat-killed OP50 larval arrest",
-   "sources": [
-    {
-     "citation": "Nika L, Gibson T, Konkus R, Karp X. Fluorescent beads are a versatile tool for staging Caenorhabditis elegans in different life histories. G3 (Bethesda). 2016;6(7):1923–1933. doi:10.1534/g3.116.030163.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4938646"
-    },
-    {
-     "citation": "Lee KE, Cho JH, Song HO. Calumenin, a Ca²⁺ binding protein, is required for dauer formation in Caenorhabditis elegans. Biology (Basel). 2023;12(3):464. doi:10.3390/biology12030464.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044922/"
-    },
-    {
-     "citation": "Androwski RJ, Flatt KM, Schroeder NE. Phenotypic plasticity and remodeling in the stress-induced C. elegans dauer. Wiley Interdiscip Rev Dev Biol. 2017;6(5):e278. doi:10.1002/wdev.278.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5626018"
-    },
-    {
-     "citation": "Wolkow CA, Hall DH. Introduction to the dauer larva, overview. In: WormAtlas. 2015. doi:10.3908/wormatlas.3.10.",
-     "link": "https://wormatlas.org/dauer/introduction/mainframe.htm?mobify=0"
-    }
-   ],
-   "word_file": "uploads/c-elegans-dauer-formation-assay.docx",
-   "pptx_file": "uploads/c-elegans-dauer-formation-assay.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Drosophila Embryo In Situ Hybridization",
-   "category": "Imaging & Microscopy",
-   "organism": "Drosophila",
-   "date": "2026-12-12",
-   "duration": "3 days",
-   "summary": "Fix Drosophila embryos, hybridize a DIG-labeled antisense RNA probe at 56 °C and detect it by tyramide signal amplification to map mRNA expression patterns.",
-   "keywords": "Drosophila embryo in situ hybridization FISH DIG RNA probe tyramide signal amplification formaldehyde heptane proteinase K",
-   "sources": [
-    {
-     "citation": "Legendre F, Cody N, Iampietro C, et al. Whole mount RNA fluorescent in situ hybridization of Drosophila embryos. J Vis Exp. 2013;(71):50057. doi:10.3791/50057.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3596893"
-    },
-    {
-     "citation": "Lécuyer E, Nećakov AS, Cáceres L, Krause HM. High-resolution fluorescent in situ hybridization of Drosophila embryos and tissues. CSH Protoc. 2008;2008(6):pdb.prot5019. doi:10.1101/pdb.prot5019.",
-     "link": "https://cshprotocols.cshlp.org/content/2008/6/pdb.prot5019.short"
-    },
-    {
-     "citation": "Krause Lab, University of Toronto. Single FISH protocol (Drosophila embryos).",
-     "link": "https://krauselab.ccbr.utoronto.ca/file/Insitu_hybridization.html"
-    },
-    {
-     "citation": "Lécuyer E, Parthasarathy N, Krause HM. Fluorescent in situ hybridization protocols in Drosophila embryos and tissues. In: Dahmann C, ed. Drosophila: Methods and Protocols. Methods in Molecular Biology. Totowa, NJ: Humana Press; 2008:289–302 (chapter 18).",
-     "link": "https://fly-fish.ccbr.utoronto.ca/static/pdf/lecuyer-et-al-2008.pdf"
-    }
-   ],
-   "word_file": "uploads/drosophila-embryo-in-situ-hybridization.docx",
-   "pptx_file": "uploads/drosophila-embryo-in-situ-hybridization.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Mouse Perfusion and Brain Fixation",
-   "category": "Model Organisms",
-   "organism": "Mouse",
-   "date": "2026-12-12",
-   "duration": "2–3 h + overnight post-fixation",
-   "summary": "Perfuse anesthetized mice through the left ventricle with cold heparinized saline and 4% PFA, then dissect, post-fix and cryoprotect the brain for histology and immunostaining.",
-   "keywords": "mouse transcardiac perfusion brain fixation paraformaldehyde heparinized saline pentobarbital post-fixation sucrose cryoprotection immunohistochemistry",
-   "sources": [
-    {
-     "citation": "Wu J, Cai Y, Wu X, Ying Y, Tai Y, He M. Transcardiac perfusion of the mouse for brain tissue dissection and fixation. Bio-protocol. 2021;11(5):e3988. doi:10.21769/BioProtoc.3988.",
-     "link": "https://bio-protocol.org/e3988"
-    },
-    {
-     "citation": "NeuroMab Facility, UC Davis. Mouse perfusion protocol for immunohistochemistry (updated 2020).",
-     "link": "https://neuromab.ucdavis.edu/files/NeuroMab%20mouse%20perfusion%20protocol%200320.pdf"
-    },
-    {
-     "citation": "Gage GJ, Kipke DR, Shain W. Whole animal perfusion fixation for rodents. J Vis Exp. 2012;(65):3564. doi:10.3791/3564.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3476408"
-    }
-   ],
-   "word_file": "uploads/mouse-perfusion-and-brain-fixation.docx",
-   "pptx_file": "uploads/mouse-perfusion-and-brain-fixation.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Arabidopsis Seed Germination Assay",
-   "category": "Model Organisms",
-   "organism": "Plant",
-   "date": "2026-12-12",
-   "duration": "5–7 days (about 3 h hands-on)",
-   "summary": "Sterilize, stratify and score Arabidopsis seeds on MS medium with or without ABA, GA3, NaCl or mannitol to compare germination of genotypes by radicle emergence.",
-   "keywords": "Arabidopsis seed germination assay MS medium stratification radicle emergence ABA GA3 NaCl mannitol seed sterilization",
-   "sources": [
-    {
-     "citation": "Zhong C, Xu H, Ye S, Zhang S, Wang X. Arabidopsis seed germination assay with gibberellic acid. Bio-protocol. 2016;6(22):e2005. doi:10.21769/BioProtoc.2005.",
-     "link": "https://bio-protocol.org/e2005"
-    },
-    {
-     "citation": "Bao Y, Song WM, Pan J, et al. Overexpression of the NDR1/HIN1-like gene NHL6 modifies seed germination in response to abscisic acid and abiotic stresses in Arabidopsis. PLoS One. 2016;11(2):e0148572. doi:10.1371/journal.pone.0148572.",
-     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4744021/"
-    },
-    {
-     "citation": "Ikeya S, Aoyanagi T, Ishizuka I, Takeuchi A, Kozaki A. Nitrate promotes germination under inhibition by NaCl or high concentration of glucose. Plants (Basel). 2020;9(6):707. doi:10.3390/plants9060707.",
-     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7355496/"
-    }
-   ],
-   "word_file": "uploads/arabidopsis-seed-germination-assay.docx",
-   "pptx_file": "uploads/arabidopsis-seed-germination-assay.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Yeast Gene Deletion by PCR-Based Homologous Recombination",
-   "category": "Cloning & CRISPR",
-   "organism": "Yeast",
-   "date": "2026-12-12",
-   "duration": "4–5 days (about 6 h hands-on)",
-   "summary": "Amplify a kanMX4, natMX4 or hphMX4 cassette with 45-nt gene flanks, transform S. cerevisiae by LiAc/ssDNA/PEG and verify the deletion by drug selection and colony PCR.",
-   "keywords": "yeast gene deletion PCR homologous recombination kanMX natMX hphMX lithium acetate PEG transformation colony PCR Saccharomyces cerevisiae",
-   "sources": [
-    {
-     "citation": "Goldstein AL, McCusker JH. Three new dominant drug resistance cassettes for gene disruption in Saccharomyces cerevisiae. Yeast. 1999;15(14):1541–1553. doi:10.1002/(SICI)1097-0061(199910)15:14<1541::AID-YEA476>3.0.CO;2-K.",
-     "link": "https://scholars.duke.edu/publication/645231"
-    },
-    {
-     "citation": "New York University School of Medicine, Department of Biochemistry. Gene deletion with drug resistant cassettes (laboratory protocol).",
-     "link": "https://med.nyu.edu/klein/genedeletion.html"
-    },
-    {
-     "citation": "Kawai S, Hashimoto W, Murata K. Transformation of Saccharomyces cerevisiae and other fungi: methods and possible underlying mechanism. Bioeng Bugs. 2010;1(6):395–403. doi:10.4161/bbug.1.6.13257.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056089"
-    },
-    {
-     "citation": "Laboratory protocol: Modified yeast transformation for KO, pCORE integration (PDF hosted by the Auble laboratory, University of Virginia, 2021).",
-     "link": "https://aublelab.faculty.virginia.edu/sites/g/files/jsddwu621/files/2021-01/Yeast_transform_for_integration.pdf"
-    },
-    {
-     "citation": "Janke C, Magiera MM, Rathfelder N, et al. A versatile toolbox for PCR-based tagging of yeast genes: new fluorescent proteins, more markers and promoter substitution cassettes. Yeast. 2004;21(11):947–962. doi:10.1002/yea.1142.",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/15334558/"
-    },
-    {
-     "citation": "Dahlquist K. Colony PCR protocol for genotyping strains from the yeast deletion collection. protocols.io. doi:10.17504/protocols.io.4r3l2r2zxv1y/v1.",
-     "link": "https://www.protocols.io/view/colony-pcr-protocol-for-genotyping-strains-from-th-h22pb8gdp.pdf"
-    }
-   ],
-   "word_file": "uploads/yeast-gene-deletion-by-pcr-based-homologous-recombination.docx",
-   "pptx_file": "uploads/yeast-gene-deletion-by-pcr-based-homologous-recombination.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "E. coli Protein Induction with IPTG",
-   "category": "Protein Analysis",
-   "organism": "E. coli & Bacteria",
-   "date": "2026-12-12",
-   "duration": "2 days (about 4 h hands-on)",
-   "summary": "Grow BL21(DE3) to OD600 0.6, run a small IPTG and temperature matrix with time-course samples, check solubility by SDS-PAGE, then scale up the best condition.",
-   "keywords": "IPTG induction E. coli BL21(DE3) pET T7 recombinant protein expression solubility SDS-PAGE inclusion bodies",
-   "sources": [
-    {
-     "citation": "QIAGEN. Growing expression cultures. In: The QIAexpressionist / Bench Guide, Protein expression and purification.",
-     "link": "https://www.qiagen.com/sb/knowledge-and-support/knowledge-hub/bench-guide/protein/protein-expression-and-purification/growing-expression-cultures"
-    },
-    {
-     "citation": "Wolfson Centre for Applied Structural Biology, Hebrew University of Jerusalem. Calibration of induction conditions in E. coli (laboratory protocol).",
-     "link": "https://wolfson.huji.ac.il/expression/procedures/bacterial/Induction.Condition.Callib.new.htm"
-    },
-    {
-     "citation": "Wang laboratory, San José State University. Protein expression in E. coli using BL21(DE3) (laboratory protocol, PDF).",
-     "link": "https://www.sjsu.edu/wang/docs/Protein%20Expression%20in%20E%20coli.pdf"
-    },
-    {
-     "citation": "Rosano GL, Ceccarelli EA. Recombinant protein expression in Escherichia coli: advances and challenges. Front Microbiol. 2014;5:172. doi:10.3389/fmicb.2014.00172.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4029002/"
-    }
-   ],
-   "word_file": "uploads/e-coli-protein-induction-with-iptg.docx",
-   "pptx_file": "uploads/e-coli-protein-induction-with-iptg.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "Zebrafish Morpholino Knockdown",
-   "category": "Cloning & CRISPR",
-   "organism": "Zebrafish",
-   "date": "2026-12-12",
-   "duration": "4–5 days (about 4 h hands-on)",
-   "summary": "Dissolve and calibrate a morpholino, inject a dose series into one-cell zebrafish embryos, and score phenotypes against control MO, p53 co-injection, a second MO and mRNA rescue.",
-   "keywords": "zebrafish morpholino knockdown microinjection one-cell stage antisense oligonucleotide p53 control rescue dose response",
-   "sources": [
-    {
-     "citation": "Yuan S, Sun Z. Microinjection of mRNA and morpholino antisense oligonucleotides in zebrafish embryos. J Vis Exp. 2009;(27):1113. doi:10.3791/1113.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762915"
-    },
-    {
-     "citation": "Stainier DYR, Raz E, Lawson ND, et al. Guidelines for morpholino use in zebrafish. PLoS Genet. 2017;13(10):e1007000. doi:10.1371/journal.pgen.1007000.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5648102"
-    },
-    {
-     "citation": "Bedell VM, Westcot SE, Ekker SC. Lessons from morpholino-based screening in zebrafish. Brief Funct Genomics. 2011;10(4). doi:10.1093/bfgp/elr021.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3144740"
-    },
-    {
-     "citation": "Gerety SS, Wilkinson DG. Morpholino artifacts provide pitfalls and reveal a novel role for pro-apoptotic genes in hindbrain boundary development. Dev Biol. 2011. doi:10.1016/j.ydbio.2010.11.030.",
-     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3111810"
-    }
-   ],
-   "word_file": "uploads/zebrafish-morpholino-knockdown.docx",
-   "pptx_file": "uploads/zebrafish-morpholino-knockdown.pptx",
-   "staged_dir": "review/2026-12-12/"
-  },
-  {
-   "title": "HEK293T Cell Culture and Transfection",
-   "category": "Cell Culture",
-   "organism": "Mammalian Cells",
-   "date": "2026-12-12",
-   "duration": "4 days (about 3 h hands-on)",
-   "summary": "Thaw, passage and bank HEK293T cells, then transfect them with plasmid DNA by PEI (10 cm dish) or Lipofectamine 2000 (12-well plate) and assess expression after 24–48 h.",
-   "keywords": "HEK293T cell culture passaging transfection polyethylenimine PEI Lipofectamine 2000 plasmid DNA GFP mammalian cells",
-   "sources": [
-    {
-     "citation": "American Type Culture Collection. 293T [HEK-293T] (ATCC CRL-3216): product and culture method.",
-     "link": "https://www.atcc.org/products/CRL-3216"
-    },
-    {
-     "citation": "Li H, Hockemeyer D. Culture and transfection of HEK293T cells. protocols.io. 2022. doi:10.17504/protocols.io.eq2lynkzpvx9/v1.",
-     "link": "https://www.protocols.io/view/culture-and-transfection-of-hek293t-cells-cd3bs8in.html"
-    },
-    {
-     "citation": "Addgene. Transfection protocol: polyethylenimine (PEI) transfection of HEK293T cells.",
-     "link": "https://www.addgene.org/protocols/transfection"
-    },
-    {
-     "citation": "Horizon Discovery. TLA-HEK293T cell line manual (Dharmacon).",
-     "link": "https://horizondiscovery.com/-/media/Files/Horizon/resources/Technical-Manuals/tla-hek293t-cell-line-manual.pdf"
-    },
-    {
-     "citation": "Cortez laboratory, Vanderbilt University. PEI transfection (laboratory protocol).",
-     "link": "https://lab.vanderbilt.edu/cortez-lab/pei-transfection"
-    }
-   ],
-   "word_file": "uploads/hek293t-cell-culture-and-transfection.docx",
-   "pptx_file": "uploads/hek293t-cell-culture-and-transfection.pptx",
-   "staged_dir": "review/2026-12-12/"
-  }
- ]
+  ]
 }
