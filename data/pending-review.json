@@ -783,6 +783,88 @@
       "word_file": "uploads/drosophila-wing-disc-dissection-and-immunostaining.docx",
       "pptx_file": "uploads/drosophila-wing-disc-dissection-and-immunostaining.pptx",
       "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Mouse Intraperitoneal Injection",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-12",
+      "duration": "About 15 min per animal",
+      "summary": "Restrain an adult mouse by scruffing, inject a warmed sterile solution (10 mL/kg or less) into the lower right abdominal quadrant with a 25–27 G needle at 30–45°, confirm placement by aspiration, and monitor afterward.",
+      "keywords": "mouse intraperitoneal injection IP scruff needle gauge lower right quadrant aspiration volume 10 mL/kg dosing",
+      "sources": [
+        {
+          "citation": "Queen's University Animals in Science. SOP 7.9.2: Intraperitoneal Injection in Mice (University Animal Care Committee).",
+          "link": "https://www.queensu.ca/animals-in-science/policies-procedures/sop/mice/7-9-2"
+        },
+        {
+          "citation": "University of British Columbia Animal Care Committee. TECH 10a: Intraperitoneal (IP) Injections in the Mouse (version of November 2020).",
+          "link": "https://animalcare.ubc.ca/sites/default/files/documents/ACC-2020-Tech10a%20IP%20Injections%20in%20the%20Mouse%20November%202020%20Final.pdf"
+        },
+        {
+          "citation": "University of Arizona University Animal Care. Mouse Intraperitoneal Injection (guideline PDF).",
+          "link": "https://uac.arizona.edu/sites/default/files/2024-08/UAC-Mouse-Intraperitoneal-Injection_0.pdf"
+        }
+      ],
+      "word_file": "uploads/mouse-intraperitoneal-injection.docx",
+      "pptx_file": "uploads/mouse-intraperitoneal-injection.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Plant RNA Extraction",
+      "category": "Molecular Biology",
+      "organism": "Plant",
+      "date": "2026-12-12",
+      "duration": "About 3 h",
+      "summary": "Extract total RNA from frozen Arabidopsis or other plant tissue with SDS/β-mercaptoethanol buffer and acidic phenol:chloroform, precipitate with isopropanol, and optionally clean up with LiCl and DNase.",
+      "keywords": "plant RNA extraction Arabidopsis phenol chloroform isopropanol LiCl DNase A260/A230 polysaccharide",
+      "sources": [
+        {
+          "citation": "Box MS, Coustham V, Dean C, Mylne JS. Protocol: a simple phenol-based method for 96-well extraction of high quality RNA from Arabidopsis. Plant Methods. 2011;7:7. doi:10.1186/1746-4811-7-7.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3069952/"
+        },
+        {
+          "citation": "Yockteng R, Almeida AMR, Yee S, Andre T, Hill C, Specht CD. A method for extracting high-quality RNA from diverse plants for next-generation sequencing and gene expression analyses. Appl Plant Sci. 2013;1(12):1300070. doi:10.3732/apps.1300070.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103122"
+        },
+        {
+          "citation": "Salvo-Chirnside E, Kane S, Kerr LE. Protocol: high throughput silica-based purification of RNA from Arabidopsis seedlings in a 96-well format. Plant Methods. 2011;7:40. doi:10.1186/1746-4811-7-40.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3305896"
+        },
+        {
+          "citation": "University of Vermont, Delaney lab. Arabidopsis total RNA prep, medium scale (adapted from Lagrimini et al., 1987; LiCl precipitation steps).",
+          "link": "https://uvm.edu/~tpdelane/lab/protocols/rnap_midi.html"
+        }
+      ],
+      "word_file": "uploads/plant-rna-extraction.docx",
+      "pptx_file": "uploads/plant-rna-extraction.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Yeast CRISPR Genome Editing",
+      "category": "Cloning & CRISPR",
+      "organism": "Yeast",
+      "date": "2026-12-12",
+      "duration": "About 2 weeks",
+      "summary": "Clone a 20-nt guide into a Cas9 plasmid, co-transform S. cerevisiae with a repair template by the LiAc/PEG method, select, verify by colony PCR and sequencing, and cure the plasmid.",
+      "keywords": "yeast Saccharomyces cerevisiae CRISPR Cas9 gRNA repair template LiAc PEG colony PCR 5-FOA genome editing",
+      "sources": [
+        {
+          "citation": "Laughery MF, Wyrick JJ. Simple CRISPR-Cas9 genome editing in S. cerevisiae. Curr Protoc Mol Biol. 2019;129(1):e110. doi:10.1002/cpmb.110.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6986324"
+        },
+        {
+          "citation": "Aguilar RR, Shen Z-J, Tyler JK. A simple, improved method for scarless genome editing of budding yeast using CRISPR-Cas9. Methods Protoc. 2022;5(5):79. doi:10.3390/mps5050079.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9607540/"
+        },
+        {
+          "citation": "Akhmetov A, Laurent JM, Gollihar J, Gardner EC, Garge RK, Ellington AD, Kachroo AH, Marcotte EM. Single-step precision genome editing in yeast using CRISPR-Cas9. Bio-protocol. 2018;8(6):e2765. doi:10.21769/BioProtoc.2765.",
+          "link": "https://bio-protocol.org/e2765"
+        }
+      ],
+      "word_file": "uploads/yeast-crispr-genome-editing.docx",
+      "pptx_file": "uploads/yeast-crispr-genome-editing.pptx",
+      "staged_dir": "review/2026-12-12/"
     }
   ]
 }

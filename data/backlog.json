@@ -3125,19 +3125,19 @@
       "title": "Mouse Intraperitoneal Injection",
       "category": "Model Organisms",
       "organism": "Mouse",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Plant RNA Extraction",
       "category": "Molecular Biology",
       "organism": "Plant",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Yeast CRISPR Genome Editing",
       "category": "Cloning & CRISPR",
       "organism": "Yeast",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "E. coli Chromosomal Gene Deletion",
