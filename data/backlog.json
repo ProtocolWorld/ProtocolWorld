@@ -3071,19 +3071,19 @@
       "title": "Mouse Blood Collection and Serum Isolation",
       "category": "Model Organisms",
       "organism": "Mouse",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Arabidopsis Root Growth Assay",
       "category": "Model Organisms",
       "organism": "Plant",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Yeast C-Terminal Gene Tagging",
       "category": "Cloning & CRISPR",
       "organism": "Yeast",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "E. coli Cell-Free Extract Preparation",

@@ -481,6 +481,108 @@
       "word_file": "uploads/drosophila-genomic-dna-extraction-and-genotyping.docx",
       "pptx_file": "uploads/drosophila-genomic-dna-extraction-and-genotyping.pptx",
       "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Mouse Blood Collection and Serum Isolation",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-12",
+      "duration": "About 1.5 h (15 min per mouse bleed, 1 h clotting and spin)",
+      "summary": "Collect a small survival blood sample from an adult mouse by submandibular (facial vein) puncture within approved volume limits, then clot, spin and aliquot low-hemolysis serum for immunoassays and metabolite assays.",
+      "keywords": "mouse blood collection submandibular facial vein serum isolation clotting centrifugation hemolysis aliquot −80 °C",
+      "sources": [
+        {
+          "citation": "National Institutes of Health, Office of Animal Care and Use. Guidelines for Survival Blood Collection in Mice and Rats (B2).",
+          "link": "https://oacu.oir.nih.gov/sites/default/files/uploads/arac-guidelines/b2_blood_collection_in_mice_and_rats.pdf"
+        },
+        {
+          "citation": "UCSF Institutional Animal Care and Use Program. Submandibular Blood Collection in Mice.",
+          "link": "https://iacuc.ucsf.edu/node/1016"
+        },
+        {
+          "citation": "Queen's University Animal Care Committee. SOP 7.10: Submandibular Blood Collection in Mice (2026).",
+          "link": "https://www.queensu.ca/animals-in-science/sites/aiswww/files/2026-07/UACC-SOP-7-10-SubmandibularBloodCollectionInMice-2026-06-24_0.pdf"
+        },
+        {
+          "citation": "Fernández I, Peña A, Del Teso N, Pérez V, Rodríguez-Cuesta J. Clinical biochemistry parameters in C57BL/6J mice after blood collection from the submandibular vein and retroorbital plexus. J Am Assoc Lab Anim Sci. 2010;49(2):202–206.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2846009"
+        },
+        {
+          "citation": "Even A, Mukherjee S, Trudeau L-É. Blood collection and serum preparation in mice. protocols.io. doi:10.17504/protocols.io.kqdg3mnkql25.",
+          "link": "https://dx.doi.org/10.17504/protocols.io.kqdg3mnkql25/v1"
+        },
+        {
+          "citation": "Bridges Lab, University of Michigan. Collecting and Storing Mouse Serum.",
+          "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/Collecting_and_Storing_Mouse_Serum"
+        }
+      ],
+      "word_file": "uploads/mouse-blood-collection-and-serum-isolation.docx",
+      "pptx_file": "uploads/mouse-blood-collection-and-serum-isolation.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Arabidopsis Root Growth Assay",
+      "category": "Model Organisms",
+      "organism": "Plant",
+      "date": "2026-12-12",
+      "duration": "About 12–14 days (2 h setup, 2 days stratification, 8–10 days growth, 2 h imaging)",
+      "summary": "Measure primary root growth of Arabidopsis thaliana seedlings on vertical agar plates, with or without transfer to a treatment, and quantify it by ImageJ tracing.",
+      "keywords": "Arabidopsis thaliana root growth vertical plates stratification half-strength MS agar ImageJ primary root length salt stress",
+      "sources": [
+        {
+          "citation": "Corrales AR, Carrillo L, Nebauer SG, et al. Salinity assay in Arabidopsis. Bio-protocol. 2014;4(16):e1216. doi:10.21769/BioProtoc.1216.",
+          "link": "https://bio-protocol.org/e1216"
+        },
+        {
+          "citation": "Takahashi N, Umeda M. Measurement of root growth and cell death area in the root tip using Arabidopsis seedlings that grow under DNA stress. Bio-protocol Preprint. 2020;prep566.",
+          "link": "https://bio-protocol.org/prep566"
+        },
+        {
+          "citation": "Takahashi N, Ogita N, Takahashi T, et al. A regulatory module controlling stress-induced cell cycle arrest in Arabidopsis. eLife. 2019;8:e43944. doi:10.7554/eLife.43944.",
+          "link": "https://doi.org/10.7554/eLife.43944"
+        },
+        {
+          "citation": "Betegón-Putze I, González A, Sevillano X, Blasco-Escámez D, Caño-Delgado AI. MyROOT: a method and software for the semiautomatic measurement of primary root length in Arabidopsis seedlings. Plant J. 2019;98(6):1145–1156. doi:10.1111/tpj.14297.",
+          "link": "https://doi.org/10.1111/tpj.14297"
+        }
+      ],
+      "word_file": "uploads/arabidopsis-root-growth-assay.docx",
+      "pptx_file": "uploads/arabidopsis-root-growth-assay.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Yeast C-Terminal Gene Tagging",
+      "category": "Cloning & CRISPR",
+      "organism": "Yeast",
+      "date": "2026-12-12",
+      "duration": "About 5–6 days (1 day PCR, 1 day culture, 3–4 days selection and verification)",
+      "summary": "Fuse a fluorescent protein or epitope tag to the C-terminus of a Saccharomyces cerevisiae protein at its native locus using a PCR cassette, LiAc/PEG transformation and marker selection.",
+      "keywords": "Saccharomyces cerevisiae C-terminal tagging PCR-based pFA6a GFP kanMX6 homologous recombination LiAc PEG transformation colony PCR",
+      "sources": [
+        {
+          "citation": "Longtine MS, McKenzie A 3rd, Demarini DJ, et al. Additional modules for versatile and economical PCR-based gene deletion and modification in Saccharomyces cerevisiae. Yeast. 1998;14(10):953–961.",
+          "link": "https://www.yeastgenome.org/reference/9717241"
+        },
+        {
+          "citation": "Janke C, Magiera MM, Rathfelder N, et al. A versatile toolbox for PCR-based tagging of yeast genes: new fluorescent proteins, more markers and promoter substitution cassettes. Yeast. 2004;21(11):947–962. doi:10.1002/yea.1142.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/15334558/"
+        },
+        {
+          "citation": "Funakoshi M, Hochstrasser M. Small epitope-linker modules for PCR-based C-terminal tagging in Saccharomyces cerevisiae. Yeast. 2009;26(3):185–192. doi:10.1002/yea.1658.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2673350"
+        },
+        {
+          "citation": "Gietz RD, Schiestl RH. High-efficiency yeast transformation using the LiAc/SS carrier DNA/PEG method. Nat Protoc. 2007;2(1):31–34. doi:10.1038/nprot.2007.13.",
+          "link": "https://www.nature.com/articles/nprot.2007.13"
+        },
+        {
+          "citation": "Koshland Laboratory, UC Berkeley. Yeast transformation, LiAc/ss-DNA/PEG protocol.",
+          "link": "https://mcb.berkeley.edu/labs/koshland/Protocols/YEAST/LiAc.html"
+        }
+      ],
+      "word_file": "uploads/yeast-c-terminal-gene-tagging.docx",
+      "pptx_file": "uploads/yeast-c-terminal-gene-tagging.pptx",
+      "staged_dir": "review/2026-12-12/"
     }
   ]
 }
