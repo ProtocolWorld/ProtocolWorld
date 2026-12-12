@@ -3107,19 +3107,19 @@
       "title": "Tetrahymena Culture and Conjugation",
       "category": "Model Organisms",
       "organism": "Other Organisms",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "C. elegans Whole-Animal Fluorescence Quantification",
       "category": "Imaging & Microscopy",
       "organism": "C. elegans",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Drosophila Wing Disc Dissection and Immunostaining",
       "category": "Imaging & Microscopy",
       "organism": "Drosophila",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Mouse Intraperitoneal Injection",
