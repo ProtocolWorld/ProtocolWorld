@@ -1,3 +1,110 @@
 {
- "pending": []
+ "pending": [
+  {
+   "title": "Sea Urchin Embryo Culture",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-12",
+   "duration": "3 h + 2–3 days culture",
+   "summary": "Collect gametes from Strongylocentrotus purpuratus or Lytechinus pictus by KCl injection, dejelly and fertilize eggs with dilute sperm, and culture embryos at 12–20 °C to pluteus larvae.",
+   "keywords": "sea urchin embryo culture spawning KCl fertilization dejellying Strongylocentrotus purpuratus Lytechinus pictus pluteus FSW",
+   "sources": [
+    {
+     "citation": "Nesbit KT, Fleming T, Batzel G, Pouv A, Rosenblatt HD, Pace DA, Hamdoun A, Lyons DC. The painted sea urchin, Lytechinus pictus, as a genetically-enabled developmental model. Methods Cell Biol. 2019;150:105–123.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6487866"
+    },
+    {
+     "citation": "Stepicheva NA, Song JL. High throughput microinjections of sea urchin zygotes. J Vis Exp. 2014;(83):50841. doi:10.3791/50841.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4089436"
+    },
+    {
+     "citation": "Epel D, Vacquier VD, Peeler M, Miller P, Patton C. Sea urchin gametes in the teaching laboratory: good experiments and good experiences. Methods Cell Biol. 2004;74:797–823.",
+     "link": "https://depts.washington.edu/i2sea/docs/Epel_etal_2004_urchins_in_classroom.pdf"
+    },
+    {
+     "citation": "Moreno B, DiCorato A, Park A, Mobilia K, Knapp R, Bleher R, Wilke C, Alvares K, Joester D. Culture of and experiments with sea urchin embryo primary mesenchyme cells. Methods Cell Biol. 2019;150:293–330.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8273911"
+    },
+    {
+     "citation": "Sea Urchin Embryology (SUE) teaching site, “Gametes” page. depts.washington.edu/embryology (accessed 2026).",
+     "link": "https://depts.washington.edu/embryology/index.php?id=gametes"
+    }
+   ],
+   "word_file": "uploads/sea-urchin-embryo-culture.docx",
+   "pptx_file": "uploads/sea-urchin-embryo-culture.pptx",
+   "staged_dir": "review/2026-12-12/"
+  },
+  {
+   "title": "Multiple Sequence Alignment and Phylogenetics",
+   "category": "Genomics & Sequencing",
+   "organism": "General Lab Methods",
+   "date": "2026-12-12",
+   "duration": "2–4 h",
+   "summary": "Align homologous sequences with MAFFT, optionally trim with trimAl, and infer a maximum-likelihood tree with IQ-TREE using ModelFinder and ultrafast bootstrap support.",
+   "keywords": "multiple sequence alignment phylogenetics MAFFT trimAl IQ-TREE ModelFinder ultrafast bootstrap maximum likelihood tree",
+   "sources": [
+    {
+     "citation": "Katoh K, Standley DM. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Mol Biol Evol. 2013;30(4):772–780. doi:10.1093/molbev/mst010.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603318"
+    },
+    {
+     "citation": "Minh BQ, Schmidt HA, Chernomor O, Schrempf D, Woodhams MD, von Haeseler A, Lanfear R. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. Mol Biol Evol. 2020;37(5):1530–1534. doi:10.1093/molbev/msaa015.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7182206"
+    },
+    {
+     "citation": "Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. ModelFinder: fast model selection for accurate phylogenetic estimates. Nat Methods. 2017;14(6):587–589. doi:10.1038/nmeth.4285.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5453245"
+    },
+    {
+     "citation": "Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. UFBoot2: improving the ultrafast bootstrap approximation. Mol Biol Evol. 2018;35(2):518–522. doi:10.1093/molbev/msx281.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850222"
+    },
+    {
+     "citation": "O'Halloran D. A practical guide to phylogenetics for nonexperts. J Vis Exp. 2014;(84):50975. doi:10.3791/50975.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116784"
+    },
+    {
+     "citation": "Capella-Gutiérrez S, Silla-Martínez JM, Gabaldón T. trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses. Bioinformatics. 2009;25(15):1972–1973. doi:10.1093/bioinformatics/btp348.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/19505945/"
+    },
+    {
+     "citation": "Xiang CY, Gao F, Jakovlić I, Lei HP, Hu Y, Zhang H, Zou H, Wang GT, Zhang D. Using PhyloSuite for molecular phylogeny and tree-based analyses. iMeta. 2023;2(1):e87. doi:10.1002/imt2.87.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989932"
+    }
+   ],
+   "word_file": "uploads/multiple-sequence-alignment-and-phylogenetics.docx",
+   "pptx_file": "uploads/multiple-sequence-alignment-and-phylogenetics.pptx",
+   "staged_dir": "review/2026-12-12/"
+  },
+  {
+   "title": "Spectrophotometer Calibration and Use",
+   "category": "Biochemistry",
+   "organism": "General Lab Methods",
+   "date": "2026-12-12",
+   "duration": "1–1.5 h (full check)",
+   "summary": "Verify wavelength accuracy, photometric accuracy, linearity, stray light and resolution of a UV-Vis spectrophotometer with holmium, dichromate and cutoff-solution standards, and use it correctly.",
+   "keywords": "spectrophotometer calibration UV-Vis holmium oxide potassium dichromate stray light photometric accuracy wavelength accuracy cuvette",
+   "sources": [
+    {
+     "citation": "Agilent Technologies. Pharmaceutical analysis using UV-Vis: compliance with USP Chapter <857> and European Pharmacopoeia (Ph. Eur. Chapter 2.2.25). Application note 5994-1188EN; 2020.",
+     "link": "https://agilent.com/cs/library/applications/application_pharmacopeia_uv-vis_cary3500-5994-1188en_us_agilent.pdf"
+    },
+    {
+     "citation": "Reule AG. Errors in spectrophotometry and calibration procedures to avoid them. J Res Natl Bur Stand A Phys Chem. 1976;80A(4):625. doi:10.6028/jres.080A.060.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293527"
+    },
+    {
+     "citation": "Bradley C. Validating photometric accuracy and stray light in UV-Vis spectrophotometers. Lab Manager.",
+     "link": "https://www.labmanager.com/validating-photometric-accuracy-and-stray-light-in-uv-vis-spectrophotometers-35081"
+    },
+    {
+     "citation": "Pharmaguideline. Calibration of UV/visible spectrophotometer. Pharmaguideline (technical review by A. Choudhary).",
+     "link": "https://pharmaguideline.com/2010/05/calibration-of-uv-visible.html"
+    }
+   ],
+   "word_file": "uploads/spectrophotometer-calibration-and-use.docx",
+   "pptx_file": "uploads/spectrophotometer-calibration-and-use.pptx",
+   "staged_dir": "review/2026-12-12/"
+  }
+ ]
 }

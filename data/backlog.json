@@ -2980,19 +2980,19 @@
   {
    "title": "Sea Urchin Embryo Culture",
    "category": "Model Organisms",
-   "status": "pending",
+   "status": "staged",
    "organism": "Other Organisms"
   },
   {
    "title": "Multiple Sequence Alignment and Phylogenetics",
    "category": "Genomics & Sequencing",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
    "title": "Spectrophotometer Calibration and Use",
    "category": "Biochemistry",
-   "status": "pending",
+   "status": "staged",
    "organism": "General Lab Methods"
   },
   {
