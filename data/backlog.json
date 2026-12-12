@@ -2890,91 +2890,91 @@
   {
    "title": "Seamless Cloning Primer Design Workflow",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Membrane Protein Extraction",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Proximity Ligation Assay (PLA)",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cell Culture Contamination Troubleshooting",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Biochemical Identification Tests",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Planarian Maintenance and Regeneration Assays",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Other Organisms"
   },
   {
    "title": "Sequence Alignment with BLAST",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Radiolabeling Safety and Handling",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "LPS Stimulation of Macrophages",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "ChIP-qPCR",
    "category": "Molecular Biology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Colony Lift Hybridization Screening",
    "category": "Cloning & CRISPR",
-   "status": "staged",
+   "status": "done",
    "organism": "E. coli & Bacteria"
   },
   {
    "title": "Protein Ubiquitination Assay",
    "category": "Protein Analysis",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Photoconversion and Optical Highlighting",
    "category": "Imaging & Microscopy",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Cryopreservation of Primary Cells",
    "category": "Cell Culture",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "Spore Germination Assay",
    "category": "Microbiology",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
