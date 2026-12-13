@@ -3269,19 +3269,19 @@
    "title": "Xenopus Embryo Microinjection",
    "category": "Cloning & CRISPR",
    "organism": "Other Organisms",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "C. elegans EMS Mutagenesis",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Drosophila GAL4/UAS Crosses",
    "category": "Cloning & CRISPR",
    "organism": "Drosophila",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Mouse Open Field Behavioral Test",

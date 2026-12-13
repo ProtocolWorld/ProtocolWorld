@@ -1491,6 +1491,116 @@
    "word_file": "uploads/jurkat-cell-culture.docx",
    "pptx_file": "uploads/jurkat-cell-culture.pptx",
    "staged_dir": "review/2026-12-13/"
+  },
+  {
+   "title": "Xenopus Embryo Microinjection",
+   "category": "Cloning & CRISPR",
+   "organism": "Other Organisms",
+   "date": "2026-12-13",
+   "duration": "About 6 h plus frog priming 4–7 days earlier",
+   "summary": "Inject mRNA, morpholino or tracer (5 nL per blastomere) into HCG-fertilized, dejellied Xenopus laevis embryos in Ficoll medium using a calibrated needle, then culture in 0.1× MMR.",
+   "keywords": "Xenopus laevis embryo microinjection mRNA morpholino Ficoll MMR HCG dejelly blastomere nanoliter",
+   "sources": [
+    {
+     "citation": "Woolner S, Miller AL, Bement WM. Imaging the cytoskeleton in live Xenopus laevis embryos. In: Gavin R, ed. Cytoskeleton Methods and Protocols. Methods in Molecular Biology, vol. 586. Humana Press; 2009.",
+     "link": "https://rd.springer.com/protocol/10.1007/978-1-60761-376-3_2"
+    },
+    {
+     "citation": "Wlizla M, McNamara S, Horb ME. Generation and care of Xenopus laevis and Xenopus tropicalis embryos. Methods Mol Biol. 2018;1865:19–32.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6396978"
+    },
+    {
+     "citation": "Shaidani NI, McNamara S, Wlizla M, Horb ME. Obtaining Xenopus laevis embryos. Cold Spring Harb Protoc. 2021;2021(3):pdb.prot106211.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7925375"
+    },
+    {
+     "citation": "Xenbase (XenWiki). Microinjection: Ficoll solutions (revision of 16 December 2011).",
+     "link": "https://xenbase-wiki.ucalgary.ca/xenwiki/index.php/Microinjection"
+    },
+    {
+     "citation": "Levin Laboratory, Tufts University. Xenopus microinjection notes (needles, pressure, culture; unattributed laboratory handout).",
+     "link": "https://mail.drmichaellevin.org/resources/documents/XenopusMicroinjection.pdf"
+    },
+    {
+     "citation": "Xenbase (XenWiki). In vitro fertilization of Xenopus laevis (Conlon lab).",
+     "link": "https://xenbase-wiki.ucalgary.ca/xenwiki/index.php/In_vitro_fertilization_of_Xenopus_laevis_(Conlon_lab)"
+    }
+   ],
+   "word_file": "uploads/xenopus-embryo-microinjection.docx",
+   "pptx_file": "uploads/xenopus-embryo-microinjection.pptx",
+   "staged_dir": "review/2026-12-13/"
+  },
+  {
+   "title": "C. elegans EMS Mutagenesis",
+   "category": "Model Organisms",
+   "organism": "C. elegans",
+   "date": "2026-12-13",
+   "duration": "About 6 h on day 1, then about 9 days to F2 screening",
+   "summary": "Mutagenize L4 C. elegans with 50 mM EMS for 4 h at 20 °C, wash, inactivate waste, and recover F1/F2 progeny for forward genetic screens.",
+   "keywords": "C. elegans EMS ethyl methanesulfonate mutagenesis forward genetics F2 screen L4 M9",
+   "sources": [
+    {
+     "citation": "Kutscher LM, Shaham S. Forward and reverse mutagenesis in C. elegans. WormBook. 2014. doi:10.1895/wormbook.1.167.1.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4078664"
+    },
+    {
+     "citation": "Herman Laboratory, University of Nebraska–Lincoln. EMS Mutagenesis (laboratory protocol).",
+     "link": "https://hermanlab.unl.edu/ems-mutagenesis/"
+    },
+    {
+     "citation": "Washington University in St. Louis, Tslab protocols. Mutagenesis with EMS (prepared by J. Kerins from an unknown original).",
+     "link": "https://sites.wustl.edu/tslab/protocols/mutagenesis-stuff/mutagenesis-with-ems"
+    },
+    {
+     "citation": "theolb.readthedocs.io. EMS Mutagenesis (online laboratory documentation; authors not named).",
+     "link": "https://theolb.readthedocs.io/en/latest/misc/ems-mutagenesis.html"
+    },
+    {
+     "citation": "Stiernagle T. Maintenance of C. elegans. WormBook. 2006. doi:10.1895/wormbook.1.101.1.",
+     "link": "https://www.doi.org/10.1895/wormbook.1.101.1"
+    }
+   ],
+   "word_file": "uploads/c-elegans-ems-mutagenesis.docx",
+   "pptx_file": "uploads/c-elegans-ems-mutagenesis.pptx",
+   "staged_dir": "review/2026-12-13/"
+  },
+  {
+   "title": "Drosophila GAL4/UAS Crosses",
+   "category": "Cloning & CRISPR",
+   "organism": "Drosophila",
+   "date": "2026-12-13",
+   "duration": "About 1 h to set up; 10–14 days to adult progeny",
+   "summary": "Collect virgins, set up GAL4 × UAS crosses with driver-only and UAS-only controls at 18, 25 or 29 °C, and use GAL80ts for timed expression.",
+   "keywords": "Drosophila GAL4 UAS cross virgin driver responder GAL80ts TARGET temperature",
+   "sources": [
+    {
+     "citation": "Brand AH, Perrimon N. Targeted gene expression as a means of altering cell fates and generating dominant phenotypes. Development. 1993;118(2):401–415.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/8223268/"
+    },
+    {
+     "citation": "Duffy JB. GAL4 system in Drosophila: a fly geneticist's Swiss army knife. Genesis. 2002;34(1–2):1–15.",
+     "link": "https://doi.org/10.1002/gene.10150"
+    },
+    {
+     "citation": "McGuire SE, Mao Z, Davis RL. Spatiotemporal gene expression targeting with the TARGET and gene-switch systems in Drosophila. Sci STKE. 2004;2004(220):pl6.",
+     "link": "https://flybase.org/reports/FBrf0175131.html"
+    },
+    {
+     "citation": "Markstein M. Drosophila Workers Unite! A laboratory manual for working with Drosophila. 2018 (CC BY-NC 4.0).",
+     "link": "http://marksteinlab.org/wp-content/uploads/2018/12/MicheleMarkstein-DrosophilaWorkersUnite-PREPRINT.pdf"
+    },
+    {
+     "citation": "del Valle Rodríguez A, Didiano D, Desplan C. Power tools for gene expression and clonal analysis in Drosophila. Nat Methods. 2011;9(1):47–55.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574576"
+    },
+    {
+     "citation": "Weaver LN, Ma T, Drummond-Barbosa D. Analysis of Gal4 expression patterns in adult Drosophila females. G3 (Bethesda). 2020;10(11):4147–4158.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7642949"
+    }
+   ],
+   "word_file": "uploads/drosophila-gal4-uas-crosses.docx",
+   "pptx_file": "uploads/drosophila-gal4-uas-crosses.pptx",
+   "staged_dir": "review/2026-12-13/"
   }
  ]
 }
