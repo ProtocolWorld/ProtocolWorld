@@ -3143,19 +3143,19 @@
       "title": "E. coli Chromosomal Gene Deletion",
       "category": "Cloning & CRISPR",
       "organism": "E. coli & Bacteria",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Zebrafish Genotyping by Fin Clip",
       "category": "Molecular Biology",
       "organism": "Zebrafish",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "CHO Cell Culture",
       "category": "Cell Culture",
       "organism": "Mammalian Cells",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Chlamydomonas Culture and Transformation",

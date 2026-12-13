@@ -865,6 +865,88 @@
       "word_file": "uploads/yeast-crispr-genome-editing.docx",
       "pptx_file": "uploads/yeast-crispr-genome-editing.pptx",
       "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "E. coli Chromosomal Gene Deletion",
+      "category": "Cloning & CRISPR",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-12",
+      "duration": "About 5–6 days",
+      "summary": "Design 36–50 nt homology primers, amplify an FRT-flanked kanamycin cassette, electroporate it into arabinose-induced pKD46 cells, select, verify by colony PCR, then remove the marker with pCP20.",
+      "keywords": "E. coli K-12 lambda Red recombineering gene deletion knockout pKD46 pKD4 pKD13 pCP20 FLP kanamycin electroporation colony PCR Keio",
+      "sources": [
+        {
+          "citation": "Datsenko KA, Wanner BL. One-step inactivation of chromosomal genes in Escherichia coli K-12 using PCR products. Proc Natl Acad Sci U S A. 2000;97(12):6640–6645. doi:10.1073/pnas.120163297.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC18686/"
+        },
+        {
+          "citation": "Baba T, Ara T, Hasegawa M, et al. Construction of Escherichia coli K-12 in-frame, single-gene knockout mutants: the Keio collection. Mol Syst Biol. 2006;2:2006.0008. doi:10.1038/msb4100050.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1681482"
+        },
+        {
+          "citation": "Figueroa-Bossi N, Balbontín R, Bossi L. Recombineering 101: making an in-frame deletion mutant. Cold Spring Harb Protoc. 2023;2023(9):pdb.prot107856. doi:10.1101/pdb.prot107856.",
+          "link": "https://cshprotocols.cshlp.org/content/2023/9/pdb.prot107856.full"
+        },
+        {
+          "citation": "Derous V, Deboeck F, Hernalsteens JP, De Greve H. Reproducible gene targeting in recalcitrant Escherichia coli isolates. BMC Res Notes. 2011;4:213. doi:10.1186/1756-0500-4-213.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3146853"
+        }
+      ],
+      "word_file": "uploads/e-coli-chromosomal-gene-deletion.docx",
+      "pptx_file": "uploads/e-coli-chromosomal-gene-deletion.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "Zebrafish Genotyping by Fin Clip",
+      "category": "Molecular Biology",
+      "organism": "Zebrafish",
+      "date": "2026-12-12",
+      "duration": "3–4 h per 96 samples",
+      "summary": "Clip the caudal fin of an adult or 3 dpf larva, lyse in NaOH (or proteinase K buffer), neutralize with Tris, and genotype by PCR with gel, heteroduplex PAGE or HRM while the fish recover.",
+      "keywords": "zebrafish genotyping fin clip larva adult NaOH lysis tricaine PCR HRM heteroduplex PAGE mutant",
+      "sources": [
+        {
+          "citation": "Kosuta C, Daniel K, Johnstone DL, et al. High-throughput DNA extraction and genotyping of 3 dpf zebrafish larvae by fin clipping. J Vis Exp. 2018;(136):58024. doi:10.3791/58024.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6102016"
+        },
+        {
+          "citation": "Xing L, Quist TS, Stevenson TJ, Dahlem TJ, Bonkowsky JL. Rapid and efficient zebrafish genotyping using PCR with high-resolution melt analysis. J Vis Exp. 2014;(84):51138. doi:10.3791/51138.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116811"
+        },
+        {
+          "citation": "Samarut É, Lissouba A, Drapeau P. A simplified method for identifying early CRISPR-induced indels in zebrafish embryos using high resolution melting analysis. BMC Genomics. 2016;17:547. doi:10.1186/s12864-016-2881-1.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4973544"
+        }
+      ],
+      "word_file": "uploads/zebrafish-genotyping-by-fin-clip.docx",
+      "pptx_file": "uploads/zebrafish-genotyping-by-fin-clip.pptx",
+      "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "CHO Cell Culture",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-12",
+      "duration": "1 h thaw; 45 min passage",
+      "summary": "Thaw, feed, passage (trypsin-EDTA, 1:4 to 1:10 at 70–80% confluence) and cryopreserve adherent CHO-K1 cells in F-12K or Ham's F-12 with 10% FBS at 37 °C, 5% CO2.",
+      "keywords": "CHO-K1 Chinese hamster ovary cell culture thaw passage trypsin F-12K Ham F12 FBS DMSO cryopreservation",
+      "sources": [
+        {
+          "citation": "American Type Culture Collection. CHO-K1 (ATCC CCL-61): product page and culture method. ATCC.",
+          "link": "https://www.atcc.org/products/ccl-61"
+        },
+        {
+          "citation": "European Collection of Authenticated Cell Cultures (via MilliporeSigma). CHO-K1 (ECACC 85051005): product page.",
+          "link": "https://www.sigmaaldrich.com/US/en/product/sigma/cb_85051005"
+        },
+        {
+          "citation": "QIAGEN. Essential protocols for animal cell culture. QIAGEN Bench Guide, Animal Cell Culture.",
+          "link": "https://www.qiagen.com/br/knowledge-and-support/knowledge-hub/bench-guide/animal-cell-culture/essential-protocols-for-animal-cell-culture/essential-protocols-for-animal-cell-culture"
+        }
+      ],
+      "word_file": "uploads/cho-cell-culture.docx",
+      "pptx_file": "uploads/cho-cell-culture.pptx",
+      "staged_dir": "review/2026-12-12/"
     }
   ]
 }
