@@ -1131,6 +1131,96 @@
       "word_file": "uploads/yeast-chromatin-immunoprecipitation.docx",
       "pptx_file": "uploads/yeast-chromatin-immunoprecipitation.pptx",
       "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "E. coli Growth Rate Measurement in Microplates",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-13",
+      "duration": "3 days (incl. 16–24 h run)",
+      "summary": "Grow and precondition E. coli overnight, dilute to OD600 below about 0.05, load 200 µL per well with randomized replicates and medium blanks, read OD600 every 10–30 min at 37 °C with continuous shaking, then blank-correct and fit ln(OD600) to get growth rate and doubling time.",
+      "keywords": "E. coli growth curve microplate reader OD600 96-well growth rate doubling time lag phase blank correction shaking",
+      "sources": [
+        {
+          "citation": "Kurokawa M, Ying B-W. Precise, high-throughput analysis of bacterial growth. J Vis Exp. 2017;(127):56197.",
+          "link": "https://doi.org/10.3791/56197"
+        },
+        {
+          "citation": "Rogers AT, Bullard KR, Dod AC, Wang Y. Bacterial growth curve measurements with a multimode microplate reader. Bio-protocol. 2022;12(9):e4410.",
+          "link": "https://bio-protocol.org/e4410"
+        },
+        {
+          "citation": "Barrick Lab, University of Texas at Austin. Measuring microbial growth rates in a plate reader. Laboratory protocol.",
+          "link": "https://barricklab.org/twiki/bin/view/Lab/ProtocolsGrowthRates"
+        }
+      ],
+      "word_file": "uploads/e-coli-growth-rate-measurement-in-microplates.docx",
+      "pptx_file": "uploads/e-coli-growth-rate-measurement-in-microplates.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Zebrafish Embryo Dechorionation and Mounting",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-13",
+      "duration": "1–1.5 h",
+      "summary": "Remove the chorion from staged zebrafish embryos by forceps or brief pronase digestion, anesthetize with tricaine, and mount in a glass-bottom dish under dilute then 1% low-melting agarose at about 30 °C, oriented and covered with E3 for live imaging at 28.5 °C.",
+      "keywords": "zebrafish embryo dechorionation pronase forceps mounting low-melting agarose tricaine E3 live imaging glass-bottom dish",
+      "sources": [
+        {
+          "citation": "Upadhyay S, Vergara L, Shah P, Gustafsson J-Å, Kakadiaris I, Bondesson M. A layered mounting method for extended time-lapse confocal microscopy of whole zebrafish embryos. J Vis Exp. 2020;(155):60321.",
+          "link": "https://doi.org/10.3791/60321"
+        },
+        {
+          "citation": "E3 medium (for zebrafish embryos). Cold Spring Harb Protoc. 2011;2011(10):pdb.rec066449.",
+          "link": "https://doi.org/10.1101/pdb.rec066449"
+        },
+        {
+          "citation": "Hasegawa EH, Farr GH, Maves L. Comparison of pronase versus manual dechorionation of zebrafish embryos for small molecule treatments. J Dev Biol. 2023;11(2):16.",
+          "link": "https://doi.org/10.3390/jdb11020016"
+        },
+        {
+          "citation": "Rieger S, Liang L. Dechorionation of zebrafish embryos with Pronase for metronidazole-mediated β-cell ablation. protocols.io. 2019.",
+          "link": "https://doi.org/10.17504/protocols.io.23zggp6"
+        }
+      ],
+      "word_file": "uploads/zebrafish-embryo-dechorionation-and-mounting.docx",
+      "pptx_file": "uploads/zebrafish-embryo-dechorionation-and-mounting.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "U2OS Cell Culture for Imaging",
+      "category": "Imaging & Microscopy",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-13",
+      "duration": "4–5 days",
+      "summary": "Maintain U-2 OS cells in McCoy's 5a with 10% FBS, passage at 1:3–1:6 before confluence, seed on No. 1.5 glass-bottom dishes (optionally fibronectin-coated) to 50–70% confluence, and image fixed or live in phenol red–free medium at 37 °C.",
+      "keywords": "U2OS osteosarcoma cell culture imaging glass-bottom dish McCoy's 5a fibronectin live-cell imaging phototoxicity HTB-96",
+      "sources": [
+        {
+          "citation": "American Type Culture Collection. U-2 OS (HTB-96) product sheet and culture method.",
+          "link": "https://www.atcc.org/products/htb-96"
+        },
+        {
+          "citation": "Lee J, Voeltz G. Cell culture, transfection, and drug treatments. Bio-protocol Preprint. 2022;p1555.",
+          "link": "https://bio-protocol.org/prep1555"
+        },
+        {
+          "citation": "Ettinger A, Wittmann T. Fluorescence live cell imaging. Methods Cell Biol. 2014;123:77–94.",
+          "link": "https://doi.org/10.1016/B978-0-12-420138-5.00005-7"
+        },
+        {
+          "citation": "Farnham Laboratory (ENCODE). U2OS cell culture protocol.",
+          "link": "https://genomics-lab.fleming.gr/ENCODE/protocols/cell/human/U2OS_Farnham_protocol.pdf"
+        },
+        {
+          "citation": "Wu S, Hernandez Villegas NC, Thomas-Wright I, Wade-Martins R, Schekman R. Immunofluorescence and live-cell imaging. protocols.io. 2023.",
+          "link": "https://www.protocols.io/view/immunofluorescence-and-live-cell-imaging-cx5kxq4w.html"
+        }
+      ],
+      "word_file": "uploads/u2os-cell-culture-for-imaging.docx",
+      "pptx_file": "uploads/u2os-cell-culture-for-imaging.pptx",
+      "staged_dir": "review/2026-12-13/"
     }
   ]
 }
