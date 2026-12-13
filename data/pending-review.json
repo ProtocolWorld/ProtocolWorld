@@ -1221,6 +1221,92 @@
       "word_file": "uploads/u2os-cell-culture-for-imaging.docx",
       "pptx_file": "uploads/u2os-cell-culture-for-imaging.pptx",
       "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Hydra Maintenance and Regeneration Assay",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-13",
+      "duration": "4–5 days (about 2 h hands-on)",
+      "summary": "Maintain Hydra vulgaris in Hydra medium at 18–20 °C, feed hatched Artemia, starve 36–96 h, bisect at the mid-gastric region, and score wound closure, tentacle buds and head formation at 24–96 h.",
+      "keywords": "Hydra vulgaris culture medium Artemia feeding regeneration bisection decapitation head regeneration foot regeneration cnidarian",
+      "sources": [
+        {
+          "citation": "Hyland C, DeSantis J. Low cost methods for Hydra care. protocols.io. 2022.",
+          "link": "https://www.protocols.io/view/low-cost-methods-for-hydra-care-b645rgy6.html"
+        },
+        {
+          "citation": "Cochran KN. Comprehensive Hydra care protocol. protocols.io. 2025.",
+          "link": "https://www.protocols.io/view/comprehensive-hydra-care-protocol-enhabdb2f.html"
+        },
+        {
+          "citation": "Lovas JR, Yuste R. Dissociation and reaggregation of Hydra vulgaris for studies of self-organization. STAR Protocols. 2022;3(3):101504.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9420532"
+        },
+        {
+          "citation": "Reddy PC, Gungi A, Unni M. Cellular and molecular mechanisms of Hydra regeneration. Results Probl Cell Differ. 2019;68:259–290.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7116057/"
+        },
+        {
+          "citation": "Tran CM, Fu S, Rowe T, Collins ES. Generation and long-term maintenance of nerve-free Hydra. J Vis Exp. 2017;(125):56115.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5609432"
+        }
+      ],
+      "word_file": "uploads/hydra-maintenance-and-regeneration-assay.docx",
+      "pptx_file": "uploads/hydra-maintenance-and-regeneration-assay.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "C. elegans Pharyngeal Pumping Assay",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-13",
+      "duration": "About 4 days to prepare worms; 2–3 h for the assay",
+      "summary": "Synchronize C. elegans to young adults, give them 1 h on a thin OP50 lawn at 20 °C, count grinder movements over 20 s three times per worm, and report pumps per minute for 30–40 worms per group.",
+      "keywords": "C. elegans pharyngeal pumping feeding behavior grinder serotonin OP50 young adult pumps per minute",
+      "sources": [
+        {
+          "citation": "Shanmugam MM, Kapahi P. Pharyngeal pumping assay for quantifying feeding behavior in Caenorhabditis elegans. Bio-protocol. 2024;14(18):e5073.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11427329/"
+        },
+        {
+          "citation": "O'Brien TJ. Pharyngeal pumping assay. protocols.io. 2022.",
+          "link": "https://www.protocols.io/view/pharyngeal-pumping-assay-b3hiqj4e.html"
+        },
+        {
+          "citation": "Avery L, You YJ. C. elegans feeding. In: WormBook. 2012.",
+          "link": "https://doi.org/10.1895%2fwormbook.1.150.1"
+        }
+      ],
+      "word_file": "uploads/c-elegans-pharyngeal-pumping-assay.docx",
+      "pptx_file": "uploads/c-elegans-pharyngeal-pumping-assay.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Drosophila Fat Body Staining",
+      "category": "Imaging & Microscopy",
+      "organism": "Drosophila",
+      "date": "2026-12-13",
+      "duration": "About 5 h (plus larval staging)",
+      "summary": "Dissect fat bodies from wandering third-instar larvae in cold PBS, fix in 4% formaldehyde for 30–40 min, stain lipid droplets with BODIPY 493/503 (1:1,000) and nuclei with DAPI in detergent-free PBS, mount in 80% glycerol and image by confocal microscopy.",
+      "keywords": "Drosophila larval fat body dissection BODIPY Nile Red LipidTOX DAPI lipid droplets confocal third instar",
+      "sources": [
+        {
+          "citation": "Dark C, Cheung S, Cheng LY. Analyzing cachectic phenotypes in the muscle and fat body of Drosophila larvae. STAR Protocols. 2022;3(1):101230.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915010"
+        },
+        {
+          "citation": "Zhao X, Huang X. Drosophila larva lipid droplet staining. Bio-protocol. 2019;e1010272.",
+          "link": "https://bio-protocol.org/pdf/Bio-protocol1010272.pdf"
+        },
+        {
+          "citation": "Akhmetova K, Chesnokov I. Lipid droplet staining (adult fat body and gut). Bio-protocol Preprint. 2022.",
+          "link": "https://bio-protocol.org/prep1744"
+        }
+      ],
+      "word_file": "uploads/drosophila-fat-body-staining.docx",
+      "pptx_file": "uploads/drosophila-fat-body-staining.pptx",
+      "staged_dir": "review/2026-12-13/"
     }
   ]
 }
