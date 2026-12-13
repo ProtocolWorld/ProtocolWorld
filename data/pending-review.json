@@ -947,6 +947,100 @@
       "word_file": "uploads/cho-cell-culture.docx",
       "pptx_file": "uploads/cho-cell-culture.pptx",
       "staged_dir": "review/2026-12-12/"
+    },
+    {
+      "title": "C. elegans Egg-Laying Assay",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-13",
+      "duration": "3 d prep; 2 h assay",
+      "summary": "Count eggs laid by 3–5 young adult hermaphrodites in 80 min on seeded NGM at 20 °C, and eggs retained in the uterus after dissolving each worm in 20% bleach, to quantify C. elegans egg-laying behavior.",
+      "keywords": "C. elegans egg-laying assay egg retention bleach in utero hermaphrodite NGM OP50 serotonin behavior",
+      "sources": [
+        {
+          "citation": "Schafer WR. Egg-laying. In: WormBook; 2005. The C. elegans Research Community.",
+          "link": "https://doi.org/10.1895/wormbook.1.38.1"
+        },
+        {
+          "citation": "Medrano E, Jendrick K, McQuirter J, Moxham C, Rajic D, Rosendorf L, Stilman L, Wilright D, Collins KM. Osmolarity regulates C. elegans egg-laying behavior via parallel chemosensory and biophysical mechanisms. bioRxiv preprint; 2024.",
+          "link": "https://doi.org/10.1101/2024.12.30.630790"
+        },
+        {
+          "citation": "Gardner M, Rosell M, Myers EM. Measuring the effects of bacteria on C. elegans behavior using an egg retention assay. J Vis Exp. 2013;(80):e51203.",
+          "link": "https://doi.org/10.3791/51203"
+        },
+        {
+          "citation": "Thendral SB, Roos N, Vertiz J, Wokasch AS, Maier P, Sherwood DR. Time-lapse imaging of C. elegans egg-laying with high spatiotemporal resolution. microPublication Biology. 2025.",
+          "link": "https://doi.org/10.17912/micropub.biology.001914"
+        }
+      ],
+      "word_file": "uploads/c-elegans-egg-laying-assay.docx",
+      "pptx_file": "uploads/c-elegans-egg-laying-assay.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Chlamydomonas Culture and Transformation",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-13",
+      "duration": "3 d culture; 1 d transform",
+      "summary": "Grow Chlamydomonas reinhardtii in TAP medium at 25 °C and transform walled strains by electroporation (250 µL at 2 × 10⁸ cells/mL, 600 V, 25 µF, 1,000 Ω), then recover 12–16 h and select on antibiotic TAP plates.",
+      "keywords": "Chlamydomonas reinhardtii TAP medium electroporation transformation paromomycin CHES algae nuclear transformation selection",
+      "sources": [
+        {
+          "citation": "Meßmer M, de Carpentier F, Lam E, Hong M, Wakao S, Schroda M, Niyogi KK. Simple electroporation of Chlamydomonas reinhardtii strains with an intact cell wall. Bio-protocol. 2026;16(14):e5740.",
+          "link": "https://doi.org/10.21769/BioProtoc.5740"
+        },
+        {
+          "citation": "Wang L, Yang L, Wen X, Chen Z, Liang Q, Li J, Wang W. Rapid and high efficiency transformation of Chlamydomonas reinhardtii by square-wave electroporation. Biosci Rep. 2019;39(1):BSR20181210.",
+          "link": "https://doi.org/10.1042/BSR20181210"
+        },
+        {
+          "citation": "Park RV, Asbury H, Miller SM. Modification of a Chlamydomonas reinhardtii CRISPR/Cas9 transformation protocol for use with widely available electroporation equipment. MethodsX. 2020;7:100855.",
+          "link": "https://doi.org/10.1016/j.mex.2020.100855"
+        }
+      ],
+      "word_file": "uploads/chlamydomonas-culture-and-transformation.docx",
+      "pptx_file": "uploads/chlamydomonas-culture-and-transformation.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Drosophila Neuromuscular Junction Dissection and Staining",
+      "category": "Imaging & Microscopy",
+      "organism": "Drosophila",
+      "date": "2026-12-13",
+      "duration": "2 days (overnight stain)",
+      "summary": "Pin wandering third-instar larvae in ice-cold Ca²⁺-free HL-3, fix 20 min in 4% PFA, block in 5% NGS, stain with anti-HRP and anti-Dlg or NC82, mount, and image muscle 6/7 in segment A3 to count boutons.",
+      "keywords": "Drosophila neuromuscular junction NMJ larval fillet dissection immunostaining anti-HRP Dlg bouton HL-3 confocal muscle 6/7",
+      "sources": [
+        {
+          "citation": "Klima R, Romano G, Gbadamosi M, Megighian A, Feiguin F. Immuno-electrophysiology on neuromuscular junctions of Drosophila third instar larva. Bio-protocol. 2021;11(3):e3913.",
+          "link": "https://doi.org/10.21769/BioProtoc.3913"
+        },
+        {
+          "citation": "Smith R, Taylor JP. Dissection and imaging of active zones in the Drosophila neuromuscular junction. J Vis Exp. 2011;(50):2676.",
+          "link": "https://doi.org/10.3791/2676"
+        },
+        {
+          "citation": "Brent J, Werner K, McCabe BD. Drosophila larval NMJ immunohistochemistry. J Vis Exp. 2009;(25):1108.",
+          "link": "https://doi.org/10.3791/1108"
+        },
+        {
+          "citation": "HL-3 saline. Cold Spring Harb Protoc. 2010;2010(8):pdb.rec12282.",
+          "link": "https://doi.org/10.1101/pdb.rec12282"
+        },
+        {
+          "citation": "Ashley J, Carrillo RA. Using the proximity ligation assay to visualize colocalization of proteins at the Drosophila larval neuromuscular junction. Cold Spring Harb Protoc. 2024.",
+          "link": "https://doi.org/10.1101/pdb.prot108502"
+        },
+        {
+          "citation": "Imlach W, McCabe BD. Electrophysiological methods for recording synaptic potentials from the NMJ of Drosophila larvae. J Vis Exp. 2009;(24):1109.",
+          "link": "https://doi.org/10.3791/1109"
+        }
+      ],
+      "word_file": "uploads/drosophila-neuromuscular-junction-dissection-and-staining.docx",
+      "pptx_file": "uploads/drosophila-neuromuscular-junction-dissection-and-staining.pptx",
+      "staged_dir": "review/2026-12-13/"
     }
   ]
 }
