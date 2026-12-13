@@ -1397,6 +1397,100 @@
    "word_file": "uploads/yeast-rna-extraction-by-hot-acid-phenol.docx",
    "pptx_file": "uploads/yeast-rna-extraction-by-hot-acid-phenol.pptx",
    "staged_dir": "review/2026-12-13/"
+  },
+  {
+   "title": "E. coli Minimal Medium Growth",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-13",
+   "duration": "About 3 h hands-on + overnight starter",
+   "summary": "Prepare M9 glucose medium from autoclaved salts and separately sterilized glucose, precondition E. coli K-12 in minimal medium, and follow exponential growth by OD600 at 37 °C to calculate growth rate and doubling time.",
+   "keywords": "E. coli M9 minimal medium glucose growth curve OD600 doubling time auxotroph K-12",
+   "sources": [
+    {
+     "citation": "M9 minimal medium. Cold Spring Harb Protoc. 2006;2006(1):pdb.rec8146.",
+     "link": "https://doi.org/10.1101/pdb.rec8146"
+    },
+    {
+     "citation": "M9 salts. Cold Spring Harb Protoc. 2006;2006(1):pdb.rec614.",
+     "link": "https://doi.org/10.1101/pdb.rec614"
+    },
+    {
+     "citation": "UT Health San Antonio, Biomolecular NMR Core. Minimal salts media (M9 recipe and sterilization notes).",
+     "link": "https://lsom.uthscsa.edu/biochemistry/biomolecular-nmr-core/technical-resources/minimal-salts-media"
+    },
+    {
+     "citation": "EPFL wiki, PTPSP. M9 medium (salts, supplements, thiamine and biotin stocks).",
+     "link": "https://wiki.epfl.ch/ptpsp/m9-medium"
+    },
+    {
+     "citation": "BioNumbers. Growth parameters for bacteria grown in M9-glucose (E. coli K-12 MW162; after Reshes G, et al. Phys Biol. 2008;5(4):046001).",
+     "link": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109511"
+    }
+   ],
+   "word_file": "uploads/e-coli-minimal-medium-growth.docx",
+   "pptx_file": "uploads/e-coli-minimal-medium-growth.pptx",
+   "staged_dir": "review/2026-12-13/"
+  },
+  {
+   "title": "Zebrafish Larval Behavior Assay",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-13",
+   "duration": "About 3 h on the day (after 5 dpf rearing)",
+   "summary": "Track locomotion of single 5 dpf zebrafish larvae in a 96-well plate at 28 °C through repeated 5-min light and dark cycles, then quantify distance moved and the dark response across genotypes or compounds.",
+   "keywords": "zebrafish larvae locomotor behavior light dark 96-well plate tracking startle habituation",
+   "sources": [
+    {
+     "citation": "Hillman C, Kearn J, Parker MO. Protocol for investigating light/dark locomotion in larval stage zebrafish using a standardized behavioral assay. STAR Protoc. 2024;5(4):103346.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735985"
+    },
+    {
+     "citation": "Maeda H, Fukushima N, Hasumi A. Standardized method for the assessment of behavioral responses of zebrafish larvae. Biomedicines. 2021;9(8):884.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8389650"
+    },
+    {
+     "citation": "Shen Q, Truong L, Simonich MT, Huang C, Tanguay RL, Dong Q. Rapid well-plate assays for motor and social behaviors in larval zebrafish. Behav Brain Res. 2020;391:112625.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7341899/"
+    },
+    {
+     "citation": "Zhou Y, Cattley RT, Cario CL, Bai Q, Burton EA. Quantification of larval zebrafish motor function in multiwell plates using open-source MATLAB applications. Nat Protoc. 2014;9(7):1533–1548.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4169233"
+    }
+   ],
+   "word_file": "uploads/zebrafish-larval-behavior-assay.docx",
+   "pptx_file": "uploads/zebrafish-larval-behavior-assay.pptx",
+   "staged_dir": "review/2026-12-13/"
+  },
+  {
+   "title": "Jurkat Cell Culture",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-13",
+   "duration": "About 30 min per passage (every 2–3 days)",
+   "summary": "Maintain Jurkat T cells in RPMI-1640 with 10% FBS at 1 × 10⁵–2 × 10⁶ cells/mL, passage every 2–3 days, and freeze in 5% DMSO and thaw with overnight recovery.",
+   "keywords": "Jurkat T cell suspension culture RPMI-1640 passage freezing thawing mycoplasma",
+   "sources": [
+    {
+     "citation": "ATCC. Jurkat, Clone E6-1 (TIB-152): product sheet and culture method.",
+     "link": "https://www.atcc.org/products/tib-152"
+    },
+    {
+     "citation": "DSMZ. JURKAT (ACC 282): culture conditions in the Cell Line Catalogue.",
+     "link": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-282"
+    },
+    {
+     "citation": "Galloway Lab, MIT. Culturing Jurkat cells (lab protocols).",
+     "link": "https://gallowaylabmit.github.io/protocols/en/latest/protocols/tc/tc-basics/jurkat_cell_culture.html"
+    },
+    {
+     "citation": "Dorschner M. Cell culture SOP: propagation of Jurkat (ENCODE protocol; modified 2009).",
+     "link": "https://genomics-lab.fleming.gr/ENCODE/protocols/cell/human/Jurkat_Stam_protocol.pdf"
+    }
+   ],
+   "word_file": "uploads/jurkat-cell-culture.docx",
+   "pptx_file": "uploads/jurkat-cell-culture.pptx",
+   "staged_dir": "review/2026-12-13/"
   }
  ]
 }
