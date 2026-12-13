@@ -1691,6 +1691,100 @@
       "word_file": "uploads/yeast-cell-cycle-synchronization-with-alpha-factor.docx",
       "pptx_file": "uploads/yeast-cell-cycle-synchronization-with-alpha-factor.pptx",
       "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "E. coli Plasmid Curing",
+      "category": "Cloning & CRISPR",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-13",
+      "duration": "3–4 days (about 3 h hands-on)",
+      "summary": "Remove a plasmid from E. coli K-12 by growth at non-permissive temperature for temperature-sensitive replicons (pKD46, pCP20) or by sub-inhibitory acridine orange or SDS, then screen by patching and confirm by PCR and miniprep.",
+      "keywords": "E. coli plasmid curing pKD46 pCP20 temperature-sensitive replicon acridine orange SDS replica patching antibiotic sensitivity K-12",
+      "sources": [
+        {
+          "citation": "Datsenko KA, Wanner BL. One-step inactivation of chromosomal genes in Escherichia coli K-12 using PCR products. Proc Natl Acad Sci U S A. 2000;97(12):6640–6645.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC18686/"
+        },
+        {
+          "citation": "Newman DK, Tsypin L, Saunders S, Chen AW. Datsenko-Wanner gene deletion in Collimonas portucalensis (protocol steps for curing pKD46 and pCP20 at 42 °C). protocols.io. 2023.",
+          "link": "https://www.protocols.io/view/datsenkowannercportucalensis-c4ivyue6.pdf"
+        },
+        {
+          "citation": "Buckner MMC, Ciusa ML, Piddock LJV. Strategies to combat antimicrobial resistance: anti-plasmid and plasmid curing. FEMS Microbiol Rev. 2018;42(6):781–804.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6199537"
+        },
+        {
+          "citation": "Virtual Labs (Amrita Vishwa Vidyapeetham). Plasmid curing: theory. Molecular Biology virtual lab.",
+          "link": "https://mbvii-au.vlabs.ac.in/exp/plasmid-curing/theory.html"
+        },
+        {
+          "citation": "Tomás JM, Kay WW. A simple and rapid method for the elimination of R plasmids from enteric bacteria. Curr Microbiol. 1984;11:155–157.",
+          "link": "https://link.springer.com/article/10.1007/BF01567341"
+        }
+      ],
+      "word_file": "uploads/e-coli-plasmid-curing.docx",
+      "pptx_file": "uploads/e-coli-plasmid-curing.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Zebrafish Heart Imaging",
+      "category": "Imaging & Microscopy",
+      "organism": "Zebrafish",
+      "date": "2026-12-13",
+      "duration": "About 3 h per session (larvae raised for 3 days)",
+      "summary": "Image the beating heart of 3 dpf zebrafish larvae with PTU, tricaine and agarose mounting, record 200 to 250 frames per second, and compute heart rate, fractional shortening and ejection fraction.",
+      "keywords": "zebrafish heart imaging larva 3 dpf PTU tricaine light-sheet confocal heart rate fractional shortening ejection fraction myl7",
+      "sources": [
+        {
+          "citation": "Zhang X, Saberigarakani A, Almasian M, Hassan S, Nekkanti M, Ding Y. 4D light-sheet imaging of zebrafish cardiac contraction. J Vis Exp. 2024;(203):e66263.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10939705/"
+        },
+        {
+          "citation": "Schlaeppi A, Graves A, Weber M, Huisken J. Light sheet microscopy of fast cardiac dynamics in zebrafish embryos. J Vis Exp. 2021;(174):e62741.",
+          "link": "https://jove.com/pdf/62741"
+        },
+        {
+          "citation": "De Luca E, Zaccaria GM, Hadhoud M, Rizzo G, Ponzini R, Morbiducci U, Santoro MM. ZebraBeat: a flexible platform for the analysis of the cardiac rate in zebrafish embryos. Sci Rep. 2014;4:4898.",
+          "link": "https://link.springer.com/article/10.1038/srep04898"
+        },
+        {
+          "citation": "Shin JT, Pomerantsev EV, Mably JD, MacRae CA. High-resolution cardiovascular function confirms functional orthology of myocardial contractility pathways in zebrafish. Physiol Genomics. 2010;42(2):300–309.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3032279"
+        }
+      ],
+      "word_file": "uploads/zebrafish-heart-imaging.docx",
+      "pptx_file": "uploads/zebrafish-heart-imaging.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Primary Human Fibroblast Culture",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-13",
+      "duration": "2–3 weeks to first passage (about 4 h hands-on)",
+      "summary": "Establish primary human dermal fibroblasts from skin biopsy by explant outgrowth with optional collagenase, passage before confluence, use at low passage and cryopreserve early.",
+      "keywords": "primary human dermal fibroblast culture skin biopsy explant collagenase passaging cryopreservation vimentin DMEM FBS",
+      "sources": [
+        {
+          "citation": "Nejaddehbashi F, Bayati V, Mashali L, Hashemitabar M, Abbaspour M, Moghimipour E, Orazizadeh M. Isolating human dermal fibroblasts using serial explant culture. Stem Cell Investig. 2019;6:23.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6737403"
+        },
+        {
+          "citation": "Supp DM, Hahn JM, Combs KA, McFarland KL, Powell HM. Isolation and feeder-free primary culture of four cell types from a single human skin sample. STAR Protoc. 2022;3(1):101172.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844903"
+        },
+        {
+          "citation": "Salk Institute for Biological Studies. Maintenance of primary human dermal fibroblast (SD-NSC protocol).",
+          "link": "https://www.salk.edu/wp-content/uploads/2021/11/4.-Maintenance-of-Primary-Human-Dermal-Fibroblast.pdf"
+        },
+        {
+          "citation": "Kisiel MA, Klar AS. Isolation and culture of human dermal fibroblasts. In: Böttcher-Haberzeth S, Biedermann T, editors. Skin Tissue Engineering. Methods Mol Biol 1993. New York: Humana; 2019.",
+          "link": "https://doi.org/10.1007/978-1-4939-9473-1_6"
+        }
+      ],
+      "word_file": "uploads/primary-human-fibroblast-culture.docx",
+      "pptx_file": "uploads/primary-human-fibroblast-culture.pptx",
+      "staged_dir": "review/2026-12-13/"
     }
   ]
 }
