@@ -2063,6 +2063,92 @@
       "word_file": "uploads/co-immunoprecipitation-from-mammalian-cell-lysates.docx",
       "pptx_file": "uploads/co-immunoprecipitation-from-mammalian-cell-lysates.pptx",
       "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "Chick Embryo Windowing and Electroporation",
+      "category": "Cloning & CRISPR",
+      "organism": "Other Organisms",
+      "date": "2026-12-14",
+      "duration": "2 h + 1–3 days",
+      "summary": "Open a window in a developing chick egg, inject plasmid DNA into the neural tube, deliver brief electric pulses, seal the shell and re-incubate to study gene function in a living embryo.",
+      "keywords": "chick embryo in ovo electroporation windowing neural tube HH stage plasmid Fast Green electrodes morpholino GFP Hamburger Hamilton gene overexpression",
+      "sources": [
+        {
+          "citation": "Avraham O, Zisman S, Hadas Y, Vald L, Klar A. Deciphering axonal pathways of genetically defined groups of neurons in the chick neural tube utilizing in ovo electroporation. J Vis Exp. 2010;(39):1792. doi:10.3791/1792.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2902355"
+        },
+        {
+          "citation": "McLennan R, Kulesa PM. In ovo electroporation of plasmid DNA and morpholinos into specific tissues during early embryogenesis. Methods Mol Biol. 2019;1976:71–82. doi:10.1007/978-1-4939-9412-0_6.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6820354"
+        },
+        {
+          "citation": "Abu-Elmagd M. Use of chick neural tube for optimizing the PSM and epithelial somites electroporation parameters: a detailed protocol. J Biol Methods. 2018;5(2):e93. doi:10.14440/jbm.2018.253.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6706099"
+        }
+      ],
+      "word_file": "uploads/chick-embryo-windowing-and-electroporation.docx",
+      "pptx_file": "uploads/chick-embryo-windowing-and-electroporation.pptx",
+      "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "C. elegans Single-Copy Transgene Insertion (MosSCI)",
+      "category": "Cloning & CRISPR",
+      "organism": "C. elegans",
+      "date": "2026-12-14",
+      "duration": "About 2 weeks",
+      "summary": "Inject a targeting vector with Mos1 transposase and co-markers into EG6699 worms, remove array-carrying animals by heat-shock peel-1 selection, and confirm a single-copy insertion at ttTi5605 by PCR.",
+      "keywords": "C. elegans MosSCI Mos1 single-copy insertion ttTi5605 EG6699 unc-119 peel-1 transgene germline injection heat shock targeting vector",
+      "sources": [
+        {
+          "citation": "Frøkjær-Jensen C, Davis MW, Hopkins CE, Newman BJ, Thummel JM, Olesen S-P, Grunnet M, Jorgensen EM. Single-copy insertion of transgenes in Caenorhabditis elegans. Nat Genet. 2008;40(11). doi:10.1038/ng.248.",
+          "link": "https://jorgensen.biology.utah.edu/%20%20MANUSCRIPTS%20pdfs/2008%20Fr%C3%B8kj%C3%A6r-Jensen%20MosSCI.pdf"
+        },
+        {
+          "citation": "Frøkjær-Jensen C, Davis MW, Ailion M, Jorgensen EM. Improved Mos1-mediated transgenesis in C. elegans. Nat Methods. 2012;9(2):117–118. doi:10.1038/nmeth.1865.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725292"
+        },
+        {
+          "citation": "Frøkjær-Jensen C, Davis MW, Ailion M, Jorgensen EM. Improved Mos1-mediated transgenesis in C. elegans: Supplementary Methods (MosSCI v2 injection mix and screening). Jorgensen laboratory, University of Utah.",
+          "link": "https://jorgensen.biology.utah.edu/%20%20MANUSCRIPTS%20pdfs/2012_Fr%C3%B8kj%C3%A6r-Jensen_MosSCIv2.pdf"
+        },
+        {
+          "citation": "Aram R, MacGillivray K, Li C, Saltzman AL. Tools for Mos1-mediated single copy insertion (mosSCI) with excisable unc-119(+) or NeoR (G418) selection cassettes. microPublication Biology. 2019. doi:10.17912/micropub.biology.000146.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7252316/"
+        },
+        {
+          "citation": "Frøkjær-Jensen C. Transposon-assisted genetic engineering with Mos1-mediated single-copy insertion (MosSCI). In: Biron D, Haspel G, eds. C. elegans. Methods Mol Biol, vol 1327. Humana Press; 2015. doi:10.1007/978-1-4939-2842-2_5.",
+          "link": "https://rd.springer.com/protocol/10.1007/978-1-4939-2842-2_5"
+        }
+      ],
+      "word_file": "uploads/c-elegans-single-copy-transgene-insertion-mossci.docx",
+      "pptx_file": "uploads/c-elegans-single-copy-transgene-insertion-mossci.pptx",
+      "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "Drosophila CRISPR Genome Editing",
+      "category": "Cloning & CRISPR",
+      "organism": "Drosophila",
+      "date": "2026-12-14",
+      "duration": "1–2 months",
+      "summary": "Clone a gRNA plasmid (and a donor for knock-ins), inject it into germline Cas9 Drosophila embryos, cross the survivors and screen F1 progeny to recover heritable mutations or precise edits.",
+      "keywords": "Drosophila CRISPR Cas9 gRNA U6 nos-Cas9 vasa-Cas9 embryo injection homology-directed repair DsRed donor NHEJ indel knock-in fly",
+      "sources": [
+        {
+          "citation": "Gratz SJ, Harrison MM, Wildonger J, O'Connor-Giles KM. Precise genome editing of Drosophila with CRISPR RNA-guided Cas9. Methods Mol Biol. 2015;1311. doi:10.1007/978-1-4939-2687-9_22.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4467458"
+        },
+        {
+          "citation": "Gratz SJ, Rubinstein CD, Harrison MM, Wildonger J, O'Connor-Giles KM. CRISPR-Cas9 genome editing in Drosophila. Curr Protoc Mol Biol. 2015;111:31.2.1–31.2.20. doi:10.1002/0471142727.mb3102s111.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4506758"
+        },
+        {
+          "citation": "Peng P, Wang X, Shen D, Sun J, Jia Y, Xu R, Zhu L, Ni J. CRISPR-Cas9 mediated genome editing in Drosophila. Bio-protocol. 2019;9(2):e3141. doi:10.21769/BioProtoc.3141.",
+          "link": "https://bio-protocol.org/e3141"
+        }
+      ],
+      "word_file": "uploads/drosophila-crispr-genome-editing.docx",
+      "pptx_file": "uploads/drosophila-crispr-genome-editing.pptx",
+      "staged_dir": "review/2026-12-14/"
     }
   ]
 }
