@@ -2341,6 +2341,92 @@
    "word_file": "uploads/mammalian-cell-nuclei-isolation.docx",
    "pptx_file": "uploads/mammalian-cell-nuclei-isolation.pptx",
    "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Planarian RNAi by Feeding",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-14",
+   "duration": "About 2–3 weeks",
+   "summary": "Starve Schmidtea mediterranea 7–10 days, feed liver paste mixed with dye and dsRNA (about 0.1–0.4 µg/µL) in three feedings spaced 3–5 days apart, then amputate and score the phenotype against GFP or ccdB controls.",
+   "keywords": "planarian RNAi feeding Schmidtea mediterranea dsRNA liver paste knockdown regeneration neoblast Smedwi-2 T7 transcription",
+   "sources": [
+    {
+     "citation": "Rouhana L, Weiss JA, Forsthoefel DJ, et al. RNA interference by feeding in vitro-synthesized double-stranded RNA to planarians: methodology and dynamics. Dev Dyn. 2013;242(6):718–730.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3909682"
+    },
+    {
+     "citation": "Roberts-Galbraith RH. RNAi screening to assess tissue regeneration in planarians. In: Blanchoud S, Galliot B, eds. Whole-Body Regeneration. Methods in Molecular Biology, vol 2450. Humana; 2022.",
+     "link": "https://link.springer.com/10.1007/978-1-0716-2172-1_27"
+    },
+    {
+     "citation": "Reho G, Menger Y, Lelièvre V, Cadiou H. Planarian RNAi knockdown: feeding once might just be enough. Front Neurosci. 2025;19:1546196.",
+     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12075233/"
+    },
+    {
+     "citation": "Stowers Institute for Medical Research. Cutting Class, Protocol 4: RNA interference (RNAi).",
+     "link": "https://cuttingclass.stowers.org/node/121416"
+    }
+   ],
+   "word_file": "uploads/planarian-rnai-by-feeding.docx",
+   "pptx_file": "uploads/planarian-rnai-by-feeding.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "C. elegans Extrachromosomal Array Transgenesis",
+   "category": "Cloning & CRISPR",
+   "organism": "C. elegans",
+   "date": "2026-12-14",
+   "duration": "About 3 h of injection, then 1–2 weeks to stable lines",
+   "summary": "Inject a 50 ng/µL plasmid plus co-injection marker into the distal gonad of young adult hermaphrodites, screen F1 for the marker, and establish at least three independent stable extrachromosomal array lines.",
+   "keywords": "C. elegans transgenesis microinjection extrachromosomal array co-injection marker rol-6 myo-2 gonad stable line",
+   "sources": [
+    {
+     "citation": "Berkowitz LA, Knight AL, Caldwell GA, Caldwell KA. Generation of stable transgenic C. elegans using microinjection. J Vis Exp. 2008;(18):833.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253564"
+    },
+    {
+     "citation": "Rieckher M, Tavernarakis N. Generation of Caenorhabditis elegans transgenic animals by DNA microinjection. Bio-protocol. 2017;7(19):e2565.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5734614"
+    },
+    {
+     "citation": "Mello CC, Kramer JM, Stinchcomb D, Ambros V. Efficient gene transfer in C. elegans: extrachromosomal maintenance and integration of transforming sequences. EMBO J. 1991;10(12):3959–3970.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC453137"
+    },
+    {
+     "citation": "Praitis V, Maduro MF. Transgenesis in C. elegans. Methods Cell Biol. 2011;106:161–185.",
+     "link": "https://faculty.ucr.edu/~mmaduro/papers/Praitis&Maduro(2011).pdf"
+    }
+   ],
+   "word_file": "uploads/c-elegans-extrachromosomal-array-transgenesis.docx",
+   "pptx_file": "uploads/c-elegans-extrachromosomal-array-transgenesis.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Drosophila Germline Clone Generation",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-14",
+   "duration": "About 3 weeks",
+   "summary": "Use heat-shock FLP with FRT and ovoD1 (FLP-DFS) to make homozygous mutant germline clones in the Drosophila ovary, heat-shocking larvae for 1 h at 37 °C and analyzing ovaries or embryos from the clone-bearing females.",
+   "keywords": "Drosophila germline clones FLP-DFS FRT ovoD1 heat shock mitotic recombination maternal effect ovary oogenesis",
+   "sources": [
+    {
+     "citation": "Chou TB, Perrimon N. Use of a yeast site-specific recombinase to produce female germline chimeras in Drosophila. Genetics. 1992;131(3):643–653.",
+     "link": "https://perrimon.med.harvard.edu/publications/use-yeast-site-specific-recombinase-produce-female-germline-chimeras"
+    },
+    {
+     "citation": "Prudêncio P, Guilgur LG. FLP/FRT induction of mitotic recombination in Drosophila germline. Bio-protocol. 2015;5(9):e1458.",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol1458.pdf"
+    },
+    {
+     "citation": "Laws KM, Drummond-Barbosa D. Genetic mosaic analysis of stem cell lineages in the Drosophila ovary. Methods Mol Biol. 2015;1328:57–72.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5512267"
+    }
+   ],
+   "word_file": "uploads/drosophila-germline-clone-generation.docx",
+   "pptx_file": "uploads/drosophila-germline-clone-generation.pptx",
+   "staged_dir": "review/2026-12-14/"
   }
  ]
 }
