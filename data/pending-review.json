@@ -1973,6 +1973,96 @@
       "word_file": "uploads/yeast-replicative-lifespan-assay.docx",
       "pptx_file": "uploads/yeast-replicative-lifespan-assay.pptx",
       "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "E. coli Periplasmic Protein Extraction",
+      "category": "Protein Analysis",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-14",
+      "duration": "About 1.5–2 h (after culture)",
+      "summary": "Release periplasmic proteins from E. coli by cold osmotic shock: plasmolyze cells in sucrose/EDTA buffer, then shock them in ice-cold MgCl₂ or water and collect the supernatant.",
+      "keywords": "E. coli periplasm periplasmic extraction osmotic shock sucrose EDTA MgCl2 cold shock fluid recombinant protein MBP fusion fractionation",
+      "sources": [
+        {
+          "citation": "Osmotic Shock. Protocol, version 1.4 (14 February 2006), hosted at web.stanford.edu/~loening; adapted from Neu HC, Heppel LA. J Biol Chem. 1965;240:3685–3692.",
+          "link": "https://web.stanford.edu/~loening/protocols/Osmotic_Shock.pdf"
+        },
+        {
+          "citation": "Vázquez-Laslop N, Lee H, Hu R, Neyfakh AA. Molecular sieve mechanism of selective release of cytoplasmic proteins by osmotically shocked Escherichia coli. J Bacteriol. 2001;183(8):2399–2404.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC95153"
+        },
+        {
+          "citation": "Drummond Laboratory. Periplasmic protein fraction of E. coli by cold osmotic shock (attributed to Grisshammer and Nagai, DNA Cloning 1). OpenWetWare, last edited 27 March 2009.",
+          "link": "https://openwetware.org/wiki/Drummond:Periplasmic_Prep"
+        },
+        {
+          "citation": "iGEM Team Freiburg. Periplasmatic Preparation (osmotic shock). iGEM 2015.",
+          "link": "https://2015.igem.org/Team:Freiburg/Protocols/Periplasmatic_Preparation"
+        },
+        {
+          "citation": "Schimek C, Egger E, Tauer C, Striedner G, Brocard C, Cserjan-Puschmann M, Hahn R. Extraction of recombinant periplasmic proteins under industrially relevant process conditions: selectivity and yield strongly depend on protein titer and methodology. Biotechnol Prog. 2020;36(5):e2999.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7685146"
+        }
+      ],
+      "word_file": "uploads/e-coli-periplasmic-protein-extraction.docx",
+      "pptx_file": "uploads/e-coli-periplasmic-protein-extraction.pptx",
+      "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "Zebrafish Whole-Embryo Immunostaining",
+      "category": "Imaging & Microscopy",
+      "organism": "Zebrafish",
+      "date": "2026-12-14",
+      "duration": "2–3 days",
+      "summary": "Fix zebrafish embryos in 4% PFA, permeabilize with methanol or acetone, block, and label proteins with primary and fluorescent secondary antibodies for confocal imaging of whole embryos.",
+      "keywords": "zebrafish whole-mount immunofluorescence immunostaining embryo larva PFA methanol acetone permeabilization blocking primary secondary antibody confocal caspase 3 acetylated tubulin",
+      "sources": [
+        {
+          "citation": "Sorrells S, Toruno C, Stewart RA, Jette C. Analysis of apoptosis in zebrafish embryos by whole-mount immunofluorescence to detect activated caspase 3. J Vis Exp. 2013;(82):51060.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109746/"
+        },
+        {
+          "citation": "Rothschild SC, Francescatto L, Tombes RM. Immunostaining phospho-epitopes in ciliated organs of whole mount zebrafish embryos. J Vis Exp. 2016;(108):53747.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4828171"
+        },
+        {
+          "citation": "Félix L. Whole-mount immunostaining of tyrosine hydroxylase for dopaminergic neuron analysis in zebrafish larvae. Bio-protocol. 2026;16(13):e5725.",
+          "link": "https://bio-protocol.org/e5725"
+        }
+      ],
+      "word_file": "uploads/zebrafish-whole-embryo-immunostaining.docx",
+      "pptx_file": "uploads/zebrafish-whole-embryo-immunostaining.pptx",
+      "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "Co-Immunoprecipitation from Mammalian Cell Lysates",
+      "category": "Protein Analysis",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-14",
+      "duration": "1 day (+ 1 day Western blot)",
+      "summary": "Lyse mammalian cells in a gentle non-ionic detergent buffer, capture a bait protein with an antibody on protein A/G beads, wash, elute, and detect interacting proteins by Western blot.",
+      "keywords": "co-immunoprecipitation Co-IP mammalian cells HEK293 lysate protein A/G beads antibody NP-40 Triton protein-protein interaction pull-down Western blot IgG control",
+      "sources": [
+        {
+          "citation": "New England Biolabs. Immunoprecipitation using Protein A/G Magnetic Beads. NEB protocol.",
+          "link": "https://www.neb.com/protocols/0001/01/01/immunoprecipitation-using-protein-ag-magnetic-beads"
+        },
+        {
+          "citation": "Besson A. Immunoprecipitation and GST pull-down. Bio-protocol Preprint. 29 September 2020; abbreviated from Jeannot et al., eLife 2017.",
+          "link": "https://bio-protocol.org/prep526"
+        },
+        {
+          "citation": "Abcam. Immunoprecipitation and co-immunoprecipitation protocol.",
+          "link": "https://www.abcam.com/en-us/technical-resources/protocols/immunoprecipitation"
+        },
+        {
+          "citation": "Lykke-Andersen J. Protein CoIPs (JLA, 8/3/07). Lykke-Andersen Laboratory, University of California San Diego.",
+          "link": "https://labs.biology.ucsd.edu/lykkeandersen/protocols/3.html"
+        }
+      ],
+      "word_file": "uploads/co-immunoprecipitation-from-mammalian-cell-lysates.docx",
+      "pptx_file": "uploads/co-immunoprecipitation-from-mammalian-cell-lysates.pptx",
+      "staged_dir": "review/2026-12-14/"
     }
   ]
 }
