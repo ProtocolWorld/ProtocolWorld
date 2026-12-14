@@ -3341,19 +3341,19 @@
       "title": "Mouse Oocyte Collection and Culture",
       "category": "Model Organisms",
       "organism": "Mouse",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Agroinfiltration of Tobacco Leaves",
       "category": "Model Organisms",
       "organism": "Plant",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Yeast Replicative Lifespan Assay",
       "category": "Microbiology",
       "organism": "Yeast",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "E. coli Periplasmic Protein Extraction",

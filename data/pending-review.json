@@ -1883,6 +1883,96 @@
       "word_file": "uploads/drosophila-rnai-knockdown-with-trip-lines.docx",
       "pptx_file": "uploads/drosophila-rnai-knockdown-with-trip-lines.pptx",
       "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Mouse Oocyte Collection and Culture",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-14",
+      "duration": "2 days priming + 10 h",
+      "summary": "Prime mice with PMSG, release GV oocytes from ovaries into IBMX handling medium, wash into M16 and score GVBD at about 2 h and polar body extrusion at 8–10 h.",
+      "keywords": "mouse oocyte GV oocytes PMSG IBMX M16 GVBD polar body meiotic maturation cumulus-oocyte complex",
+      "sources": [
+        {
+          "citation": "Greaney J, Subramanian GN, Ye Y, Homer H. Isolation and in vitro culture of mouse oocytes. Bio-protocol. 2021;11(15):e4104.",
+          "link": "https://bio-protocol.org/e4104"
+        },
+        {
+          "citation": "Borsuk E, Kubiak JZ. In vitro culture of mouse oocytes for meiotic maturation. In: Verlhac MH, Terret ME, editors. Mouse Oocyte Development. Methods Mol Biol. 2018;1818. Humana Press, New York.",
+          "link": "https://rd.springer.com/protocol/10.1007/978-1-4939-8603-3_2"
+        },
+        {
+          "citation": "Lee D, Lee HH, Lee JR, Suh CS, Kim SH, Kim SS. Effects of cyclic adenosine monophosphate modulators on maturation and quality of vitrified-warmed germinal vesicle stage mouse oocytes. Reprod Biol Endocrinol. 2020 (published Jan 20).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971999"
+        },
+        {
+          "citation": "Shindo M, Miyado K, Kang W, Fukami M, Miyado M. Efficient superovulation and egg collection from mice. Bio-protocol. 2022;12(11):e4439.",
+          "link": "https://bio-protocol.org/pdf/Bio-protocol4439.pdf"
+        }
+      ],
+      "word_file": "uploads/mouse-oocyte-collection-and-culture.docx",
+      "pptx_file": "uploads/mouse-oocyte-collection-and-culture.pptx",
+      "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "Agroinfiltration of Tobacco Leaves",
+      "category": "Model Organisms",
+      "organism": "Plant",
+      "date": "2026-12-14",
+      "duration": "About 5 days",
+      "summary": "Grow Agrobacterium, induce with acetosyringone in MES/MgCl2 buffer, adjust OD600 to 0.2–0.5 and syringe-infiltrate N. benthamiana leaves for transient expression with p19.",
+      "keywords": "agroinfiltration Nicotiana benthamiana tobacco Agrobacterium transient expression acetosyringone p19 OD600 infiltration",
+      "sources": [
+        {
+          "citation": "Vergish S, Wolf R, Song WY. Simplified protocol to demonstrate gene expression in Nicotiana benthamiana using an Agrobacterium-mediated transient assay. Bio-protocol. 2024;14(10):e4987.",
+          "link": "https://bio-protocol.org/e4987"
+        },
+        {
+          "citation": "Li X. Infiltration of Nicotiana benthamiana protocol for transient expression via Agrobacterium. Bio-protocol. 2011;1(14):e95.",
+          "link": "https://bio-protocol.org/pdf/bio-protocol95.pdf"
+        },
+        {
+          "citation": "Rahmati Ishka M. Agrobacterium-mediated transient expression in Nicotiana benthamiana leaves. protocols.io. 2024 (published Jul 17).",
+          "link": "https://www.protocols.io/view/agrobacterium-mediated-transient-expression-in-nic-dhes33ee.html"
+        },
+        {
+          "citation": "Sparkes IA, Runions J, Kearns A, Hawes C. Rapid, transient expression of fluorescent fusion proteins in tobacco plants and generation of stably transformed plants. Nat Protoc. 2006;1:2019–2025.",
+          "link": "https://www.nature.com/articles/nprot.2006.286"
+        }
+      ],
+      "word_file": "uploads/agroinfiltration-of-tobacco-leaves.docx",
+      "pptx_file": "uploads/agroinfiltration-of-tobacco-leaves.pptx",
+      "staged_dir": "review/2026-12-14/"
+    },
+    {
+      "title": "Yeast Replicative Lifespan Assay",
+      "category": "Microbiology",
+      "organism": "Yeast",
+      "date": "2026-12-14",
+      "duration": "1–3 weeks",
+      "summary": "Array virgin yeast mother cells on YPD plates, remove and count daughters by micromanipulation until mothers stop dividing, then compare survival curves with a rank-sum test.",
+      "keywords": "yeast replicative lifespan RLS Saccharomyces cerevisiae micromanipulation mother cell daughters survival curve aging",
+      "sources": [
+        {
+          "citation": "Steffen KK, Kennedy BK, Kaeberlein M. Measuring replicative life span in the budding yeast. J Vis Exp. 2009;(28):1209.",
+          "link": "https://www.jove.com/t/1209"
+        },
+        {
+          "citation": "Sinclair DA. Studying the replicative life span of yeast cells. Methods Mol Biol. 2013;1048:49–63.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4775250"
+        },
+        {
+          "citation": "Sutphin GL, Delaney JR, Kaeberlein M. Replicative life span analysis in budding yeast. In: Smith JS, Burke DJ, editors. Yeast Genetics. Methods Mol Biol. 2014;1205. Humana Press, New York.",
+          "link": "https://link.springer.com/protocol/10.1007/978-1-4939-1363-3_20"
+        },
+        {
+          "citation": "Chen KL, Crane MM, Kaeberlein M. Microfluidic technologies for yeast replicative lifespan studies. Mech Ageing Dev. 2016 (online Mar 23);161(Pt B):262–269.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5035173"
+        }
+      ],
+      "word_file": "uploads/yeast-replicative-lifespan-assay.docx",
+      "pptx_file": "uploads/yeast-replicative-lifespan-assay.pptx",
+      "staged_dir": "review/2026-12-14/"
     }
   ]
 }
