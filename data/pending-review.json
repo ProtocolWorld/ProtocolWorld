@@ -2247,6 +2247,100 @@
    "word_file": "uploads/yeast-chronological-lifespan-assay.docx",
    "pptx_file": "uploads/yeast-chronological-lifespan-assay.pptx",
    "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "E. coli Outer Membrane Vesicle Isolation",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-14",
+   "duration": "2 days (about 8 h hands-on)",
+   "summary": "Collect E. coli outer membrane vesicles from stationary-phase culture supernatant by low-speed spins, 0.45 µm filtration, optional ultrafiltration and ultracentrifugation, then check sterility, protein content and purity.",
+   "keywords": "outer membrane vesicles OMV E. coli ultracentrifugation vesicle isolation tolA OptiPrep gradient filtration extracellular vesicles bacteria",
+   "sources": [
+    {
+     "citation": "Chutkan H, MacDonald I, Manning A, Kuehn MJ. Quantitative and qualitative preparations of bacterial outer membrane vesicles. Methods Mol Biol. 2013;966:259–272. doi:10.1007/978-1-62703-245-2_16.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4317262"
+    },
+    {
+     "citation": "Reimer SL, Beniac DR, Hiebert SL, et al. Comparative analysis of outer membrane vesicle isolation methods with an Escherichia coli tolA mutant reveals a hypervesiculating phenotype with outer-inner membrane vesicle content. Front Microbiol. 2021;12:628801. doi:10.3389/fmicb.2021.628801.",
+     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7973035/"
+    },
+    {
+     "citation": "Li N, Wu M, Wang L, Tang M, Xin H, Deng K. Efficient isolation of outer membrane vesicles (OMVs) secreted by Gram-negative bacteria via a novel gradient filtration method. Membranes (Basel). 2024;14(6):135. doi:10.3390/membranes14060135.",
+     "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11205348/"
+    },
+    {
+     "citation": "Dauros Singorenko P, Chang V, Whitcombe A, et al. Isolation of membrane vesicles from prokaryotes: a technical and biological comparison reveals heterogeneity. J Extracell Vesicles. 2017;6(1):1324731. doi:10.1080/20013078.2017.1324731.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5505020"
+    }
+   ],
+   "word_file": "uploads/e-coli-outer-membrane-vesicle-isolation.docx",
+   "pptx_file": "uploads/e-coli-outer-membrane-vesicle-isolation.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Zebrafish Alcian Blue Cartilage Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "Zebrafish",
+   "date": "2026-12-14",
+   "duration": "3 days (about 3 h hands-on)",
+   "summary": "Fix, bleach and stain 4–6 dpf zebrafish larvae in acid-ethanol Alcian blue to reveal the craniofacial cartilage, then destain, clear in glycerol/KOH and image whole mounts.",
+   "keywords": "zebrafish alcian blue cartilage staining larvae craniofacial pharyngeal skeleton whole-mount glycerol KOH chondrocyte",
+   "sources": [
+    {
+     "citation": "Walker MB, Kimmel CB. A two-color acid-free cartilage and bone stain for zebrafish larvae. Biotech Histochem. 2007;82(1):23–28. doi:10.1080/10520290701333558. PMID: 17510811.",
+     "link": "https://zfin.org/ZDB-PUB-070523-23"
+    },
+    {
+     "citation": "Society for Developmental Biology Short Course. Zebrafish Alcian blue staining of 5 dpf larvae (course handout, 2008).",
+     "link": "https://www.sdbonline.org/sites/2008ShortCourse/Zebrafish_AlcianBlue.pdf"
+    },
+    {
+     "citation": "Balasubramanian S, Perumal E. Cartilage staining (zebrafish larvae, 5 dpf). protocols.io. 2023. doi:10.17504/protocols.io.n2bvj3je5lk5/v1.",
+     "link": "https://www.protocols.io/view/cartilage-staining-c5hxy37n.html"
+    },
+    {
+     "citation": "ZFIN Protocol Wiki. Juvenile no acid bone & cartilage stain (adapted from Walker and Kimmel, 2007).",
+     "link": "https://zfin.atlassian.net/wiki/spaces/prot/pages/365133984/Juvenile+No+Acid+Bone+Cartilage+Stain"
+    },
+    {
+     "citation": "ZFIN Protocol Wiki (Parichy Lab). Clearing and staining for larval fish cartilage and bone (after Potthoff, 1984; The Zebrafish Book, 5th ed.).",
+     "link": "https://zfin.atlassian.net/wiki/spaces/prot/pages/356156205/Clearing+And+Staining+For+Larval+Fish+Cartilage+And+Bone"
+    }
+   ],
+   "word_file": "uploads/zebrafish-alcian-blue-cartilage-staining.docx",
+   "pptx_file": "uploads/zebrafish-alcian-blue-cartilage-staining.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Mammalian Cell Nuclei Isolation",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-14",
+   "duration": "About 1.5 h",
+   "summary": "Lyse cultured mammalian cells in isotonic sucrose buffer with NP-40, pellet nuclei through a 1.2 M sucrose cushion at 4 °C, and verify purity by microscopy and nuclear versus cytosolic markers.",
+   "keywords": "nuclei isolation mammalian cells NP-40 sucrose cushion Dounce hypotonic cell fractionation nuclear extract chromatin lamin histone",
+   "sources": [
+    {
+     "citation": "Herrmann C, Avgousti DC, Weitzman MD. Differential salt fractionation of nuclei to analyze chromatin-associated proteins from cultured mammalian cells. Bio-protocol. 2017;7(6):e2175. doi:10.21769/BioProtoc.2175.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5568101"
+    },
+    {
+     "citation": "Galvis AE, Fisher HE, Camerini D. NP-40 fractionation and nucleic acid extraction in mammalian cells. Bio-protocol. 2017;7(20):e2584. doi:10.21769/BioProtoc.2584.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8438428"
+    },
+    {
+     "citation": "Suzuki K, Bose P, Leong-Quong RYY, Fujita DJ, Riabowol K. REAP: a two minute cell fractionation method. BMC Res Notes. 2010;3:294. doi:10.1186/1756-0500-3-294.",
+     "link": "https://bmcresnotes.biomedcentral.com/track/pdf/10.1186/1756-0500-3-294"
+    },
+    {
+     "citation": "Abcam. Nuclear extraction and fractionation protocol (technical resource).",
+     "link": "https://www.abcam.com/en-us/technical-resources/protocols/nuclear-extraction-and-fractionation"
+    }
+   ],
+   "word_file": "uploads/mammalian-cell-nuclei-isolation.docx",
+   "pptx_file": "uploads/mammalian-cell-nuclei-isolation.pptx",
+   "staged_dir": "review/2026-12-14/"
   }
  ]
 }
