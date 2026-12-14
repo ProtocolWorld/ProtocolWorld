@@ -2529,6 +2529,108 @@
    "word_file": "uploads/yeast-fluorescence-microscopy-of-tagged-proteins.docx",
    "pptx_file": "uploads/yeast-fluorescence-microscopy-of-tagged-proteins.pptx",
    "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "E. coli Chemotaxis Capillary Assay",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-14",
+   "duration": "About 5 h + overnight plate incubation",
+   "summary": "Measure E. coli chemotaxis toward an attractant such as serine or aspartate by filling 1 µL capillaries, incubating them in a washed motile-cell suspension at 30 °C, and plating the capillary contents to compare attractant and buffer counts.",
+   "keywords": "E. coli chemotaxis capillary assay Adler serine aspartate attractant microcapillary chemotactic ratio motility chemotaxis buffer",
+   "sources": [
+    {
+     "citation": "Reyes-Darias JA, García V, Rico-Jiménez M, Corral-Lugo A, Krell T. Identification and characterization of bacterial chemoreceptors using quantitative capillary and gradient plate chemotaxis assays. Bio-protocol. 2016;6(8):e1789. doi:10.21769/BioProtoc.1789.",
+     "link": "https://bio-protocol.org/e1789"
+    },
+    {
+     "citation": "Tisa LS, Sekelsky JJ, Adler J. Effects of organic antagonists of Ca²⁺, Na⁺, and K⁺ on chemotaxis and motility of Escherichia coli. J Bacteriol. 2000;182(17):4856–4861. doi:10.1128/jb.182.17.4856-4861.2000.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC111364"
+    },
+    {
+     "citation": "Trotter (Newcastle iGEM team). Quantitative capillary chemotaxis assay protocol. iGEM 2018, based on Swiecicki et al. 2013 and Reyes-Darias et al. 2016.",
+     "link": "https://static.igem.org/mediawiki/2018/a/a1/T--Newcastle--CapillaryAssayChemo.pdf"
+    },
+    {
+     "citation": "Bainer R, Park H, Cluzel P. A high-throughput capillary assay for bacterial chemotaxis. J Microbiol Methods. 2003;55:315–319.",
+     "link": "https://cluzel.fas.harvard.edu/sites/projects.iq.harvard.edu/files/cluzel/files/bainer_micromethod.pdf"
+    },
+    {
+     "citation": "Englert DL, Manson MD, Jayaraman A. Investigation of bacterial chemotaxis in flow-based microfluidic devices. Nat Protoc. 2010;5:864–872.",
+     "link": "https://www.nature.com/articles/nprot.2010.18"
+    }
+   ],
+   "word_file": "uploads/e-coli-chemotaxis-capillary-assay.docx",
+   "pptx_file": "uploads/e-coli-chemotaxis-capillary-assay.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Zebrafish Adult Fin Regeneration Assay",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-14",
+   "duration": "1 h set-up + 14–33 days of imaging",
+   "summary": "Amputate about half of the adult zebrafish caudal fin under buffered tricaine anesthesia and measure regenerate length, area or fin-to-body ratio from calibrated photographs over 14–33 days, with optional drug treatment.",
+   "keywords": "zebrafish caudal fin regeneration amputation assay tricaine blastema regenerate length ImageJ adult fish dpa",
+   "sources": [
+    {
+     "citation": "Oppedal D, Goldsmith MI. A chemical screen to identify novel inhibitors of fin regeneration in zebrafish. Zebrafish. 2010;7(1):53–60. doi:10.1089/zeb.2009.0633.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2946367"
+    },
+    {
+     "citation": "Boominathan VP, Ferreira TL. Factors promoting increased rate of tissue regeneration: the zebrafish fin as a tool for examining tissue engineering design concepts. Zebrafish. 2012;9(4):207–219. doi:10.1089/zeb.2012.0741.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698626"
+    },
+    {
+     "citation": "Uemoto T, Abe G, Tamura K. Regrowth of zebrafish caudal fin regeneration is determined by the amputated length. Sci Rep. 2020 (published 20 January 2020).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971026"
+    },
+    {
+     "citation": "Johnson S. Fin amputations. In: The Zebrafish Book, 4th ed., Chapter 7, Genetic Methods. ZFIN.",
+     "link": "https://zfin.org/zf_info/zfbook/chapt7/7.8.html"
+    },
+    {
+     "citation": "UCSF Institutional Animal Care and Use Committee. Standard procedure: fin clipping of zebrafish.",
+     "link": "https://iacuc.ucsf.edu/sites/g/files/tkssra751/f/wysiwyg/STD%20PROCEDURE%20-%20Aquatic%20-%20Fin%20Clipping%20of%20Zebrafish.pdf"
+    }
+   ],
+   "word_file": "uploads/zebrafish-adult-fin-regeneration-assay.docx",
+   "pptx_file": "uploads/zebrafish-adult-fin-regeneration-assay.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Nucleolus Isolation from Mammalian Cells",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-14",
+   "duration": "About 4 h",
+   "summary": "Isolate nucleoli from cultured mammalian cells by hypotonic swelling, Dounce homogenization, nuclear purification through a sucrose cushion, brief sonication and pelleting through 0.88 M sucrose, with marker-based purity checks.",
+   "keywords": "nucleolus isolation HeLa nuclei Dounce sonication sucrose cushion nucleolin fibrillarin nucleolar fraction proteomics",
+   "sources": [
+    {
+     "citation": "Scherl A, Couté Y, Déon C, Callé A, Kindbeiter K, Sanchez JC, Greco A, Hochstrasser D, Diaz JJ. Functional proteomic analysis of human nucleolus. Mol Biol Cell. 2002;13(11):4100–4109. doi:10.1091/mbc.E02-05-0271.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC133617"
+    },
+    {
+     "citation": "Protocol Online. Nucleoli isolation from HeLa cells (variation on Muramatsu et al., Cancer Res. 1963;25:693–697). Entry 2758, undated user-contributed protocol.",
+     "link": "https://protocol-online.org/cgi-bin/prot/view_cache.cgi?ID=2758"
+    },
+    {
+     "citation": "Lam YW, Lyon CE, Lamond AI. Large-scale isolation of Cajal bodies from HeLa cells. Mol Biol Cell. 2002;13(7):2461–2473. doi:10.1091/mbc.02-03-0034.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC117327/"
+    },
+    {
+     "citation": "Li ZF, Lam YW. A new rapid method for isolating nucleoli. In: Hancock R, ed. The Nucleus. Methods Mol Biol. 2015;1228. Humana Press, New York.",
+     "link": "https://link.springer.com/doi/10.1007/978-1-4939-1680-1_4"
+    },
+    {
+     "citation": "Bai B, Laiho M. Efficient sequential recovery of nucleolar macromolecular components. Proteomics. 2012;12(19–20):3044–3048. doi:10.1002/pmic.201200071.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3582992"
+    }
+   ],
+   "word_file": "uploads/nucleolus-isolation-from-mammalian-cells.docx",
+   "pptx_file": "uploads/nucleolus-isolation-from-mammalian-cells.pptx",
+   "staged_dir": "review/2026-12-14/"
   }
  ]
 }
