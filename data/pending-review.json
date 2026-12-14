@@ -1785,6 +1785,104 @@
       "word_file": "uploads/primary-human-fibroblast-culture.docx",
       "pptx_file": "uploads/primary-human-fibroblast-culture.pptx",
       "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Xenopus Animal Cap Assay",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-13",
+      "duration": "2 days (about 4 h hands-on per day)",
+      "summary": "Excise pluripotent animal cap explants from stage 8–9 Xenopus laevis blastulae after animal-pole injection, culture in BSA-containing saline, treat with activin and score fate by RT-PCR or histology.",
+      "keywords": "xenopus animal cap explant activin mesoderm induction noggin microinjection stage 8 dissection MMR BSA RT-PCR",
+      "sources": [
+        {
+          "citation": "Asashima M. In vitro induction of Xenopus embryonic organs using animal cap cells. Cold Spring Harb Protoc. 2017;2017(12):pdb.prot097410.",
+          "link": "https://cshprotocols.cshlp.org/content/2017/12/pdb.prot097410.full"
+        },
+        {
+          "citation": "Durand BC. Stem cell-like Xenopus embryonic explants to study early neural developmental features in vitro and in vivo. J Vis Exp. 2016;(108):53474.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4781719"
+        },
+        {
+          "citation": "Tejeda-Muñoz N, Monka J, De Robertis EM. Protocol for culturing and imaging of ectodermal cells from Xenopus. STAR Protoc. 2022.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9293668"
+        },
+        {
+          "citation": "Sive HL, Grainger RM, Harland RM. Animal cap isolation from Xenopus laevis. Cold Spring Harb Protoc. 2007;2007(6):pdb.prot4744.",
+          "link": "https://cshprotocols.cshlp.org/content/2007/6/pdb.prot4744.short"
+        },
+        {
+          "citation": "Dingwell KS, Smith JC. Dissecting and culturing animal cap explants. Cold Spring Harb Protoc. 2018;2018(10):pdb.prot097329.",
+          "link": "https://www.crick.ac.uk/research/publications/dissecting-and-culturing-animal-cap-explants"
+        }
+      ],
+      "word_file": "uploads/xenopus-animal-cap-assay.docx",
+      "pptx_file": "uploads/xenopus-animal-cap-assay.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "C. elegans Mutant Mapping by Whole-Genome Sequencing",
+      "category": "Molecular Biology",
+      "organism": "C. elegans",
+      "date": "2026-12-13",
+      "duration": "4–6 weeks (about 10 h hands-on)",
+      "summary": "Outcross a recessive C. elegans mutant to Hawaiian CB4856, pool 20–50 homozygous F2 recombinant lines, sequence to at least 20–30× coverage, map the SNP-free interval and filter candidate variants.",
+      "keywords": "C. elegans mutant mapping whole-genome sequencing Hawaiian CB4856 SNP mapping CloudMap variant discovery EMS candidate gene",
+      "sources": [
+        {
+          "citation": "Jaramillo-Lambert A, Fuchsman AS, Fabritius AS, Smith HE, Golden A. Rapid and efficient identification of Caenorhabditis elegans legacy mutations using Hawaiian SNP-based mapping and whole-genome sequencing. G3 (Bethesda). 2015.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4426357/"
+        },
+        {
+          "citation": "Minevich G, Park DS, Blankenberg D, Poole RJ, Hobert O. CloudMap: a cloud-based pipeline for analysis of mutant genome sequences. Genetics. 2012;192(4):1249–1269.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3512137"
+        },
+        {
+          "citation": "Doitsidou M, Jarriault S, Poole RJ. Next-generation sequencing-based approaches for mutation mapping and identification in Caenorhabditis elegans. Genetics. 2016;204(2):451–474.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5068839"
+        },
+        {
+          "citation": "Smith HE, Fabritius AS, Jaramillo-Lambert A, Golden A. Mapping challenging mutations by whole-genome sequencing. G3 (Bethesda). 2016;6(5):1297–1304.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856081"
+        }
+      ],
+      "word_file": "uploads/c-elegans-mutant-mapping-by-whole-genome-sequencing.docx",
+      "pptx_file": "uploads/c-elegans-mutant-mapping-by-whole-genome-sequencing.pptx",
+      "staged_dir": "review/2026-12-13/"
+    },
+    {
+      "title": "Drosophila RNAi Knockdown with TRiP Lines",
+      "category": "Cloning & CRISPR",
+      "organism": "Drosophila",
+      "date": "2026-12-13",
+      "duration": "2–3 weeks (about 3 h hands-on)",
+      "summary": "Cross a TRiP UAS-shRNA line to a GAL4 driver, choose VALIUM vectors and temperature, validate knockdown by qPCR or antibody and confirm specificity with a second independent line.",
+      "keywords": "Drosophila RNAi TRiP UAS-shRNA VALIUM20 GAL4 knockdown Bloomington qPCR validation off-target",
+      "sources": [
+        {
+          "citation": "Perkins LA, Holderbaum L, Tao R, et al. The Transgenic RNAi Project at Harvard Medical School: resources and validation. Genetics. 2015;201(3):843–852.",
+          "link": "https://genepath.med.harvard.edu/perrimon/papers/2015_Genetics_Perkins.pdf"
+        },
+        {
+          "citation": "Ni JQ, Zhou R, Czech B, et al. A genome-scale shRNA resource for transgenic RNAi in Drosophila. Nat Methods. 2011;8(5):405–407.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3489273"
+        },
+        {
+          "citation": "Mainland RL, Lyons TA, Ruth MM, Kramer JM. Optimal RNA isolation method and primer design to detect gene knockdown by qPCR when validating Drosophila transgenic RNAi lines. BMC Res Notes. 2017;10:647.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5707822"
+        },
+        {
+          "citation": "Guo J, Yan D. Guideline for using in vivo RNAi libraries of Drosophila. Bio-protocol. 2019;e1010274.",
+          "link": "https://bio-protocol.org/pdf/Bio-protocol1010274.pdf"
+        },
+        {
+          "citation": "DRSC/TRiP Functional Genomics Resources, Harvard Medical School. Knockdown vectors (VALIUM and WALIUM).",
+          "link": "https://fgr.hms.harvard.edu/knockdown-vectors"
+        }
+      ],
+      "word_file": "uploads/drosophila-rnai-knockdown-with-trip-lines.docx",
+      "pptx_file": "uploads/drosophila-rnai-knockdown-with-trip-lines.pptx",
+      "staged_dir": "review/2026-12-13/"
     }
   ]
 }

@@ -3323,19 +3323,19 @@
       "title": "Xenopus Animal Cap Assay",
       "category": "Model Organisms",
       "organism": "Other Organisms",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "C. elegans Mutant Mapping by Whole-Genome Sequencing",
       "category": "Molecular Biology",
       "organism": "C. elegans",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Drosophila RNAi Knockdown with TRiP Lines",
       "category": "Cloning & CRISPR",
       "organism": "Drosophila",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Mouse Oocyte Collection and Culture",
