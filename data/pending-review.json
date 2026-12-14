@@ -2631,6 +2631,100 @@
    "word_file": "uploads/nucleolus-isolation-from-mammalian-cells.docx",
    "pptx_file": "uploads/nucleolus-isolation-from-mammalian-cells.pptx",
    "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Physcomitrium Moss Culture and Transformation",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-14",
+   "duration": "About 6 weeks",
+   "summary": "Culture Physcomitrium (Physcomitrella) patens protonemata on BCDATG, isolate protoplasts with cellulase/macerozyme, transform by PEG with a 45 °C heat shock, regenerate on cellophane and select stable antibiotic-resistant lines.",
+   "keywords": "moss Physcomitrium Physcomitrella patens protoplast PEG transformation BCDATG protonema cellulase macerozyme selection homologous recombination",
+   "sources": [
+    {
+     "citation": "Batth R, Cuciurean IS, Kodiripaka SK, Rothman SS, Greisen C, Simonsen HT. Cellulase and Macerozyme-PEG-mediated transformation of moss protoplasts. Bio-protocol. 2021;11(2):e3782.",
+     "link": "https://doi.org/10.21769/BioProtoc.3782"
+    },
+    {
+     "citation": "NIBB. PHYSCO manual, chapter 9: How to transform Physcomitrella patens (PEG transformation, selection and stability testing).",
+     "link": "https://www.nibb.ac.jp/evodevo/PHYSCOmanual/9.1_180418.htm"
+    },
+    {
+     "citation": "Hiwatashi Y. Culture and storage of protonemata and gametophores (section 2.2). In: PHYSCO manual, NIBB.",
+     "link": "https://www.nibb.ac.jp/evodevo/PHYSCOmanual/2.2.htm"
+    },
+    {
+     "citation": "Cove DJ, Perroud PF, Charron AJ, McDaniel SF, Khandelwal A, Quatrano RS. Transformation of the moss Physcomitrella patens using direct DNA uptake by protoplasts. Cold Spring Harb Protoc. 2009;2009(2):pdb.prot5143.",
+     "link": "https://doi.org/10.1101/pdb.prot5143"
+    }
+   ],
+   "word_file": "uploads/physcomitrium-moss-culture-and-transformation.docx",
+   "pptx_file": "uploads/physcomitrium-moss-culture-and-transformation.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "C. elegans Germline Nuclei Isolation",
+   "category": "Model Organisms",
+   "organism": "C. elegans",
+   "date": "2026-12-14",
+   "duration": "3 days + 6 h",
+   "summary": "Isolate germline-enriched nuclei from young adult C. elegans by Dounce homogenization in nuclei purification buffer, vortexing and sequential 40 µm/20 µm filtration, with yield counts, storage and GFP-marker purity checks.",
+   "keywords": "C. elegans germline nuclei isolation Dounce homogenization nuclei purification buffer ChIP-seq RNA-seq 20 micron filter germ nuclei",
+   "sources": [
+    {
+     "citation": "Han M, Wei G, McManus CE, Hillier LW, Reinke V. Isolated C. elegans germ nuclei exhibit distinct genomic profiles of histone modification and gene expression. BMC Genomics. 2019;20:500.",
+     "link": "https://doi.org/10.1186/s12864-019-5893-9"
+    },
+    {
+     "citation": "A simple and effective method to isolate germ nuclei from C. elegans for genomic assays. bioRxiv preprint. 2018.",
+     "link": "https://www.biorxiv.org/content/10.1101/371351.full.pdf"
+    },
+    {
+     "citation": "Mata-Cabana A, Sin O, Seinstra RI, Nollen EAA. Nuclear/cytoplasmic fractionation of proteins from Caenorhabditis elegans. Bio-protocol. 2018;8(20):e3053.",
+     "link": "https://doi.org/10.21769/BioProtoc.3053"
+    },
+    {
+     "citation": "Kang Y, Wang J, Davis RE. Nuclei isolation from nematode Ascaris. Bio-protocol. 2017;7(9):e2262.",
+     "link": "https://doi.org/10.21769/BioProtoc.2262"
+    }
+   ],
+   "word_file": "uploads/c-elegans-germline-nuclei-isolation.docx",
+   "pptx_file": "uploads/c-elegans-germline-nuclei-isolation.pptx",
+   "staged_dir": "review/2026-12-14/"
+  },
+  {
+   "title": "Drosophila Starvation Resistance Assay",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-14",
+   "duration": "2 weeks + 1–5 days",
+   "summary": "Measure adult Drosophila melanogaster survival on 1% agar in water at 25 °C, scoring deaths every 2–24 h and comparing genotypes or sexes by log-rank test and median survival.",
+   "keywords": "Drosophila starvation resistance assay 1% agar survival log-rank median survival lipid stress fly",
+   "sources": [
+    {
+     "citation": "Brown EB, Slocumb ME, Szuperak M, Kerbs A, Gibbs AG, Kayser MS, Keene AC. Starvation resistance is associated with developmentally specified changes in sleep, feeding and metabolic rate. J Exp Biol. 2019;222(3):jeb191049.",
+     "link": "https://doi.org/10.1242/jeb.191049"
+    },
+    {
+     "citation": "Backlund AE, Green M, Vandiver EK, Reed LK. Mating status drives fitness trade-offs in exercised female Drosophila. PLOS ONE. 2025;20(10):e0327080.",
+     "link": "https://doi.org/10.1371/journal.pone.0327080"
+    },
+    {
+     "citation": "DeLoriea J, Millet-Boureima C, Gamberi C. Protocol to build a drug-testing pipeline using large populations of Drosophila melanogaster. STAR Protoc. 2023;4(4):102747.",
+     "link": "https://doi.org/10.1016/j.xpro.2023.102747"
+    },
+    {
+     "citation": "Piper MDW, Partridge L. Protocols to study aging in Drosophila. Methods Mol Biol. 2016;1478:291–302.",
+     "link": "https://doi.org/10.1007/978-1-4939-6371-3_18"
+    },
+    {
+     "citation": "Menon RV, Varghese J. Moderate nutritional stress reprogrammes insulin responses to drive enhanced starvation tolerance in Drosophila melanogaster. 2026.",
+     "link": "https://doi.org/10.1242/jeb.250507"
+    }
+   ],
+   "word_file": "uploads/drosophila-starvation-resistance-assay.docx",
+   "pptx_file": "uploads/drosophila-starvation-resistance-assay.pptx",
+   "staged_dir": "review/2026-12-14/"
   }
  ]
 }
