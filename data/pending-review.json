@@ -673,6 +673,96 @@
    "word_file": "uploads/doxycycline-inducible-expression-system.docx",
    "pptx_file": "uploads/doxycycline-inducible-expression-system.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Medaka Embryo Handling",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-15",
+   "duration": "1–2 h; 7–9 days to hatch",
+   "summary": "Collecting, sorting, culturing, dechorionating and staging Japanese medaka (Oryzias latipes) embryos: ERM recipe, filament removal, hatching enzyme, temperature control, imaging and hatching.",
+   "keywords": "medaka Oryzias latipes embryo collection ERM dechorionation hatching enzyme chorion filaments Iwamatsu staging tricaine",
+   "sources": [
+    {
+     "citation": "Porazinski SR, Wang H, Furutani-Seiki M. Microinjection of medaka embryos for use as a model genetic organism. J Vis Exp. 2010;(46):e1937.",
+     "link": "https://www.jove.com/t/1937"
+    },
+    {
+     "citation": "Porazinski SR, Wang H, Furutani-Seiki M. Dechorionation of medaka embryos and cell transplantation for the generation of chimeras. J Vis Exp. 2010;(46):2055.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3159669"
+    },
+    {
+     "citation": "Fuhrmann JF, Onistschenko J, Centanin L. Inter-species transplantation of blastocysts between medaka and zebrafish. Bio-protocol. 2021;11(18):e4166.",
+     "link": "https://bio-protocol.org/e4166"
+    },
+    {
+     "citation": "Jung G, Hug M, Halter C, Friesenhengst A, Walzer J, Czerny T. Diffusion of small molecules into medaka embryos improved by electroporation. BMC Biotechnol. 2013;13:53.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3716799"
+    },
+    {
+     "citation": "EMBO Practical Course on Molecular and Genetic Tools for the Analysis of Medaka and Zebrafish Development, course manual, section on obtaining medaka embryos (E. Grzebisz and J. Wittbrodt). EMBL Heidelberg; 2002.",
+     "link": "https://backend.cos.uni-heidelberg.de/en/media/11839/download"
+    }
+   ],
+   "word_file": "uploads/medaka-embryo-handling.docx",
+   "pptx_file": "uploads/medaka-embryo-handling.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "C. elegans Embryonic Lethality Assay",
+   "category": "Model Organisms",
+   "organism": "C. elegans",
+   "date": "2026-12-15",
+   "duration": "About 5 days; 15–30 min/day",
+   "summary": "Single-worm plate assay that scores embryonic viability and brood size in C. elegans: daily transfers, counting larvae versus unhatched eggs, calculations, controls and temperature-sensitive variants.",
+   "keywords": "C. elegans embryonic lethality embryonic viability brood size unhatched eggs L4 hermaphrodite MYOB NGM OP50 temperature-sensitive",
+   "sources": [
+    {
+     "citation": "Kwah JK, Jaramillo-Lambert A. Measuring embryonic viability and brood size in Caenorhabditis elegans. J Vis Exp. 2023;(192):e65064.",
+     "link": "https://www.jove.com/t/65064"
+    },
+    {
+     "citation": "Stiernagle T. Maintenance of C. elegans. In: WormBook, ed. The C. elegans Research Community. 2006.",
+     "link": "https://www.doi.org/10.1895/wormbook.1.101.1"
+    },
+    {
+     "citation": "Wang S, Ochoa SD, Khaliullin RN, et al. A high-content imaging approach to profile C. elegans embryonic development. Development. 2019;146(7):dev174029.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6467471"
+    }
+   ],
+   "word_file": "uploads/c-elegans-embryonic-lethality-assay.docx",
+   "pptx_file": "uploads/c-elegans-embryonic-lethality-assay.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Drosophila S2 Cell Culture and Transfection",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-15",
+   "duration": "1 week to first transfection",
+   "summary": "Thawing, maintaining and freezing Drosophila S2 cells in Schneider's medium and transfecting them by Effectene or calcium phosphate, with controls and readout.",
+   "keywords": "Drosophila S2 cells Schneider's medium transfection Effectene calcium phosphate dsRNA RNAi heat-inactivated FBS freezing",
+   "sources": [
+    {
+     "citation": "DRSC/TRiP Functional Genomics Resources. Cell culture (fly). Harvard Medical School.",
+     "link": "https://fgr.hms.harvard.edu/fly-cell-culture"
+    },
+    {
+     "citation": "Zhou R, Mohr S, Hannon GJ, Perrimon N. Inducing RNAi in Drosophila cells by transfection with dsRNA. Cold Spring Harb Protoc. 2013; doi:10.1101/pdb.prot074351.",
+     "link": "https://genepath.med.harvard.edu/~perrimon/papers/2013_CSHP_Zhou_RNAidsRNA.pdf"
+    },
+    {
+     "citation": "Drosophila Genomics Resource Center. Transfection of Drosophila cell lines with Effectene (lab protocol).",
+     "link": "https://dgrc.bio.indiana.edu/include/file/Transfection%20of%20Drosophila%20cell%20lines.pdf"
+    },
+    {
+     "citation": "Liu AG, Liu M, Zhu AJ. Ca-phosphate-mediated transient transfection method in Drosophila S2 cells. Bio-protocol. Bio-101: e1010257.",
+     "link": "https://bio-protocol.org/pdf/Bio-protocol1010257.pdf"
+    }
+   ],
+   "word_file": "uploads/drosophila-s2-cell-culture-and-transfection.docx",
+   "pptx_file": "uploads/drosophila-s2-cell-culture-and-transfection.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }
