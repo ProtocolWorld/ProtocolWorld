@@ -763,6 +763,88 @@
    "word_file": "uploads/drosophila-s2-cell-culture-and-transfection.docx",
    "pptx_file": "uploads/drosophila-s2-cell-culture-and-transfection.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Mouse Liver Perfusion",
+   "category": "Model Organisms",
+   "organism": "Mouse",
+   "date": "2026-12-15",
+   "duration": "About 3 hours, plus 16–20 hours of culture",
+   "summary": "Two-step in situ perfusion of the mouse liver through the inferior vena cava with EDTA and Liberase buffers, followed by Percoll purification to recover about 95% viable primary hepatocytes for plating.",
+   "keywords": "mouse liver perfusion hepatocytes collagenase Liberase Percoll primary cells inferior vena cava",
+   "sources": [
+    {
+     "citation": "Charni-Natan M, Goldstein I. Protocol for primary mouse hepatocyte isolation. STAR Protocols. 2020;1(2):100086.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7580103"
+    },
+    {
+     "citation": "Lee SML, Schelcher C, Demmel M, Hauner M, Thasler WE. Isolation of human hepatocytes by a two-step collagenase perfusion procedure. J Vis Exp. 2013;(79):50615.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3857361"
+    },
+    {
+     "citation": "Cheng M, Ma X-Z, Jiang C, McGilvray I, Macparland S. Mouse 2-step collagenase liver perfusion protocol. protocols.io.",
+     "link": "https://www.protocols.io/view/mouse-2-step-collagenase-liver-perfusion-protocol-53qg8mw.pdf"
+    }
+   ],
+   "word_file": "uploads/mouse-liver-perfusion.docx",
+   "pptx_file": "uploads/mouse-liver-perfusion.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Pollen Germination Assay",
+   "category": "Model Organisms",
+   "organism": "Plant",
+   "date": "2026-12-15",
+   "duration": "About 2 hours of setup plus 5 hours of incubation",
+   "summary": "In vitro Arabidopsis pollen germination and tube-growth assay on sucrose–boric acid–calcium agarose pads under cellophane, with scoring at 5 h and ImageJ tube-length measurement.",
+   "keywords": "pollen germination pollen tube Arabidopsis plant boric acid spermidine ImageJ",
+   "sources": [
+    {
+     "citation": "Dickinson H, Rodriguez-Enriquez J, Grant-Downton R. Pollen germination and pollen tube growth of Arabidopsis thaliana: in vitro and semi in vivo methods. Bio-protocol. 2018;8(16):e2977.",
+     "link": "https://bio-protocol.org/e2977"
+    },
+    {
+     "citation": "Tushabe D, Rosbakh S. A compendium of in vitro germination media for pollen research. Front Plant Sci. 2021;12:709945.",
+     "link": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.709945/pdf"
+    },
+    {
+     "citation": "Portes MT, Damineli DSC, Feijó JA. Spatiotemporal quantification of cytosolic pH in Arabidopsis pollen tubes. Bio-protocol. 2021;11(14):e4084.",
+     "link": "https://par.nsf.gov/servlets/purl/10285493"
+    }
+   ],
+   "word_file": "uploads/pollen-germination-assay.docx",
+   "pptx_file": "uploads/pollen-germination-assay.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Yeast Mitochondrial Isolation",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-12-15",
+   "duration": "About 5–6 hours",
+   "summary": "Isolation of a mitochondria-enriched fraction from S. cerevisiae by DTT/Zymolyase spheroplasting, Dounce homogenization and differential centrifugation, with optional sucrose-gradient or Tom70-His affinity purification.",
+   "keywords": "yeast mitochondria spheroplast Zymolyase Dounce differential centrifugation organelle isolation sucrose gradient",
+   "sources": [
+    {
+     "citation": "Gregg C, Kyryakov P, Titorenko VI. Purification of mitochondria from yeast cells. J Vis Exp. 2009;(30):1417.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149909"
+    },
+    {
+     "citation": "Liao P-C, Bergamini C, Fato R, Pon LA, Pallotti F. Isolation of mitochondria from cells and tissues. Methods Cell Biol. 2020;155:3–31.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8530414"
+    },
+    {
+     "citation": "Adhikary S, Vengayil V, Laxman S. Isolation of mitochondria from yeast to estimate mitochondrial pools of inorganic phosphate. Bio-protocol. 2025;15:e5370.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12245623/"
+    },
+    {
+     "citation": "Lin T-Y, Chien S-H, Pon LA, Liao P-C. Isolation of yeast mitochondria by affinity purification using magnetic beads. Methods Enzymol. 2024;706:19–36.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11952200"
+    }
+   ],
+   "word_file": "uploads/yeast-mitochondrial-isolation.docx",
+   "pptx_file": "uploads/yeast-mitochondrial-isolation.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }
