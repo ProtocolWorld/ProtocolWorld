@@ -489,6 +489,104 @@
    "word_file": "uploads/drosophila-sleep-monitoring.docx",
    "pptx_file": "uploads/drosophila-sleep-monitoring.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Mouse Tissue Histology Processing",
+   "category": "Model Organisms",
+   "organism": "Mouse",
+   "date": "2026-12-15",
+   "duration": "3–5 days",
+   "summary": "Fixation, paraffin processing, embedding, sectioning and H&E staining of mouse organs: organ-specific handling (lung inflation, gut rolling, Bouin's for testes), 3–6 µm sections and a manual H&E schedule.",
+   "keywords": "mouse histology fixation formalin paraffin embedding microtome sectioning hematoxylin eosin H&E Bouin tissue processing",
+   "sources": [
+    {
+     "citation": "Cardiff RD, Miller CH, Munn RJ. Manual hematoxylin and eosin staining of mouse tissue sections. Cold Spring Harb Protoc. 2014;2014(6):pdb.prot073411.",
+     "link": "https://doi.org/10.1101/pdb.prot073411"
+    },
+    {
+     "citation": "UC San Diego Mouse Phenotyping Core. Recommended protocols for preserving tissues for histopathologic examination.",
+     "link": "https://mousepheno.ucsd.edu/histo.shtml"
+    },
+    {
+     "citation": "UC San Diego Comparative Phenotyping Core. Summary of optimal harvesting and processing of mouse organs for histopathological examination.",
+     "link": "https://grtc.ucsd.edu/_files/services/cpc-summary-of-optimal-harvesting-and-processing-of-mouse-organs.pdf"
+    },
+    {
+     "citation": "Smart A, Tisca C, Huszar IN, et al. Protocol for tissue processing and paraffin embedding of mouse brains following ex vivo MRI. STAR Protoc. 2023;4(4):102681.",
+     "link": "https://doi.org/10.1016/j.xpro.2023.102681"
+    },
+    {
+     "citation": "Bridges Lab, University of Michigan. H&E staining of mouse tissue (lab protocol wiki).",
+     "link": "https://bridgeslab.sph.umich.edu/protocols/index.php/H%26E_Staining_of_Mouse_Tissue"
+    }
+   ],
+   "word_file": "uploads/mouse-tissue-histology-processing.docx",
+   "pptx_file": "uploads/mouse-tissue-histology-processing.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Stomatal Aperture Assay",
+   "category": "Model Organisms",
+   "organism": "Plant",
+   "date": "2026-12-15",
+   "duration": "About 6 h",
+   "summary": "Measuring stomatal pore width and aperture index in Arabidopsis leaves or Vicia faba peels: opening buffer under light, ABA closure, optional rhodamine 6G imaging, ImageJ measurement and statistics.",
+   "keywords": "stomata guard cell aperture Arabidopsis ABA epidermal peel opening buffer aperture index ImageJ rhodamine 6G",
+   "sources": [
+    {
+     "citation": "Eisele JF, Fäßler F, Bürgel PF, Chaban C. A rapid and simple method for microscopy-based stomata analyses. PLoS ONE. 2016;11(10):e0164576.",
+     "link": "https://doi.org/10.1371/journal.pone.0164576"
+    },
+    {
+     "citation": "Ceciliato PHO, Zhang J, Liu Q, et al. Intact leaf gas exchange provides a robust method for measuring the kinetics of stomatal conductance responses to abscisic acid and other small molecules in Arabidopsis and grasses. Plant Methods. 2019;15:38.",
+     "link": "https://doi.org/10.1186/s13007-019-0423-y"
+    },
+    {
+     "citation": "Zhao Z. Arabidopsis stomatal opening and closing experiment. Bio-protocol. 2011;1(e74).",
+     "link": "https://doi.org/10.21769/BioProtoc.74"
+    },
+    {
+     "citation": "Saupe S. Stomatal aperture lab: effects of light and ABA (Biology 327 laboratory exercise), College of Saint Benedict and Saint John's University.",
+     "link": "https://employees.csbsju.edu/SSAUPE/biol327/Lab/stomata/stoma_lab_light_aba.htm"
+    },
+    {
+     "citation": "Zhu M, et al. Preparation of epidermal peels and guard cell protoplasts for cellular, electrophysiological, and -omics assays of guard cell function. Methods Mol Biol. 2016;1363.",
+     "link": "https://doi.org/10.1007/978-1-4939-3115-6_9"
+    }
+   ],
+   "word_file": "uploads/stomatal-aperture-assay.docx",
+   "pptx_file": "uploads/stomatal-aperture-assay.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Yeast Spheroplasting",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-12-15",
+   "duration": "3–4 h + overnight",
+   "summary": "Cell-wall removal from Saccharomyces cerevisiae with DTT softening and Zymolyase in 1 M sorbitol, with an SDS/OD800 digestion test, microscopy check and lyticase alternative.",
+   "keywords": "yeast spheroplast Zymolyase lyticase sorbitol DTT cell wall Saccharomyces cerevisiae OD800 SDS",
+   "sources": [
+    {
+     "citation": "Odorizzi G. Yeast spheroplasting protocol (Odorizzi lab, University of Colorado Boulder), 2003.",
+     "link": "https://www.colorado.edu/lab/odorizzi/media/41"
+    },
+    {
+     "citation": "OpenWetWare. Spheroplast transformation (lyticase and SCE method; after Green, Hieter and Spencer, Yeast Artificial Chromosomes).",
+     "link": "https://openwetware.org/wiki/Spheroplast_Transformation"
+    },
+    {
+     "citation": "AMS Biotechnology. Zymolyase comparison: spheroplast formation and OD₈₀₀ test.",
+     "link": "https://resources.amsbio.com/Protocol/Zymolyase_Comparison.pdf"
+    },
+    {
+     "citation": "Ovalle R, Spencer M, Thiwanont M, Lipke PN. The spheroplast lysis assay for yeast in microtiter plate format. Appl Environ Microbiol. 1999;65(8):3325–3327.",
+     "link": "https://doi.org/10.1128/aem.65.8.3325-3327.1999"
+    }
+   ],
+   "word_file": "uploads/yeast-spheroplasting.docx",
+   "pptx_file": "uploads/yeast-spheroplasting.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }

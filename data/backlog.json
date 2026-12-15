@@ -3611,19 +3611,19 @@
    "title": "Mouse Tissue Histology Processing",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Stomatal Aperture Assay",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Yeast Spheroplasting",
    "category": "Microbiology",
    "organism": "Yeast",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "E. coli Mutation Rate Fluctuation Assay",
