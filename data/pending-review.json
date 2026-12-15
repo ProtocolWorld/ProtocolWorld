@@ -587,6 +587,92 @@
    "word_file": "uploads/yeast-spheroplasting.docx",
    "pptx_file": "uploads/yeast-spheroplasting.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "E. coli Mutation Rate Fluctuation Assay",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-15",
+   "duration": "4 days (about 5 h hands-on)",
+   "summary": "Luria–Delbrück fluctuation assay for rifampicin-resistance mutation rate in E. coli K-12: DM glucose-limited parallel cultures, nonselective and selective plating, MSS maximum-likelihood estimation of m and rate per cell per division.",
+   "keywords": "E. coli fluctuation assay mutation rate Luria Delbruck rifampicin rpoB MSS maximum likelihood FALCOR rSalvador Davis minimal medium",
+   "sources": [
+    {
+     "citation": "Barrick Lab. Fluctuation Tests (protocol). University of Texas at Austin.",
+     "link": "https://barricklab.org/twiki/bin/view/Lab/ProtocolsFluctuationTests"
+    },
+    {
+     "citation": "Foster PL. Methods for determining spontaneous mutation rates. Methods Enzymol. 2006;409:195–213.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2041832/"
+    },
+    {
+     "citation": "Krašovec R, Richards H, Gifford DR, et al. Opposing effects of final population density and stress on Escherichia coli mutation rate. ISME J. 2018;12(12):2981–2987.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6230470"
+    },
+    {
+     "citation": "Rosche WA, Foster PL. Determining mutation rates in bacterial populations. Methods. 2000;20(1):4–17.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2932672"
+    }
+   ],
+   "word_file": "uploads/e-coli-mutation-rate-fluctuation-assay.docx",
+   "pptx_file": "uploads/e-coli-mutation-rate-fluctuation-assay.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Zebrafish RNA Extraction",
+   "category": "Molecular Biology",
+   "organism": "Zebrafish",
+   "date": "2026-12-15",
+   "duration": "3–4 h (+ optional overnight precipitation)",
+   "summary": "Total RNA isolation from zebrafish embryos, larvae and tissue with TRIzol/TRI Reagent: homogenization, chloroform phase separation, isopropanol precipitation, 75% ethanol washes, QC by A260/A280 and rRNA gel.",
+   "keywords": "zebrafish RNA extraction TRIzol embryo larvae chloroform isopropanol total RNA qPCR RNA-seq Danio rerio",
+   "sources": [
+    {
+     "citation": "Peterson SM, Freeman JL. RNA isolation from embryonic zebrafish and cDNA synthesis for gene expression analysis. J Vis Exp. 2009;(30):1470.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3152201"
+    },
+    {
+     "citation": "Carter S. High-quality RNA extraction from zebrafish tissue. protocols.io. 2025.",
+     "link": "https://www.protocols.io/view/high-quality-rna-extraction-from-zebrafish-tissue-g3nubymex.html"
+    },
+    {
+     "citation": "Sigma-Aldrich (Merck). TRI Reagent protocol (technical document).",
+     "link": "https://www.sigmaaldrich.com/technical-documents/protocols/biology/tri-reagent.html"
+    },
+    {
+     "citation": "Chen L, Meng A. Small RNA preparation and qPCR (total RNA from zebrafish embryos). Bio-protocol Preprint. 2024.",
+     "link": "https://bio-protocol.org/prep2602"
+    }
+   ],
+   "word_file": "uploads/zebrafish-rna-extraction.docx",
+   "pptx_file": "uploads/zebrafish-rna-extraction.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Doxycycline-Inducible Expression System",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-15",
+   "duration": "About 4 weeks to a validated line; 24–48 h per induction",
+   "summary": "Building and validating a lentiviral single-vector Tet-On (rtTA/TRE) doxycycline-inducible mammalian cell line: transduction, puromycin kill curve, clone screening, Dox titration, washout and controls.",
+   "keywords": "doxycycline Tet-On inducible expression lentivirus rtTA TRE puromycin Tet-approved FBS stable cell line clone induction",
+   "sources": [
+    {
+     "citation": "Takara Bio (Clontech). Tet-One Inducible Expression System User Manual, Cat. No. 634301.",
+     "link": "https://takarabio.com/resourcedocument/x33153"
+    },
+    {
+     "citation": "Takara Bio. Lenti-X Tet-One Inducible Expression Systems User Manual, Cat. Nos. 631844 and 631847.",
+     "link": "https://www.takarabio.com/resourcedocument/x32788"
+    },
+    {
+     "citation": "Addgene. Virus Protocol: Generating Stable Cell Lines with Lentivirus (reviewed 2023).",
+     "link": "https://www.addgene.org/protocols/generating-stable-cell-lines"
+    }
+   ],
+   "word_file": "uploads/doxycycline-inducible-expression-system.docx",
+   "pptx_file": "uploads/doxycycline-inducible-expression-system.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }
