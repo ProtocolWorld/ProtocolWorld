@@ -97,6 +97,104 @@
    "word_file": "uploads/actinomycin-d-treatment-to-inhibit-pol-i-transcription.docx",
    "pptx_file": "uploads/actinomycin-d-treatment-to-inhibit-pol-i-transcription.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Ciona Embryo Electroporation",
+   "category": "Cloning & CRISPR",
+   "organism": "Other Organisms",
+   "date": "2026-12-15",
+   "duration": "About 2 h at the bench + 8–24 h embryo culture",
+   "summary": "Electroporate plasmid DNA into fertilized, dechorionated Ciona robusta eggs (50 V, 4 mm cuvette, about 0.77 M mannitol) to get mosaic, tissue-specific reporter expression during embryogenesis.",
+   "keywords": "Ciona electroporation sea squirt embryo dechorionation plasmid reporter mannitol enhancer transgenesis ascidian",
+   "sources": [
+    {
+     "citation": "Kari W, Zeng F, Zitzelsberger L, Will J, Rothbächer U. Embryo microinjection and electroporation in the chordate Ciona intestinalis. J Vis Exp. 2016;(116):54313.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5092207"
+    },
+    {
+     "citation": "Jindal GA, Lim F, Tellez K, Song BP, Bantle AT, Farley EK. Protocol to electroporate DNA plasmids into Ciona robusta embryos at the 1-cell stage. STAR Protoc. 2024;5(3):103107.",
+     "link": "https://escholarship.org/content/qt92c7g2mk/qt92c7g2mk.pdf"
+    },
+    {
+     "citation": "Zeller Lab, San Diego State University. Ciona Electroporation protocol (last modified 18 Feb 2011).",
+     "link": "https://zellerlab.sdsu.edu/CionaElectroporationProtocol.pdf"
+    },
+    {
+     "citation": "Christiaen L, Wagner E, Shi W, Levine M. Electroporation of transgenic DNAs in the sea squirt Ciona. Cold Spring Harb Protoc. 2009;2009(12):pdb.prot5345.",
+     "link": "https://cshprotocols.cshlp.org/content/2009/12/pdb.prot5345.short"
+    },
+    {
+     "citation": "Christiaen L, Wagner E, Shi W, Levine M. Isolation of sea squirt (Ciona) gametes, fertilization, dechorionation, and development. Cold Spring Harb Protoc. 2009;2009(12):pdb.prot5344.",
+     "link": "https://cshprotocols.cshlp.org/content/2009/12/pdb.prot5344.short"
+    }
+   ],
+   "word_file": "uploads/ciona-embryo-electroporation.docx",
+   "pptx_file": "uploads/ciona-embryo-electroporation.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "C. elegans smFISH in Embryos",
+   "category": "Imaging & Microscopy",
+   "organism": "C. elegans",
+   "date": "2026-12-15",
+   "duration": "2 days (about 4 h hands-on)",
+   "summary": "Count single mRNA molecules in fixed C. elegans embryos with Stellaris smFISH probes: bleach, fix, freeze-crack, hybridize at 37 °C in 10% formamide, wash, mount and image z-stacks.",
+   "keywords": "C. elegans smFISH single molecule FISH embryos Stellaris probes mRNA counting formamide freeze-crack",
+   "sources": [
+    {
+     "citation": "Ji N, van Oudenaarden A. Single molecule fluorescent in situ hybridization (smFISH) of C. elegans worms and embryos. WormBook. 2012. doi:10.1895/wormbook.1.153.1.",
+     "link": "https://core.ac.uk/download/10128289.pdf"
+    },
+    {
+     "citation": "Parker DM, Winkenbach LP, Parker A, Boyson S, Osborne Nishimura E. Improved methods for single-molecule fluorescence in situ hybridization and immunofluorescence in Caenorhabditis elegans embryos. Curr Protoc. 2021;1(11):e299.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020185"
+    },
+    {
+     "citation": "LGC Biosearch Technologies. Stellaris RNA FISH protocol for C. elegans (document GEN/609/SW/0619, 2019).",
+     "link": "https://biosearchassets.biosearchtech.com/assetsv6/bti_custom_stellaris_celegans_protocol.pdf"
+    },
+    {
+     "citation": "Charles S, Aubry G, Chou H-T, Paaby AB, Lu H. High-temporal-resolution smFISH method for gene expression studies in Caenorhabditis elegans embryos. Anal Chem. 2021;93(3):1369–1376 (published online 2020).",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10619480"
+    }
+   ],
+   "word_file": "uploads/c-elegans-smfish-in-embryos.docx",
+   "pptx_file": "uploads/c-elegans-smfish-in-embryos.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Drosophila Courtship Behavior Assay",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-15",
+   "duration": "5 days of fly preparation + 2–3 h of testing and scoring",
+   "summary": "Single-pair male courtship assay in Drosophila: naive, isolated males with virgin females for 10 min, scored blind for courtship index, courtship latency and copulation.",
+   "keywords": "Drosophila courtship assay courtship index male behavior single pair wing extension copulation latency",
+   "sources": [
+    {
+     "citation": "Ejima A, Griffith LC. Measurement of courtship behavior in Drosophila melanogaster. Cold Spring Harb Protoc. 2007;2007(10):pdb.prot4847.",
+     "link": "https://cshprotocols.cshlp.org/content/2007/10/pdb.prot4847.full"
+    },
+    {
+     "citation": "Nichols CD, Becnel J, Pandey UB. Methods to assay Drosophila behavior. J Vis Exp. 2012;(61):3795.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3671839"
+    },
+    {
+     "citation": "Yang YT, Hu SW, Zhu Y. A protocol for measuring the sexual receptivity of female Drosophila. STAR Protoc. 2023;4(4):102563.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10507193"
+    },
+    {
+     "citation": "Gil-Martí B, Barredo CG, Pina-Flores S, et al. A simplified courtship conditioning protocol to test learning and memory in Drosophila. STAR Protoc. 2023;4(1):101572.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9843266"
+    },
+    {
+     "citation": "von Philipsborn AC, Shohat-Ophir G, Rezaval C. Single-pair courtship and competition assays in Drosophila. Cold Spring Harb Protoc. 2023.",
+     "link": "https://cshprotocols.cshlp.org/content/early/2023/02/12/pdb.prot108105"
+    }
+   ],
+   "word_file": "uploads/drosophila-courtship-behavior-assay.docx",
+   "pptx_file": "uploads/drosophila-courtship-behavior-assay.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }
