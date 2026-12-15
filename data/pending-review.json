@@ -195,6 +195,96 @@
    "word_file": "uploads/drosophila-courtship-behavior-assay.docx",
    "pptx_file": "uploads/drosophila-courtship-behavior-assay.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Mouse Echocardiography",
+   "category": "Model Organisms",
+   "organism": "Mouse",
+   "date": "2026-12-15",
+   "duration": "1 day + 1 h per mouse",
+   "summary": "Transthoracic echocardiography in adult mice under isoflurane: heart rate and temperature control, parasternal short-axis M-mode of the left ventricle, and calculation of fractional shortening, ejection fraction and LV mass.",
+   "keywords": "mouse echocardiography transthoracic M-mode left ventricle fractional shortening ejection fraction isoflurane cardiac function",
+   "sources": [
+    {
+     "citation": "Respress JL, Wehrens XHT. Transthoracic echocardiography in mice. J Vis Exp. 2010;(39):1738.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3144600"
+    },
+    {
+     "citation": "Pachon RE, Scharf BA, Vatner DE, Vatner SF. Best anesthetics for assessing left ventricular systolic function by echocardiography in mice. Am J Physiol Heart Circ Physiol. 2015;308(12):H1525–H1529.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4469873"
+    },
+    {
+     "citation": "Li L, Guo X, Chen Y, et al. Assessment of cardiac morphological and functional changes in mouse model of transverse aortic constriction by echocardiographic imaging. J Vis Exp. 2016;(112):54101.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4917259"
+    },
+    {
+     "citation": "Lindsey ML, Kassiri Z, Virag JAI, de Castro Brás LE, Scherrer-Crosbie M. Guidelines for measuring cardiac physiology in mice. Am J Physiol Heart Circ Physiol. 2018;314(4):H733–H752.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5966769"
+    },
+    {
+     "citation": "Yan Lab (Fralin Biomedical Research Institute). Mouse echocardiography protocol, v1 (adapted from Gao et al., 2011). Modified May 3, 2021.",
+     "link": "https://fbri.vtc.vt.edu/content/dam/fbri_vtc_vt_edu/yan-lab-protocols/Mouse%20Echocardiography%20v1.pdf"
+    }
+   ],
+   "word_file": "uploads/mouse-echocardiography.docx",
+   "pptx_file": "uploads/mouse-echocardiography.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Chlorophyll Content Measurement",
+   "category": "Model Organisms",
+   "organism": "Plant",
+   "date": "2026-12-15",
+   "duration": "2–3 h",
+   "summary": "Spectrophotometric measurement of chlorophyll a, b and total chlorophyll from leaf tissue extracted in cold 80% acetone, with Porra equations, dilution guidance and worked example.",
+   "keywords": "chlorophyll content leaf acetone extraction spectrophotometer chlorophyll a b ratio Porra Lichtenthaler plant",
+   "sources": [
+    {
+     "citation": "Porra RJ. The chequered history of the development and use of simultaneous equations for the accurate determination of chlorophylls a and b. Photosynth Res. 2002;73:149–156.",
+     "link": "https://www.life.illinois.edu/govindjee/Part1/Part1_Porra.pdf"
+    },
+    {
+     "citation": "Lichtenthaler HK (Karlsruhe Institute of Technology). Chlorophyll and carotenoid determination (after Lichtenthaler 1987, Methods Enzymol 148:350–382). Practical instruction, October 2010.",
+     "link": "https://www.jkip.kit.edu/molbio/download/Chlorophyll%20and%20Carotenoid%20determination%202010.pdf"
+    },
+    {
+     "citation": "Hu X, Tanaka A, Tanaka R. Simple extraction methods that prevent the artifactual conversion of chlorophyll to chlorophyllide during pigment isolation from leaf samples. Plant Methods. 2013;9:19.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698059"
+    }
+   ],
+   "word_file": "uploads/chlorophyll-content-measurement.docx",
+   "pptx_file": "uploads/chlorophyll-content-measurement.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Yeast Synthetic Genetic Array Basics",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-12-15",
+   "duration": "About 3 weeks",
+   "summary": "Synthetic genetic array (SGA) screening in Saccharomyces cerevisiae: mating a natMX query strain to the kanMX deletion array, sporulation, sequential MATa and double-mutant selection, and colony-size scoring.",
+   "keywords": "yeast SGA synthetic genetic array genetic interaction deletion array pinning double mutant Saccharomyces cerevisiae",
+   "sources": [
+    {
+     "citation": "Tong AHY, Boone C. Synthetic genetic array analysis in Saccharomyces cerevisiae. Methods Mol Biol. 2006;313:171–192.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/16118434/"
+    },
+    {
+     "citation": "Singh I, Pass R, Togay SO, Rodgers JW, Hartman JL IV. Stringent mating-type-regulated auxotrophy increases the accuracy of systematic genetic interaction screens with Saccharomyces cerevisiae mutant arrays. Genetics. 2009;181(1):289–300.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2621176"
+    },
+    {
+     "citation": "Kuzmin E, Rahman M, VanderSluis B, et al. τ-SGA: synthetic genetic array analysis for systematically screening and quantifying trigenic interactions in yeast. Nat Protoc. 2021;16(2):1219–1250.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9127509"
+    },
+    {
+     "citation": "Tong AHY, Boone C. SGA protocol (full text of the chapter). Boone Lab, University of Toronto.",
+     "link": "https://boonelab.ccbr.utoronto.ca/pdf/SGA_protocol_final.pdf"
+    }
+   ],
+   "word_file": "uploads/yeast-synthetic-genetic-array-basics.docx",
+   "pptx_file": "uploads/yeast-synthetic-genetic-array-basics.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }

@@ -3557,19 +3557,19 @@
    "title": "Mouse Echocardiography",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Chlorophyll Content Measurement",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Yeast Synthetic Genetic Array Basics",
    "category": "Microbiology",
    "organism": "Yeast",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "E. coli Lysogen Induction",
