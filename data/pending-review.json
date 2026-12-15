@@ -285,6 +285,108 @@
    "word_file": "uploads/yeast-synthetic-genetic-array-basics.docx",
    "pptx_file": "uploads/yeast-synthetic-genetic-array-basics.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "E. coli Lysogen Induction",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-15",
+   "duration": "2 days",
+   "summary": "Induction of λ prophage in E. coli lysogens by heat shift (cI857), mitomycin C or UV light, followed by chloroform or filter lysate preparation and plaque-assay titering to calculate phage yield per cell.",
+   "keywords": "E. coli lysogen induction lambda prophage mitomycin C cI857 heat induction SOS response plaque assay phage titer burst size",
+   "sources": [
+    {
+     "citation": "Rokney A, Kobiler O, Amir A, Court DL, Stavans J, Adhya S, Oppenheim AB. Host responses influence on the induction of lambda prophage. Mol Microbiol. 2008;68(1):29–36.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2327240"
+    },
+    {
+     "citation": "Czyz A, Los M, Wrobel B, Wegrzyn G. Inhibition of spontaneous induction of lambdoid prophages in Escherichia coli cultures: simple procedures with possible biotechnological applications. BMC Biotechnol. 2001;1:1.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/11316465/"
+    },
+    {
+     "citation": "Filipiak M, Łoś JM, Łoś M. Efficiency of induction of Shiga-toxin lambdoid prophages in Escherichia coli due to oxidative and antibiotic stress depends on the combination of prophage and the bacterial strain. J Appl Genet. 2020;61(1):131–140.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6968986/"
+    },
+    {
+     "citation": "Raya RR, H'bert EM. Isolation of phage via induction of lysogens. In: Clokie MRJ, Kropinski AM, eds. Bacteriophages. Methods Mol Biol 501. Humana Press; 2009.",
+     "link": "https://rd.springer.com/protocol/10.1007/978-1-60327-164-6_3"
+    },
+    {
+     "citation": "University of Washington Genome Sciences. Experiment 6: Lysogeny and induction of phage λ (lab manual excerpt).",
+     "link": "https://www.gs.washington.edu/academics/courses/manoil/41109/labs/experiment6.pdf"
+    },
+    {
+     "citation": "iGEM CSU Fort Collins. Mitomycin C phage induction protocol (2018).",
+     "link": "https://static.igem.org/mediawiki/2018/9/9a/T--CSU_Fort_Collins--MitomycinC_Phage_Induction_Protocol.pdf"
+    }
+   ],
+   "word_file": "uploads/e-coli-lysogen-induction.docx",
+   "pptx_file": "uploads/e-coli-lysogen-induction.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Zebrafish Xenograft Assay",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-15",
+   "duration": "About 6 days",
+   "summary": "Zebrafish larval xenograft assay: labeling human cancer cells, injecting 4 nL into the pericardial cavity of 2 dpf larvae, incubating at 33 °C and quantifying tumor growth and invasion by fluorescence imaging.",
+   "keywords": "zebrafish xenograft larvae cancer cells transplantation pericardial injection tumor invasion casper tricaine PTU drug screening",
+   "sources": [
+    {
+     "citation": "Paatero I, Alve S, Gramolelli S, Ivaska J, Ojala PM. Zebrafish embryo xenograft and metastasis assay. Bio-protocol. 2018;8(18):e3027.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8328589"
+    },
+    {
+     "citation": "Köpke K, Lembke CS, Oosterhof N, Dijkstra ESC, Paridaen JTML. Protocol for quantifying xenografted human cancer cells in zebrafish larvae using Cellpose. STAR Protoc. 2024;5(4):103479.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11681912"
+    },
+    {
+     "citation": "Casey MJ, Modzelewska K, Anderson D, et al. Transplantation of zebrafish pediatric brain tumors into immune-competent hosts for long-term study of tumor cell behavior and drug response. J Vis Exp. 2017;(123):55712.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5607995"
+    },
+    {
+     "citation": "Wertman J, Veinotte CJ, Dellaire G, Berman JN. The zebrafish xenograft platform: evolution of a novel cancer model and preclinical screening tool. Adv Exp Med Biol. 2016;916.",
+     "link": "https://link.springer.com/doi/10.1007/978-3-319-30654-4_13"
+    }
+   ],
+   "word_file": "uploads/zebrafish-xenograft-assay.docx",
+   "pptx_file": "uploads/zebrafish-xenograft-assay.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Time-Course Release After Cell Synchronization",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-15",
+   "duration": "About 4 days",
+   "summary": "Double thymidine block and release time course in mammalian cells: timed sampling for propidium iodide flow cytometry and cyclin/phospho-H3 immunoblots to follow cells through S, G2, M and G1.",
+   "keywords": "cell synchronization double thymidine block release time course cell cycle flow cytometry cyclin B1 HeLa G1/S",
+   "sources": [
+    {
+     "citation": "Chen G, Deng X. Cell synchronization by double thymidine block. Bio-protocol. 2018;8(17):e2994.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6156087"
+    },
+    {
+     "citation": "Amin MA, Varma D. Combining mitotic cell synchronization and high resolution confocal microscopy to study the role of multifunctional cell cycle proteins during mitosis. J Vis Exp. 2017;(130):56513.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755529"
+    },
+    {
+     "citation": "Apraiz A, Mitxelena J, Zubiaga A. Studying cell cycle-regulated gene expression by two complementary cell synchronization protocols. J Vis Exp. 2017;(124):55745.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5608252"
+    },
+    {
+     "citation": "Wang RC, Wang Z. Synchronization of cultured cells to G1, S, G2, and M phases by double thymidine block. Methods Mol Biol. 2022;2579.",
+     "link": "https://link.springer.com/10.1007/978-1-0716-2736-5_5"
+    },
+    {
+     "citation": "Ma HT, Poon RY. Synchronization of HeLa cells. Methods Mol Biol. 2011;761:151–161.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/21755447/"
+    }
+   ],
+   "word_file": "uploads/time-course-release-after-cell-synchronization.docx",
+   "pptx_file": "uploads/time-course-release-after-cell-synchronization.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }
