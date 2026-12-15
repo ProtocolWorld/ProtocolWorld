@@ -3503,19 +3503,19 @@
    "title": "Mouse Embryo Culture",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Plant Hormone Treatment Assays",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Yeast Plasmid Rescue",
    "category": "Cloning & CRISPR",
    "organism": "Yeast",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "E. coli Fluorescence Microscopy of Fusion Proteins",
