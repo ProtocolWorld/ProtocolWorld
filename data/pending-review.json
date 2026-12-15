@@ -387,6 +387,108 @@
    "word_file": "uploads/time-course-release-after-cell-synchronization.docx",
    "pptx_file": "uploads/time-course-release-after-cell-synchronization.pptx",
    "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Axolotl Husbandry and Limb Regeneration",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-15",
+   "duration": "About 6–8 weeks",
+   "summary": "Housing and feeding of Mexican axolotls (Ambystoma mexicanum), anesthesia with tricaine or benzocaine, forelimb amputation with bone trimming, post-surgical care and a staged time course through blastema formation and limb regrowth.",
+   "keywords": "axolotl Ambystoma mexicanum husbandry limb regeneration blastema amputation tricaine benzocaine Holtfreter wound epidermis",
+   "sources": [
+    {
+     "citation": "Kragl M, Tanaka EM. Axolotl (Ambystoma mexicanum) limb and tail amputation. Cold Spring Harb Protoc. 2009;2009(8):pdb.prot5267.",
+     "link": "https://cshprotocols.cshlp.org/content/2009/8/pdb.prot5267.short"
+    },
+    {
+     "citation": "Yandulskaya AS, Monaghan JR. Establishing a new research axolotl colony. Methods Mol Biol. 2023;2562:27–39.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10948202"
+    },
+    {
+     "citation": "Bryant DM, Sousounis K, Payzin-Dogru D, et al. Identification of regenerative roadblocks via repeat deployment of limb regeneration in axolotls. NPJ Regen Med. 2017;2:30.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5677943"
+    },
+    {
+     "citation": "Thygesen MM, Rasmussen MM, Madsen JG, Pedersen M, Lauridsen H. Propofol (2,6-diisopropylphenol) is an applicable immersion anesthetic in the axolotl with potential uses in hemodynamic and neurophysiological experiments. Regeneration (Oxf). 2017;4(3):124–131.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5617899"
+    },
+    {
+     "citation": "Mead KS. An investigative laboratory exercise examining the cell signaling and regulatory properties of neurons in the regenerating forelimbs of the axolotl Ambystoma mexicanum. J Undergrad Neurosci Educ. 2005;4(1):A17–A21.",
+     "link": "https://ambystoma.uky.edu/genetic-stock-center/documents/Mead_2005.pdf"
+    },
+    {
+     "citation": "Tajer BJ, Kalu G, Jay S, et al. Optimized toolkit for the manipulation of immortalized axolotl fibroblasts. Methods. 2025;240:21–34.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12433595"
+    }
+   ],
+   "word_file": "uploads/axolotl-husbandry-and-limb-regeneration.docx",
+   "pptx_file": "uploads/axolotl-husbandry-and-limb-regeneration.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "C. elegans Western Blot from Worm Lysates",
+   "category": "Protein Analysis",
+   "organism": "C. elegans",
+   "date": "2026-12-15",
+   "duration": "2 days",
+   "summary": "Prepare total protein lysates from synchronized C. elegans by cold sonication, bead milling or pestle homogenization, then run SDS-PAGE, wet transfer and chemiluminescent detection with tubulin as loading control.",
+   "keywords": "C. elegans western blot worm lysate protein extraction sonication SDS-PAGE GFP tubulin nematode immunoblot",
+   "sources": [
+    {
+     "citation": "Mata-Cabana A, Sin O, Seinstra RI, Nollen EAA. Nuclear/cytoplasmic fractionation of proteins from Caenorhabditis elegans. Bio-protocol. 2018;8(20):e3053.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245569"
+    },
+    {
+     "citation": "Li L, Zinovyeva AY. Protein extract preparation and co-immunoprecipitation from Caenorhabditis elegans. J Vis Exp. 2020;(159):e61243.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7441831"
+    },
+    {
+     "citation": "Chan KK, Seetharaman A, Selman G, Roy PJ. Immunoprecipitation of proteins in Caenorhabditis elegans. Bio-protocol. 2015;5(7):e1436.",
+     "link": "https://en.bio-protocol.org/pdf/Bio-protocol1436.pdf"
+    },
+    {
+     "citation": "Schedl Lab. Preparation of worm extracts by sonication. Washington University in St. Louis.",
+     "link": "https://sites.wustl.edu/tslab/?p=113"
+    },
+    {
+     "citation": "Jeong D-E, Lee Y, Lee S-JV. Western blot analysis of C. elegans proteins. Methods Mol Biol. 2018;1742:213–225.",
+     "link": "https://link.springer.com/content/pdf/10.1007%2F978-1-4939-7665-2_19.pdf"
+    }
+   ],
+   "word_file": "uploads/c-elegans-western-blot-from-worm-lysates.docx",
+   "pptx_file": "uploads/c-elegans-western-blot-from-worm-lysates.pptx",
+   "staged_dir": "review/2026-12-15/"
+  },
+  {
+   "title": "Drosophila Sleep Monitoring",
+   "category": "Model Organisms",
+   "organism": "Drosophila",
+   "date": "2026-12-15",
+   "duration": "About 10–14 days",
+   "summary": "Beam-break sleep monitoring of individual adult Drosophila in glass tubes using DAM monitors: food and tube preparation, loading, 12:12 light-dark entrainment, 5-minute inactivity sleep scoring and analysis of sleep amount, bout length and waking activity.",
+   "keywords": "Drosophila sleep Drosophila Activity Monitor DAM locomotor activity circadian five minute inactivity entrainment sleep bouts",
+   "sources": [
+    {
+     "citation": "Chiu JC, Low KH, Pike DH, Yildirim E, Edery I. Assaying locomotor activity to study circadian rhythms and sleep parameters in Drosophila. J Vis Exp. 2010;(43):e2157.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3229366"
+    },
+    {
+     "citation": "Sitaraman D, Vecsey CG, Koochagian C. Activity monitoring for analysis of sleep in Drosophila melanogaster. Cold Spring Harb Protoc. 2024.",
+     "link": "https://par.nsf.gov/servlets/purl/10539782"
+    },
+    {
+     "citation": "Cai YD, Hidalgo Sotelo SI, Jackson KC, Chiu JC. Assaying circadian locomotor activity rhythm in Drosophila. In: Hirota T, Hatori M, Panda S, eds. Circadian Clocks. Neuromethods 186. Humana; 2022.",
+     "link": "https://link.springer.com/10.1007/978-1-0716-2577-4_3"
+    },
+    {
+     "citation": "Pfeiffenberger C, Lear BC, Keegan KP, Allada R. Processing circadian data collected from the Drosophila Activity Monitoring (DAM) System. Cold Spring Harb Protoc. 2010;2010(11):pdb.prot5519.",
+     "link": "https://cshprotocols.cshlp.org/content/2010/11/pdb.prot5519"
+    }
+   ],
+   "word_file": "uploads/drosophila-sleep-monitoring.docx",
+   "pptx_file": "uploads/drosophila-sleep-monitoring.pptx",
+   "staged_dir": "review/2026-12-15/"
   }
  ]
 }
