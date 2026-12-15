@@ -2980,524 +2980,524 @@
   {
    "title": "Sea Urchin Embryo Culture",
    "category": "Model Organisms",
-   "status": "staged",
+   "status": "done",
    "organism": "Other Organisms"
   },
   {
    "title": "Multiple Sequence Alignment and Phylogenetics",
    "category": "Genomics & Sequencing",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Spectrophotometer Calibration and Use",
    "category": "Biochemistry",
-   "status": "staged",
+   "status": "done",
    "organism": "General Lab Methods"
   },
   {
    "title": "Serum Collection and Storage",
    "category": "Immunology",
-   "status": "staged",
+   "status": "done",
    "organism": "Mammalian Cells"
   },
   {
    "title": "C. elegans Dauer Formation Assay",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila Embryo In Situ Hybridization",
    "category": "Imaging & Microscopy",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Perfusion and Brain Fixation",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Arabidopsis Seed Germination Assay",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast Gene Deletion by PCR-Based Homologous Recombination",
    "category": "Cloning & CRISPR",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Protein Induction with IPTG",
    "category": "Protein Analysis",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Morpholino Knockdown",
    "category": "Cloning & CRISPR",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "HEK293T Cell Culture and Transfection",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Dictyostelium Culture and Development Assay",
    "category": "Model Organisms",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Paraquat Oxidative Stress Survival Assay",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila Genomic DNA Extraction and Genotyping",
    "category": "Molecular Biology",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Blood Collection and Serum Isolation",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Arabidopsis Root Growth Assay",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast C-Terminal Gene Tagging",
    "category": "Cloning & CRISPR",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Cell-Free Extract Preparation",
    "category": "Microbiology",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish CRISPR Mutant Generation",
    "category": "Cloning & CRISPR",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "HeLa Cell Culture",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Tetrahymena Culture and Conjugation",
    "category": "Model Organisms",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Whole-Animal Fluorescence Quantification",
    "category": "Imaging & Microscopy",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila Wing Disc Dissection and Immunostaining",
    "category": "Imaging & Microscopy",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Intraperitoneal Injection",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Plant RNA Extraction",
    "category": "Molecular Biology",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast CRISPR Genome Editing",
    "category": "Cloning & CRISPR",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Chromosomal Gene Deletion",
    "category": "Cloning & CRISPR",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Genotyping by Fin Clip",
    "category": "Molecular Biology",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "CHO Cell Culture",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Chlamydomonas Culture and Transformation",
    "category": "Model Organisms",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Egg-Laying Assay",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila Neuromuscular Junction Dissection and Staining",
    "category": "Imaging & Microscopy",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Tumor Xenograft Implantation",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Plant Protein Extraction",
    "category": "Protein Analysis",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast Chromatin Immunoprecipitation",
    "category": "Microbiology",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Growth Rate Measurement in Microplates",
    "category": "Microbiology",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Embryo Dechorionation and Mounting",
    "category": "Model Organisms",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "U2OS Cell Culture for Imaging",
    "category": "Imaging & Microscopy",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Hydra Maintenance and Regeneration Assay",
    "category": "Model Organisms",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Pharyngeal Pumping Assay",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila Fat Body Staining",
    "category": "Imaging & Microscopy",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Glucose Tolerance Test",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Plant Protoplast Isolation and Transfection",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast RNA Extraction by Hot Acid Phenol",
    "category": "Molecular Biology",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Minimal Medium Growth",
    "category": "Microbiology",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Larval Behavior Assay",
    "category": "Model Organisms",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Jurkat Cell Culture",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Xenopus Embryo Microinjection",
    "category": "Cloning & CRISPR",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans EMS Mutagenesis",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila GAL4/UAS Crosses",
    "category": "Cloning & CRISPR",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Open Field Behavioral Test",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "CTAB Genomic DNA Extraction from Plants",
    "category": "Molecular Biology",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast Cell Cycle Synchronization with Alpha Factor",
    "category": "Microbiology",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Plasmid Curing",
    "category": "Cloning & CRISPR",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Heart Imaging",
    "category": "Imaging & Microscopy",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Primary Human Fibroblast Culture",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Xenopus Animal Cap Assay",
    "category": "Model Organisms",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Mutant Mapping by Whole-Genome Sequencing",
    "category": "Molecular Biology",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila RNAi Knockdown with TRiP Lines",
    "category": "Cloning & CRISPR",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Oocyte Collection and Culture",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Agroinfiltration of Tobacco Leaves",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast Replicative Lifespan Assay",
    "category": "Microbiology",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Periplasmic Protein Extraction",
    "category": "Protein Analysis",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Whole-Embryo Immunostaining",
    "category": "Imaging & Microscopy",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Co-Immunoprecipitation from Mammalian Cell Lysates",
    "category": "Protein Analysis",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Chick Embryo Windowing and Electroporation",
    "category": "Cloning & CRISPR",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Single-Copy Transgene Insertion (MosSCI)",
    "category": "Cloning & CRISPR",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila CRISPR Genome Editing",
    "category": "Cloning & CRISPR",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Superovulation",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "GUS Histochemical Staining",
    "category": "Imaging & Microscopy",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast Chronological Lifespan Assay",
    "category": "Microbiology",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Outer Membrane Vesicle Isolation",
    "category": "Microbiology",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Alcian Blue Cartilage Staining",
    "category": "Imaging & Microscopy",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mammalian Cell Nuclei Isolation",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Planarian RNAi by Feeding",
    "category": "Model Organisms",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Extrachromosomal Array Transgenesis",
    "category": "Cloning & CRISPR",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila Germline Clone Generation",
    "category": "Model Organisms",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Sperm Collection and Analysis",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Rice Transformation",
    "category": "Cloning & CRISPR",
    "organism": "Plant",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Yeast Fluorescence Microscopy of Tagged Proteins",
    "category": "Imaging & Microscopy",
    "organism": "Yeast",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "E. coli Chemotaxis Capillary Assay",
    "category": "Microbiology",
    "organism": "E. coli & Bacteria",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Zebrafish Adult Fin Regeneration Assay",
    "category": "Model Organisms",
    "organism": "Zebrafish",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Nucleolus Isolation from Mammalian Cells",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Physcomitrium Moss Culture and Transformation",
    "category": "Model Organisms",
    "organism": "Other Organisms",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "C. elegans Germline Nuclei Isolation",
    "category": "Model Organisms",
    "organism": "C. elegans",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Drosophila Starvation Resistance Assay",
    "category": "Model Organisms",
    "organism": "Drosophila",
-   "status": "staged"
+   "status": "done"
   },
   {
    "title": "Mouse Embryo Culture",
