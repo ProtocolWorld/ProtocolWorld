@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/genomic-dna-extraction-from-mammalian-cells.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/protein-extraction-from-mammalian-cells-ripa-lysis.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/thawing-cryopreserved-cells.html</loc><lastmod>2026-11-14</lastmod></url>
@@ -586,4 +586,7 @@
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/physcomitrium-moss-culture-and-transformation.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/c-elegans-germline-nuclei-isolation.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-starvation-resistance-assay.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/e-coli-long-term-storage-and-revival.html</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/zebrafish-sperm-cryopreservation.html</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/puromycin-labeling-of-nascent-proteins-sunset.html</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
