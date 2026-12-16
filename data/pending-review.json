@@ -363,6 +363,88 @@
    "word_file": "uploads/drosophila-heart-imaging.docx",
    "pptx_file": "uploads/drosophila-heart-imaging.pptx",
    "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Mouse Primary Cortical Neuron Isolation",
+   "category": "Model Organisms",
+   "organism": "Mouse",
+   "date": "2026-12-16",
+   "duration": "About 4 h, then 9 days",
+   "summary": "Isolation of E15.5 mouse cortical neurons with trypsin/DNase I dissociation, plating on poly-D-lysine in Neurobasal/B27 and Ara-C glial control, with cultures used at DIV 7–9.",
+   "keywords": "mouse primary cortical neuron isolation E15.5 trypsin DNase I poly-D-lysine Neurobasal B27 Ara-C trituration DIV",
+   "sources": [
+    {
+     "citation": "Hilgenberg LGW, Smith MA. Preparation of dissociated mouse cortical neuron cultures. J Vis Exp. 2007;(10):562. doi:10.3791/562.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2557074"
+    },
+    {
+     "citation": "Kumar A, Montilla-Perez P, Telese F. Isolation and culture of mouse cortical neurons. protocols.io (2023).",
+     "link": "https://www.protocols.io/view/isolation-and-culture-of-mouse-cortical-neurons-cn3nvgme.html"
+    },
+    {
+     "citation": "Beaudoin GMJ 3rd, Lee SH, Singh D, et al. Culturing pyramidal neurons from the early postnatal mouse hippocampus and cortex. Nat Protoc. 2012;7:1741–1754.",
+     "link": "https://doi.org/10.1038/nprot.2012.099"
+    }
+   ],
+   "word_file": "uploads/mouse-primary-cortical-neuron-isolation.docx",
+   "pptx_file": "uploads/mouse-primary-cortical-neuron-isolation.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Plant ChIP",
+   "category": "Molecular Biology",
+   "organism": "Plant",
+   "date": "2026-12-16",
+   "duration": "3 days (about 2 days of hands-on work)",
+   "summary": "Chromatin immunoprecipitation in Arabidopsis thaliana: formaldehyde crosslinking, nuclei isolation, sonication, antibody pulldown on protein A/G beads, crosslink reversal and qPCR.",
+   "keywords": "plant ChIP Arabidopsis formaldehyde nuclei sonication histone H3K27ac protein A/G beads qPCR percent input",
+   "sources": [
+    {
+     "citation": "Yamaguchi N, Winter CM, Wu MF, Kwon CS, William DA, Wagner D. Chromatin immunoprecipitation from Arabidopsis tissues. The Arabidopsis Book. 2014;12:e0170. doi:10.1199/tab.0170.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3952383"
+    },
+    {
+     "citation": "Kuhn A, Østergaard L. Chromatin immunoprecipitation (ChIP) to assess histone marks in auxin-treated Arabidopsis thaliana inflorescence tissue. Bio-protocol. 2020;10(23):e3832. doi:10.21769/BioProtoc.3832.",
+     "link": "https://bio-protocol.org/e3832"
+    },
+    {
+     "citation": "Saleh A, Alvarez-Venegas R, Avramova Z. An efficient chromatin immunoprecipitation (ChIP) protocol for studying histone modifications in Arabidopsis plants. Nat Protoc. 2008;3:1018–1025. doi:10.1038/nprot.2008.66.",
+     "link": "https://www.nature.com/articles/nprot.2008.66"
+    }
+   ],
+   "word_file": "uploads/plant-chip.docx",
+   "pptx_file": "uploads/plant-chip.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Yeast Flow Cytometry for DNA Content",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-12-16",
+   "duration": "About 5 h",
+   "summary": "Ethanol fixation, RNase treatment and SYTOX Green (or propidium iodide) staining of budding yeast for flow cytometric 1C/2C DNA content and cell cycle analysis.",
+   "keywords": "yeast flow cytometry DNA content SYTOX Green propidium iodide RNase A ethanol fixation cell cycle 1C 2C",
+   "sources": [
+    {
+     "citation": "Haase SB, Reed SI. Improved flow cytometric analysis of the budding yeast cell cycle. Cell Cycle. 2002;1(2):132–136.",
+     "link": "https://scholars.duke.edu/display/pub697184"
+    },
+    {
+     "citation": "Pirincci Ercan D, Uhlmann F. Analysis of cell cycle progression in the budding yeast S. cerevisiae. In: Coutts AS, Weston L, eds. Cell Cycle Oscillators. Methods in Molecular Biology, vol. 2329. Humana, New York; 2021. doi:10.1007/978-1-0716-1538-6_19.",
+     "link": "https://link.springer.com/10.1007/978-1-0716-1538-6_19"
+    },
+    {
+     "citation": "PombeNet, University of Southern California. Yeast flow cytometry (protocol).",
+     "link": "https://dornsife.usc.edu/pombenet/yeast-flow-cytometry/"
+    },
+    {
+     "citation": "University of Arizona Cancer Center, Flow Cytometry Shared Resource. Yeast cell cycle staining with SYTOX Green (protocol).",
+     "link": "https://cores.arizona.edu/facilities/flowcytometry/resources/yeast-cell-cycle-sytox-green"
+    }
+   ],
+   "word_file": "uploads/yeast-flow-cytometry-for-dna-content.docx",
+   "pptx_file": "uploads/yeast-flow-cytometry-for-dna-content.pptx",
+   "staged_dir": "review/2026-12-16/"
   }
  ]
 }
