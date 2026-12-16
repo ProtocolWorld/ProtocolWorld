@@ -3701,7 +3701,7 @@
       "title": "Plasmodium falciparum Culture",
       "category": "Model Organisms",
       "organism": "Other Organisms",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "C. elegans Oocyte and Meiosis Imaging",
@@ -3743,13 +3743,13 @@
       "title": "Zebrafish Larval Drug Treatment",
       "category": "Model Organisms",
       "organism": "Zebrafish",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Click Chemistry Detection of Nascent RNA",
       "category": "Molecular Biology",
       "organism": "Mammalian Cells",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Toxoplasma gondii Culture",

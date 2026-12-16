@@ -191,6 +191,92 @@
    "word_file": "uploads/e-coli-chip.docx",
    "pptx_file": "uploads/e-coli-chip.pptx",
    "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Plasmodium falciparum Culture",
+   "category": "Model Organisms",
+   "organism": "Other Organisms",
+   "date": "2026-12-16",
+   "duration": "2 h setup; 15 min per day to maintain",
+   "summary": "Continuous in vitro culture of P. falciparum 3D7 in human red cells: Albumax II RPMI medium, 5% hematocrit, low-oxygen gas, daily medium change, Giemsa parasitemia counts, sorbitol synchronization, and freezing and thawing of stocks.",
+   "keywords": "Plasmodium falciparum malaria culture Albumax RPMI hematocrit Giemsa parasitemia sorbitol synchronization freezing thawing 3D7 erythrocyte",
+   "sources": [
+    {
+     "citation": "Mata-Cantero L, Lafuente MJ, Sanz L, Rodriguez MS. Magnetic isolation of Plasmodium falciparum schizonts iRBCs to generate a high parasitaemia and synchronized in vitro culture. Malar J. 2014;13:112. doi:10.1186/1475-2875-13-112.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994429"
+    },
+    {
+     "citation": "Burnet Institute (Boyle laboratory). Standard operating procedure: Plasmodium culture (PDF).",
+     "link": "https://www.burnet.edu.au/media/ol2je2mc/boylelab_sop_plasmodium_culture.pdf"
+    },
+    {
+     "citation": "Duffy S, Avery VM. Plasmodium falciparum in vitro continuous culture conditions: a comparison of parasite susceptibility and tolerance to anti-malarial drugs throughout the asexual intra-erythrocytic life cycle. Int J Parasitol Drugs Drug Resist. 2017;7(3):295–302. doi:10.1016/j.ijpddr.2017.07.001.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5522918"
+    },
+    {
+     "citation": "Roncalés M, Vidal-Mas J, Leroy D, Herreros E. Comparison and optimization of different methods for the in vitro production of Plasmodium falciparum gametocytes. J Parasitol Res. 2012;2012:927148. doi:10.1155/2012/927148.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3317192"
+    }
+   ],
+   "word_file": "uploads/plasmodium-falciparum-culture.docx",
+   "pptx_file": "uploads/plasmodium-falciparum-culture.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Zebrafish Larval Drug Treatment",
+   "category": "Model Organisms",
+   "organism": "Zebrafish",
+   "date": "2026-12-16",
+   "duration": "About 2 h setup; 3–5 days of exposure",
+   "summary": "Small-molecule exposure of zebrafish larvae in multiwell plates: E3 medium, DMSO limited to 1% or less, range-finding, vehicle and positive controls, 24–48 h renewal, phenotype scoring and humane euthanasia.",
+   "keywords": "zebrafish larvae drug treatment small molecule E3 medium DMSO range-finding toxicity multiwell plate vehicle control tricaine",
+   "sources": [
+    {
+     "citation": "Hoyberghs J, Bars C, Ayuso M, Van Ginneken C, Foubert K, Van Cruchten S. DMSO concentrations up to 1% are safe to be used in the zebrafish embryo developmental toxicity assay. Front Toxicol. 2021;3:804033. doi:10.3389/ftox.2021.804033.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915880"
+    },
+    {
+     "citation": "Wilson LB, Truong L, Simonich MT, Tanguay RL. Systematic assessment of exposure variations on observed bioactivity in zebrafish chemical screening. Toxics. 2020;8(4):87. doi:10.3390/toxics8040087.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7712973"
+    },
+    {
+     "citation": "Cold Spring Harbor Protocols. E3 medium (for zebrafish embryos). 2011;2011(10):pdb.rec066449. doi:10.1101/pdb.rec066449.",
+     "link": "https://cshprotocols.cshlp.org/content/2011/10/pdb.rec66449"
+    }
+   ],
+   "word_file": "uploads/zebrafish-larval-drug-treatment.docx",
+   "pptx_file": "uploads/zebrafish-larval-drug-treatment.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Click Chemistry Detection of Nascent RNA",
+   "category": "Molecular Biology",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-16",
+   "duration": "About 5 h (1 h labeling, 4 h processing and imaging)",
+   "summary": "Fluorescent detection of newly made RNA in cultured mammalian cells: 5-ethynyl uridine pulse, formaldehyde fixation, Cu(I) click reaction with an azide dye, nucleolar rRNA readout and actinomycin D and RNase controls.",
+   "keywords": "click chemistry nascent RNA 5-ethynyl uridine EU transcription nucleolus rRNA actinomycin D fluorescence imaging azide",
+   "sources": [
+    {
+     "citation": "Jao CY, Salic A. Exploring RNA transcription and turnover in vivo by using click chemistry. Proc Natl Acad Sci U S A. 2008;105(41):15779–15784. doi:10.1073/pnas.0808480105.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2572917"
+    },
+    {
+     "citation": "Dvořáčková M, Fajkus J. Visualization of the nucleolus using ethynyl uridine. Front Plant Sci. 2018;9:177. doi:10.3389/fpls.2018.00177.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820300"
+    },
+    {
+     "citation": "Palozola KC, Donahue G, Zaret KS. EU-RNA-seq for in vivo labeling and high throughput sequencing of nascent transcripts. STAR Protoc. 2021;2(3):100651. doi:10.1016/j.xpro.2021.100651.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403648"
+    },
+    {
+     "citation": "Huang R, Han M, Meng L, Chen X. Capture and identification of RNA-binding proteins by using click chemistry-assisted RNA-interactome capture (CARIC) strategy. J Vis Exp. 2018;(140):58580. doi:10.3791/58580.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6235571"
+    }
+   ],
+   "word_file": "uploads/click-chemistry-detection-of-nascent-rna.docx",
+   "pptx_file": "uploads/click-chemistry-detection-of-nascent-rna.pptx",
+   "staged_dir": "review/2026-12-16/"
   }
  ]
 }
