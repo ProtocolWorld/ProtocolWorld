@@ -3707,19 +3707,19 @@
       "title": "C. elegans Oocyte and Meiosis Imaging",
       "category": "Imaging & Microscopy",
       "organism": "C. elegans",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Drosophila Testis Dissection and Immunostaining",
       "category": "Imaging & Microscopy",
       "organism": "Drosophila",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Mouse Intestinal Crypt Isolation",
       "category": "Model Organisms",
       "organism": "Mouse",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Plant Tissue Fixation and Sectioning",
