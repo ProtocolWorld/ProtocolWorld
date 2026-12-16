@@ -445,6 +445,84 @@
    "word_file": "uploads/yeast-flow-cytometry-for-dna-content.docx",
    "pptx_file": "uploads/yeast-flow-cytometry-for-dna-content.pptx",
    "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "E. coli RNA-seq Sample Preparation",
+   "category": "Molecular Biology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-16",
+   "duration": "About 2 days (≈ 8 h hands-on)",
+   "summary": "Harvest of E. coli with ethanol/phenol stabilization, hot-TRIzol RNA extraction, DNase treatment, biotinylated-probe rRNA depletion and QC, ready for stranded Illumina library preparation.",
+   "keywords": "E. coli RNA-seq sample preparation total RNA extraction TRIzol DNase rRNA depletion biotinylated probes streptavidin stranded library bacterial transcriptomics",
+   "sources": [
+    {
+     "citation": "Culviner PH, Guegler CK, Laub MT. A simple, cost-effective, and robust method for rRNA depletion in RNA-sequencing studies. mBio. 2020;11(2):e00010-20. doi:10.1128/mBio.00010-20.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7175087"
+    },
+    {
+     "citation": "Wangsanuwat C, Heom KA, Liu E, O'Malley MA, Dey SS. Efficient and cost-effective bacterial mRNA sequencing from low input samples through ribosomal RNA depletion. BMC Genomics. 2020;21:717. doi:10.1186/s12864-020-07134-4.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7565789/"
+    },
+    {
+     "citation": "Choe D, Szubin R, Poudel S, et al. RiboRid: a low cost, advanced, and ultra-efficient method to remove ribosomal RNA for bacterial transcriptomics. PLoS Genet. 2021;17(9):e1009821. doi:10.1371/journal.pgen.1009821.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8496792"
+    }
+   ],
+   "word_file": "uploads/e-coli-rna-seq-sample-preparation.docx",
+   "pptx_file": "uploads/e-coli-rna-seq-sample-preparation.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Zebrafish TUNEL Staining",
+   "category": "Imaging & Microscopy",
+   "organism": "Zebrafish",
+   "date": "2026-12-16",
+   "duration": "About 3 days (≈ 5 h hands-on)",
+   "summary": "Whole-mount TUNEL labeling of apoptotic cells in fixed zebrafish embryos and larvae with proteinase K permeabilization, TdT labeling and alkaline phosphatase colorimetric detection.",
+   "keywords": "zebrafish TUNEL apoptosis whole-mount embryo larva proteinase K TdT ApopTag digoxigenin NBT BCIP cell death",
+   "sources": [
+    {
+     "citation": "Gestri G, Turner K. \"Green\" whole-mount in situ hybridization/immunostaining/TUNEL on zebrafish embryos. protocols.io. UCL; doi:10.17504/protocols.io.81wgboxp3lpk/v1.",
+     "link": "https://www.protocols.io/view/green-whole-mount-in-situ-hybridization-immunosta-hk7db4zi7.pdf"
+    },
+    {
+     "citation": "Westphal M, Sant P, Hauser A-T, Jung M, Driever W. Chemical genetics screen identifies epigenetic mechanisms involved in dopaminergic and noradrenergic neurogenesis in zebrafish. Front Genet. 2020;11:80. doi:10.3389/fgene.2020.00080.",
+     "link": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.00080/full"
+    },
+    {
+     "citation": "Sorrells S, Toruno C, Stewart RA, Jette C. Analysis of apoptosis in zebrafish embryos by whole-mount immunofluorescence to detect activated caspase 3. J Vis Exp. 2013;(82):51060. doi:10.3791/51060.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109746/"
+    }
+   ],
+   "word_file": "uploads/zebrafish-tunel-staining.docx",
+   "pptx_file": "uploads/zebrafish-tunel-staining.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Irradiation-Induced Senescence",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-16",
+   "duration": "About 12 days (≈ 4 h hands-on)",
+   "summary": "A single 10 Gy dose induces senescence in primary human fibroblasts, validated at day 7–10 by SA-β-gal, EdU, p21/p16 and SASP markers.",
+   "keywords": "irradiation induced senescence 10 Gy fibroblasts SA-beta-gal EdU p21 p16 SASP DNA damage WI-38 IMR-90",
+   "sources": [
+    {
+     "citation": "Noren Hooten N, Evans MK. Techniques to induce and quantify cellular senescence. J Vis Exp. 2017;(123):55533. doi:10.3791/55533.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5565152"
+    },
+    {
+     "citation": "Hernandez-Segura A, Brandenburg S, Demaria M. Induction and validation of cellular senescence in primary human cells. J Vis Exp. 2018;(136):57782. doi:10.3791/57782.",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/29985363/"
+    },
+    {
+     "citation": "Itahana K, Itahana Y, Dimri GP. Colorimetric detection of senescence-associated β galactosidase. Methods Mol Biol. 2013;965:143–156. doi:10.1007/978-1-62703-239-1_8.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769963"
+    }
+   ],
+   "word_file": "uploads/irradiation-induced-senescence.docx",
+   "pptx_file": "uploads/irradiation-induced-senescence.pptx",
+   "staged_dir": "review/2026-12-16/"
   }
  ]
 }
