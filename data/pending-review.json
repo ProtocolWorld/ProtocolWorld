@@ -97,6 +97,100 @@
    "word_file": "uploads/mouse-intestinal-crypt-isolation.docx",
    "pptx_file": "uploads/mouse-intestinal-crypt-isolation.pptx",
    "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Plant Tissue Fixation and Sectioning",
+   "category": "Model Organisms",
+   "organism": "Plant",
+   "date": "2026-12-16",
+   "duration": "6 working days (about 6 h hands-on); paraffin blocks keep for months",
+   "summary": "Vacuum-assisted fixation of Arabidopsis inflorescences in cold ethanol:acetic acid or FAA, graded ethanol dehydration, Histo-Clear II clearing, paraffin infiltration at 58 °C, and 8–12 µm microtome sectioning onto slides.",
+   "keywords": "plant tissue fixation paraffin embedding microtome sectioning Arabidopsis inflorescence FAA Histo-Clear Paraplast histology in situ hybridization",
+   "sources": [
+    {
+     "citation": "Luna-García V, de Folter S. Laser-assisted microdissection and high-throughput RNA sequencing of the Arabidopsis gynoecium medial and lateral domains. Bio-protocol. 2024;14(17):e5056. doi:10.21769/BioProtoc.5056.",
+     "link": "https://bio-protocol.org/e5056"
+    },
+    {
+     "citation": "Chen T-K, Yang H-T, Fang S-C, Lien Y-C, Yang T-T, Ko S-S. Hybrid-Cut: an improved sectioning method for recalcitrant plant tissue samples. J Vis Exp. 2016;(117):e54754. doi:10.3791/54754.",
+     "link": "https://jove.com/pdf/54754"
+    },
+    {
+     "citation": "University of Hohenheim, Institute of Plant Physiology. Fixation, embedding and sectioning of Arabidopsis (FAA fixation and Technovit resin protocol). Laboratory protocol (PDF).",
+     "link": "https://pflanzenphysiologie.uni-hohenheim.de/fileadmin/_migrated/content_uploads/fixierung_einbettung_schneiden_von_arabidopsis_en_01.pdf"
+    }
+   ],
+   "word_file": "uploads/plant-tissue-fixation-and-sectioning.docx",
+   "pptx_file": "uploads/plant-tissue-fixation-and-sectioning.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "Fission Yeast Culture and Transformation",
+   "category": "Microbiology",
+   "organism": "Yeast",
+   "date": "2026-12-16",
+   "duration": "Day 1: 30 min; day 2: 3.5 h; colonies after 3–5 days",
+   "summary": "Growing S. pombe in YES and EMM at 32 °C and transforming log-phase cells by lithium acetate/PEG with carrier DNA and a 42 °C heat shock, then selecting on auxotrophic or antibiotic plates.",
+   "keywords": "fission yeast Schizosaccharomyces pombe YES EMM lithium acetate PEG transformation plasmid ura4 leu1 marker switching selection",
+   "sources": [
+    {
+     "citation": "Forsburg SL, Rhind N. Basic methods for fission yeast. Yeast. 2006;23(3):173–183. doi:10.1002/yea.1347.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5074380"
+    },
+    {
+     "citation": "Rai SK, Atwood-Moore A, Levin HL. High-frequency lithium acetate transformation of Schizosaccharomyces pombe. Methods Mol Biol. 2018;1721:167–177. doi:10.1007/978-1-4939-7546-4_15.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388634"
+    },
+    {
+     "citation": "Pombe Net (University of Southern California). Transformation protocols for S. pombe: electroporation, lithium acetate, rapid lithium acetate and protoplast methods.",
+     "link": "https://dornsife.usc.edu/pombenet/transformation/"
+    },
+    {
+     "citation": "Murray JM, Watson AT, Carr AM. Transformation of Schizosaccharomyces pombe: lithium acetate/dimethyl sulfoxide procedure. Cold Spring Harb Protoc. 2016;2016(4):pdb.prot090969. doi:10.1101/pdb.prot090969.",
+     "link": "https://cshprotocols.cshlp.org/content/2016/4/pdb.prot090969.abstract"
+    },
+    {
+     "citation": "Brown S, Lorenz A. Single-step marker switching in Schizosaccharomyces pombe using a lithium acetate transformation protocol. Bio-protocol. 2016;6(24):e2075. doi:10.21769/BioProtoc.2075.",
+     "link": "https://bio-protocol.org/e2075"
+    },
+    {
+     "citation": "Pombe Net (University of Southern California). Media recipes: YES, EMM and supplements for fission yeast.",
+     "link": "https://dornsife.usc.edu/pombenet/media/"
+    }
+   ],
+   "word_file": "uploads/fission-yeast-culture-and-transformation.docx",
+   "pptx_file": "uploads/fission-yeast-culture-and-transformation.pptx",
+   "staged_dir": "review/2026-12-16/"
+  },
+  {
+   "title": "E. coli ChIP",
+   "category": "Molecular Biology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-16",
+   "duration": "3 days (about 8 h hands-on)",
+   "summary": "In vivo mapping of DNA-binding proteins in E. coli: 1% formaldehyde cross-linking, glycine quench, sonication to 150–500 bp, antibody capture on protein A/G beads, reverse cross-linking and qPCR enrichment over input and no-tag controls.",
+   "keywords": "E. coli ChIP chromatin immunoprecipitation formaldehyde cross-linking sonication RNA polymerase transcription factor FLAG ChIP-qPCR ChIP-seq nucleoid-associated",
+   "sources": [
+    {
+     "citation": "OpenWetWare. ChIP-Chip E. coli (protocol page). Last edited May 9, 2017.",
+     "link": "https://openwetware.org/wiki/ChIP-Chip_E._coli"
+    },
+    {
+     "citation": "Ge P, Rashid F-ZM, Crémazy FGE, Dame RT. ChIP-qPCR of FLAG-tagged proteins in bacteria. Methods Mol Biol. 2024;2819:55–75. doi:10.1007/978-1-0716-3930-6_4.",
+     "link": "https://experiments.springernature.com/articles/10.1007/978-1-0716-3930-6_4"
+    },
+    {
+     "citation": "Cho B-K, Knight EM, Palsson BØ. Genomewide identification of protein binding locations using chromatin immunoprecipitation coupled with microarray. Methods Mol Biol. 2008;439:131–145. doi:10.1007/978-1-59745-188-8_9.",
+     "link": "https://link.springer.com/content/pdf/10.1007%2F978-1-59745-188-8_9.pdf"
+    },
+    {
+     "citation": "Myers KS, Park DM, Beauchene NA, Kiley PJ. Defining bacterial regulons using ChIP-seq methods. Methods. 2015;86:80–88. doi:10.1016/j.ymeth.2015.05.022.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577457"
+    }
+   ],
+   "word_file": "uploads/e-coli-chip.docx",
+   "pptx_file": "uploads/e-coli-chip.pptx",
+   "staged_dir": "review/2026-12-16/"
   }
  ]
 }

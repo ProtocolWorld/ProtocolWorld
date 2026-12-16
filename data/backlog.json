@@ -3725,19 +3725,19 @@
       "title": "Plant Tissue Fixation and Sectioning",
       "category": "Model Organisms",
       "organism": "Plant",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Fission Yeast Culture and Transformation",
       "category": "Microbiology",
       "organism": "Yeast",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "E. coli ChIP",
       "category": "Molecular Biology",
       "organism": "E. coli & Bacteria",
-      "status": "pending"
+      "status": "staged"
     },
     {
       "title": "Zebrafish Larval Drug Treatment",
