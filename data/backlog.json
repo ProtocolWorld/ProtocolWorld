@@ -3827,19 +3827,19 @@
    "title": "Mouse Colony Breeding and Weaning",
    "category": "Model Organisms",
    "organism": "Mouse",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Maize Kernel Phenotyping",
    "category": "Model Organisms",
    "organism": "Plant",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Yeast TCA Protein Extraction",
    "category": "Protein Analysis",
    "organism": "Yeast",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "E. coli Auxotroph Testing",
