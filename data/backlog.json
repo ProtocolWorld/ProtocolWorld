@@ -3845,19 +3845,19 @@
    "title": "E. coli Auxotroph Testing",
    "category": "Microbiology",
    "organism": "E. coli & Bacteria",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "γH2AX DNA Damage Assay",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Comet Assay",
    "category": "Cell Culture",
    "organism": "Mammalian Cells",
-   "status": "pending"
+   "status": "staged"
   },
   {
    "title": "Knockout Validation by Western Blot",

@@ -727,6 +727,96 @@
    "word_file": "uploads/yeast-tca-protein-extraction.docx",
    "pptx_file": "uploads/yeast-tca-protein-extraction.pptx",
    "staged_dir": "review/2026-12-17/"
+  },
+  {
+   "title": "E. coli Auxotroph Testing",
+   "category": "Microbiology",
+   "organism": "E. coli & Bacteria",
+   "date": "2026-12-17",
+   "duration": "3–4 days (about 3 h hands-on)",
+   "summary": "Screen E. coli clones for nutritional requirements by patching onto minimal and rich agar, then identify the missing amino acid, nucleobase or vitamin with overlapping supplement pools (auxanography).",
+   "keywords": "E. coli auxotroph testing minimal medium M9 replica plating auxanography amino acid requirement mutant screening",
+   "sources": [
+    {
+     "citation": "Bardin S, Mortaji Z. Phenotypic characterization of auxotroph mutants obtained by transposon mutagenesis. Advances in Biology Laboratory Education. 2020;41:Article 3. doi:10.37590/able.v41.art3.",
+     "link": "https://ableweb.org/volumes/vol-41/?art=3"
+    },
+    {
+     "citation": "Lederberg J, Lederberg EM. Replica plating and indirect selection of bacterial mutants. J Bacteriol. 1952;63(3):399–406. doi:10.1128/jb.63.3.399-406.1952.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC169282/"
+    },
+    {
+     "citation": "Goldstein A, Smoot JS. A strain of Escherichia coli with an unusually high rate of auxotrophic mutation. J Bacteriol. 1955;70(5):588–595. doi:10.1128/jb.70.5.588-595.1955.",
+     "link": "https://journals.asm.org/doi/pdf/10.1128/jb.70.5.588-595.1955"
+    },
+    {
+     "citation": "Edwards R. Auxanography. EdwardsLab, Flinders University; 2014.",
+     "link": "https://edwards.flinders.edu.au/auxanography/"
+    }
+   ],
+   "word_file": "uploads/ecoli-auxotroph-testing.docx",
+   "pptx_file": "uploads/ecoli-auxotroph-testing.pptx",
+   "staged_dir": "review/2026-12-17/"
+  },
+  {
+   "title": "γH2AX DNA Damage Assay",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-17",
+   "duration": "2 days (about 6 h hands-on, plus imaging and counting)",
+   "summary": "Detect and count DNA double-strand breaks in adherent mammalian cells by immunofluorescence of γH2AX (phospho-Ser139) foci, with irradiation, staining, imaging and Fiji-based foci counting.",
+   "keywords": "γH2AX gamma H2AX DNA double-strand breaks immunofluorescence foci irradiation DNA damage repair mammalian cells",
+   "sources": [
+    {
+     "citation": "Deng L, Wang D, Wu L. Protocol for quantifying γH2AX foci in irradiated cells using immunofluorescence and Fiji software. Bio-protocol. 2025;15(16):e5421. doi:10.21769/BioProtoc.5421.",
+     "link": "https://bio-protocol.org/e5421"
+    },
+    {
+     "citation": "Popp HD, Brendel S, Hofmann WK, Fabarius A. Immunofluorescence microscopy of γH2AX and 53BP1 for analyzing the formation and repair of DNA double-strand breaks. J Vis Exp. 2017;(129):56617. doi:10.3791/56617.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755291"
+    },
+    {
+     "citation": "Tang MM, Mah LJ, Vasireddy RS, et al. Quantitation of γH2AX foci in tissue samples. J Vis Exp. 2010;(40):2063. doi:10.3791/2063.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156060"
+    },
+    {
+     "citation": "Kinner A, Wu W, Staudt C, Iliakis G. γ-H2AX in recognition and signaling of DNA double-strand breaks in the context of chromatin. Nucleic Acids Res. 2008;36(17):5678–5694. doi:10.1093/nar/gkn550.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2553572"
+    }
+   ],
+   "word_file": "uploads/gamma-h2ax-dna-damage-assay.docx",
+   "pptx_file": "uploads/gamma-h2ax-dna-damage-assay.pptx",
+   "staged_dir": "review/2026-12-17/"
+  },
+  {
+   "title": "Comet Assay",
+   "category": "Cell Culture",
+   "organism": "Mammalian Cells",
+   "date": "2026-12-17",
+   "duration": "About 1 day (6–8 h hands-on; lysis can run overnight)",
+   "summary": "Measure DNA strand breaks in single cultured mammalian cells by alkaline single-cell gel electrophoresis, scored as percent tail DNA, with positive and reference controls.",
+   "keywords": "comet assay single cell gel electrophoresis alkaline DNA damage strand breaks tail DNA mammalian cells",
+   "sources": [
+    {
+     "citation": "Clementi E, Garajova Z, Markkanen E. Measuring DNA damage using the alkaline comet assay in cultured cells. Bio-protocol. 2021;11(16):e4119. doi:10.21769/BioProtoc.4119.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8413625"
+    },
+    {
+     "citation": "Collins A, Møller P, Gajski G, et al. Measuring DNA modifications with the comet assay: a compendium of protocols. Nat Protoc. 2023;18(3):929–989. doi:10.1038/s41596-022-00754-y.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/36707722"
+    },
+    {
+     "citation": "Møller P, et al. (28 authors; last author Langie SAS). Minimum Information for Reporting on the Comet Assay (MIRCA): recommendations for describing comet assay procedures and results. Nat Protoc. 2020. doi:10.1038/s41596-020-0398-1.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7688437"
+    },
+    {
+     "citation": "Olive PL, Banáth JP. The comet assay: a method to measure DNA damage in individual cells. Nat Protoc. 2006;1(1):23–29. doi:10.1038/nprot.2006.5.",
+     "link": "https://doi.org/10.1038/nprot.2006.5"
+    }
+   ],
+   "word_file": "uploads/comet-assay.docx",
+   "pptx_file": "uploads/comet-assay.pptx",
+   "staged_dir": "review/2026-12-17/"
   }
  ]
 }
