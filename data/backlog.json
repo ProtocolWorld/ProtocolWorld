@@ -3864,6 +3864,36 @@
       "category": "Protein Analysis",
       "organism": "Mammalian Cells",
       "status": "done"
+    },
+    {
+      "title": "Zebrafish Lateral Line Hair Cell Assay",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Zebrafish"
+    },
+    {
+      "title": "Arabidopsis Hypocotyl Elongation Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "Mouse Lateral Tail Vein Injection",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Drosophila Larval Crawling Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Drosophila"
+    },
+    {
+      "title": "Nematostella Culture and Spawning",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Other Organisms"
     }
   ]
 }
