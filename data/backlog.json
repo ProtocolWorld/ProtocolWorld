@@ -3701,169 +3701,169 @@
       "title": "Plasmodium falciparum Culture",
       "category": "Model Organisms",
       "organism": "Other Organisms",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "C. elegans Oocyte and Meiosis Imaging",
       "category": "Imaging & Microscopy",
       "organism": "C. elegans",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Drosophila Testis Dissection and Immunostaining",
       "category": "Imaging & Microscopy",
       "organism": "Drosophila",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Mouse Intestinal Crypt Isolation",
       "category": "Model Organisms",
       "organism": "Mouse",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Plant Tissue Fixation and Sectioning",
       "category": "Model Organisms",
       "organism": "Plant",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Fission Yeast Culture and Transformation",
       "category": "Microbiology",
       "organism": "Yeast",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "E. coli ChIP",
       "category": "Molecular Biology",
       "organism": "E. coli & Bacteria",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Zebrafish Larval Drug Treatment",
       "category": "Model Organisms",
       "organism": "Zebrafish",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Click Chemistry Detection of Nascent RNA",
       "category": "Molecular Biology",
       "organism": "Mammalian Cells",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Toxoplasma gondii Culture",
       "category": "Model Organisms",
       "organism": "Other Organisms",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "C. elegans Sperm Counting and Fertility Assay",
       "category": "Model Organisms",
       "organism": "C. elegans",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Drosophila Heart Imaging",
       "category": "Imaging & Microscopy",
       "organism": "Drosophila",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Mouse Primary Cortical Neuron Isolation",
       "category": "Model Organisms",
       "organism": "Mouse",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Plant ChIP",
       "category": "Molecular Biology",
       "organism": "Plant",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Yeast Flow Cytometry for DNA Content",
       "category": "Microbiology",
       "organism": "Yeast",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "E. coli RNA-seq Sample Preparation",
       "category": "Molecular Biology",
       "organism": "E. coli & Bacteria",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Zebrafish TUNEL Staining",
       "category": "Imaging & Microscopy",
       "organism": "Zebrafish",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Irradiation-Induced Senescence",
       "category": "Cell Culture",
       "organism": "Mammalian Cells",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Human Tissue Biopsy Processing for Research",
       "category": "Model Organisms",
       "organism": "Other Organisms",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "C. elegans RNAi Screening in 96-Well Format",
       "category": "Model Organisms",
       "organism": "C. elegans",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Drosophila Embryo RNA Extraction",
       "category": "Molecular Biology",
       "organism": "Drosophila",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Mouse Colony Breeding and Weaning",
       "category": "Model Organisms",
       "organism": "Mouse",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Maize Kernel Phenotyping",
       "category": "Model Organisms",
       "organism": "Plant",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Yeast TCA Protein Extraction",
       "category": "Protein Analysis",
       "organism": "Yeast",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "E. coli Auxotroph Testing",
       "category": "Microbiology",
       "organism": "E. coli & Bacteria",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "γH2AX DNA Damage Assay",
       "category": "Cell Culture",
       "organism": "Mammalian Cells",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Comet Assay",
       "category": "Cell Culture",
       "organism": "Mammalian Cells",
-      "status": "staged"
+      "status": "done"
     },
     {
       "title": "Knockout Validation by Western Blot",
       "category": "Protein Analysis",
       "organism": "Mammalian Cells",
-      "status": "staged"
+      "status": "done"
     }
   ]
 }

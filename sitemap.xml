@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/genomic-dna-extraction-from-mammalian-cells.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/protein-extraction-from-mammalian-cells-ripa-lysis.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/thawing-cryopreserved-cells.html</loc><lastmod>2026-11-14</lastmod></url>
@@ -616,4 +616,32 @@
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/mouse-liver-perfusion.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/pollen-germination-assay.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/yeast-mitochondrial-isolation.html</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-testis-dissection-and-immunostaining.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/c-elegans-oocyte-and-meiosis-imaging.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/mouse-intestinal-crypt-isolation.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/plant-tissue-fixation-and-sectioning.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/fission-yeast-culture-and-transformation.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/e-coli-chip.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/plasmodium-falciparum-culture.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/zebrafish-larval-drug-treatment.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/click-chemistry-detection-of-nascent-rna.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/toxoplasma-gondii-culture.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/c-elegans-sperm-counting-and-fertility-assay.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-heart-imaging.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/mouse-primary-cortical-neuron-isolation.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/plant-chip.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/yeast-flow-cytometry-for-dna-content.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/e-coli-rna-seq-sample-preparation.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/zebrafish-tunel-staining.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/irradiation-induced-senescence.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/human-tissue-biopsy-processing-for-research.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/c-elegans-rnai-screening-in-96-well-format.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/drosophila-embryo-rna-extraction.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/mouse-colony-breeding-and-weaning.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/maize-kernel-phenotyping.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/yeast-tca-protein-extraction.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/ecoli-auxotroph-testing.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/gamma-h2ax-dna-damage-assay.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/comet-assay.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://protocolworld.github.io/ProtocolWorld/protocols/knockout-validation-by-western-blot.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
