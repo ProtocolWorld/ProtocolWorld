@@ -207,9 +207,6 @@ $("chips").addEventListener("click", (e) => { const b = e.target.closest(".chip"
 $("search").addEventListener("input", (e) => { query = e.target.value; shown = 24; render(); });
 $("more").addEventListener("click", () => { shown += 48; render(); });
 $("year").textContent = new Date().getFullYear();
-(() => { const n = document.querySelector(".credits-note"); if (!n) return;
-  const seen = new Set(), names = S.filter((s) => !seen.has(s[5]) && seen.add(s[5])).map((s) => `<a href="${U(s[5])}" target="_blank" rel="noopener">${esc(s[4])}</a>`);
-  n.innerHTML = `Photos via <a href="https://unsplash.com/?utm_source=protocol_world&utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>: ${names.join(", ")}.`; })();
 
 // Field links: #field=<name> opens the library filtered to that field (shareable page link).
 function openFieldFromHash() {
