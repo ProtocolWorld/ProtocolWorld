@@ -32,6 +32,9 @@ a{color:inherit;text-decoration:none}
 .btn.primary{background:linear-gradient(135deg,var(--crimson-l),var(--crimson-d));color:#fff;box-shadow:0 10px 24px rgba(125,20,40,.35)}
 .btn.ghost{border:1.5px solid var(--gold);color:var(--crimson-d);background:#fff}
 .btn:hover{transform:translateY(-2px)}
+.fields{list-style:none;padding:0;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:8px 10px;max-width:36em}
+.fields a{display:inline-block;padding:6px 12px;border:1px solid var(--gold,#c9a24a);border-radius:999px;font-size:.92rem;color:var(--crimson);text-decoration:none;background:#fff}
+.fields a:hover{background:var(--crimson);color:#fff}
 .stats{display:flex;gap:34px;margin-top:10px}
 .stats div strong{display:block;font-family:var(--serif);font-size:2rem;color:var(--crimson)}
 .stats div span{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}

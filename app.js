@@ -1,7 +1,7 @@
 // Protocol World — reads data/protocols.json and renders the site.
 // You never need to edit this file: add or change protocols in the CMS (see README).
 const $ = (id) => document.getElementById(id);
-let ALL = [], ORG = {}, activeCat = "All", activeOrg = "All", query = "", shown = 24;
+let SITE = {}, ALL = [], ORG = {}, activeCat = "All", activeOrg = "All", query = "", shown = 24;
 const orgOf = (p) => p.organism || ORG[p.title] || "General Lab Methods";
 
 const ORGS = [
@@ -69,7 +69,7 @@ function card(p) {
   const rd = readUrl(p);
   const read = rd ? `<a class="read" href="${esc(rd)}">📖 Read</a>` : "";
   const word = p.word_file ? `<a class="word" href="${esc(p.word_file)}" download>⬇ Word</a>` : `<span class="soon">Word · soon</span>`;
-  const ppt = p.pptx_file ? `<a class="ppt" href="${esc(p.pptx_file)}" download>⬇ PowerPoint</a>` : `<span class="soon">PPTX · soon</span>`;
+  const ppt = !SITE.show_powerpoint ? "" : p.pptx_file ? `<a class="ppt" href="${esc(p.pptx_file)}" download>⬇ PowerPoint</a>` : `<span class="soon">PPTX · soon</span>`;
   const ph = photoUrl(p.category, 700, 360);
   const pic = ph ? `<div class="pic"><img src="${ph}" alt="${esc(p.category)}" loading="lazy" onerror="this.parentNode.remove()"></div>` : "";
   return `<article class="card${ph ? " has-pic" : ""}">
@@ -84,7 +84,6 @@ function card(p) {
 }
 
 // Comments: Giscus (free, GitHub Discussions). One thread per protocol title.
-let SITE = {};
 function openComments(title) {
   $("mTitle").textContent = title;
   const body = $("mBody");
@@ -112,7 +111,6 @@ document.addEventListener("click", (e) => {
   if (e.target.id === "modal" || e.target.id === "mClose") closeComments();
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeComments(); });
-fetch("data/site.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => (SITE = d)).catch(() => {});
 
 // "New" section: recent additions grouped by day, newest first (latest day marked NEW).
 function renderNews(sorted, latest) {
@@ -122,7 +120,7 @@ function renderNews(sorted, latest) {
   box.innerHTML = `<h3 class="news-h">Recently added</h3>` + days.map((d) => {
     const items = sorted.filter((p) => p.date === d).map((p) => {
       const w = p.word_file ? `<a href="${esc(p.word_file)}" download>Word</a>` : "";
-      const x = p.pptx_file ? `<a href="${esc(p.pptx_file)}" download>PowerPoint</a>` : "";
+      const x = SITE.show_powerpoint && p.pptx_file ? `<a href="${esc(p.pptx_file)}" download>PowerPoint</a>` : "";
       return `<div class="news-item">${d === latest ? '<span class="newpill">NEW</span>' : ""}<b>${readUrl(p) ? `<a href="${esc(readUrl(p))}">${esc(p.title)}</a>` : esc(p.title)}</b><em>${esc(p.category || "")}</em><span class="news-dl">${w}${x}</span></div>`;
     }).join("");
     return `<div class="news-day"><div class="news-date">${esc(fmtDate(d))}${d === latest ? "<span>Latest</span>" : ""}</div>${items}</div>`;
@@ -188,10 +186,10 @@ function render() {
   }).join("");
   $("chips").innerHTML = cats.map((c) => `<button class="chip ${c === activeCat ? "on" : ""}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
 
-  const days = new Set(ALL.map((p) => p.date)).size;
   $("stats").innerHTML = `<div><strong>${ALL.length}</strong><span>Protocols</span></div>
     <div><strong>${TYPES.length}</strong><span>Fields</span></div>
-    <div><strong>${days}</strong><span>Days live</span></div>`;
+    <div><strong id="visits">${VISITS ?? "–"}</strong><span>Visits</span></div>`;
+  $("fieldLinks").innerHTML = TYPES.map((t) => `<li><a href="#field=${encodeURIComponent(t.name)}">${esc(t.name)}</a></li>`).join("");
 }
 
 $("orgsGrid").addEventListener("click", (e) => {
@@ -213,11 +211,34 @@ $("year").textContent = new Date().getFullYear();
   const seen = new Set(), names = S.filter((s) => !seen.has(s[5]) && seen.add(s[5])).map((s) => `<a href="${U(s[5])}" target="_blank" rel="noopener">${esc(s[4])}</a>`);
   n.innerHTML = `Photos via <a href="https://unsplash.com/?utm_source=protocol_world&utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>: ${names.join(", ")}.`; })();
 
+// Field links: #field=<name> opens the library filtered to that field (shareable page link).
+function openFieldFromHash() {
+  const m = location.hash.match(/^#field=(.+)$/); if (!m) return false;
+  const name = decodeURIComponent(m[1]); if (!TYPES.some((t) => t.name === name)) return false;
+  activeCat = name; activeOrg = "All"; query = ""; shown = 24; $("search").value = ""; render();
+  $("library").scrollIntoView({ behavior: "smooth" }); return true;
+}
+window.addEventListener("hashchange", openFieldFromHash);
+
+// Visit counter (free Abacus API, no account). Counts once per browser session.
+let VISITS = null;
+(() => {
+  const ns = "protocolworld-github-io", key = "visits";
+  let counted = false; try { counted = sessionStorage.getItem("pw_counted") === "1"; } catch (e) {}
+  fetch(`https://abacus.jasoncameron.dev/${counted ? "get" : "hit"}/${ns}/${key}`)
+    .then((r) => r.json()).then((d) => {
+      if (typeof d.value !== "number") return;
+      VISITS = d.value.toLocaleString(); const el = $("visits"); if (el) el.textContent = VISITS;
+      try { sessionStorage.setItem("pw_counted", "1"); } catch (e) {}
+    }).catch(() => {});
+})();
+
 Promise.all([
   fetch("data/protocols.json", { cache: "no-cache" }).then((r) => r.json()),
   fetch("data/organisms.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({})),
+  fetch("data/site.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({})),
 ])
-  .then(([d, o]) => { ALL = d.protocols || []; ORG = o || {}; render(); })
+  .then(([d, o, st]) => { ALL = d.protocols || []; ORG = o || {}; SITE = st || {}; render(); openFieldFromHash(); })
   .catch(() => { $("todayGrid").innerHTML = "<p class='empty'>Could not load protocols.</p>"; });
 
 // Hero slideshow: a new protocol-type photo every 3 seconds (Unsplash photos; SVG art is the fallback)

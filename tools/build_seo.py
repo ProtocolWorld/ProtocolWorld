@@ -14,6 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 site = json.load(open("data/site.json"))
 BASE = site.get("site_url", "https://srshovon69-source.github.io/protocolworld").rstrip("/")
+SHOW_PPT = bool(site.get("show_powerpoint", False))
 protos = json.load(open("data/protocols.json"))["protocols"]
 esc = lambda s: html.escape(str(s or ""), quote=True)
 def short_desc(t, n=155):
@@ -110,7 +111,7 @@ for p in protos:
           "image": BASE + "/assets/og-image.png", "articleSection": p.get("category", ""), "about": p.get("organism", ""),
           "author": org, "publisher": org,
           "encoding": [{"@type": "MediaObject", "contentUrl": f"{BASE}/{p['word_file']}", "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"},
-                       {"@type": "MediaObject", "contentUrl": f"{BASE}/{p['pptx_file']}", "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}],
+                       ] + ([{"@type": "MediaObject", "contentUrl": f"{BASE}/{p['pptx_file']}", "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}] if SHOW_PPT and p.get("pptx_file") else []),
           "citation": [s["citation"] for s in srcs]}
     ld = {k: v for k, v in ld.items() if v}
     bc = crumbs([("Protocol World", BASE + "/"), ("All protocols", BASE + "/protocols/"), (p["title"], url)])
@@ -127,7 +128,7 @@ for p in protos:
 <h1>{esc(p['title'])}</h1>
 <p class="meta">{esc(p.get('duration',''))} · {esc(p.get('date',''))}</p>
 <p class="sum">{esc(desc)}</p>
-<p class="dl"><a href="../{esc(p['word_file'])}" download>⬇ Word (.docx)</a><a href="../{esc(p['pptx_file'])}" download>⬇ PowerPoint (.pptx)</a><button onclick="window.print()">Print</button></p>
+<p class="dl"><a href="../{esc(p['word_file'])}" download>⬇ Word (.docx)</a>{f'<a href="../{esc(p["pptx_file"])}" download>⬇ PowerPoint (.pptx)</a>' if SHOW_PPT and p.get("pptx_file") else ""}<button onclick="window.print()">Print</button></p>
 {body_from_docx(p['word_file'], p['title'], keep_refs=not srcs)}
 {('<h2>References</h2><ol class="src">' + refs + '</ol>') if srcs else ''}</main></body></html>"""
     open(f"protocols/{slug}.html", "w", encoding="utf-8").write(page)
@@ -136,7 +137,7 @@ for p in protos:
 
 li = "".join(f'<li><a href="{s}.html">{esc(t)}</a> – {esc(short_desc(d, 140))}</li>' for t, s, d in sorted(items))
 idx_title = "All Experimental Biology Protocols | Protocol World"
-idx_desc = f"Browse {len(items)} fully cited experimental biology protocols with step-by-step methods and downloadable Word and PowerPoint files."
+idx_desc = f"Browse {len(items)} fully cited experimental biology protocols with step-by-step methods and downloadable Word files" + (" and PowerPoint decks." if SHOW_PPT else ".")
 idx_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "All protocols", "url": BASE + "/protocols/", "description": idx_desc,
           "isPartOf": {"@type": "WebSite", "name": "Protocol World", "url": BASE + "/"},
           "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
@@ -146,10 +147,10 @@ open("protocols/index.html", "w", encoding="utf-8").write(f"""<!DOCTYPE html><ht
 <link rel="canonical" href="{BASE}/protocols/">
 {ICONS.format(b=BASE)}
 {social(idx_title, idx_desc, BASE + "/protocols/", "website")}
-<script type="application/ld+json">{json.dumps(idx_ld, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(crumbs([("Protocol World", BASE + "/"), ("All protocols", BASE + "/protocols/")]), ensure_ascii=False)}</script><style>{CSS}</style></head><body><div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a></div><main><h1>All protocols</h1><p class="meta">{len(items)} protocols, each with Word and PowerPoint downloads and cited sources.</p><ul>{li}</ul></main></body></html>""")
+<script type="application/ld+json">{json.dumps(idx_ld, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(crumbs([("Protocol World", BASE + "/"), ("All protocols", BASE + "/protocols/")]), ensure_ascii=False)}</script><style>{CSS}</style></head><body><div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a></div><main><h1>All protocols</h1><p class="meta">{len(items)} protocols, each with {"Word and PowerPoint downloads" if SHOW_PPT else "a Word download"} and cited sources.</p><ul>{li}</ul></main></body></html>""")
 open("404.html", "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | Protocol World</title><meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="{BASE}/assets/favicon-48.png"><style>{CSS}</style></head><body><div class="top"><a href="{BASE}/">← Protocol World</a><a href="{BASE}/protocols/">All protocols</a></div><main><h1>Page not found</h1><p>That page does not exist. Try the <a href="{BASE}/protocols/">list of all protocols</a> or go back to the <a href="{BASE}/">home page</a>.</p></main></body></html>""")
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
-open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+open("robots.txt", "w").write(f"User-agent: *\nAllow: /\n" + ("" if SHOW_PPT else "Disallow: /*.pptx$\n") + f"Sitemap: {BASE}/sitemap.xml\n")
 print(f"built {len(items)} protocol pages; base {BASE}")
