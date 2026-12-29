@@ -3894,6 +3894,306 @@
       "category": "Model Organisms",
       "status": "done",
       "organism": "Other Organisms"
+    },
+    {
+      "title": "Arabidopsis Root Imaging with Propidium Iodide",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "Genomic DNA Fragmentation by Sonication",
+      "category": "Genomics & Sequencing",
+      "status": "done",
+      "organism": "General Lab Methods"
+    },
+    {
+      "title": "Mouse Peritoneal Cell Isolation and Macrophage Culture",
+      "category": "Immunology",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Mouse Retina Whole-Mount Immunostaining",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Protein Crystallization by Vapor Diffusion",
+      "category": "Biochemistry",
+      "status": "done",
+      "organism": "General Lab Methods"
+    },
+    {
+      "title": "Arabidopsis Anthocyanin Extraction and Quantification",
+      "category": "Biochemistry",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "Bacillus subtilis Natural Transformation",
+      "category": "Microbiology",
+      "status": "done",
+      "organism": "E. coli & Bacteria"
+    },
+    {
+      "title": "BODIPY 493/503 Staining of Lipid Droplets in Cultured Cells",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "C. elegans DiI Dye-Filling Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "C. elegans"
+    },
+    {
+      "title": "Drosophila Embryo Microinjection for Transgenesis",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Drosophila"
+    },
+    {
+      "title": "Zebrafish Heat-Shock Induction of hsp70l Transgenes",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Zebrafish"
+    },
+    {
+      "title": "Aedes aegypti Mosquito Rearing and Blood Feeding",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Other Organisms"
+    },
+    {
+      "title": "Ames Test (Salmonella Reverse Mutation Assay)",
+      "category": "Microbiology",
+      "status": "done",
+      "organism": "E. coli & Bacteria"
+    },
+    {
+      "title": "Clonogenic Survival Assay",
+      "category": "Cell Culture",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Gelatin Zymography for MMP-2 and MMP-9 Activity",
+      "category": "Protein Analysis",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Soft Agar Colony Formation Assay",
+      "category": "Cell Culture",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Thioflavin T Amyloid Aggregation Assay",
+      "category": "Biochemistry",
+      "status": "done",
+      "organism": "General Lab Methods"
+    },
+    {
+      "title": "BiFC in Nicotiana benthamiana Leaves",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "Gentamicin Protection Assay",
+      "category": "Microbiology",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Hemagglutination and Hemagglutination Inhibition Assays",
+      "category": "Immunology",
+      "status": "done",
+      "organism": "Other Organisms"
+    },
+    {
+      "title": "Serum Bactericidal Assay",
+      "category": "Immunology",
+      "status": "done",
+      "organism": "E. coli & Bacteria"
+    },
+    {
+      "title": "Time-Kill Kinetics Assay",
+      "category": "Microbiology",
+      "status": "done",
+      "organism": "E. coli & Bacteria"
+    },
+    {
+      "title": "Zebrafish Caudal Fin Amputation and Regeneration Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Zebrafish"
+    },
+    {
+      "title": "Chlorophyll Fluorescence Measurement of Fv/Fm in Plants",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "Daphnia magna Acute Immobilization Test",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Other Organisms"
+    },
+    {
+      "title": "DSS-Induced Colitis in Mice",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "GFP-Atg8 Processing Assay for Autophagy in Yeast",
+      "category": "Cell Culture",
+      "status": "done",
+      "organism": "Yeast"
+    },
+    {
+      "title": "Mouse Bone Marrow Chimera Generation",
+      "category": "Immunology",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Plant Nuclei Isolation and Flow Cytometric Genome Size Estimation",
+      "category": "Genomics & Sequencing",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "DNA Fiber Assay for Replication Fork Dynamics",
+      "category": "Molecular Biology",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Drosophila Larval Hemocyte Isolation and Phagocytosis Assay",
+      "category": "Immunology",
+      "status": "done",
+      "organism": "Drosophila"
+    },
+    {
+      "title": "In Vitro Micronucleus Assay with Cytokinesis Block",
+      "category": "Cell Culture",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "MNase Digestion of Chromatin for Nucleosome Ladder Analysis",
+      "category": "Molecular Biology",
+      "status": "done",
+      "organism": "General Lab Methods"
+    },
+    {
+      "title": "Mouse Oral Gavage",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Zebrafish Heart Regeneration by Ventricular Resection",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Zebrafish"
+    },
+    {
+      "title": "Arabidopsis Root Gravitropism Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "Arabidopsis Salt Stress Root Growth Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "C. elegans Germline Apoptosis Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "C. elegans"
+    },
+    {
+      "title": "Drosophila CAFE Feeding Assay",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Drosophila"
+    },
+    {
+      "title": "Mouse Rotarod Test",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Yeast Heat Shock Survival Assay",
+      "category": "Microbiology",
+      "status": "done",
+      "organism": "Yeast"
+    },
+    {
+      "title": "Bacillus subtilis Sporulation Efficiency Assay",
+      "category": "Microbiology",
+      "status": "done",
+      "organism": "E. coli & Bacteria"
+    },
+    {
+      "title": "Mouse Elevated Plus Maze Test",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Mouse Tail Suspension Test",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Mouse"
+    },
+    {
+      "title": "Pseudomonas syringae Growth Assay in Arabidopsis Leaves",
+      "category": "Microbiology",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "TMRM Staining for Mitochondrial Membrane Potential",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Zebrafish Embryo Acute Toxicity Test",
+      "category": "Model Organisms",
+      "status": "done",
+      "organism": "Zebrafish"
+    },
+    {
+      "title": "DAB and NBT Staining for Hydrogen Peroxide and Superoxide in Plant Leaves",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Plant"
+    },
+    {
+      "title": "Neutrophil Extracellular Trap (NET) Formation Assay",
+      "category": "Immunology",
+      "status": "done",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Planarian Whole-Mount Fluorescent In Situ Hybridization",
+      "category": "Imaging & Microscopy",
+      "status": "done",
+      "organism": "Other Organisms"
     }
   ]
 }

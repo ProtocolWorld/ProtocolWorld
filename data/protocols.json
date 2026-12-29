@@ -19735,6 +19735,1282 @@
       ],
       "word_file": "uploads/nematostella-culture-and-spawning.docx",
       "pptx_file": "uploads/nematostella-culture-and-spawning.pptx"
+    },
+    {
+      "title": "Arabidopsis Root Imaging with Propidium Iodide",
+      "category": "Imaging & Microscopy",
+      "organism": "Plant",
+      "date": "2026-12-19",
+      "duration": "30 min staining and mounting + 5–6 days seedling growth",
+      "summary": "Grow Arabidopsis thaliana seedlings and image root tip cell outlines by propidium iodide (PI) counterstaining and laser scanning confocal microscopy, alone or with GFP reporters.",
+      "keywords": "Arabidopsis root propidium iodide confocal cell wall staining GFP",
+      "sources": [
+        {
+          "citation": "Geldner lab, University of Lausanne. Propidium iodide staining of Arabidopsis roots (protocol adapted from Alassimone et al., PNAS 2010).",
+          "link": "https://wp.unil.ch/geldnerlab/files/2013/06/Propidium-Iodide1.pdf"
+        },
+        {
+          "citation": "Benfey lab, Duke University. Confocal imaging of roots (lab protocol page).",
+          "link": "https://sites.duke.edu/benfey/protocols/confocal-imaging-of-roots/"
+        },
+        {
+          "citation": "Haseloff lab, University of Cambridge. Microscopy of GFP-expressing plant tissues.",
+          "link": "https://haseloff.plantsci.cam.ac.uk/imaging/microscopy/"
+        }
+      ],
+      "word_file": "uploads/arabidopsis-root-imaging-with-propidium-iodide.docx"
+    },
+    {
+      "title": "Genomic DNA Fragmentation by Sonication",
+      "category": "Genomics & Sequencing",
+      "organism": "General Lab Methods",
+      "date": "2026-12-19",
+      "duration": "1–2 h",
+      "summary": "Shear high-molecular-weight genomic DNA by sonication to a defined size range (about 150–600 bp) for next-generation sequencing library preparation.",
+      "keywords": "genomic DNA sonication shearing fragmentation NGS library size distribution",
+      "sources": [
+        {
+          "citation": "Diagenode. Bioruptor NGS DNA shearing protocol (vendor application protocol).",
+          "link": "https://genomics.lsu.edu/documentation/vendor/Bioruptor_NGS_DNA-Shearing_protocol.pdf"
+        },
+        {
+          "citation": "Charles University HybSeq course. Lab protocols: DNA shearing with the Covaris M220 focused-ultrasonicator and NGS library preparation (2025).",
+          "link": "https://botany.natur.cuni.cz/fer/hybseqcourse/presentations2025/Lab_Protocols.pdf"
+        },
+        {
+          "citation": "Sambrook J, Russell DW. Fragmentation of DNA by sonication. Cold Spring Harb Protoc. 2006;2006(4):pdb.prot4538.",
+          "link": "https://doi.org/10.1101/pdb.prot4538"
+        },
+        {
+          "citation": "Rieseberg lab, University of British Columbia. Shearing DNA for WGS sequencing: Bioruptor (blog post).",
+          "link": "https://www.zoology.ubc.ca/~rieseberg/RiesebergResources/?p=4116"
+        }
+      ],
+      "word_file": "uploads/genomic-dna-fragmentation-by-sonication.docx"
+    },
+    {
+      "title": "Mouse Peritoneal Cell Isolation and Macrophage Culture",
+      "category": "Immunology",
+      "organism": "Mouse",
+      "date": "2026-12-19",
+      "duration": "1–2 h harvest + 6–18 h adhesion (plus 4–5 days if elicited)",
+      "summary": "Collect resident or thioglycollate-elicited immune cells from the mouse peritoneal cavity by lavage and to enrich adherent macrophages for functional assays.",
+      "keywords": "mouse peritoneal lavage macrophage thioglycollate primary culture adherence",
+      "sources": [
+        {
+          "citation": "Ray A, Dittel BN. Isolation of mouse peritoneal cavity cells. J Vis Exp. 2010;(35):1488.",
+          "link": "https://doi.org/10.3791/1488"
+        },
+        {
+          "citation": "Lu M, Varley AW. Harvest and culture of mouse peritoneal macrophages. Bio-protocol. 2013;3(22):e976.",
+          "link": "https://doi.org/10.21769/BioProtoc.976"
+        },
+        {
+          "citation": "Zhang X, Goncalves R, Mosser DM. The isolation and characterization of murine macrophages. Curr Protoc Immunol. 2008;Unit 14.1.",
+          "link": "https://doi.org/10.1002/0471142735.im1401s83"
+        }
+      ],
+      "word_file": "uploads/mouse-peritoneal-cell-isolation-and-macrophage-culture.docx"
+    },
+    {
+      "title": "Mouse Retina Whole-Mount Immunostaining",
+      "category": "Imaging & Microscopy",
+      "organism": "Mouse",
+      "date": "2026-12-19",
+      "duration": "1 day dissection and staining (2–3 h hands-on) + imaging",
+      "summary": "Dissect the mouse retina, flatten it as a whole mount and label blood vessels or other retinal cell types with isolectin and antibodies for en face fluorescence imaging.",
+      "keywords": "mouse retina whole mount immunostaining isolectin vasculature flat mount",
+      "sources": [
+        {
+          "citation": "Ogawa M, Okajima T. Dissection and whole mount staining of retina from neonatal mice. Bio-protocol. e3034 (year not shown on the page read).",
+          "link": "https://bio-protocol.org/e3034"
+        },
+        {
+          "citation": "Adini I, Ghosh K. Mouse retinal whole mounts and quantification of vasculature protocol. Bio-protocol. 2015;5(15):e1546.",
+          "link": "https://doi.org/10.21769/BioProtoc.1546"
+        },
+        {
+          "citation": "Ivanova E, Toychiev AH, Yee CW, Sagdullaev BT. Optimized protocol for retinal wholemount preparation for imaging and immunohistochemistry. J Vis Exp. 2013;(82):51018.",
+          "link": "https://doi.org/10.3791/51018"
+        }
+      ],
+      "word_file": "uploads/mouse-retina-whole-mount-immunostaining.docx"
+    },
+    {
+      "title": "Protein Crystallization by Vapor Diffusion",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-19",
+      "duration": "2–3 h setup + days to weeks of incubation",
+      "summary": "Grow protein crystals for X-ray diffraction by hanging-drop or sitting-drop vapor diffusion, including a first screen and optimization.",
+      "keywords": "protein crystallization vapor diffusion hanging drop sitting drop X-ray screen",
+      "sources": [
+        {
+          "citation": "Dessau MA, Modis Y. Protein crystallization for X-ray crystallography. J Vis Exp. 2011;(47):2285.",
+          "link": "https://doi.org/10.3791/2285"
+        },
+        {
+          "citation": "Department of Haematology, University of Cambridge (CIMR). A protocol for screening by hanging drop vapour diffusion.",
+          "link": "https://www-structmed.cimr.cam.ac.uk/Course/Crystals/Screening/hd_protocol.html"
+        },
+        {
+          "citation": "Gorrec F, Löwe J. Automated protocols for macromolecular crystallization at the MRC Laboratory of Molecular Biology. J Vis Exp. 2018;(131):55790.",
+          "link": "https://doi.org/10.3791/55790"
+        }
+      ],
+      "word_file": "uploads/protein-crystallization-by-vapor-diffusion.docx"
+    },
+    {
+      "title": "Arabidopsis Anthocyanin Extraction and Quantification",
+      "category": "Biochemistry",
+      "organism": "Plant",
+      "date": "2026-12-20",
+      "duration": "3 h (plus 7–10 days growth)",
+      "summary": "Extract and measure total anthocyanin pigment in Arabidopsis thaliana seedlings or leaves, for comparing mutants, treatments or stress responses.",
+      "keywords": "Arabidopsis anthocyanin extraction spectrophotometric quantification pigment stress",
+      "sources": [
+        {
+          "citation": "Nakata M, Ohme-Takagi M. Quantification of anthocyanin content. Bio-protocol. 2014;4(7):e1098. doi:10.21769/BioProtoc.1098.",
+          "link": "https://www.bio-protocol.org/e1098"
+        },
+        {
+          "citation": "He Y, Iha S, Grotewold E, Jiang N. Protocol for anthocyanin induction, extraction, quantification and HPLC profiling in Arabidopsis thaliana seedlings. Bio-protocol. 2026;16(5):e5628. doi:10.21769/BioProtoc.5628.",
+          "link": "https://bio-protocol.org/e5628"
+        },
+        {
+          "citation": "ANU Press. Activity 6: Quantification of anthocyanins. In: Plant Detectives Manual: a research-led approach for teaching plant science.",
+          "link": "https://press-files.anu.edu.au/downloads/press/p291511/html/index_split_011.html"
+        },
+        {
+          "citation": "Grotewold E. Extraction and quantification of total anthocyanins, determination of anthocyanidin core structures, and characterization of specific anthocyanins from maize. Cold Spring Harb Protoc. 2025 (abstract page).",
+          "link": "https://cshprotocols.cshlp.org/content/2025/5/pdb.prot108577.abstract"
+        }
+      ],
+      "word_file": "uploads/arabidopsis-anthocyanin-extraction-and-quantification.docx"
+    },
+    {
+      "title": "Bacillus subtilis Natural Transformation",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-20",
+      "duration": "2 days (about 8 h hands-on on day 2)",
+      "summary": "Transform Bacillus subtilis 168 with plasmid or chromosomal DNA by inducing natural competence in a two-step minimal-medium procedure and selecting transformants on antibiotic plates.",
+      "keywords": "Bacillus subtilis natural competence transformation plasmid chromosomal DNA",
+      "sources": [
+        {
+          "citation": "Loyo CL, Burton BM. Quantitative transformation efficiency assay for Bacillus subtilis. Bio-protocol. 2018;8(23):e3109. doi:10.21769/BioProtoc.3109.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8342084"
+        },
+        {
+          "citation": "Bennallack PR, et al. Bacillus subtilis transformation protocol (supplemental methods, J Bacteriol 2014; PMID 25313391), Levin lab, Washington University in St. Louis.",
+          "link": "https://sites.wustl.edu/levinlab/files/2020/07/bacillussubtiliscompetentcellprep.pdf"
+        },
+        {
+          "citation": "iGEM 2010. Procedures for Bacillus subtilis 168: two-step transformation procedure (team wiki; media recipes not given).",
+          "link": "https://2010.igem.org/Procedures_for_Bacillus_subtilis_168"
+        }
+      ],
+      "word_file": "uploads/bacillus-subtilis-natural-transformation.docx"
+    },
+    {
+      "title": "BODIPY 493/503 Staining of Lipid Droplets in Cultured Cells",
+      "category": "Imaging & Microscopy",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-20",
+      "duration": "2 days (about 3 h hands-on) + imaging",
+      "summary": "Label neutral lipid droplets in cultured mammalian cells with BODIPY 493/503 for fluorescence microscopy, with an optional flow cytometry readout of total neutral lipid content.",
+      "keywords": "BODIPY 493/503 lipid droplet staining neutral lipid fluorescence flow cytometry",
+      "sources": [
+        {
+          "citation": "Qiu B, Simon MC. BODIPY 493/503 staining of neutral lipid droplets for microscopy and quantification by flow cytometry. Bio-protocol. 2016;6(17):e1912. doi:10.21769/BioProtoc.1912.",
+          "link": "https://bio-protocol.org/e1912"
+        },
+        {
+          "citation": "BODIPY 493/503 assay for neutral fat stores in cultured cells in a 96-well imaging format. Bio-protocol (open-access PMC version; authors not confirmed).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4957654"
+        },
+        {
+          "citation": "Imaging fat droplet cores and fat droplet proteins in fixed cells with BODIPY 493/503 and immunostaining. Methods article (open-access PMC version; authors and journal not confirmed).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3870878"
+        }
+      ],
+      "word_file": "uploads/bodipy-493-503-staining-of-lipid-droplets-in-cultured-cells.docx"
+    },
+    {
+      "title": "C. elegans DiI Dye-Filling Assay",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-20",
+      "duration": "3–4 h staining and destaining + 30 min imaging",
+      "summary": "Label the environmentally exposed ciliated sensory neurons (amphids and phasmids) of live C. elegans with a lipophilic carbocyanine dye, so that structural or functional cilia defects can be scored by fluorescence microscopy.",
+      "keywords": "C. elegans DiI dye filling amphid phasmid ciliated sensory neurons cilia",
+      "sources": [
+        {
+          "citation": "Geiger LT, Evenblij J, Loer CM, Ramadan YH, Hobert O. Improved dye-filling protocol for multiple nematode species. microPublication Biology. 2026. doi:10.17912/micropub.biology.001963.",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12853199/"
+        },
+        {
+          "citation": "Crespo C, Grau R. Analysis of Caenorhabditis elegans aging-related neurodegeneration in chemosensory neurons. Bio-protocol. 2022;12(14):e4473.",
+          "link": "https://bio-protocol.org/e4473?source=PMC"
+        },
+        {
+          "citation": "WormAtlas. DiI and DiO staining in C. elegans (compiled protocols, including the Koelle method).",
+          "link": "https://www.wormatlas.org/EMmethods/DiIDiO.htm"
+        },
+        {
+          "citation": "Koelle M (from Sawin B). Dye filling to stain amphid and phasmid neurons (1994 handout, University of Utah course page).",
+          "link": "https://bastiani.biology.utah.edu/courses/3230/DB%20Lab/Handouts/DiISensoryNeuronsWorm.pdf"
+        }
+      ],
+      "word_file": "uploads/c-elegans-dii-dye-filling-assay.docx"
+    },
+    {
+      "title": "Drosophila Embryo Microinjection for Transgenesis",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-20",
+      "duration": "1 day injection (about 3–4 h) + 2 weeks to screen G1",
+      "summary": "Deliver plasmid DNA into the posterior pole of pre-cellular Drosophila embryos so that transgenes integrate into the germline and can be recovered in G1 progeny.",
+      "keywords": "Drosophila embryo microinjection transgenesis germline plasmid pole cells",
+      "sources": [
+        {
+          "citation": "Carthew lab (Northwestern University). Embryo transformation. Laboratory manual, online.",
+          "link": "https://groups.molbiosci.northwestern.edu/carthew/manual/Injection.html"
+        },
+        {
+          "citation": "Vosshall L. Mass dechorionation for embryo microinjection. Rockefeller University, 2001 (lab protocol PDF).",
+          "link": "https://www.rockefeller.edu/research/uploads/www.rockefeller.edu/sites/8/2018/10/MassDechorionation.pdf"
+        },
+        {
+          "citation": "Shittu M, Steenwinkel T, Koshikawa S, Werner T. The making of transgenic Drosophila guttifera (microinjection and piggyBac protocol; journal and volume not confirmed).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7359701"
+        },
+        {
+          "citation": "Embryo microinjection for transgenesis in Drosophila. J Vis Exp. 2024. doi:10.3791/66679 (abstract and search excerpt only; authors not confirmed).",
+          "link": "https://www.jove.com/t/66679"
+        }
+      ],
+      "word_file": "uploads/drosophila-embryo-microinjection-for-transgenesis.docx"
+    },
+    {
+      "title": "Zebrafish Heat-Shock Induction of hsp70l Transgenes",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-20",
+      "duration": "1–2 h per induction + 3–6 h to expression",
+      "summary": "Switch on a transgene driven by the zebrafish hsp70l (heat-shock) promoter at a chosen developmental stage by a brief, controlled rise in water temperature, with matched non-heat-shocked and non-transgenic controls.",
+      "keywords": "zebrafish hsp70l heat shock promoter transgene induction conditional expression",
+      "sources": [
+        {
+          "citation": "Duszynski RJ, Topczewski J, LeClair EE. Heat-shock devices for adult zebrafish held in a rack. Zebrafish. 2011;8(4):211–219. doi:10.1089/zeb.2011.0693.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3241738"
+        },
+        {
+          "citation": "Faucherre A, López-Schier H. Delaying Gal4-driven gene expression in the zebrafish with morpholinos and Gal80. PLoS ONE. 2011;6(1):e16587. doi:10.1371/journal.pone.0016587.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3027692"
+        },
+        {
+          "citation": "Halloran MC, Sato-Maeda M, Warren JT, Su F, Lele Z, Krone PH, Kuwada JY, Shoji W. Laser-induced gene expression in specific cells of transgenic zebrafish. Development. 2000;127(9):1953–1960.",
+          "link": "https://zfin.org/ZDB-PUB-000505-24"
+        },
+        {
+          "citation": "Hans S, Freudenreich D, Geffarth M, Kaslin J, Machate A, Brand M. Generation of a non-leaky heat shock-inducible Cre line for conditional Cre/lox strategies in zebrafish. Dev Dyn. 2011;240(1):108–115. doi:10.1002/dvdy.22497.",
+          "link": "https://zfin.org/ZDB-PUB-101201-52"
+        },
+        {
+          "citation": "Placinta M, Shen MC, Achermann M, Karlstrom RO. A laser pointer driven microheater for precise local heating and conditional gene regulation in vivo. BMC Dev Biol. 2009;9:73. doi:10.1186/1471-213X-9-73.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2810295"
+        },
+        {
+          "citation": "Thummel et al. Cre-mediated site-specific recombination in zebrafish embryos, 2005 (ZFIN figure 3: heat-shock induction schemes for an HSP70-EGFP-cre line).",
+          "link": "https://www.zfin.org/ZDB-FIG-050926-3"
+        }
+      ],
+      "word_file": "uploads/zebrafish-heat-shock-induction-of-hsp70l-transgenes.docx"
+    },
+    {
+      "title": "Aedes aegypti Mosquito Rearing and Blood Feeding",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-21",
+      "duration": "About 3 weeks per generation (about 1 h per day)",
+      "summary": "Maintain a healthy laboratory colony of Aedes aegypti through egg hatching, larval and pupal rearing, adult sugar feeding, blood feeding and egg collection, producing consistent mosquitoes for experiments.",
+      "keywords": "Aedes aegypti mosquito rearing colony larvae blood feeding egg collection",
+      "sources": [
+        {
+          "citation": "Masters SW, Knapek KJ, Kendall LV. Rearing Aedes aegypti mosquitoes in a laboratory setting. Lab Anim Sci Prof. 2020;55(6):42–45. PMCID PMC7585283.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585283"
+        },
+        {
+          "citation": "Ross PA, Axford JK, Richardson KM, Endersby-Harshman NM, Hoffmann AA. Maintaining Aedes aegypti mosquitoes infected with Wolbachia. J Vis Exp. 2017;(126):56124.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614331"
+        },
+        {
+          "citation": "Kauffman E, Payne A, Franke MA, Schmid MA, Harris E, Kramer LD. Rearing of Culex spp. and Aedes spp. mosquitoes. Bio-protocol. 2017;7(17):e2542.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5654580"
+        }
+      ],
+      "word_file": "uploads/aedes-aegypti-mosquito-rearing-and-blood-feeding.docx"
+    },
+    {
+      "title": "Ames Test (Salmonella Reverse Mutation Assay)",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-21",
+      "duration": "3 days (about 6 h hands-on)",
+      "summary": "Screen chemicals, extracts or environmental samples for mutagenic potential by counting histidine-independent revertant colonies of Salmonella typhimurium tester strains, with and without liver S9 metabolic activation.",
+      "keywords": "Ames test Salmonella typhimurium reverse mutation mutagenicity S9 revertant",
+      "sources": [
+        {
+          "citation": "Vijay U, Gupta S, Mathur P, Suravajhala P, Bhatnagar P. Microbial mutagenicity assay: Ames test. Bio-protocol. 2018;8(6):e2763. doi:10.21769/BioProtoc.2763.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8203972"
+        },
+        {
+          "citation": "AAT Bioquest. Ames test protocol (application note).",
+          "link": "https://aatbio.com/resources/application-notes/ames-test-protocol"
+        },
+        {
+          "citation": "Maron DM, Ames BN. Revised methods for the Salmonella mutagenicity test. Mutat Res. 1983;113(3–4):173–215 (abstract excerpt only; top agar, 2 mL volume and preincubation wording follow general practice described there).",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/6341825/"
+        }
+      ],
+      "word_file": "uploads/ames-test-salmonella-reverse-mutation-assay.docx"
+    },
+    {
+      "title": "Clonogenic Survival Assay",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-21",
+      "duration": "1–3 weeks (about 4 h hands-on)",
+      "summary": "Measure the ability of single mammalian cells to proliferate into colonies after a cytotoxic treatment such as ionizing radiation or a drug, and to express it as plating efficiency and surviving fraction.",
+      "keywords": "clonogenic survival assay colony formation plating efficiency surviving fraction radiation",
+      "sources": [
+        {
+          "citation": "Rafehi H, Orlowski C, Georgiadis GT, Ververis K, El-Osta A, Karagiannis TC. Clonogenic assay: adherent cells. J Vis Exp. 2011;(49):2573. doi:10.3791/2573.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3197314"
+        },
+        {
+          "citation": "Yang X. Clonogenic assay to test cancer therapies. Bio-protocol. 2012;2(10):e187. doi:10.21769/BioProtoc.187.",
+          "link": "https://en.bio-protocol.org/pdf/Bio-protocol187.pdf"
+        },
+        {
+          "citation": "Franken NAP, Rodermond HM, Stap J, Haveman J, van Bree C. Clonogenic assay of cells in vitro. Nat Protoc. 2006;1(5):2315–2319. doi:10.1038/nprot.2006.339.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/17406473/"
+        }
+      ],
+      "word_file": "uploads/clonogenic-survival-assay.docx"
+    },
+    {
+      "title": "Gelatin Zymography for MMP-2 and MMP-9 Activity",
+      "category": "Protein Analysis",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-21",
+      "duration": "2 days (about 5 h hands-on)",
+      "summary": "Detect and compare the gelatin-degrading activity of secreted matrix metalloproteinases (mainly MMP-2 and MMP-9) in serum-free conditioned medium, cell lysates or tissue extracts.",
+      "keywords": "gelatin zymography MMP-2 MMP-9 gelatinase activity conditioned medium",
+      "sources": [
+        {
+          "citation": "Toth M, Fridman R. Assessment of gelatinases (MMP-2 and MMP-9) by gelatin zymography. Methods Mol Med. 2001;57:163–174. doi:10.1385/1-59259-136-1:163.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3845455"
+        },
+        {
+          "citation": "Tajhya RB, Patel RS, Beeton C. Detection of matrix metalloproteinases by zymography. Methods Mol Biol. 2017;1579:231–244. doi:10.1007/978-1-4939-6863-3_12.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5465868"
+        },
+        {
+          "citation": "Abcam. Gelatin zymography protocol (technical resources, last edited June 2025).",
+          "link": "https://www.abcam.com/en-us/technical-resources/protocols/gelatin-zymography"
+        }
+      ],
+      "word_file": "uploads/gelatin-zymography-for-mmp-2-and-mmp-9-activity.docx"
+    },
+    {
+      "title": "Soft Agar Colony Formation Assay",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-21",
+      "duration": "2–4 weeks (about 4 h setup + feeding and counting)",
+      "summary": "Measure anchorage-independent growth, a hallmark of cellular transformation, by counting colonies that form from single cells suspended in soft agar.",
+      "keywords": "soft agar colony formation anchorage independent growth transformation",
+      "sources": [
+        {
+          "citation": "Soft agar colony formation assay. Bio-protocol. 2017;7(12):e2351. doi:10.21769/BioProtoc.2351 (open-access PMC copy; author list not confirmed from the pages read).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8410321"
+        },
+        {
+          "citation": "Mann Skin Oncology Lab (Moffitt Cancer Center). Soft agar assay protocol, 17 May 2021.",
+          "link": "https://labpages2.moffitt.org/media/6795/soft-agar-assay-protocol-mann-skin-oncology-lab.pdf"
+        },
+        {
+          "citation": "Bissell Lab (Lawrence Berkeley National Laboratory). Soft agar assay for colony formation (lab protocol).",
+          "link": "https://www2.lbl.gov/LBL-Programs/lifesciences/BissellLab/labprotocols/softagar.htm"
+        }
+      ],
+      "word_file": "uploads/soft-agar-colony-formation-assay.docx"
+    },
+    {
+      "title": "Thioflavin T Amyloid Aggregation Assay",
+      "category": "Biochemistry",
+      "organism": "General Lab Methods",
+      "date": "2026-12-21",
+      "duration": "1 day setup (about 3 h) + 2–90 h plate reader run",
+      "summary": "Follow the formation of amyloid fibrils by purified proteins or peptides (for example α-synuclein or Aβ42) in real time with thioflavin T fluorescence, and to test how additives or inhibitors change lag time and half-time.",
+      "keywords": "thioflavin T amyloid aggregation kinetics fibril alpha-synuclein Abeta42 lag time",
+      "sources": [
+        {
+          "citation": "Wördehoff MM, Hoyer W. α-Synuclein aggregation monitored by thioflavin T fluorescence assay. Bio-protocol. 2018;8(14):e2941. doi:10.21769/BioProtoc.2941.",
+          "link": "https://bio-protocol.org/e2941"
+        },
+        {
+          "citation": "Yuste-Checa P, Hartl FU. Amyloid beta (M1–42) aggregation monitored by thioflavin-T (ThT) fluorescence in a plate reader. protocols.io. 2025 (based on Linse S, Methods Mol Biol, 2020).",
+          "link": "https://www.protocols.io/view/amyloid-beta-m1-42-aggregation-monitored-by-thiofl-d54488yw.html"
+        },
+        {
+          "citation": "Xue C, Lin TY, Chang D, Guo Z. Thioflavin T as an amyloid dye: fibril quantification, optimal concentration and effect on aggregation. R Soc Open Sci. 2017;4(1):160696. doi:10.1098/rsos.160696.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5319338"
+        }
+      ],
+      "word_file": "uploads/thioflavin-t-amyloid-aggregation-assay.docx"
+    },
+    {
+      "title": "BiFC in Nicotiana benthamiana Leaves",
+      "category": "Imaging & Microscopy",
+      "organism": "Plant",
+      "date": "2026-12-22",
+      "duration": "5–6 days (about 6 h hands-on, plus plant growth)",
+      "summary": "Visualize protein–protein interactions and the subcellular location of the complex in living plant cells by bimolecular fluorescence complementation after Agrobacterium infiltration of Nicotiana benthamiana leaves.",
+      "keywords": "BiFC bimolecular fluorescence complementation Nicotiana benthamiana Agrobacterium infiltration protein interaction",
+      "sources": [
+        {
+          "citation": "Waadt R, Schlücking K, Schroeder JI, Kudla J. Protein fragment bimolecular fluorescence complementation analyzes for the in vivo study of protein–protein interactions and cellular protein complex localizations. Methods Mol Biol. 2014;1062:629–658. doi:10.1007/978-1-62703-580-4_33.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4073779"
+        },
+        {
+          "citation": "Schweiger R, Schwenkert S. Protein–protein interactions visualized by bimolecular fluorescence complementation in tobacco protoplasts and leaves. J Vis Exp. 2014;(85). (Journal, issue and authors taken from the PubMed Central page and search listing; year not shown on the page read.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4144666"
+        },
+        {
+          "citation": "Waadt R, Kudla J. In planta visualization of protein interactions using bimolecular fluorescence complementation (BiFC). Cold Spring Harb Protoc. 2008;2008(4):pdb.prot4995. doi:10.1101/pdb.prot4995. (Abstract page only; steps not read.)",
+          "link": "https://cshprotocols.cshlp.org/content/2008/4/pdb.prot4995.short"
+        }
+      ],
+      "word_file": "uploads/bifc-in-nicotiana-benthamiana-leaves.docx"
+    },
+    {
+      "title": "Gentamicin Protection Assay",
+      "category": "Microbiology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-22",
+      "duration": "1–2 days (about 5 h hands-on)",
+      "summary": "Quantify how many bacteria adhere to, invade and survive or replicate inside cultured mammalian host cells, using the antibiotic gentamicin to kill extracellular bacteria.",
+      "keywords": "gentamicin protection assay bacterial invasion intracellular survival adhesion",
+      "sources": [
+        {
+          "citation": "Hoffmann S, Walter S, Blume A-K, Fuchs S, Schmidt C, Scholz A, Gerlach RG. High-throughput quantification of bacterial-cell interactions using virtual colony counts. Front Cell Infect Microbiol. 2018;8:43. doi:10.3389/fcimb.2018.00043.",
+          "link": "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2018.00043/full"
+        },
+        {
+          "citation": "Chandra K. Gentamicin protection assay (intracellular survival assay) for Salmonella Typhimurium/Typhi. protocols.io. 2022. doi:10.17504/protocols.io.b4zmqx46.",
+          "link": "https://www.protocols.io/view/gentamicin-protection-assay-intracellular-survival-b4zmqx46.html"
+        },
+        {
+          "citation": "Flentie KN, Qi M, Gammon ST, Razia Y, Lui F, Marpegan L, Manglik A, Piwnica-Worms D, McKinney JS. [Title not shown on the page read.] Mol Imaging. 2008;7(5):222–233.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2743400"
+        }
+      ],
+      "word_file": "uploads/gentamicin-protection-assay.docx"
+    },
+    {
+      "title": "Hemagglutination and Hemagglutination Inhibition Assays",
+      "category": "Immunology",
+      "organism": "Other Organisms",
+      "date": "2026-12-22",
+      "duration": "1–2 days (about 3 h hands-on)",
+      "summary": "Titrate a hemagglutinating virus such as influenza A by its ability to agglutinate red blood cells (HA), and to measure strain-specific serum antibody by its ability to block that agglutination (HI).",
+      "keywords": "hemagglutination inhibition HA HI assay influenza virus titer serum antibody",
+      "sources": [
+        {
+          "citation": "United States Department of Agriculture, APHIS Center for Veterinary Biologics. Detection of hemagglutinating viruses. Testing Protocol VIRPRO0096.06, January 9, 2018.",
+          "link": "https://www.aphis.usda.gov/sites/default/files/VIRPRO0096.pdf"
+        },
+        {
+          "citation": "Zacour M, Ward BJ, Brewer A, Tang P, Boivin G, Li Y, Warhuus M, McNeil SA, LeBlanc JJ, Hatchette TF. Standardization of hemagglutination inhibition assay for influenza serology allows for high reproducibility between laboratories. Clin Vaccine Immunol. 2016;23(3):236–242. doi:10.1128/CVI.00613-15.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783428"
+        },
+        {
+          "citation": "CONSISE Laboratory Working Group. Consensus HI assay for laboratory comparison of A(H1N1)pdm09 virus (based on the WHO Global Influenza Surveillance Network manual, 2011, pp. 43–59).",
+          "link": "https://media.tghn.org/articles/CONSISE_HI_consensus_H1N1pdm09_final.pdf"
+        }
+      ],
+      "word_file": "uploads/hemagglutination-and-hemagglutination-inhibition-assays.docx"
+    },
+    {
+      "title": "Serum Bactericidal Assay",
+      "category": "Immunology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-22",
+      "duration": "2 days (about 5 h hands-on)",
+      "summary": "Measure how well antibodies in serum, together with an exogenous complement source, kill a target Gram-negative bacterium, and to express the result as a bactericidal titer (killing index).",
+      "keywords": "serum bactericidal assay SBA complement antibody killing titer",
+      "sources": [
+        {
+          "citation": "Nahm MH, Yu J, Weerts HP, Wenzel H, Tamilselvi CS, Chandrasekaran L, Pasetti MF, Mani S, Kaminski RW. Development, interlaboratory evaluations, and application of a simple, high-throughput Shigella serum bactericidal assay. mSphere. 2018;3(3):e00146–18. doi:10.1128/mSphere.00146-18.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6001606"
+        },
+        {
+          "citation": "Nahm MH, Yu J. Serum bactericidal assay protocol for Shigella, version V.03. University of Alabama at Birmingham, March 2018.",
+          "link": "https://www.vaccine.uab.edu/uploads/mdocs/SBAProtocol.pdf"
+        },
+        {
+          "citation": "Mak PA, Santos GF, Masterman KA, Janes J, Wacknov B, Vienken K, Giuliani M, Herman AE, Cooke M, Mbow ML, Donnelly J. [Title not shown on the page read.] Clin Vaccine Immunol. 2011;18(8):1252–1260. doi:10.1128/CVI.05028-11. High-throughput serum bactericidal assay using 25% human complement, 80 µL reactions and 60 min incubation (page read for methods only).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3147359"
+        }
+      ],
+      "word_file": "uploads/serum-bactericidal-assay.docx"
+    },
+    {
+      "title": "Time-Kill Kinetics Assay",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-22",
+      "duration": "2 days (about 5 h hands-on)",
+      "summary": "Measure how fast and how completely an antimicrobial kills a bacterial culture over time, using viable counts (CFU/mL) at several drug concentrations, and to classify the effect as bactericidal or bacteriostatic.",
+      "keywords": "time kill kinetics assay bactericidal bacteriostatic CFU antimicrobial",
+      "sources": [
+        {
+          "citation": "Pfaller MA, Sheehan DJ, Rex JH. Determination of fungicidal activities against yeasts and molds: lessons learned from bactericidal testing and the need for standardization. Clin Microbiol Rev. 2004;17(2):268–280. doi:10.1128/CMR.17.2.268-280.2004. (Read to about character 100,000 of 130,915; the bacterial time-kill background and the yeast procedure were used.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC387411"
+        },
+        {
+          "citation": "Alexandersen NR, Nielsen KL, Häussler S, Bjarnsholt T, Schønning K. Antibiotic tolerance and persistence in clinical isolates of Escherichia coli evaluated by high-resolution time-kill assays. Microbiol Spectr. 2025;13(9):e01124–25. doi:10.1128/spectrum.01124-25.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12403604/"
+        },
+        {
+          "citation": "King ES, Stacy AE, Scott JG. A low-footprint, fluorescence-based bacterial time-kill assay for estimating dose-dependent cell death dynamics. bioRxiv preprint (not peer reviewed), 2024. doi:10.1101/2024.03.08.584154.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983867"
+        },
+        {
+          "citation": "Subaşı V. Time-kill assay (procedure based on the CLSI M26-A guideline). Academia.edu, undated; two-page excerpt read.",
+          "link": "https://www.academia.edu/39653591/Time_Kill_Assay"
+        }
+      ],
+      "word_file": "uploads/time-kill-kinetics-assay.docx"
+    },
+    {
+      "title": "Zebrafish Caudal Fin Amputation and Regeneration Assay",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-22",
+      "duration": "4 weeks (about 3 h hands-on)",
+      "summary": "Amputate the adult zebrafish caudal fin under anesthesia and to follow regeneration by repeated imaging, so that the effect of a mutation, drug or condition on regrowth can be quantified.",
+      "keywords": "zebrafish caudal fin amputation regeneration blastema imaging",
+      "sources": [
+        {
+          "citation": "Chopra K, Folkmanaitė M, Stockdale L, Shathish V, Ishibashi S, Bergin R, Amich J, Amaya E. Duox is the primary NADPH oxidase responsible for ROS production during adult caudal fin regeneration in zebrafish. iScience. 2023;26(3):106147. doi:10.1016/j.isci.2023.106147.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9950526"
+        },
+        {
+          "citation": "Cardeira J, Gavaia PJ, Fernández I, Cengiz IF, Moreira-Silva J, Oliveira JM, Reis RL, Cancela ML, Laizé V. Quantitative assessment of the regenerative and mineralogenic performances of the zebrafish caudal fin. Sci Rep. 2016;6:39191. doi:10.1038/srep39191. (Read to about character 100,000 of 120,038.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5171864/"
+        },
+        {
+          "citation": "Pfefferli C, Jaźwińska A. The art of fin regeneration in zebrafish. Regeneration (Oxf). 2015;2(2):72–83. doi:10.1002/reg2.33. (Read to about character 100,000 of 113,172.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895310/"
+        },
+        {
+          "citation": "Johnson S. Fin amputations. In: The Zebrafish Book protocols, ZFIN Protocol Wiki. (Brief page; no tricaine concentration given.)",
+          "link": "https://wiki.zfin.org/display/prot/Fin+Amputations"
+        }
+      ],
+      "word_file": "uploads/zebrafish-caudal-fin-amputation-and-regeneration-assay.docx"
+    },
+    {
+      "title": "Chlorophyll Fluorescence Measurement of Fv/Fm in Plants",
+      "category": "Imaging & Microscopy",
+      "organism": "Plant",
+      "date": "2026-12-23",
+      "duration": "1–2 h (including 20–30 min dark adaptation)",
+      "summary": "Measure the maximum quantum efficiency of photosystem II (Fv/Fm) in dark-adapted leaves with a pulse-amplitude-modulated (PAM) fluorometer as a quick, non-invasive indicator of photoinhibition and plant stress.",
+      "keywords": "chlorophyll fluorescence Fv/Fm PAM fluorometer photosystem II photoinhibition",
+      "sources": [
+        {
+          "citation": "Murchie EH, Lawson T. Chlorophyll fluorescence analysis: a guide to good practice and understanding some new applications. J Exp Bot. 2013;64(13):3983–3998. doi:10.1093/jxb/ert208. (First 100,000 of about 199,000 characters read.)",
+          "link": "https://academic.oup.com/jxb/article/64/13/3983/436509"
+        },
+        {
+          "citation": "Kalaji HM, Schansker G, Ladle RJ, et al. Frequently asked questions about in vivo chlorophyll fluorescence: practical issues. Photosynth Res. 2014;122(2):121–158. doi:10.1007/s11120-014-0024-6. (First 100,000 of about 392,000 characters read.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4210649"
+        },
+        {
+          "citation": "Measurement of Fv/Fm in Arabidopsis with a MINI-PAM. Bio-protocol. 2015;5:e1464 (title and authors not shown on the page read; adapted from Satou et al., Plant Mol Biol 2014).",
+          "link": "https://bio-protocol.org/e1464"
+        }
+      ],
+      "word_file": "uploads/chlorophyll-fluorescence-measurement-of-fv-fm-in-plants.docx"
+    },
+    {
+      "title": "Daphnia magna Acute Immobilization Test",
+      "category": "Model Organisms",
+      "organism": "Other Organisms",
+      "date": "2026-12-23",
+      "duration": "3 days (about 4 h hands-on; 48 h exposure)",
+      "summary": "Measure the acute toxicity of a chemical or water sample to the freshwater crustacean Daphnia magna as the concentration that immobilizes 50% of young animals (EC50) after 24 and 48 h.",
+      "keywords": "Daphnia magna acute immobilization EC50 ecotoxicity OECD 202",
+      "sources": [
+        {
+          "citation": "OECD. Test No. 202: Daphnia sp. Acute Immobilisation Test. OECD Guidelines for the Testing of Chemicals, Section 2. OECD Publishing, Paris; 2004. doi:10.1787/9789264069947-en.",
+          "link": "https://www.oecd.org/environment/test-no-202-daphnia-sp-acute-immobilisation-test_9789264069947-en"
+        },
+        {
+          "citation": "US EPA. Ecological Effects Test Guidelines OPPTS 850.1010: Aquatic invertebrate acute toxicity test, freshwater daphnids. (Archived EPA copy.)",
+          "link": "https://19january2017snapshot.epa.gov/sites/production/files/2015-07/documents/850-1010.pdf"
+        },
+        {
+          "citation": "Environment Canada. Biological test method: acute lethality test using Daphnia spp. Report EPS 1/RM/11. July 1990, with May 1996 amendments.",
+          "link": "https://www.canada.ca/en/environment-climate-change/services/wildlife-research-landscape-science/biological-test-method-publications/acute-lethality-test-daphnia-species.html"
+        }
+      ],
+      "word_file": "uploads/daphnia-magna-acute-immobilization-test.docx"
+    },
+    {
+      "title": "DSS-Induced Colitis in Mice",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-23",
+      "duration": "1–2 weeks (about 10 h hands-on)",
+      "summary": "Induce acute colitis in mice by giving dextran sulfate sodium (DSS) in drinking water and to score disease by weight, stool, bleeding, colon length and histology.",
+      "keywords": "DSS colitis mouse disease activity index colon length histology inflammation",
+      "sources": [
+        {
+          "citation": "Chassaing B, Aitken JD, Malleshappa M, Vijay-Kumar M. Dextran sulfate sodium (DSS)-induced colitis in mice. Curr Protoc Immunol. 2014;104:15.25.1–15.25.14. doi:10.1002/0471142735.im1525s104.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3980572"
+        },
+        {
+          "citation": "Das S, Batra SK, Rachagani S. Mouse model of dextran sodium sulfate (DSS)-induced colitis. Bio-protocol. 2017;7(16):e2515. doi:10.21769/BioProtoc.2515.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8413514"
+        },
+        {
+          "citation": "Queen's University, University Animal Care Committee. SOP 7.17: Acute DSS colitis (mouse model). Revision 3, 2023.",
+          "link": "https://www.queensu.ca/animals-in-science/sites/aiswww/files/uploaded_files/policies/UACC/2023/UACC-SOP-7-17-AcuteDSSColitisMice-2023-10-17.pdf"
+        }
+      ],
+      "word_file": "uploads/dss-induced-colitis-in-mice.docx"
+    },
+    {
+      "title": "GFP-Atg8 Processing Assay for Autophagy in Yeast",
+      "category": "Cell Culture",
+      "organism": "Yeast",
+      "date": "2026-12-23",
+      "duration": "2 days (about 6 h hands-on)",
+      "summary": "Measure autophagic flux in Saccharomyces cerevisiae by detecting free GFP released when GFP-Atg8 is delivered to the vacuole and degraded, using an anti-GFP immunoblot.",
+      "keywords": "GFP-Atg8 processing autophagy flux yeast vacuole immunoblot free GFP",
+      "sources": [
+        {
+          "citation": "Miller-Fleming L, Cheong H, Antas P, Klionsky DJ. Detection of Saccharomyces cerevisiae Atg13 by western blot. Autophagy. 2014;10(3):514–517. doi:10.4161/auto.27707. (TCA-MURB extraction.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4077888"
+        },
+        {
+          "citation": "GFP-Atg8 protease protection assay in S. cerevisiae. Autophagy. 2011;7(12):1546–1550. doi:10.4161/auto.7.12.18424. (Authors not shown on the page read.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3327617"
+        },
+        {
+          "citation": "Review of methods for monitoring autophagy in S. cerevisiae (accepted manuscript; title, authors and journal not shown on the page read).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4355233"
+        },
+        {
+          "citation": "Autophagy. 2019;16(8):1366–1379. doi:10.1080/15548627.2019.1668228. (GFP-Atg8 processing under glucose starvation, SD-N and rapamycin; title and authors not shown on the page read.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7469518"
+        }
+      ],
+      "word_file": "uploads/gfp-atg8-processing-assay-for-autophagy-in-yeast.docx"
+    },
+    {
+      "title": "Mouse Bone Marrow Chimera Generation",
+      "category": "Immunology",
+      "organism": "Mouse",
+      "date": "2026-12-23",
+      "duration": "About 10 weeks (6 h hands-on)",
+      "summary": "Replace the hematopoietic system of a lethally irradiated recipient mouse with donor bone marrow, so that the function of a gene, cell type or genotype can be tested in the immune system, using CD45.1/CD45.2 congenic markers to track donor…",
+      "keywords": "bone marrow chimera irradiation reconstitution CD45.1 CD45.2 congenic donor",
+      "sources": [
+        {
+          "citation": "Gao Y, Bosselut R. Generation of bone marrow chimeras. Methods Mol Biol. 2023;2580:165–171. doi:10.1007/978-1-0716-2740-2_9.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10795540"
+        },
+        {
+          "citation": "Flomerfelt FA, Gress RE. Bone marrow and fetal liver radiation chimeras. Methods Mol Biol. 2016;1323:109–115. doi:10.1007/978-1-4939-2809-5_9.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7473463"
+        },
+        {
+          "citation": "Holl EK. Generation of bone marrow and fetal liver chimeric mice. Methods Mol Biol. 2013;1032:315–321.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3947880"
+        }
+      ],
+      "word_file": "uploads/mouse-bone-marrow-chimera-generation.docx"
+    },
+    {
+      "title": "Plant Nuclei Isolation and Flow Cytometric Genome Size Estimation",
+      "category": "Genomics & Sequencing",
+      "organism": "Plant",
+      "date": "2026-12-23",
+      "duration": "1–2 h per sample (about 3 h for a first run with setup)",
+      "summary": "Isolate intact nuclei from fresh plant leaf tissue, stain them stoichiometrically with propidium iodide, and estimate nuclear DNA content (2C value, genome size) or ploidy by flow cytometry against a reference standard.",
+      "keywords": "plant nuclei isolation flow cytometry genome size 2C value ploidy propidium iodide",
+      "sources": [
+        {
+          "citation": "Doležel J, Greilhuber J, Suda J. Estimation of nuclear DNA content in plants using flow cytometry. Nat Protoc. 2007;2(9):2233–2244. doi:10.1038/nprot.2007.310. (Procedure, buffers, standards and troubleshooting were read from a PDF copy of the article.)",
+          "link": "https://www.nature.com/articles/nprot.2007.310"
+        },
+        {
+          "citation": "Doležel J, Bartoš J. Plant DNA flow cytometry and estimation of nuclear genome size. Ann Bot. 2005;95(1):99–110. doi:10.1093/aob/mci005.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4246710"
+        },
+        {
+          "citation": "Fomicheva M, Domblides E. Mastering DNA content estimation by flow cytometry as an efficient tool for plant breeding and biodiversity research. Methods Protoc. 2023;6(1):18. doi:10.3390/mps6010018.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963313/"
+        }
+      ],
+      "word_file": "uploads/plant-nuclei-isolation-and-flow-cytometric-genome-size-estimation.docx"
+    },
+    {
+      "title": "DNA Fiber Assay for Replication Fork Dynamics",
+      "category": "Molecular Biology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-24",
+      "duration": "3 days (about 8 h hands-on)",
+      "summary": "Measure replication fork speed, fork stalling, nascent-strand degradation and restart on single DNA molecules in cultured mammalian cells.",
+      "keywords": "DNA fiber assay replication fork speed stalling restart CldU IdU",
+      "sources": [
+        {
+          "citation": "Liu W. Single molecular resolution to monitor DNA replication fork dynamics upon stress by DNA fiber assay. Bio-protocol. 2021;11(24):e4269. doi:10.21769/BioProtoc.4269.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8720530"
+        },
+        {
+          "citation": "Cortez Lab, Vanderbilt University. DNA fiber labeling (protocol page, June 2017 version by H. Dungrawala).",
+          "link": "https://lab.vanderbilt.edu/cortez-lab/dna-fiber-labeling/"
+        },
+        {
+          "citation": "Bhattacharya D, Nagaraju G. A quantitative DNA fiber assay to monitor replication fork progression, protection, and restart. Bio-protocol. 2026;16(3):e5593. doi:10.21769/BioProtoc.5593.",
+          "link": "https://bio-protocol.org/e5593"
+        }
+      ],
+      "word_file": "uploads/dna-fiber-assay-for-replication-fork-dynamics.docx"
+    },
+    {
+      "title": "Drosophila Larval Hemocyte Isolation and Phagocytosis Assay",
+      "category": "Immunology",
+      "organism": "Drosophila",
+      "date": "2026-12-24",
+      "duration": "About 4 h (1 day)",
+      "summary": "Collect primary hemocytes (blood cells) from Drosophila larvae and measure how well they engulf bacteria or fluorescent particles ex vivo.",
+      "keywords": "Drosophila larval hemocyte isolation phagocytosis assay bleeding immunity",
+      "sources": [
+        {
+          "citation": "Tracy C, Krämer H. Isolation and infection of Drosophila primary hemocytes. Bio-protocol. 2017;7(11):e2300. doi:10.21769/BioProtoc.2300.",
+          "link": "https://en.bio-protocol.org/pdf/Bio-protocol2300.pdf"
+        },
+        {
+          "citation": "Hanson MA, Lemaitre B, Sah PK. Ex vivo larval hemocyte phagocytosis assays. Bio-protocol Preprint. 2026.",
+          "link": "https://bio-protocol.org/prep2970"
+        },
+        {
+          "citation": "Tattikota SG, Perrimon N. Preparation of Drosophila larval blood cells for single-cell RNA sequencing. Bio-protocol. 2021;11(16):e4127. doi:10.21769/BioProtoc.4127. (Author byline and title not shown on the page read.)",
+          "link": "https://bio-protocol.org/e4127"
+        },
+        {
+          "citation": "Leitão AB, Sucena É. Phagocytosis assay. Bio-protocol Preprint. 2020. (Injection-based pHrodo variant; read for context.)",
+          "link": "https://bio-protocol.org/prep404"
+        }
+      ],
+      "word_file": "uploads/drosophila-larval-hemocyte-isolation-and-phagocytosis-assay.docx"
+    },
+    {
+      "title": "In Vitro Micronucleus Assay with Cytokinesis Block",
+      "category": "Cell Culture",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-24",
+      "duration": "About 3 days (6–8 h hands-on) plus scoring time",
+      "summary": "Measure chromosome breakage or loss (clastogenic and aneugenic damage) in cultured mammalian cells by scoring micronuclei in once-divided binucleated cells after cytochalasin B blocks cytokinesis.",
+      "keywords": "micronucleus assay cytokinesis block cytochalasin B binucleated genotoxicity",
+      "sources": [
+        {
+          "citation": "Farabaugh CS, Doak S, Roy S, Elespuru R. In vitro micronucleus assay: method for assessment of nanomaterials using cytochalasin B. Front Toxicol. 2023;5:1171960. doi:10.3389/ftox.2023.1171960.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10171196"
+        },
+        {
+          "citation": "Shahane SA, Nishihara K, Xia M. High-throughput and high content micronucleus assay in CHO-K1 cells. Methods Mol Biol. 2016;1473:77–85. doi:10.1007/978-1-4939-6346-1_9.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9922477"
+        },
+        {
+          "citation": "OECD. Test No. 487: In Vitro Mammalian Cell Micronucleus Test. OECD Guidelines for the Testing of Chemicals. Adopted 26 September 2014.",
+          "link": "https://ntp.niehs.nih.gov/iccvam/suppdocs/feddocs/oecd/oecd-tg487-2014-508.pdf"
+        }
+      ],
+      "word_file": "uploads/in-vitro-micronucleus-assay-with-cytokinesis-block.docx"
+    },
+    {
+      "title": "MNase Digestion of Chromatin for Nucleosome Ladder Analysis",
+      "category": "Molecular Biology",
+      "organism": "General Lab Methods",
+      "date": "2026-12-24",
+      "duration": "About 6 h (1 day)",
+      "summary": "Digest chromatin in isolated nuclei or permeabilized cells with micrococcal nuclease, and to judge the extent of digestion from the nucleosome ladder so that mononucleosome-sized DNA can be used for MNase-seq or nucleosome occupancy assays.",
+      "keywords": "MNase digestion chromatin nucleosome ladder mononucleosome MNase-seq occupancy",
+      "sources": [
+        {
+          "citation": "Sebeson A, Xi L, Zhang Q, Sigmund A, Wang J-P, Widom J, Wang X. Differential nucleosome occupancies across Oct4-Sox2 binding sites in murine embryonic stem cells. PLoS ONE. 2015;10(5):e0127214. doi:10.1371/journal.pone.0127214.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4436218"
+        },
+        {
+          "citation": "Teves SS, Henikoff S. Salt fractionation of nucleosomes for genome-wide profiling. In: Morse RH, editor. Chromatin Remodeling: Methods and Protocols. Methods Mol Biol. 2012;833:421–432. doi:10.1007/978-1-61779-477-3_25. (Fred Hutch author copy.)",
+          "link": "https://research.fredhutch.org/content/dam/stripe/henikoff/files/2012_Protocol_SaltFractionationOfNucleosomes.pdf"
+        },
+        {
+          "citation": "Yang N, Sikder S, Dalal Y, Sen P. Protocol for the genomic analysis of salt-fractionated chromatin from frozen murine liver. STAR Protoc. 2024;5(2):103043. doi:10.1016/j.xpro.2024.103043.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11068917"
+        }
+      ],
+      "word_file": "uploads/mnase-digestion-of-chromatin-for-nucleosome-ladder-analysis.docx"
+    },
+    {
+      "title": "Mouse Oral Gavage",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-24",
+      "duration": "About 2–3 min per mouse (plus 10 min observation)",
+      "summary": "Deliver an exact liquid dose directly into the stomach of a mouse with a feeding needle while minimizing stress and the risk of injury.",
+      "keywords": "mouse oral gavage feeding needle dosing restraint technique",
+      "sources": [
+        {
+          "citation": "Queen's University, University Animal Care Committee. SOP 7.8: Gavage techniques in small animals (mice). Reviewed 10 June 2024.",
+          "link": "https://www.queensu.ca/animals-in-science/policies-procedures/sop/mice/7-8"
+        },
+        {
+          "citation": "UCSF Institutional Animal Care and Use Committee. Oral gavage in mice and rats (IACUC standard procedure). Effective May 2023.",
+          "link": "https://iacuc.ucsf.edu/node/651"
+        },
+        {
+          "citation": "University of British Columbia Animal Care Committee. TECH 09a: Oral dosing (gavage) in adult mice, version 2, revised February 2021.",
+          "link": "https://animalcare.ubc.ca/sites/default/files/documents/TECH%2009a%20-%20Oral%20Dosing%20%28Gavage%29%20in%20Adult%20Mice%20April%202021%20Final.pdf"
+        }
+      ],
+      "word_file": "uploads/mouse-oral-gavage.docx"
+    },
+    {
+      "title": "Zebrafish Heart Regeneration by Ventricular Resection",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-24",
+      "duration": "About 3 h for a surgery session; regeneration follow-up over 7–60 days",
+      "summary": "Injure the adult zebrafish heart by removing part of the ventricular apex and to collect hearts at defined days post-amputation for studying cardiac regeneration.",
+      "keywords": "zebrafish heart regeneration ventricular resection apex surgery cardiac",
+      "sources": [
+        {
+          "citation": "Wang J, Poss KD. Methodologies for inducing cardiac injury and assaying regeneration in adult zebrafish. Methods Mol Biol. 2016;1451:225–235. doi:10.1007/978-1-4939-3771-4_15.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5010366"
+        },
+        {
+          "citation": "Dickover MS, Zhang R, Han P, Chi NC. Zebrafish cardiac injury and regeneration models: a noninvasive and invasive in vivo model of cardiac regeneration. Methods Mol Biol. 2013;1037:463–473. doi:10.1007/978-1-62703-505-7_27.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159160"
+        },
+        {
+          "citation": "Kikuchi K, Holdway JE, Werdich AA, Anderson RM, Fang Y, Egnaczyk GF, Evans T, MacRae CA, Stainier DYR, Poss KD. Primary contribution to zebrafish heart regeneration by gata4+ cardiomyocytes. Nature. 2010;464(7288):601–605. doi:10.1038/nature08804.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3040215"
+        }
+      ],
+      "word_file": "uploads/zebrafish-heart-regeneration-by-ventricular-resection.docx"
+    },
+    {
+      "title": "Arabidopsis Root Gravitropism Assay",
+      "category": "Model Organisms",
+      "organism": "Plant",
+      "date": "2026-12-25",
+      "duration": "1 week + 9–12 h imaging",
+      "summary": "Measure how fast and how far Arabidopsis primary roots bend toward the new gravity vector after a 90° reorientation of the plate.",
+      "keywords": "Arabidopsis root gravitropism reorientation bending angle assay",
+      "sources": [
+        {
+          "citation": "Barker R, Johns S, Trane R, Gilroy S. Analysis of plant root gravitropism. In: Duque P, Szakonyi D, editors. Environmental Responses in Plants. Methods Mol Biol. vol 2494. New York: Springer; 2022. doi:10.1007/978-1-0716-2297-1_1.",
+          "link": "https://par.nsf.gov/servlets/purl/10331302"
+        },
+        {
+          "citation": "Serre NBC, Lionnet C, Igisch CP, Bayle V, Jaillais Y. Imaging and quantifying root behavior in their natural orientation using a vertical stage confocal microscope. Zeiss technical note (undated).",
+          "link": "https://zeiss.com/content/dam/rms/countries/france/local/insights-hub-fr/technical_note_zeiss_vertical_microscopy.pdf"
+        },
+        {
+          "citation": "Plant Signaling and Behavior. 2019;14(4):e1578631. Root tip angle of nitrate reductase mutants after gravistimulation (scanner method, Figure 2 legend; authors and title were not shown on the page read). doi:10.1080/15592324.2019.1578631.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6512916"
+        },
+        {
+          "citation": "A protocol for measuring the response of Arabidopsis roots to gravity and treatment for simulated microgravity. STAR Protocols. March 2023. (Abstract page only was read; authors, volume and DOI were not shown.)",
+          "link": "https://doaj.org/article/e1bc31a4572449cba877a0c291cb67f7"
+        }
+      ],
+      "word_file": "uploads/arabidopsis-root-gravitropism-assay.docx"
+    },
+    {
+      "title": "Arabidopsis Salt Stress Root Growth Assay",
+      "category": "Model Organisms",
+      "organism": "Plant",
+      "date": "2026-12-25",
+      "duration": "About 2–3 weeks (about 4 h hands-on)",
+      "summary": "Quantify how NaCl slows primary root growth and changes root system architecture in Arabidopsis thaliana seedlings, so that mutants, accessions or treatments can be compared for salt sensitivity.",
+      "keywords": "Arabidopsis salt stress NaCl root growth architecture sensitivity assay",
+      "sources": [
+        {
+          "citation": "Alba et al. Salinity assay in Arabidopsis. Bio-protocol. 2014;4(16):e1216. doi:10.21769/BioProtoc.1216.",
+          "link": "https://bio-protocol.org/e1216"
+        },
+        {
+          "citation": "Julkowska M, Testerink C. Quantification of salt-induced changes in root system architecture in Arabidopsis. protocols.io. 2019. doi:10.17504/protocols.io.zkqf4vw.",
+          "link": "https://www.protocols.io/view/quantification-of-salt-induced-changes-in-root-sys-zkqf4vw.html"
+        },
+        {
+          "citation": "Smolko A, Bauer N, Pavlović I, Pěnčík A, Novák O, Salopek-Sondi B. Altered root growth, auxin metabolism and distribution in Arabidopsis thaliana exposed to salt and osmotic stress. Int J Mol Sci. 2021;22(15):7993 (journal and volume inferred from the DOI, not shown on the page read). doi:10.3390/ijms22157993.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8348202"
+        }
+      ],
+      "word_file": "uploads/arabidopsis-salt-stress-root-growth-assay.docx"
+    },
+    {
+      "title": "C. elegans Germline Apoptosis Assay",
+      "category": "Model Organisms",
+      "organism": "C. elegans",
+      "date": "2026-12-25",
+      "duration": "3 h + 1 day staging",
+      "summary": "Quantify physiological or stress-induced germ cell apoptosis in the adult C. elegans hermaphrodite gonad by counting cell corpses per gonad arm.",
+      "keywords": "C. elegans germline apoptosis cell corpse acridine orange SYTO12 CED-1::GFP gonad",
+      "sources": [
+        {
+          "citation": "Fausett S, Poullet N, Gimond C, Vielle A, Bellone M, Braendle C. Germline apoptosis and environmental stress in C. elegans (CED-1::GFP corpse scoring at L4 + 24 h). PLoS One. 2021;16(12):e0260573. doi:10.1371/journal.pone.0260573.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8654231"
+        },
+        {
+          "citation": "Morthorst TH, Olsen A. Cell-nonautonomous inhibition of radiation-induced apoptosis by dynein light chain 1 in Caenorhabditis elegans. Cell Death Dis. 2013;4(9):e799. doi:10.1038/cddis.2013.319.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3789177"
+        },
+        {
+          "citation": "Ryu JS, Kang SJ, Koo HS. The 53BP1 homolog in C. elegans influences DNA repair and promotes apoptosis in response to ionizing radiation. PLoS One. 2013;8(5):e64028. doi:10.1371/journal.pone.0064028.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3648578"
+        },
+        {
+          "citation": "Levi-Ferber M, Henis-Korenblit S. Cell corpse assays: staining of apoptotic cells in the C. elegans gonad using the fluorescent dye SYTO12. Bio-protocol Preprint. 2021 (based on Gumienny et al., Development 1999;126:1011–1022).",
+          "link": "https://bio-protocol.org/prep1295"
+        },
+        {
+          "citation": "Lant B, Derry WB. Visualizing apoptosis in embryos and the germline of Caenorhabditis elegans. Cold Spring Harb Protoc. 2014;2014(3):pdb.prot080218. doi:10.1101/pdb.prot080218. (Abstract page only was read.)",
+          "link": "https://cshprotocols.cshlp.org/content/2014/3/pdb.prot080218.abstract"
+        }
+      ],
+      "word_file": "uploads/c-elegans-germline-apoptosis-assay.docx"
+    },
+    {
+      "title": "Drosophila CAFE Feeding Assay",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-25",
+      "duration": "3 h to 9 days (about 2 h set-up)",
+      "summary": "Measure how much liquid food adult Drosophila melanogaster ingest, over hours to days, with the CApillary FEeder (CAFE) assay, for example when comparing genotypes, diets or additives such as ethanol or drugs.",
+      "keywords": "Drosophila CAFE capillary feeder assay food intake liquid diet",
+      "sources": [
+        {
+          "citation": "Diegelmann S, et al. The CApillary FEeder assay measures food intake in Drosophila melanogaster. J Vis Exp. 2017;(121):55024. doi:10.3791/55024.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408587"
+        },
+        {
+          "citation": "Ja WW, et al. Prandiology of Drosophila and the CAFE assay. Proc Natl Acad Sci USA. 2007;104(20):8253–8256. doi:10.1073/pnas.0702726104.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1899109"
+        },
+        {
+          "citation": "Deshpande SA, Carvalho GB, Amador A, Phillips AM, Hoxha S, Lizotte KJ, Ja WW. Quantifying Drosophila food intake: comparative analysis of current methodology. Nat Methods. 2014;11(5):535–540. doi:10.1038/nmeth.2899.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4008671"
+        }
+      ],
+      "word_file": "uploads/drosophila-cafe-feeding-assay.docx"
+    },
+    {
+      "title": "Mouse Rotarod Test",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-25",
+      "duration": "1–5 days (about 1 h per cohort per day)",
+      "summary": "Measure motor coordination, balance and motor learning in mice by recording how long they stay on a rotating rod that accelerates, for example when comparing genotypes, drug treatments or injury models.",
+      "keywords": "mouse rotarod motor coordination balance latency to fall motor learning",
+      "sources": [
+        {
+          "citation": "Deacon RMJ. Measuring motor coordination in mice. J Vis Exp. 2013;(75):e2609. doi:10.3791/2609.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3724562"
+        },
+        {
+          "citation": "The Jackson Laboratory, Mouse Neurobehavioral Phenotyping Facility. Standard operating procedure: Rotarod assay, SOP-JAX-MNBF_ROT, version 1.00.",
+          "link": "https://media.jax.org/m/0d1c0505e4b42505/original/rotarod.pdf"
+        },
+        {
+          "citation": "Northwestern University Behavioral Phenotyping Core. Rotarod protocol (facility PDF, January 2023).",
+          "link": "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/7/4190/files/2023/01/Rotarod-Protocol.pdf"
+        },
+        {
+          "citation": "Roth R, Hwang F-J, Ding JB, Sun Y. Accelerating rotarod task in mice. protocols.io. 2024. doi:10.17504/protocols.io.5jyl8dm56g2w/v1.",
+          "link": "https://www.protocols.io/view/accelerating-rotarod-task-in-mice-drfu53nw.pdf"
+        },
+        {
+          "citation": "The accelerating rotating rod assay or rotarod test: a method to test motor coordination and learning in mice. J Vis Exp. 2023 (Encyclopedia of Experiments; excerpt of Ferro A, et al. J Vis Exp. 2017). Only the search excerpt of this page was read.",
+          "link": "https://app.jove.com/t/20043/the-accelerating-rotating-rod-assay-or-rotarod-test-method-to-test"
+        }
+      ],
+      "word_file": "uploads/mouse-rotarod-test.docx"
+    },
+    {
+      "title": "Yeast Heat Shock Survival Assay",
+      "category": "Microbiology",
+      "organism": "Yeast",
+      "date": "2026-12-25",
+      "duration": "3 h + 2 days incubation",
+      "summary": "Measure the ability of Saccharomyces cerevisiae strains or conditions to survive an acute lethal heat stress.",
+      "keywords": "yeast heat shock survival thermotolerance spot dilution viability assay",
+      "sources": [
+        {
+          "citation": "Slavov N. Measuring heat and oxidative stress resistance of yeast cells (laboratory protocol, PDF).",
+          "link": "https://alum.mit.edu/www/nslavov/Slavov-Lab-Publications/Protocols/stress_resistance.pdf"
+        },
+        {
+          "citation": "Jarolim S, Ayer A, Pillay B, Gee AC, Phrakaysone A, Perrone GG, Breitenbach M, Dawes IW. Saccharomyces cerevisiae genes involved in survival of heat shock. G3 (Bethesda). 2013;3(12):2321–2333. doi:10.1534/g3.113.007971.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3852394"
+        },
+        {
+          "citation": "Guyot S, Gervais P, Young M, Winckler P, Dumont J, Davey HM. Surviving the heat: heterogeneity of response in Saccharomyces cerevisiae provides insight into thermal damage to the membrane. Environ Microbiol. 2015;17(8):2982–2992. doi:10.1111/1462-2920.12866.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4676927"
+        },
+        {
+          "citation": "UW-Stout class protocol. Heat shock of yeast, SGD Wiki (SP22).",
+          "link": "https://wiki.yeastgenome.org/index.php/UW-Stout/Heat_Shock_SP22"
+        }
+      ],
+      "word_file": "uploads/yeast-heat-shock-survival-assay.docx"
+    },
+    {
+      "title": "Bacillus subtilis Sporulation Efficiency Assay",
+      "category": "Microbiology",
+      "organism": "E. coli & Bacteria",
+      "date": "2026-12-26",
+      "duration": "3 days (about 4 h hands-on)",
+      "summary": "Measure what fraction of a Bacillus subtilis culture forms heat-resistant endospores after nutrient exhaustion in sporulation medium, for example when comparing mutants or growth conditions.",
+      "keywords": "Bacillus subtilis sporulation efficiency heat resistant spores DSM assay",
+      "sources": [
+        {
+          "citation": "Fay A, Dworkin J. Bacillus subtilis homologs of MviN (MurJ), the putative Escherichia coli lipid II flippase, are not essential for growth. J Bacteriol. 2009;191(19):6020–6028. doi:10.1128/JB.00605-09.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2747889"
+        },
+        {
+          "citation": "Sporulation efficiency assay of B. subtilis strains in nutrient sporulation medium with phosphate (NSMP): 80 °C for 15 min, TBAB plates, efficiency = spore titer ÷ total titer. J Bacteriol (title and authors were not shown on the page read; PMC515141).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC515141"
+        },
+        {
+          "citation": "B. subtilis 168 growth and sporulation frequency as heat-resistant CFU (80 °C for 30 min, LB plates). Article title and authors were not shown on the page read (PMC135197).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC135197"
+        },
+        {
+          "citation": "iGEM Team Freiburg 2016. Sporulation protocol (Bacillus subtilis; DSM recipe and 24 h sporulation in DSM). The page lists the FeSO₄ stock as 1 M, most likely a typo; 1 mM is used here.",
+          "link": "https://static.igem.org/mediawiki/2016/7/71/T--Freiburg--SporulationProtocol.pdf"
+        },
+        {
+          "citation": "French C. Production of Bacillus subtilis endospores by nutrient exhaustion (after Harwood and Cutting, Molecular Methods in Bacillus, 1990). OpenWetWare.",
+          "link": "https://openwetware.org/wiki/Cfrench:Sporulation"
+        }
+      ],
+      "word_file": "uploads/bacillus-subtilis-sporulation-efficiency-assay.docx"
+    },
+    {
+      "title": "Mouse Elevated Plus Maze Test",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-26",
+      "duration": "1 day (30–45 min habituation + 5–10 min per mouse)",
+      "summary": "Measure anxiety-like behavior in mice from their avoidance of the open, elevated arms of a plus-shaped maze, for example when comparing genotypes or drug treatments.",
+      "keywords": "elevated plus maze mouse anxiety open arm entries behavior test",
+      "sources": [
+        {
+          "citation": "Komada M, Takao K, Miyakawa T. Elevated plus maze for mice. J Vis Exp. 2008;(22):1088. doi:10.3791/1088.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762911"
+        },
+        {
+          "citation": "Venkataraman A, Ingraham H. Elevated plus maze protocol. protocols.io. 2023. doi:10.17504/protocols.io.dm6gpj8kdgzp/v1.",
+          "link": "https://www.protocols.io/view/elevated-plus-maze-protocol-cgrrtv56.pdf"
+        },
+        {
+          "citation": "Leo LM, Pamplona FA. Elevated plus maze test to assess anxiety-like behavior in the mouse. Bio-protocol. 2014;4(16):e1211. doi:10.21769/BioProtoc.1211. (Only the abstract and a short summary of the page could be read.)",
+          "link": "https://bio-protocol.org/e1211"
+        }
+      ],
+      "word_file": "uploads/mouse-elevated-plus-maze-test.docx"
+    },
+    {
+      "title": "Mouse Tail Suspension Test",
+      "category": "Model Organisms",
+      "organism": "Mouse",
+      "date": "2026-12-26",
+      "duration": "1 day (≥ 30 min habituation + 6 min per mouse)",
+      "summary": "Measure behavioral despair (immobility) in mice that are suspended by the tail, for example when screening antidepressant-like drug effects or comparing genotypes.",
+      "keywords": "tail suspension test mouse immobility antidepressant behavioral despair",
+      "sources": [
+        {
+          "citation": "Can A, Dao DT, Terrillion CE, Piantadosi SC, Bhat S, Gould TD. The tail suspension test. J Vis Exp. 2012;(59):3769. doi:10.3791/3769.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3353516/"
+        },
+        {
+          "citation": "UCSF Institutional Animal Care and Use Committee. Tail suspension test (IACUC standard procedure). Effective January 2025.",
+          "link": "https://iacuc.ucsf.edu/node/886"
+        },
+        {
+          "citation": "University of Queensland Animal Ethics Committee. LAB_075 Tail suspension test for mice (standard operating procedure; Queensland Brain Institute).",
+          "link": "https://research-support.uq.edu.au/files/94674/LAB_075%20Tail%20Suspension%20test%20for%20Mice%20%28Expiry_March%202026%29.pdf"
+        }
+      ],
+      "word_file": "uploads/mouse-tail-suspension-test.docx"
+    },
+    {
+      "title": "Pseudomonas syringae Growth Assay in Arabidopsis Leaves",
+      "category": "Microbiology",
+      "organism": "Plant",
+      "date": "2026-12-26",
+      "duration": "5 weeks plant growth + 5 days",
+      "summary": "Quantify the growth of the bacterial pathogen Pseudomonas syringae pv. tomato DC3000 inside Arabidopsis thaliana leaves, as a measure of plant immunity or disease susceptibility.",
+      "keywords": "Pseudomonas syringae DC3000 Arabidopsis bacterial growth assay plant immunity",
+      "sources": [
+        {
+          "citation": "Yuan M, Xin XF. Bacterial infection and hypersensitive response assays in Arabidopsis–Pseudomonas syringae pathosystem. Bio-protocol. 2021;11(24):e4268. doi:10.21769/BioProtoc.4268.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8720516"
+        },
+        {
+          "citation": "Pseudomonas syringae flood-inoculation method in Arabidopsis. Bio-protocol. 2017;7(2):e2106. doi:10.21769/BioProtoc.2106. (Authors were not shown on the page read.)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8376610"
+        },
+        {
+          "citation": "Ishiga Y, Ishiga T, Uppalapati SR, Mysore KS. Arabidopsis seedling flood-inoculation technique. Plant Methods. 2011;7:32. doi:10.1186/1746-4811-7-32.",
+          "link": "https://link.springer.com/content/pdf/10.1186/1746-4811-7-32.pdf"
+        }
+      ],
+      "word_file": "uploads/pseudomonas-syringae-growth-assay-in-arabidopsis-leaves.docx"
+    },
+    {
+      "title": "TMRM Staining for Mitochondrial Membrane Potential",
+      "category": "Imaging & Microscopy",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-26",
+      "duration": "2–3 days seeding + 1.5 h imaging",
+      "summary": "Measure and compare the mitochondrial membrane potential (Δψm) of living cultured cells by fluorescence imaging with the cationic dye TMRM, with an FCCP control for specificity.",
+      "keywords": "TMRM mitochondrial membrane potential live cell imaging FCCP control",
+      "sources": [
+        {
+          "citation": "Valdebenito GE, Duchen MR. Monitoring mitochondrial membrane potential in live cells using time-lapse fluorescence imaging (UCL laboratory protocol; book or journal not shown on the page read).",
+          "link": "https://discovery.ucl.ac.uk/10152156/1/Duchen_Monitoring%20mitochondrial%20membrane%20potential%20in%20live%20cells%20using%20time-lapse%20fluorescence%20imaging%20.pdf"
+        },
+        {
+          "citation": "Joshi DC, Bakowska JC. Determination of mitochondrial membrane potential and reactive oxygen species in live rat cortical neurons. J Vis Exp. 2011;(51):e2704. doi:10.3791/2704.",
+          "link": "https://jove.com/pdf/2704"
+        },
+        {
+          "citation": "Perry SW, Norman JP, Barbieri J, Brown EB, Gelbard HA. Mitochondrial membrane potential probes and the proton gradient: a practical usage guide. BioTechniques. 2011;50(2):98–115. doi:10.2144/000113610.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3115691"
+        }
+      ],
+      "word_file": "uploads/tmrm-staining-for-mitochondrial-membrane-potential.docx"
+    },
+    {
+      "title": "Zebrafish Embryo Acute Toxicity Test",
+      "category": "Model Organisms",
+      "organism": "Zebrafish",
+      "date": "2026-12-26",
+      "duration": "5 days (about 6 h hands-on; 96 h exposure)",
+      "summary": "Determine the acute lethal toxicity (LC50) of a chemical to zebrafish embryos over 96 h using the standardized fish embryo acute toxicity (FET) test.",
+      "keywords": "zebrafish embryo acute toxicity FET LC50 OECD 236 96 h exposure",
+      "sources": [
+        {
+          "citation": "OECD. Test No. 236: Fish Embryo Acute Toxicity (FET) Test. OECD Guidelines for the Testing of Chemicals, Section 2. OECD Publishing, Paris; 2013. doi:10.1787/9789264203709-en. (Full text read from an institutional copy of the guideline.)",
+          "link": "https://www.oecd.org/en/publications/test-no-236-fish-embryo-acute-toxicity-fet-test_9789264203709-en.html"
+        },
+        {
+          "citation": "OECD. Annexes to the validation report (phase 2) for the zebrafish embryo toxicity test. Series on Testing and Assessment No. 179. ENV/JM/MONO(2012)25/ANN. (Summary of the SOP; only the first part of the document was read.)",
+          "link": "https://one.oecd.org/document/ENV/JM/MONO(2012)25/ANN/en/pdf"
+        },
+        {
+          "citation": "Busquet F, Strecker R, Rawlings JM, Belanger SE, Braunbeck T, et al. OECD validation study to assess intra- and inter-laboratory reproducibility of the zebrafish embryo toxicity test for acute aquatic toxicity testing. Regul Toxicol Pharmacol. 2014;69(3):496–511. doi:10.1016/j.yrtph.2014.05.018.",
+          "link": "https://bura.brunel.ac.uk/bitstream/2438/12452/1/Fulltext.pdf"
+        }
+      ],
+      "word_file": "uploads/zebrafish-embryo-acute-toxicity-test.docx"
+    },
+    {
+      "title": "DAB and NBT Staining for Hydrogen Peroxide and Superoxide in Plant Leaves",
+      "category": "Imaging & Microscopy",
+      "organism": "Plant",
+      "date": "2026-12-27",
+      "duration": "1 day (about 3 h hands-on; 4–8 h staining)",
+      "summary": "Visualize where hydrogen peroxide (H₂O₂) and superoxide (O₂⁻) accumulate in plant leaves by histochemical staining with 3,3′-diaminobenzidine (DAB) and nitroblue tetrazolium (NBT), and to compare treatments semi-quantitatively.",
+      "keywords": "DAB NBT staining hydrogen peroxide superoxide ROS plant leaves histochemical",
+      "sources": [
+        {
+          "citation": "Daudi A, O’Brien JA. Detection of hydrogen peroxide by DAB staining in Arabidopsis leaves. Bio-protocol. 2012;2(18):e263. doi:10.21769/BioProtoc.263.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4932902"
+        },
+        {
+          "citation": "Kumar D, Yusuf MA, Singh P, Sardar M, Sarin NB. Histochemical detection of superoxide and H₂O₂ accumulation in Brassica juncea seedlings. Bio-protocol. 2014;4(8):e1108. doi:10.21769/BioProtoc.1108.",
+          "link": "https://en.bio-protocol.org/pdf/Bio-protocol1108.pdf"
+        },
+        {
+          "citation": "Fenech M, Amorim-Silva V. Spatial imaging and quantification of hydrogen peroxide in Arabidopsis roots: from sample preparation to image analysis. Bio-protocol. 2026;16(8):e5659. doi:10.21769/BioProtoc.5659. (Root method; its image analysis is adapted here to leaves.)",
+          "link": "https://bio-protocol.org/e5659"
+        }
+      ],
+      "word_file": "uploads/dab-and-nbt-staining-for-hydrogen-peroxide-and-superoxide-in-plant-leaves.docx"
+    },
+    {
+      "title": "Neutrophil Extracellular Trap (NET) Formation Assay",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-27",
+      "duration": "1 day plus overnight fixation (about 6 h hands-on)",
+      "summary": "Induce neutrophil extracellular traps in primary neutrophils with PMA, to visualize them by immunofluorescence of extracellular chromatin, and to quantify them with a cell-impermeable DNA dye in a plate reader or by image analysis.",
+      "keywords": "NET neutrophil extracellular trap PMA SYTOX immunofluorescence quantification",
+      "sources": [
+        {
+          "citation": "Jiang D, Saffarzadeh M, Scharffetter-Kochanek K. In vitro demonstration and quantification of neutrophil extracellular trap formation. Bio-protocol. 2017;7(13):e2386. doi:10.21769/BioProtoc.2386.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8413513"
+        },
+        {
+          "citation": "Brinkmann V, Goosmann C, Kühn LI, Zychlinsky A. Automatic quantification of in vitro NET formation. Front Immunol. 2013;3:413. doi:10.3389/fimmu.2012.00413.",
+          "link": "https://frontiersin.org/articles/10.3389/fimmu.2012.00413/pdf"
+        },
+        {
+          "citation": "Methods chapter on human neutrophil isolation, culture, NET immunostaining and PicoGreen DNA quantification (authors and title not shown on the page read).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221071"
+        }
+      ],
+      "word_file": "uploads/neutrophil-extracellular-trap-net-formation-assay.docx"
+    },
+    {
+      "title": "Planarian Whole-Mount Fluorescent In Situ Hybridization",
+      "category": "Imaging & Microscopy",
+      "organism": "Other Organisms",
+      "date": "2026-12-27",
+      "duration": "3 days (about 8 h hands-on)",
+      "summary": "Visualize the spatial expression of one or two genes in whole asexual Schmidtea mediterranea planarians (intact or regenerating) by fluorescent in situ hybridization with hapten-labeled riboprobes and tyramide signal amplification.",
+      "keywords": "planarian Schmidtea mediterranea whole mount FISH riboprobe tyramide TSA regeneration",
+      "sources": [
+        {
+          "citation": "Pearson BJ, Eisenhoffer GT, Gurley KA, Rink JC, Miller DE, Sánchez Alvarado A. Formaldehyde-based whole-mount in situ hybridization method for planarians. Dev Dyn. 2009;238(2):443–450. doi:10.1002/dvdy.21849.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2640425"
+        },
+        {
+          "citation": "King RS, Newmark PA. In situ hybridization protocol for enhanced detection of gene expression in the planarian Schmidtea mediterranea. BMC Dev Biol. 2013;13:8. doi:10.1186/1471-213X-13-8.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3610298"
+        },
+        {
+          "citation": "Guerrero-Hernández C, Doddihal V, Mann FG, Sánchez Alvarado A. A powerful and versatile new fixation protocol for immunostaining and in situ hybridization that preserves delicate tissues. 2024. doi:10.1186/s12915-024-02052-3. (Journal not shown on the page read; NAFA alternative to NAC/formaldehyde fixation, mentioned for context.)",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11533299/"
+        }
+      ],
+      "word_file": "uploads/planarian-whole-mount-fluorescent-in-situ-hybridization.docx"
     }
   ]
 }
