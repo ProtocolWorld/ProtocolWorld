@@ -118,21 +118,6 @@ document.addEventListener("click", (e) => {
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeComments(); });
 
-// "New" section: recent additions grouped by day, newest first (latest day marked NEW).
-function renderNews(sorted, latest) {
-  const box = $("news"); if (!box) return;
-  const days = [...new Set(sorted.map((p) => p.date).filter(Boolean))].slice(0, 5);
-  if (!days.length) { box.innerHTML = ""; return; }
-  box.innerHTML = `<h3 class="news-h">Recently added</h3>` + days.map((d) => {
-    const items = sorted.filter((p) => p.date === d).map((p) => {
-      const w = p.word_file ? `<a href="${esc(p.word_file)}" download>Word</a>` : "";
-      const x = SITE.show_powerpoint && p.pptx_file ? `<a href="${esc(p.pptx_file)}" download>PowerPoint</a>` : "";
-      return `<div class="news-item">${d === latest ? '<span class="newpill">NEW</span>' : ""}<b>${readUrl(p) ? `<a href="${esc(readUrl(p))}">${esc(p.title)}</a>` : esc(p.title)}</b><em>${esc(p.category || "")}</em><span class="news-dl">${w}${x}</span></div>`;
-    }).join("");
-    return `<div class="news-day"><div class="news-date">${esc(fmtDate(d))}${d === latest ? "<span>Latest</span>" : ""}</div>${items}</div>`;
-  }).join("");
-}
-
 // Small pop-up announcing the latest additions (shown once per day per visitor).
 function showToast(today, latest) {
   const t = $("toast"); if (!t || !today.length || !latest) return;
@@ -151,7 +136,6 @@ function render() {
   const today = sorted.filter((p) => p.date === latest).slice(0, 12);
   $("todayGrid").innerHTML = today.map(card).join("");
   $("todayDate").textContent = latest ? "Added " + fmtDate(latest) : "";
-  renderNews(sorted, latest);
   showToast(today, latest);
 
   const list = sorted.filter((p) =>
