@@ -2,6 +2,11 @@
 // You never need to edit this file: add or change protocols in the CMS (see README).
 const $ = (id) => document.getElementById(id);
 let SITE = {}, ALL = [], ORG = {}, activeCat = "All", activeOrg = "All", query = "", shown = 24;
+// A protocol matches when every word typed appears somewhere in its title, summary, field, organism or keywords.
+const matches = (p, q) => {
+  const text = [p.title, p.summary, p.category, orgOf(p), p.keywords].join(" ").toLowerCase();
+  return q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => text.includes(w));
+};
 const orgOf = (p) => p.organism || ORG[p.title] || "General Lab Methods";
 
 const ORGS = [
@@ -148,11 +153,10 @@ function render() {
   renderNews(sorted, latest);
   showToast(today, latest);
 
-  const q = query.trim().toLowerCase();
   const list = sorted.filter((p) =>
     (activeCat === "All" || p.category === activeCat) &&
     (activeOrg === "All" || orgOf(p) === activeOrg) &&
-    (!q || [p.title, p.summary, p.category, orgOf(p), p.keywords].join(" ").toLowerCase().includes(q)));
+    matches(p, query));
   $("libGrid").innerHTML = list.slice(0, shown).map(card).join("");
   $("empty").hidden = list.length > 0;
   $("more").hidden = list.length <= shown;
@@ -205,6 +209,30 @@ $("typesGrid").addEventListener("click", (e) => {
 });
 $("chips").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) { activeCat = b.dataset.c; shown = 24; render(); } });
 $("search").addEventListener("input", (e) => { query = e.target.value; shown = 24; render(); });
+
+// Search bar at the top of the page: suggestions while typing; Enter or Search shows all results in the library.
+function heroSuggest() {
+  const q = $("heroSearch").value.trim(), box = $("heroResults");
+  if (!q) { box.hidden = true; return; }
+  const words = q.toLowerCase().split(/\s+/);
+  const score = (p) => words.filter((w) => p.title.toLowerCase().includes(w)).length;
+  const hits = ALL.filter((p) => matches(p, q)).sort((a, b) => score(b) - score(a));
+  box.innerHTML = hits.length
+    ? hits.slice(0, 6).filter(readUrl).map((p) => `<a href="${esc(readUrl(p))}"><b>${esc(p.title)}</b><span>${esc(p.category)}</span></a>`).join("") +
+      `<button type="submit">See all ${hits.length} result${hits.length === 1 ? "" : "s"}</button>`
+    : `<p>No protocols match your search.</p>`;
+  box.hidden = false;
+}
+$("heroSearch").addEventListener("input", heroSuggest);
+$("heroSearch").addEventListener("focus", heroSuggest);
+$("heroForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  query = $("heroSearch").value; activeCat = "All"; activeOrg = "All"; shown = 24; $("search").value = query; render();
+  $("heroResults").hidden = true; $("heroSearch").blur();
+  $("library").scrollIntoView({ behavior: "smooth" });
+});
+$("heroForm").addEventListener("keydown", (e) => { if (e.key === "Escape") $("heroResults").hidden = true; });
+document.addEventListener("click", (e) => { if (!e.target.closest("#heroForm")) $("heroResults").hidden = true; });
 $("more").addEventListener("click", () => { shown += 48; render(); });
 $("year").textContent = new Date().getFullYear();
 

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261129">
+<link rel="stylesheet" href="style.css?v=20261229">
 </head>
 <body>
 
@@ -31,6 +31,15 @@
 </header>
 
 <section class="hero" id="top">
+  <form class="hero-search" id="heroForm" role="search" autocomplete="off">
+    <input id="heroSearch" type="search" placeholder="Search protocols" aria-label="Search protocols" aria-controls="heroResults" enterkeyhint="search">
+    <button class="btn primary" type="submit">Search</button>
+    <div class="hero-results" id="heroResults" hidden></div>
+  </form>
+  <div class="hero-art">
+    <div class="slideshow" id="slideshow" aria-label="Protocol types slideshow"><div class="cap" id="cap"><b></b><span></span></div><a class="credit" id="credit" target="_blank" rel="noopener"></a></div>
+    <div class="dots" id="dots"></div>
+  </div>
   <div class="hero-text">
     <p class="eyebrow">Experimental Biology · Open Methods</p>
     <h1><em>Biological protocols</em></h1>
@@ -40,10 +49,6 @@
       <a class="btn ghost" href="#new">🔥 See what's new</a>
     </div>
     <div class="stats" id="stats"></div>
-  </div>
-  <div class="hero-art">
-    <div class="slideshow" id="slideshow" aria-label="Protocol types slideshow"><div class="cap" id="cap"><b></b><span></span></div><a class="credit" id="credit" target="_blank" rel="noopener"></a></div>
-    <div class="dots" id="dots"></div>
   </div>
 </section>
 
@@ -116,7 +121,7 @@
   </div>
 </div>
 
-<script src="app.js?v=20261129"></script>
+<script src="app.js?v=20261229"></script>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p><a href="protocols/">Browse all protocols</a></p></noscript>
 <p style="text-align:center"><a href="protocols/">All protocols (plain list)</a></p>
