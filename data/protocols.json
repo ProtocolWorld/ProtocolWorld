@@ -105,7 +105,9 @@
         }
       ],
       "word_file": "uploads/genomic-dna-extraction-from-mammalian-cells.docx",
-      "pptx_file": "uploads/genomic-dna-extraction-from-mammalian-cells.pptx"
+      "pptx_file": "uploads/genomic-dna-extraction-from-mammalian-cells.pptx",
+      "updated": "2026-12-29",
+      "revision_note": "Corrected the ethanol precipitation step to 2.5 volumes of 100% ethanol."
     },
     {
       "title": "Protein Extraction from Mammalian Cells (RIPA Lysis)",
