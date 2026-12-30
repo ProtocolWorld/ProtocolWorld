@@ -4194,6 +4194,24 @@
       "category": "Imaging & Microscopy",
       "status": "done",
       "organism": "Other Organisms"
+    },
+    {
+      "title": "Chromosome Conformation Capture (3C) in Yeast",
+      "category": "Genomics & Sequencing",
+      "status": "staged",
+      "organism": "Yeast"
+    },
+    {
+      "title": "β-Hexosaminidase Release Assay for Mast Cell Degranulation",
+      "category": "Immunology",
+      "status": "staged",
+      "organism": "Mammalian Cells"
+    },
+    {
+      "title": "Blue Native PAGE of Thylakoid Membrane Protein Complexes",
+      "category": "Biochemistry",
+      "status": "staged",
+      "organism": "Plant"
     }
   ]
 }

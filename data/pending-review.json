@@ -1,3 +1,114 @@
 {
-  "pending": []
+  "pending": [
+    {
+      "title": "Chromosome Conformation Capture (3C) in Yeast",
+      "category": "Genomics & Sequencing",
+      "organism": "Yeast",
+      "date": "2026-12-30",
+      "daily": true,
+      "duration": "3 days (hands-on ~8 h)",
+      "summary": "Measure contact frequency between two genomic loci in Saccharomyces cerevisiae by formaldehyde crosslinking, restriction digestion, dilute intramolecular ligation and locus-specific PCR, with the controls needed to show the signal reflects a real contact.",
+      "keywords": [
+        "3C",
+        "chromosome conformation capture",
+        "chromatin looping",
+        "gene loops",
+        "yeast",
+        "formaldehyde crosslinking",
+        "ligation",
+        "Saccharomyces cerevisiae"
+      ],
+      "sources": [
+        {
+          "citation": "Belton JM, Dekker J. Chromosome Conformation Capture (3C) in Budding Yeast. Cold Spring Harbor Protocols, 2015(6):pdb.prot085175.",
+          "link": "https://cshprotocols.cshlp.org/content/2015/6/pdb.prot085175.full"
+        },
+        {
+          "citation": "Singh BN, Ansari A, Hampsey M. Detection of gene loops by 3C in yeast. Methods. 2009;48(4):361-367.",
+          "link": "https://doi.org/10.1016/j.ymeth.2009.02.018"
+        },
+        {
+          "citation": "Singh BN, Hampsey M. Detection of short-range chromatin interactions by chromosome conformation capture (3C) in yeast. Methods in Molecular Biology. 2014;1205:209-218.",
+          "link": "https://doi.org/10.1007/978-1-4939-1363-3_13"
+        }
+      ],
+      "word_file": "uploads/chromosome-conformation-capture-3c-in-yeast.docx",
+      "pptx_file": "uploads/chromosome-conformation-capture-3c-in-yeast.pptx",
+      "staged_dir": "review/2026-12-30/",
+      "source_notes": "Reference [3] was read as its PubMed abstract only; the step conditions come from references [1] and [2], which were read in full."
+    },
+    {
+      "title": "β-Hexosaminidase Release Assay for Mast Cell Degranulation",
+      "category": "Immunology",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-30",
+      "daily": true,
+      "duration": "2 days (assay day ~4 h)",
+      "summary": "Quantify IgE-dependent mast cell degranulation by measuring beta-hexosaminidase released into the supernatant as a percentage of total cellular content, with buffer recipes, antigen doses and controls for BMMC, RBL-2H3 and LAD2 cells.",
+      "keywords": [
+        "beta-hexosaminidase",
+        "mast cell",
+        "degranulation",
+        "FcepsilonRI",
+        "IgE",
+        "RBL-2H3",
+        "BMMC",
+        "allergy",
+        "PNAG"
+      ],
+      "sources": [
+        {
+          "citation": "Kuehn HS, Rådinger M, Gilfillan AM. Measuring Mast Cell Mediator Release. Current Protocols in Immunology. 2010;Chapter 7:Unit 7.38.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2982193/"
+        },
+        {
+          "citation": "Insulin-regulated aminopeptidase contributes to setting the intensity of FcR-mediated inflammation. Frontiers in Immunology. 2022;13:1029759.",
+          "link": "https://doi.org/10.3389/fimmu.2022.1029759"
+        },
+        {
+          "citation": "Yoshii M, Kitazaki A, Ozawa K. Effects of simvastatin on RBL-2H3 cell degranulation. bioRxiv preprint, 2022 (later published in Biological and Pharmaceutical Bulletin).",
+          "link": "https://doi.org/10.1101/2022.09.25.509437"
+        }
+      ],
+      "word_file": "uploads/beta-hexosaminidase-release-assay-for-mast-cell-degranulation.docx",
+      "pptx_file": "uploads/beta-hexosaminidase-release-assay-for-mast-cell-degranulation.pptx",
+      "staged_dir": "review/2026-12-30/"
+    },
+    {
+      "title": "Blue Native PAGE of Thylakoid Membrane Protein Complexes",
+      "category": "Biochemistry",
+      "organism": "Plant",
+      "date": "2026-12-30",
+      "daily": true,
+      "duration": "2 days (gel run ~4 h)",
+      "summary": "Separate intact photosynthetic complexes and supercomplexes from Arabidopsis thylakoid membranes by blue native PAGE, covering thylakoid isolation, chlorophyll-based loading, beta-DM versus digitonin solubilization, gradient gel casting and the second dimension.",
+      "keywords": [
+        "blue native PAGE",
+        "BN-PAGE",
+        "thylakoid",
+        "photosystem II supercomplex",
+        "Arabidopsis",
+        "digitonin",
+        "dodecyl maltoside",
+        "membrane protein complexes"
+      ],
+      "sources": [
+        {
+          "citation": "Rantala M, Paakkarinen V, Aro EM. Analysis of Thylakoid Membrane Protein Complexes by Blue Native Gel Electrophoresis. Journal of Visualized Experiments. 2018;(139):e58369.",
+          "link": "https://doi.org/10.3791/58369"
+        },
+        {
+          "citation": "Molecular Plant Biology, University of Turku. Basic protocol for the analysis of thylakoid membrane protein complexes by blue native gel electrophoresis (laboratory protocol, UTUPub).",
+          "link": "https://www.utupub.fi/server/api/core/bitstreams/0036d761-ad1b-48e1-822a-8033c201bffb/content"
+        },
+        {
+          "citation": "Qualitative and quantitative evaluation of thylakoid complexes separated by Blue Native PAGE. Plant Methods. 2022;18:24.",
+          "link": "https://doi.org/10.1186/s13007-022-00858-2"
+        }
+      ],
+      "word_file": "uploads/blue-native-page-of-thylakoid-membrane-protein-complexes.docx",
+      "pptx_file": "uploads/blue-native-page-of-thylakoid-membrane-protein-complexes.pptx",
+      "staged_dir": "review/2026-12-30/"
+    }
+  ]
 }
