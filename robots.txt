@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /*.pptx$
-Sitemap: https://protocolworld.github.io/ProtocolWorld/sitemap.xml
+Sitemap: https://protocolworld.org/sitemap.xml

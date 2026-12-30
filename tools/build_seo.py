@@ -13,7 +13,7 @@ from docx.text.paragraph import Paragraph
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 site = json.load(open("data/site.json"))
-BASE = site.get("site_url", "https://srshovon69-source.github.io/protocolworld").rstrip("/")
+BASE = site.get("site_url", "https://protocolworld.org").rstrip("/")
 SHOW_PPT = bool(site.get("show_powerpoint", False))
 protos = json.load(open("data/protocols.json"))["protocols"]
 esc = lambda s: html.escape(str(s or ""), quote=True)
