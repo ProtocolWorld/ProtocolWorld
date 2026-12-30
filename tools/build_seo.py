@@ -16,6 +16,7 @@ site = json.load(open("data/site.json"))
 BASE = site.get("site_url", "https://protocolworld.org").rstrip("/")
 SHOW_PPT = bool(site.get("show_powerpoint", False))
 protos = json.load(open("data/protocols.json"))["protocols"]
+AUTHOR = "Shahriar Rahman Shovon"  # author named on every protocol page and in cite.js
 CITED = json.load(open("data/citations.json"))["protocols"] if os.path.exists("data/citations.json") else {}
 esc = lambda s: html.escape(str(s or ""), quote=True)
 def short_desc(t, n=155):
@@ -110,7 +111,7 @@ for p in protos:
           "abstract": desc, "datePublished": p.get("date", ""), "dateModified": p.get("date", ""), "keywords": p.get("keywords", ""), "url": url,
           "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "inLanguage": "en", "isAccessibleForFree": True,
           "image": BASE + "/assets/og-image.png", "articleSection": p.get("category", ""), "about": p.get("organism", ""),
-          "author": org, "publisher": org,
+          "author": {"@type": "Person", "name": AUTHOR, "affiliation": {"@type": "Organization", "name": "The University of Texas at Austin"}}, "publisher": org,
           "encoding": [{"@type": "MediaObject", "contentUrl": f"{BASE}/{p['word_file']}", "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"},
                        ] + ([{"@type": "MediaObject", "contentUrl": f"{BASE}/{p['pptx_file']}", "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}] if SHOW_PPT and p.get("pptx_file") else []),
           "citation": [s["citation"] for s in srcs]}
@@ -122,18 +123,20 @@ for p in protos:
 <title>{esc(page_title(p['title']))}</title>
 <meta name="description" content="{esc(pdesc)}">
 <link rel="canonical" href="{url}">
+<meta name="citation_title" content="{esc(p['title'])}"><meta name="citation_author" content="Shovon, Shahriar Rahman"><meta name="citation_publication_date" content="{esc(p.get('date','')).replace('-','/')}"><meta name="citation_publisher" content="Protocol World"><meta name="citation_public_url" content="{url}">
 {ICONS.format(b=BASE)}
 {social(page_title(p['title']), pdesc, url)}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(bc, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
 <div class="top"><a href="../">← Protocol World</a><a href="../#library">Library</a><a href="./">All protocols</a></div>
 <main><nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Protocols</a> › {esc(p["title"])}</nav><p class="tags"><span>{esc(p.get('category',''))}</span><span>{esc(p.get('organism',''))}</span></p>
 <h1>{esc(p['title'])}</h1>
+<p class="meta">By {AUTHOR}</p>
 <p class="meta">{esc(p.get('duration',''))} · {esc(p.get('date',''))}</p>
 <p class="sum">{esc(desc)}</p>
 <p class="dl"><a href="../{esc(p['word_file'])}" download>⬇ Word (.docx)</a>{f'<a href="../{esc(p["pptx_file"])}" download>⬇ PowerPoint (.pptx)</a>' if SHOW_PPT and p.get("pptx_file") else ""}<button onclick="window.print()">Print</button></p>
 <div class="pwc-row"><button type="button" class="pwc-cite" {cd}>Cite</button><button type="button" class="pwc-by" {cd}>Cited by <b>{len(CITED.get(slug, []))}</b></button></div>
 {body_from_docx(p['word_file'], p['title'], keep_refs=not srcs)}
-{('<h2>References</h2><ol class="src">' + refs + '</ol>') if srcs else ''}</main><script src="../cite.js?v=1"></script></body></html>"""
+{('<h2>References</h2><ol class="src">' + refs + '</ol>') if srcs else ''}</main><script src="../cite.js?v=2"></script></body></html>"""
     open(f"protocols/{slug}.html", "w", encoding="utf-8").write(page)
     urls.append((url, p.get("date") or datetime.date.today().isoformat()))
     items.append((p["title"], slug, desc))

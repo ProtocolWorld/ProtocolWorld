@@ -17,19 +17,19 @@
     const [y, m, d] = date.split("-").map(Number), mon = M[m - 1], nm = M[now.getMonth()], ny = now.getFullYear(), nd = now.getDate();
     const t = esc(title), stop = /[.?!]$/.test(title) ? "" : ".";
     return [
-      ["Vancouver", `Protocol World. ${t} [Internet]. ${y} ${mon.slice(0, 3)} ${d} [cited ${ny} ${nm.slice(0, 3)} ${nd}]. Available from: ${url}`],
-      ["APA", `Protocol World. (${y}, ${mon} ${d}). <i>${t}</i>${stop} ${url}`],
-      ["MLA", `“${t}${stop}” <i>Protocol World</i>, ${d} ${mon} ${y}, ${url.replace("https://", "")}. Accessed ${nd} ${nm} ${ny}.`],
-      ["Chicago", `Protocol World. “${t}${stop}” ${mon} ${d}, ${y}. ${url}.`],
-      ["Harvard", `Protocol World (${y}) <i>${t}</i>${stop} Available at: ${url} (Accessed: ${nd} ${nm} ${ny}).`],
+      ["Vancouver", `Shovon SR. ${t} [Internet]. Protocol World; ${y} ${mon.slice(0, 3)} ${d} [cited ${ny} ${nm.slice(0, 3)} ${nd}]. Available from: ${url}`],
+      ["APA", `Shovon, S. R. (${y}, ${mon} ${d}). <i>${t}</i>${stop} Protocol World. ${url}`],
+      ["MLA", `Shovon, Shahriar Rahman. “${t}${stop}” <i>Protocol World</i>, ${d} ${mon} ${y}, ${url.replace("https://", "")}. Accessed ${nd} ${nm} ${ny}.`],
+      ["Chicago", `Shovon, Shahriar Rahman. “${t}${stop}” Protocol World. ${mon} ${d}, ${y}. ${url}.`],
+      ["Harvard", `Shovon, S.R. (${y}) <i>${t}</i>${stop} Protocol World. Available at: ${url} (Accessed: ${nd} ${nm} ${ny}).`],
     ];
   }
   const files = (slug, title, date) => {
     const url = `${SITE}/protocols/${slug}.html`, [y, m, d] = date.split("-"), today = new Date().toLocaleDateString("en-CA");
     const tex = title.replace(/[&%$#_{}]/g, "\\$&");
     return {
-      ris: `TY  - ELEC\r\nAU  - Protocol World\r\nTI  - ${title}\r\nT2  - Protocol World\r\nPY  - ${y}\r\nDA  - ${y}/${m}/${d}\r\nY2  - ${today.replace(/-/g, "/")}\r\nUR  - ${url}\r\nER  - \r\n`,
-      bib: `@misc{protocolworld-${slug},\n  author = {{Protocol World}},\n  title = {{${tex}}},\n  year = {${y}},\n  howpublished = {\\url{${url}}},\n  note = {Accessed: ${today}}\n}\n`,
+      ris: `TY  - ELEC\r\nAU  - Shovon, Shahriar Rahman\r\nTI  - ${title}\r\nT2  - Protocol World\r\nPY  - ${y}\r\nDA  - ${y}/${m}/${d}\r\nY2  - ${today.replace(/-/g, "/")}\r\nUR  - ${url}\r\nER  - \r\n`,
+      bib: `@misc{protocolworld-${slug},\n  author = {Shovon, Shahriar Rahman},\n  title = {{${tex}}},\n  year = {${y}},\n  howpublished = {Protocol World, \\url{${url}}},\n  note = {Accessed: ${today}}\n}\n`,
     };
   };
 
