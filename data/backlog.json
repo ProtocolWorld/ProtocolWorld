@@ -4212,6 +4212,24 @@
       "category": "Biochemistry",
       "status": "staged",
       "organism": "Plant"
+    },
+    {
+      "title": "RAD-seq (Restriction Site-Associated DNA Sequencing) Library Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "Other Organisms",
+      "status": "staged"
+    },
+    {
+      "title": "Crosslinking Mass Spectrometry (XL-MS) of Protein Complexes",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "status": "staged"
+    },
+    {
+      "title": "Drosophila Electroretinogram (ERG) Recording",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "status": "staged"
     }
   ]
 }

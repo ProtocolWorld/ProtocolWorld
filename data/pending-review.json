@@ -109,6 +109,116 @@
       "word_file": "uploads/blue-native-page-of-thylakoid-membrane-protein-complexes.docx",
       "pptx_file": "uploads/blue-native-page-of-thylakoid-membrane-protein-complexes.pptx",
       "staged_dir": "review/2026-12-30/"
+    },
+    {
+      "title": "RAD-seq (Restriction Site-Associated DNA Sequencing) Library Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "Other Organisms",
+      "date": "2026-12-30",
+      "daily": true,
+      "duration": "2–3 days hands-on",
+      "summary": "Build barcoded, multiplexed Illumina libraries of restriction-site associated DNA tags for genome-wide SNP discovery and genotyping in non-model organisms with no reference genome, from SbfI digestion and P1 ligation through shearing, size selection and PCR.",
+      "keywords": [
+        "RAD-seq",
+        "restriction site-associated DNA",
+        "reduced representation",
+        "SNP discovery",
+        "population genomics",
+        "SbfI",
+        "Illumina library",
+        "non-model organism"
+      ],
+      "sources": [
+        {
+          "citation": "Etter PD, Bassham S, Hohenlohe PA, Johnson EA, Cresko WA. SNP discovery and genotyping for evolutionary genetics using RAD sequencing. Methods Mol Biol. 2011;772:157–178.",
+          "link": "https://doi.org/10.1007/978-1-61779-228-1_9"
+        },
+        {
+          "citation": "Baird NA, Etter PD, Atwood TS, Currey MC, Shiver AL, Lewis ZA, Selker EU, Cresko WA, Johnson EA. Rapid SNP discovery and genetic mapping using sequenced RAD markers. PLoS ONE. 2008;3(10):e3376.",
+          "link": "https://doi.org/10.1371/journal.pone.0003376"
+        },
+        {
+          "citation": "Andrews KR, Good JM, Miller MR, Luikart G, Hohenlohe PA. Harnessing the power of RADseq for ecological and evolutionary genomics. Nat Rev Genet. 2016;17(2):81–92.",
+          "link": "https://doi.org/10.1038/nrg.2015.28"
+        }
+      ],
+      "word_file": "uploads/rad-seq-restriction-site-associated-dna-sequencing-library-preparation.docx",
+      "pptx_file": "uploads/rad-seq-restriction-site-associated-dna-sequencing-library-preparation.pptx",
+      "staged_dir": "review/2026-12-30/"
+    },
+    {
+      "title": "Crosslinking Mass Spectrometry (XL-MS) of Protein Complexes",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2026-12-30",
+      "daily": true,
+      "duration": "2 days sample prep + LC-MS/MS",
+      "summary": "Map residue-level contacts within and between proteins by crosslinking nearby lysines with DSS, BS3, DSSO or DSBU, then digesting, fractionating and identifying the crosslinked peptide pairs by tandem mass spectrometry.",
+      "keywords": [
+        "XL-MS",
+        "chemical crosslinking",
+        "DSS",
+        "BS3",
+        "DSSO",
+        "DSBU",
+        "protein-protein interaction",
+        "structural proteomics",
+        "mass spectrometry"
+      ],
+      "sources": [
+        {
+          "citation": "Thermo Fisher Scientific. Instructions: DSS and BS3 crosslinkers (MAN0011240). Pierce Biotechnology.",
+          "link": "https://www.thermofisher.com/TFS-Assets/LSG/manuals/MAN0011240_DSS_BS3_CrsLnk_UG.pdf"
+        },
+        {
+          "citation": "Garcia-del Rio DF, Fournier I, Cardon T, Salzet M. Protocol to identify human subcellular alternative protein interactions using cross-linking mass spectrometry. STAR Protoc. 2023;4(3):102380.",
+          "link": "https://doi.org/10.1016/j.xpro.2023.102380"
+        },
+        {
+          "citation": "Götze M, Iacobucci C, Ihling CH, Sinz A. A simple cross-linking/mass spectrometry workflow for studying system-wide protein interactions. Anal Chem. 2019;91(15):10236–10244.",
+          "link": "https://doi.org/10.1021/acs.analchem.9b02372"
+        }
+      ],
+      "word_file": "uploads/crosslinking-mass-spectrometry-xl-ms-of-protein-complexes.docx",
+      "pptx_file": "uploads/crosslinking-mass-spectrometry-xl-ms-of-protein-complexes.pptx",
+      "staged_dir": "review/2026-12-30/"
+    },
+    {
+      "title": "Drosophila Electroretinogram (ERG) Recording",
+      "category": "Model Organisms",
+      "organism": "Drosophila",
+      "date": "2026-12-30",
+      "daily": true,
+      "duration": "2 h setup + 10–15 min per fly",
+      "summary": "Record light-evoked field potentials from the intact Drosophila compound eye to separate phototransduction defects, seen in the sustained receptor potential, from synaptic defects, seen in the on- and off-transients.",
+      "keywords": [
+        "electroretinogram",
+        "ERG",
+        "Drosophila",
+        "phototransduction",
+        "photoreceptor",
+        "lamina neuron",
+        "on-transient",
+        "off-transient",
+        "PDA"
+      ],
+      "sources": [
+        {
+          "citation": "Wu J, Tian Y, Dong W, Han J. Protocol for electroretinogram recording of the Drosophila compound eye. STAR Protoc. 2022;3(2):101286.",
+          "link": "https://doi.org/10.1016/j.xpro.2022.101286"
+        },
+        {
+          "citation": "Rhodes-Mordov E, Samra H, Minke B. Electroretinogram (ERG) recordings from Drosophila. Bio-protocol. 2015;5(21):e1636.",
+          "link": "https://doi.org/10.21769/BioProtoc.1636"
+        },
+        {
+          "citation": "Ueda A, Woods S, McElree I, O'Harrow TCDG, Inman C, Thenuwara S, Aftab M, Iyengar A. Two novel forms of ERG oscillation in Drosophila: age and activity dependence. J Neurogenet. 2018;32(2):118–126.",
+          "link": "https://doi.org/10.1080/01677063.2018.1461866"
+        }
+      ],
+      "word_file": "uploads/drosophila-electroretinogram-erg-recording.docx",
+      "pptx_file": "uploads/drosophila-electroretinogram-erg-recording.pptx",
+      "staged_dir": "review/2026-12-30/"
     }
   ]
 }
