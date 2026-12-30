@@ -5,7 +5,8 @@ Creates protocols/<slug>.html (full protocol text taken from the Word file, with
 protocols/index.html, sitemap.xml and robots.txt. Site address comes from data/site.json "site_url".
 Usage: python3 tools/build_seo.py
 """
-import json, os, re, html, datetime
+import json, os, re, html, datetime, math
+from collections import Counter
 from docx import Document
 from docx.table import Table
 from docx.text.paragraph import Paragraph
@@ -43,6 +44,32 @@ def crumbs(items):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(items, 1)]}
 slug_of = lambda p: os.path.splitext(os.path.basename(p["word_file"]))[0] if p.get("word_file") else None
+
+def related_map(ps, n=6):
+    """{slug: [related protocols]}: closest by title and keywords, with a small bonus for the same organism or field.
+    Any protocol nobody links to is then added to its closest match, so every page can be reached from another one."""
+    stop = set("a an and as at by for from in into of on or the to with using via protocol assay method analysis induced test".split())
+    toks = lambda t: [w for w in re.findall(r"[a-z0-9]+", str(t or "").lower()) if w not in stop and len(w) > 1]
+    vec = {slug_of(p): Counter(toks(p["title"]) * 3 + toks(p.get("keywords"))) for p in ps}
+    df = Counter(w for v in vec.values() for w in v)
+    for s, v in vec.items():
+        w = {t: (1 + math.log(c)) * math.log(len(ps) / df[t] + 1) for t, c in v.items()}
+        norm = math.sqrt(sum(x * x for x in w.values())) or 1
+        vec[s] = {t: x / norm for t, x in w.items()}
+    out, ranked = {}, {}
+    for p in ps:
+        a = vec[slug_of(p)]
+        def score(q):
+            b = vec[slug_of(q)]
+            org = p.get("organism") and p.get("organism") == q.get("organism") and p["organism"] not in ("Other Organisms", "General Lab Methods")
+            return sum(x * b.get(t, 0) for t, x in a.items()) + (0.06 if org else 0) + (0.05 if p.get("category") == q.get("category") else 0)
+        ranked[slug_of(p)] = sorted((q for q in ps if q is not p), key=lambda q: (-score(q), q["title"]))
+        out[slug_of(p)] = ranked[slug_of(p)][:n]
+    linked = {slug_of(q) for v in out.values() for q in v}
+    for p in ps:
+        if slug_of(p) not in linked and ranked[slug_of(p)]:
+            out[slug_of(ranked[slug_of(p)][0])].append(p)
+    return out
 
 def body_from_docx(path, title, keep_refs=False):
     """Full protocol text from the Word file: headings, numbered steps, bullet lists, tables.
@@ -99,6 +126,7 @@ CSS = ("@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond
 os.makedirs("protocols", exist_ok=True)
 urls = [(BASE + "/", datetime.date.today().isoformat()), (BASE + "/protocols/", datetime.date.today().isoformat())]
 items = []
+RELATED = related_map([p for p in protos if slug_of(p) and os.path.exists(p["word_file"])])
 for p in protos:
     slug = slug_of(p)
     if not slug or not os.path.exists(p["word_file"]): continue
@@ -118,6 +146,7 @@ for p in protos:
     ld = {k: v for k, v in ld.items() if v}
     bc = crumbs([("Protocol World", BASE + "/"), ("All protocols", BASE + "/protocols/"), (p["title"], url)])
     refs = "".join(f"<li>{esc(s['citation'])}" + (f' <a href="{esc(s["link"])}" rel="noopener">{esc(s["link"])}</a>' if s.get("link") else "") + "</li>" for s in srcs)
+    rel = "".join(f'<li><a href="{esc(slug_of(q))}.html">{esc(q["title"])}</a></li>' for q in RELATED[slug])
     cd = f'data-slug="{esc(slug)}" data-title="{esc(p["title"])}" data-date="{esc(p.get("date"))}"'
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(page_title(p['title']))}</title>
@@ -136,7 +165,8 @@ for p in protos:
 <p class="dl"><a href="../{esc(p['word_file'])}" download>⬇ Word (.docx)</a>{f'<a href="../{esc(p["pptx_file"])}" download>⬇ PowerPoint (.pptx)</a>' if SHOW_PPT and p.get("pptx_file") else ""}<button onclick="window.print()">Print</button></p>
 <div class="pwc-row"><button type="button" class="pwc-cite" {cd}>Cite</button><button type="button" class="pwc-by" {cd}>Cited by <b>{len(CITED.get(slug, []))}</b></button></div>
 {body_from_docx(p['word_file'], p['title'], keep_refs=not srcs)}
-{('<h2>References</h2><ol class="src">' + refs + '</ol>') if srcs else ''}</main><script src="../cite.js?v=2"></script></body></html>"""
+{('<h2>References</h2><ol class="src">' + refs + '</ol>') if srcs else ''}
+{('<h2>Related protocols</h2><ul class="rel">' + rel + '</ul>') if rel else ''}</main><script src="../cite.js?v=2"></script></body></html>"""
     open(f"protocols/{slug}.html", "w", encoding="utf-8").write(page)
     urls.append((url, p.get("date") or datetime.date.today().isoformat()))
     items.append((p["title"], slug, desc))
