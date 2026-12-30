@@ -1,0 +1,31 @@
+name: Find citations
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/find_citations.py, .github/workflows/citations.yml]
+permissions:
+  contents: write
+  pages: write
+concurrency: citations
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/find_citations.py
+      - name: Publish new citations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet -- data/citations.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update citation counts" -- data/citations.json
+          git pull --rebase
+          git push
+          # Pushes made by a workflow don't rebuild a branch-published Pages site, so ask for a build.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

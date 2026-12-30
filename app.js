@@ -83,6 +83,7 @@ function card(p) {
     <p class="sum">${esc(p.summary)}</p>${rd ? `<a class="more" href="${esc(rd)}">Read more →</a>` : ""}
     <div class="meta">${esc(fmtDate(p.date))}${p.duration ? " · " + esc(p.duration) : ""}${p.updated ? ` · <span class="upd" title="${esc(p.revision_note || "")}">Updated ${esc(fmtDate(p.updated))}</span>` : ""}</div>
     <div class="dl">${read}${word}${ppt}</div>
+    ${rd && window.PWCite ? PWCite.buttons(rd.slice(10, -5), p.title, p.date) : ""}
     ${sourcesHtml(p)}
     <button class="cmt" data-t="${esc(p.title)}">💬 Comments &amp; suggestions</button>
   </article>`;

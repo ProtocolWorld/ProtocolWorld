@@ -40,3 +40,8 @@ You can also ask Claude: "Update the <protocol> protocol: <change>" and it will 
 ## Making PowerPoint decks
 `tools/make_deck.js` builds the standard Protocol World deck (title, purpose/principle, at-a-glance, materials, procedure step cards, results/controls, troubleshooting, safety, references) from a JSON spec:
 `node tools/make_deck.js spec.json uploads/<slug>.pptx` (see `tools/example/thawing-spec.json`). Needs `pptxgenjs`, `react-icons`, `react`, `react-dom`, `sharp`.
+
+## Citations
+Every protocol has a **Cite** button (citation styles, .ris and .bib) and a **Cited by** button, both in `cite.js`.
+`tools/find_citations.py` searches Europe PMC full text every day (GitHub Actions, "Find citations") and adds citing papers to `data/citations.json`.
+To add one by hand, put it under the protocol's slug: `{"title": "", "authors": "", "journal": "", "year": "", "doi": "", "url": "https://doi.org/..."}`.

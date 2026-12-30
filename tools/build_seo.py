@@ -16,6 +16,7 @@ site = json.load(open("data/site.json"))
 BASE = site.get("site_url", "https://protocolworld.org").rstrip("/")
 SHOW_PPT = bool(site.get("show_powerpoint", False))
 protos = json.load(open("data/protocols.json"))["protocols"]
+CITED = json.load(open("data/citations.json"))["protocols"] if os.path.exists("data/citations.json") else {}
 esc = lambda s: html.escape(str(s or ""), quote=True)
 def short_desc(t, n=155):
     t = re.sub(r"\s+", " ", str(t or "")).strip()
@@ -116,6 +117,7 @@ for p in protos:
     ld = {k: v for k, v in ld.items() if v}
     bc = crumbs([("Protocol World", BASE + "/"), ("All protocols", BASE + "/protocols/"), (p["title"], url)])
     refs = "".join(f"<li>{esc(s['citation'])}" + (f' <a href="{esc(s["link"])}" rel="noopener">{esc(s["link"])}</a>' if s.get("link") else "") + "</li>" for s in srcs)
+    cd = f'data-slug="{esc(slug)}" data-title="{esc(p["title"])}" data-date="{esc(p.get("date"))}"'
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(page_title(p['title']))}</title>
 <meta name="description" content="{esc(pdesc)}">
@@ -129,8 +131,9 @@ for p in protos:
 <p class="meta">{esc(p.get('duration',''))} · {esc(p.get('date',''))}</p>
 <p class="sum">{esc(desc)}</p>
 <p class="dl"><a href="../{esc(p['word_file'])}" download>⬇ Word (.docx)</a>{f'<a href="../{esc(p["pptx_file"])}" download>⬇ PowerPoint (.pptx)</a>' if SHOW_PPT and p.get("pptx_file") else ""}<button onclick="window.print()">Print</button></p>
+<div class="pwc-row"><button type="button" class="pwc-cite" {cd}>Cite</button><button type="button" class="pwc-by" {cd}>Cited by <b>{len(CITED.get(slug, []))}</b></button></div>
 {body_from_docx(p['word_file'], p['title'], keep_refs=not srcs)}
-{('<h2>References</h2><ol class="src">' + refs + '</ol>') if srcs else ''}</main></body></html>"""
+{('<h2>References</h2><ol class="src">' + refs + '</ol>') if srcs else ''}</main><script src="../cite.js?v=1"></script></body></html>"""
     open(f"protocols/{slug}.html", "w", encoding="utf-8").write(page)
     urls.append((url, p.get("date") or datetime.date.today().isoformat()))
     items.append((p["title"], slug, desc))
