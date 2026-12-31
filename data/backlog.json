@@ -4248,6 +4248,24 @@
       "category": "Immunology",
       "organism": "Mouse",
       "status": "staged"
+    },
+    {
+      "title": "Zebrafish o-Dianisidine Staining for Hemoglobin",
+      "category": "Imaging & Microscopy",
+      "status": "staged",
+      "organism": "Zebrafish"
+    },
+    {
+      "title": "Trypanosoma brucei Bloodstream-Form Culture and Transfection",
+      "category": "Microbiology",
+      "status": "staged",
+      "organism": "Other Organisms"
+    },
+    {
+      "title": "Yeast Petite Frequency Assay for Mitochondrial DNA Loss",
+      "category": "Biochemistry",
+      "status": "staged",
+      "organism": "Yeast"
     }
   ]
 }

@@ -363,6 +363,132 @@
       "pptx_file": "uploads/regulatory-t-cell-treg-suppression-assay.pptx",
       "staged_dir": "review/2026-12-31/",
       "source_notes": "No fetched source states the percent-suppression formula in division-index terms; the cpm-based formula of reference [1] was generalized to division index / percent divided. Expected suppression ranges in \"Expected results\" are typical values across the cited sources rather than a figure quoted from one."
+    },
+    {
+      "title": "Zebrafish o-Dianisidine Staining for Hemoglobin",
+      "category": "Imaging & Microscopy",
+      "organism": "Zebrafish",
+      "date": "2026-12-31",
+      "daily": true,
+      "duration": "3 h (plus overnight storage)",
+      "summary": "Chromogenic peroxidase staining of hemoglobin in live-anesthetized zebrafish embryos and larvae, with alkaline peroxide bleaching and image-based quantification of stained area, for scoring primitive and definitive erythropoiesis.",
+      "keywords": [
+        "o-dianisidine",
+        "zebrafish",
+        "hemoglobin",
+        "erythropoiesis",
+        "anemia",
+        "whole-mount staining",
+        "Danio rerio"
+      ],
+      "sources": [
+        {
+          "citation": "Paffett-Lugassy NN, Zon LI. Analysis of hematopoietic development in the zebrafish. Methods Mol Med. 2005;105:171–98.",
+          "link": "https://doi.org/10.1385/1-59259-826-9:171"
+        },
+        {
+          "citation": "Leet JK, et al. High-content screening in zebrafish embryos identifies butafenacil as a potent inducer of anemia. PLoS One. 2014;9(8):e104190.",
+          "link": "https://doi.org/10.1371/journal.pone.0104190"
+        },
+        {
+          "citation": "Hernandez RD, et al. Mutations in the zebrafish hmgcs1 gene reveal a novel function for isoprenoids during red blood cell development. Open-access full text at PMC6482358 — o-dianisidine staining and KOH/H2O2 bleaching conditions.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6482358/"
+        },
+        {
+          "citation": "Westerfield M. The Zebrafish Book: A Guide for the Laboratory Use of Zebrafish (Danio rerio). 5th ed. University of Oregon Press; 2007 — embryo media, staging and tricaine use.",
+          "link": "https://zfin.org/zf_info/zfbook/zfbk.html"
+        }
+      ],
+      "word_file": "uploads/zebrafish-o-dianisidine-staining-for-hemoglobin.docx",
+      "pptx_file": "uploads/zebrafish-o-dianisidine-staining-for-hemoglobin.pptx",
+      "staged_dir": "review/2026-12-31/",
+      "source_notes": "Staining times of 15 min and 30 min come from references [3] and [2] respectively and are given here as a range. Reference [3] was read as the open-access PMC full text, which does not restate the journal volume, so the citation points to the PMC record."
+    },
+    {
+      "title": "Trypanosoma brucei Bloodstream-Form Culture and Transfection",
+      "category": "Microbiology",
+      "organism": "Other Organisms",
+      "date": "2026-12-31",
+      "daily": true,
+      "duration": "1 week (5–6 days to transformants)",
+      "summary": "Axenic maintenance of bloodstream-form Trypanosoma brucei in HMI-9 at 37 °C and 5% CO₂, with nucleofection of linearized targeting DNA, limiting-dilution plating, drug selection and clone verification.",
+      "keywords": [
+        "Trypanosoma brucei",
+        "bloodstream form",
+        "HMI-9",
+        "nucleofection",
+        "transfection",
+        "homologous recombination",
+        "drug selection",
+        "African trypanosome"
+      ],
+      "sources": [
+        {
+          "citation": "Hirumi H, Hirumi K. Continuous cultivation of Trypanosoma brucei blood stream forms in a medium containing a low concentration of serum protein without feeder cell layers. J Parasitol. 1989;75(6):985–9 (PMID 2614608) — the original HMI-9/HMI-18 formulation.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/2614608/"
+        },
+        {
+          "citation": "Burkard G, Fragoso CM, Roditi I. Highly efficient stable transformation of bloodstream forms of Trypanosoma brucei. Mol Biochem Parasitol. 2007;153(2):220–3 — nucleofection of bloodstream forms.",
+          "link": "https://doi.org/10.1016/j.molbiopara.2007.02.008"
+        },
+        {
+          "citation": "Trypanosome Resources (Rockefeller University). Transfection of bloodstream T. brucei Lister 427 using the Amaxa Nucleofector — bench protocol with cell numbers, program and dilution series.",
+          "link": "https://tryps.rockefeller.edu/Protocols/transfection_amaxa.pdf"
+        },
+        {
+          "citation": "Wirtz E, Hartmann C, Clayton C. An efficient method for stable transfection of bloodstream-form Trypanosoma brucei. Nucleic Acids Res. 1996;24(3):534–6 — culture densities, electroporation and selection.",
+          "link": "https://doi.org/10.1093/nar/24.3.534"
+        },
+        {
+          "citation": "Staneva DP, et al. Site-specific epigenetic marks and selection of bloodstream-form transfectants. Front Cell Infect Microbiol. 2023;13:1241305 — bloodstream-form drug concentrations and doxycycline induction.",
+          "link": "https://doi.org/10.3389/fcimb.2023.1241305"
+        }
+      ],
+      "word_file": "uploads/trypanosoma-brucei-bloodstream-form-culture-and-transfection.docx",
+      "pptx_file": "uploads/trypanosoma-brucei-bloodstream-form-culture-and-transfection.pptx",
+      "staged_dir": "review/2026-12-31/",
+      "source_notes": "HMI-9 composition is taken from the original formulation in [1]. Reference [4] uses lower hygromycin and phleomycin concentrations (0.5 µg/mL) than the values given here from [5], which reflect current practice. Reference [2] was available as abstract and metadata only, so the nucleofection parameters quoted follow the bench protocol [3], which implements that method."
+    },
+    {
+      "title": "Yeast Petite Frequency Assay for Mitochondrial DNA Loss",
+      "category": "Biochemistry",
+      "organism": "Yeast",
+      "date": "2026-12-31",
+      "daily": true,
+      "duration": "8 days (about 2 h hands-on)",
+      "summary": "Plating assay on limiting-glucose glycerol medium (YPDG) that scores respiration-deficient petite colonies by size across independent isolates, with an optional tetrazolium overlay and median-based reporting of petite frequency.",
+      "keywords": [
+        "petite frequency",
+        "rho0",
+        "mitochondrial DNA",
+        "Saccharomyces cerevisiae",
+        "YPDG",
+        "respiration deficient",
+        "TTC overlay",
+        "mtDNA instability"
+      ],
+      "sources": [
+        {
+          "citation": "Dimitrov LN, Brem RB, Kruglyak L, Gottschling DE. Polymorphisms in multiple genes contribute to the spontaneous mitochondrial genome instability of Saccharomyces cerevisiae S288C strains. Genetics. 2009;183(1):365–83 — the YEPDG plating assay, median-across-isolates scoring and reference petite frequencies.",
+          "link": "https://doi.org/10.1534/genetics.109.104497"
+        },
+        {
+          "citation": "Nunn CJ, Klyshko E, Goyal S. petiteFinder: an automated computer vision tool to compute petite colony frequencies in baker's yeast. bioRxiv 2022.05.12.491699 — YPADG and SC media composition, 30 °C, day 3–5 imaging and colony morphology.",
+          "link": "https://www.biorxiv.org/content/10.1101/2022.05.12.491699.full.pdf"
+        },
+        {
+          "citation": "Hess DC, Myers CL, Huttenhower C, et al. Computationally driven, quantitative experiments discover genes required for mitochondrial biogenesis. PLoS Genet. 2009;5(3):e1000407 — petite frequency assay applied across deletion mutants.",
+          "link": "https://doi.org/10.1371/journal.pgen.1000407"
+        },
+        {
+          "citation": "Ogur M, St. John R, Nagai S. Tetrazolium overlay technique for population studies of respiration deficiency in yeast. Science. 1957;125(3254):928–9 — the TTC overlay used here as a confirmatory step.",
+          "link": "https://doi.org/10.1126/science.125.3254.928"
+        }
+      ],
+      "word_file": "uploads/yeast-petite-frequency-assay-for-mitochondrial-dna-loss.docx",
+      "pptx_file": "uploads/yeast-petite-frequency-assay-for-mitochondrial-dna-loss.pptx",
+      "staged_dir": "review/2026-12-31/",
+      "source_notes": "Reference [1] was read in part: the fetched full text covered the methods and reference frequencies but not the final sections. The TTC overlay concentrations in step 12 follow the classical method of [4], whose full text was not fetched; they are given as the standard formulation and should be checked against the local recipe."
     }
   ]
 }
