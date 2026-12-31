@@ -4230,6 +4230,24 @@
       "category": "Model Organisms",
       "organism": "Drosophila",
       "status": "staged"
+    },
+    {
+      "title": "Ribosome Profiling (Ribo-seq) Library Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "Mammalian Cells",
+      "status": "staged"
+    },
+    {
+      "title": "Thiobarbituric Acid Reactive Substances (TBARS) Assay for Lipid Peroxidation in Plant Tissue",
+      "category": "Biochemistry",
+      "organism": "Plant",
+      "status": "staged"
+    },
+    {
+      "title": "Regulatory T Cell (Treg) Suppression Assay",
+      "category": "Immunology",
+      "organism": "Mouse",
+      "status": "staged"
     }
   ]
 }

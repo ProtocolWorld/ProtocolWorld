@@ -219,6 +219,150 @@
       "word_file": "uploads/drosophila-electroretinogram-erg-recording.docx",
       "pptx_file": "uploads/drosophila-electroretinogram-erg-recording.pptx",
       "staged_dir": "review/2026-12-30/"
+    },
+    {
+      "title": "Ribosome Profiling (Ribo-seq) Library Preparation",
+      "category": "Genomics & Sequencing",
+      "organism": "Mammalian Cells",
+      "date": "2026-12-31",
+      "daily": true,
+      "duration": "4–5 days (plus ~2 days sequencing)",
+      "summary": "Nuclease footprinting of 80S ribosomes in cultured mammalian cells, monosome recovery, 26–34 nt footprint purification and library construction for codon-resolution translation maps.",
+      "keywords": [
+        "ribosome profiling",
+        "Ribo-seq",
+        "translation",
+        "RNase I",
+        "monosome",
+        "footprint",
+        "RNA-seq"
+      ],
+      "sources": [
+        {
+          "citation": "Ingolia NT, Brar GA, Rouskin S, McGeachy AM, Weissman JS. The ribosome profiling strategy for monitoring translation in vivo by deep sequencing of ribosome-protected mRNA fragments. Nat Protoc. 2012;7(8):1534–1550.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535016"
+        },
+        {
+          "citation": "McGlincy NJ, Ingolia NT. Transcriptome-wide measurement of translation by ribosome profiling. Methods. 2017;126:112–129.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5582988"
+        },
+        {
+          "citation": "Ingolia NT, Brar GA, Rouskin S, McGeachy AM, Weissman JS. Genome-wide annotation and quantitation of translation by ribosome profiling. Curr Protoc Mol Biol. 2013;Unit 4.18.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3775365"
+        },
+        {
+          "citation": "Hoerth K, Reitter S, Schott J. Non-radioactive, normalized Ribo-Seq with a yeast spike-in for quantification of global translation in mammalian cells. Bio-protocol. 2022;12(3):e4311.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8899559"
+        },
+        {
+          "citation": "Chothani S, Adami E, Ouyang JF, et al. deltaTE: detection of translationally regulated genes by integrative analysis of Ribo-seq and RNA-seq data. Curr Protoc Mol Biol. 2019;129(1):e108.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285699"
+        },
+        {
+          "citation": "Illumina. TruSeq Ribo Profile data sheet (770-2014-053).",
+          "link": "https://www.illumina.com/content/dam/illumina-marketing/documents/products/datasheets/truseq-ribo-profile-data-sheet-770-2014-053.pdf"
+        }
+      ],
+      "word_file": "uploads/ribosome-profiling-ribo-seq-library-preparation.docx",
+      "pptx_file": "uploads/ribosome-profiling-ribo-seq-library-preparation.pptx",
+      "staged_dir": "review/2026-12-31/",
+      "source_notes": "References [1] and [2] are long PMC pages that the fetch returned in part (first ~100,000 characters); all protocol sections used were within the portion read. The Illumina data sheet [6] gives only a workflow outline, no quantities."
+    },
+    {
+      "title": "Thiobarbituric Acid Reactive Substances (TBARS) Assay for Lipid Peroxidation in Plant Tissue",
+      "category": "Biochemistry",
+      "organism": "Plant",
+      "date": "2026-12-31",
+      "daily": true,
+      "duration": "3 h",
+      "summary": "Spectrophotometric measurement of malondialdehyde equivalents in plant leaf tissue using paired +TBA/−TBA reactions and the Hodges correction for sugar and anthocyanin interference.",
+      "keywords": [
+        "TBARS",
+        "malondialdehyde",
+        "MDA",
+        "lipid peroxidation",
+        "oxidative stress",
+        "plant",
+        "Hodges correction"
+      ],
+      "sources": [
+        {
+          "citation": "Hodges DM, DeLong JM, Forney CF, Prange RK (1999). Improving the thiobarbituric acid-reactive-substances assay for estimating lipid peroxidation in plant tissues containing anthocyanin and other interfering compounds. Planta 207(4):604–611.",
+          "link": "https://doi.org/10.1007/s004250050524"
+        },
+        {
+          "citation": "Landi M (2017). Commentary to: \"Improving the thiobarbituric acid-reactive-substances assay for estimating lipid peroxidation in plant tissues containing anthocyanin and other interfering compounds\" by Hodges et al., Planta (1999) 207:604–611. Planta 245(6):1067.",
+          "link": "https://doi.org/10.1007/s00425-017-2699-3"
+        },
+        {
+          "citation": "Morales M, Munné-Bosch S (2019). Malondialdehyde: Facts and Artifacts. Plant Physiology 180(3):1246–1250.",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6752910/"
+        },
+        {
+          "citation": "Bio-protocol. Measurement of Malondialdehyde (lipid peroxidation in plant leaf tissue), Bio-protocol e817.",
+          "link": "https://bio-protocol.org/e817"
+        },
+        {
+          "citation": "Zhang L, Ma H, Chen T, Pen J, Yu S, Zhao X (2014). Morphological and physiological responses of cotton (Gossypium hirsutum L.) plants to salinity. PLoS ONE 9(11):e112807.",
+          "link": "https://doi.org/10.1371/journal.pone.0112807"
+        },
+        {
+          "citation": "Alharbi K, Al-Osaimi AA, Alghamdi BA (2022). Sodium chloride (NaCl)-induced physiological alteration and oxidative stress generation in Pisum sativum (L.): a toxicity assessment. ACS Omega 7(24):20819–20832.",
+          "link": "https://doi.org/10.1021/acsomega.2c01427"
+        }
+      ],
+      "word_file": "uploads/thiobarbituric-acid-reactive-substances-tbars-assay-for-lipid-peroxidation-in-plant-tissue.docx",
+      "pptx_file": "uploads/thiobarbituric-acid-reactive-substances-tbars-assay-for-lipid-peroxidation-in-plant-tissue.pptx",
+      "staged_dir": "review/2026-12-31/",
+      "source_notes": "Reference [1] (Hodges et al. 1999) could not be opened directly; its DOI, citation and key figures were confirmed from two other fetched pages, including the Landi (2017) commentary. References [3] and [5] were read in part (long PMC pages truncated), but their Methods sections were within the portion read."
+    },
+    {
+      "title": "Regulatory T Cell (Treg) Suppression Assay",
+      "category": "Immunology",
+      "organism": "Mouse",
+      "date": "2026-12-31",
+      "daily": true,
+      "duration": "4–5 days",
+      "summary": "In vitro co-culture assay measuring suppression of CFSE- or CellTrace-labeled mouse CD4⁺CD25⁻ responder T cell proliferation by CD4⁺CD25⁺ regulatory T cells across Treg:Tresp ratios.",
+      "keywords": [
+        "Treg",
+        "regulatory T cell",
+        "suppression assay",
+        "CFSE",
+        "CellTrace Violet",
+        "flow cytometry",
+        "FoxP3"
+      ],
+      "sources": [
+        {
+          "citation": "Collison LW, Vignali DAA. In vitro Treg suppression assays. Methods Mol Biol. 2011;707:21–37.",
+          "link": "https://doi.org/10.1007/978-1-61737-979-6_2"
+        },
+        {
+          "citation": "Ellestad KK, Anderson CC. Protocol: in vitro T cell proliferation and Treg suppression assay with CellTrace Violet. Bio-protocol. 2016;6(1):e1698.",
+          "link": "https://doi.org/10.21769/BioProtoc.1698"
+        },
+        {
+          "citation": "Benoist/Mathis Lab (Harvard Medical School, CBDM). CFSE/CFDA Treg suppression assay protocol.",
+          "link": "https://cbdm.hms.harvard.edu/assets/Protocols/cell%20cultures%20preps/CFSECFDATregSuppressionAssayMDrev.pdf"
+        },
+        {
+          "citation": "STEMCELL Technologies. EasySep Mouse CD4+CD25+ Regulatory T Cell Isolation Kit II product page (Catalog #18783).",
+          "link": "https://www.stemcell.com/products/easysep-mouse-cd4-cd25-regulatory-t-cell-isolation-kit-ii.html"
+        },
+        {
+          "citation": "BioLegend. MojoSort Mouse CD4+CD25+ Regulatory T Cell Isolation Kit protocol.",
+          "link": "https://biolegend.com/fi-fi/protocols/mojosort-mouse-cd4-cd25-regulatory-t-cell-isolation-kit"
+        },
+        {
+          "citation": "Dowling MR, Kan A, Heinzel S, Marchingo JM, Hodgkin PD, Hawkins ED. Regulatory T cells suppress effector T cell proliferation by limiting division destiny. Front Immunol. 2018;9:2461.",
+          "link": "https://doi.org/10.3389/fimmu.2018.02461"
+        }
+      ],
+      "word_file": "uploads/regulatory-t-cell-treg-suppression-assay.docx",
+      "pptx_file": "uploads/regulatory-t-cell-treg-suppression-assay.pptx",
+      "staged_dir": "review/2026-12-31/",
+      "source_notes": "No fetched source states the percent-suppression formula in division-index terms; the cpm-based formula of reference [1] was generalized to division index / percent divided. Expected suppression ranges in \"Expected results\" are typical values across the cited sources rather than a figure quoted from one."
     }
   ]
 }
