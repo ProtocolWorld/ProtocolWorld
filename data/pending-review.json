@@ -489,6 +489,124 @@
       "pptx_file": "uploads/yeast-petite-frequency-assay-for-mitochondrial-dna-loss.pptx",
       "staged_dir": "review/2026-12-31/",
       "source_notes": "Reference [1] was read in part: the fetched full text covered the methods and reference frequencies but not the final sections. The TTC overlay concentrations in step 12 follow the classical method of [4], whose full text was not fetched; they are given as the standard formulation and should be checked against the local recipe."
+    },
+    {
+      "title": "Free Proline Quantification in Plant Tissue by the Acid-Ninhydrin Method",
+      "category": "Biochemistry",
+      "organism": "Plant",
+      "date": "2027-01-01",
+      "daily": true,
+      "duration": "3 h (plus overnight extraction for the cold method)",
+      "summary": "Quantifies free proline in leaf or root tissue as a marker of drought, salt and osmotic stress, covering both the classical Bates acid-ninhydrin/toluene route and the toluene-free microplate variant.",
+      "keywords": [
+        "proline",
+        "ninhydrin",
+        "abiotic stress",
+        "drought",
+        "osmolyte",
+        "plant biochemistry",
+        "colorimetric assay",
+        "Bates method"
+      ],
+      "sources": [
+        {
+          "citation": "Forlani G, Funck D. A specific and sensitive enzymatic assay for the quantitation of L-proline. Front Plant Sci. 2020;11:582026. (Describes the Bates and Williams–Frank ninhydrin reagents and their cross-reactivities.)",
+          "link": "https://doi.org/10.3389/fpls.2020.582026"
+        },
+        {
+          "citation": "Carillo P, Gibon Y. Extraction and determination of proline. PrometheusWiki / Prometheus Protocols, plant ecophysiology protocol collection.",
+          "link": "https://prometheusprotocols.net/function/tissue-chemistry/primary-metabolites/extraction-and-determination-of-proline/"
+        },
+        {
+          "citation": "Bates LS, Waldren RP, Teare ID. Rapid determination of free proline for water-stress studies. Plant Soil. 1973;39(1):205–207.",
+          "link": "https://doi.org/10.1007/BF00018060"
+        },
+        {
+          "citation": "Minnesota State University Mankato, RISE Plant Biology. Proline quantification (teaching protocol, sulfosalicylic acid extraction and 96-well acid-ninhydrin assay).",
+          "link": "https://risebio.mnsu.edu/plants/proline-quantification/"
+        }
+      ],
+      "word_file": "uploads/free-proline-quantification-in-plant-tissue-by-the-acid-ninhydrin-method.docx",
+      "pptx_file": "uploads/free-proline-quantification-in-plant-tissue-by-the-acid-ninhydrin-method.pptx",
+      "staged_dir": "review/2027-01-01/",
+      "source_notes": "Citation details for Bates et al. (1973) were taken from the Forlani and Funck (2020) paper and from indexing records; the Springer landing page for that 1973 article could not be retrieved. The Minnesota State University teaching page was read but gives only part of the reagent composition."
+    },
+    {
+      "title": "SLAM-seq Metabolic RNA Labeling for mRNA Synthesis and Decay Kinetics",
+      "category": "Genomics & Sequencing",
+      "organism": "Mammalian Cells",
+      "date": "2027-01-01",
+      "daily": true,
+      "duration": "3 days of labeling and library prep, plus sequencing",
+      "summary": "Metabolic labeling with 4-thiouridine followed by iodoacetamide alkylation, so that nascent transcripts are read out as T>C conversions in 3′ end libraries, giving mRNA synthesis rates and half-lives.",
+      "keywords": [
+        "SLAM-seq",
+        "4-thiouridine",
+        "metabolic RNA labeling",
+        "mRNA decay",
+        "nascent transcription",
+        "iodoacetamide",
+        "QuantSeq",
+        "SLAM-DUNK"
+      ],
+      "sources": [
+        {
+          "citation": "Herzog VA, et al. Thiol-linked alkylation of RNA to assess expression dynamics. Nat Methods. 2017;14(12):1198–1204.",
+          "link": "https://doi.org/10.1038/nmeth.4435"
+        },
+        {
+          "citation": "Herzog VA, et al. Thiol-linked alkylation for the metabolic sequencing of RNA. bioRxiv preprint 177642 (preprint version of the SLAM-seq method, with full labeling, alkylation and SLAM-DUNK parameters).",
+          "link": "https://www.biorxiv.org/content/10.1101/177642.full.pdf"
+        },
+        {
+          "citation": "Lexogen. SLAMseq Explorer and Kinetics Kits User Guide, 059UG142V0106 (2024). Labeling, RNA isolation with reducing agent, iodoacetamide alkylation and QuantSeq library workflow.",
+          "link": "https://www.lexogen.com/wp-content/uploads/2024/06/059UG142V0106_SLAMseq_2024-06-20.pdf"
+        },
+        {
+          "citation": "Lexogen. SLAMseq: High-Throughput Sequencing of RNA Kinetics, Application Note 059AN141V0201 (2023). HeLa labeling times, read yields and incorporation-check modules.",
+          "link": "https://www.lexogen.com/wp-content/uploads/2023/05/059AN141V0201_SLAMSeq-Application-Note_2023-05-23.pdf"
+        }
+      ],
+      "word_file": "uploads/slam-seq-metabolic-rna-labeling-for-mrna-synthesis-and-decay-kinetics.docx",
+      "pptx_file": "uploads/slam-seq-metabolic-rna-labeling-for-mrna-synthesis-and-decay-kinetics.pptx",
+      "staged_dir": "review/2027-01-01/",
+      "source_notes": "The published Nature Methods record was read on PubMed for title, journal, volume, pages and DOI; the author list was not shown on that page, so only the first author is given. The bioRxiv preprint of the same method was read in full for the labeling and alkylation parameters."
+    },
+    {
+      "title": "Physcomitrium patens PEG-Mediated Protoplast Transformation",
+      "category": "Cloning & CRISPR",
+      "organism": "Other Organisms",
+      "date": "2027-01-01",
+      "daily": true,
+      "duration": "1 day of transformation, plus 6–8 weeks of regeneration and selection",
+      "summary": "Driselase digestion of protonemal tissue followed by PEG- and heat-shock-mediated DNA uptake into moss protoplasts, with the regeneration and selection/release cycle that recovers stable, often gene-targeted, transformants.",
+      "keywords": [
+        "Physcomitrium patens",
+        "Physcomitrella",
+        "moss",
+        "protoplast",
+        "PEG transformation",
+        "gene targeting",
+        "homologous recombination",
+        "G418 selection"
+      ],
+      "sources": [
+        {
+          "citation": "Maronova M, Kalyna M. Generating targeted gene knockout lines in Physcomitrella patens to study evolution of stress-responsive mechanisms. Methods Mol Biol. 2016;1398:221–234.",
+          "link": "https://doi.org/10.1007/978-1-4939-3356-3_18"
+        },
+        {
+          "citation": "Cove DJ, Perroud P-F, Charron AJ, McDaniel SF, Khandelwal A, Quatrano RS. Transformation of the moss Physcomitrella patens using direct DNA uptake by protoplasts. Cold Spring Harb Protoc. 2009.",
+          "link": "https://mcdaniellab.biology.ufl.edu/wp-content/uploads/sites/37/Transformation-Direct-DNA-uptake-by-protoplasts.pdf"
+        },
+        {
+          "citation": "Hohe A, Reski R, and colleagues. Transformation of Physcomitrella protoplasts (PEG-mediated protocol with driselase digestion, 3M medium and G418 selection cycles), course protocol collection.",
+          "link": "https://www.niser.ac.in/~panigrahi/mets/tm.pdf"
+        }
+      ],
+      "word_file": "uploads/physcomitrium-patens-peg-mediated-protoplast-transformation.docx",
+      "pptx_file": "uploads/physcomitrium-patens-peg-mediated-protoplast-transformation.pptx",
+      "staged_dir": "review/2027-01-01/"
     }
   ]
 }

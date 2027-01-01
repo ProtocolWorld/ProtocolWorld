@@ -4266,6 +4266,24 @@
       "category": "Biochemistry",
       "status": "staged",
       "organism": "Yeast"
+    },
+    {
+      "title": "Free Proline Quantification in Plant Tissue by the Acid-Ninhydrin Method",
+      "category": "Biochemistry",
+      "organism": "Plant",
+      "status": "staged"
+    },
+    {
+      "title": "SLAM-seq Metabolic RNA Labeling for mRNA Synthesis and Decay Kinetics",
+      "category": "Genomics & Sequencing",
+      "organism": "Mammalian Cells",
+      "status": "staged"
+    },
+    {
+      "title": "Physcomitrium patens PEG-Mediated Protoplast Transformation",
+      "category": "Cloning & CRISPR",
+      "organism": "Other Organisms",
+      "status": "staged"
     }
   ]
 }
