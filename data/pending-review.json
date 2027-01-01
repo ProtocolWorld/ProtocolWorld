@@ -607,6 +607,127 @@
       "word_file": "uploads/physcomitrium-patens-peg-mediated-protoplast-transformation.docx",
       "pptx_file": "uploads/physcomitrium-patens-peg-mediated-protoplast-transformation.pptx",
       "staged_dir": "review/2027-01-01/"
+    },
+    {
+      "title": "Adult Zebrafish Whole Kidney Marrow Dissection and Flow Cytometry of Hematopoietic Lineages",
+      "category": "Immunology",
+      "organism": "Zebrafish",
+      "date": "2027-01-01",
+      "daily": true,
+      "duration": "2-3 h",
+      "summary": "Harvest the adult zebrafish whole kidney marrow and resolve its erythroid, lymphoid, precursor and myeloid fractions by forward- and side-scatter flow cytometry, with viability gating and optional cytospin morphology.",
+      "keywords": [
+        "zebrafish",
+        "whole kidney marrow",
+        "hematopoiesis",
+        "flow cytometry",
+        "lineage analysis",
+        "FSC/SSC gating"
+      ],
+      "sources": [
+        {
+          "citation": "Mahony CB, Monteiro R. Protocol for the analysis of hematopoietic lineages in the whole kidney marrow of adult zebrafish. STAR Protocols. 2024;5(1):102810.",
+          "link": "https://doi.org/10.1016/j.xpro.2023.102810"
+        },
+        {
+          "citation": "Traver D, Paw BH, Poss KD, Penberthy WT, Lin S, Zon LI. Transplantation and in vivo imaging of multilineage engraftment in zebrafish bloodless mutants. Nature Immunology. 2003;4(12):1238-1246.",
+          "link": "https://doi.org/10.1038/ni1007"
+        },
+        {
+          "citation": "Kobayashi I, Kondo M, Yamamori S, Kobayashi-Sun J, Taniguchi M, Kanemaru K, Katakura F, Traver D. Enrichment of hematopoietic stem/progenitor cells in the zebrafish kidney. Scientific Reports. 2019;9(1):14205.",
+          "link": "https://doi.org/10.1038/s41598-019-50672-5"
+        }
+      ],
+      "word_file": "uploads/adult-zebrafish-whole-kidney-marrow-dissection-and-flow-cytometry-of-hematopoietic-lineages.docx",
+      "pptx_file": "uploads/adult-zebrafish-whole-kidney-marrow-dissection-and-flow-cytometry-of-hematopoietic-lineages.pptx",
+      "staged_dir": "review/2027-01-01/"
+    },
+    {
+      "title": "Targeted DamID (TaDa) for Cell-Type-Specific Protein-DNA Profiling in Drosophila",
+      "category": "Genomics & Sequencing",
+      "organism": "Drosophila",
+      "date": "2027-01-01",
+      "daily": true,
+      "duration": "3-4 days (after crosses), plus sequencing",
+      "summary": "Map protein-DNA binding in a GAL4-defined Drosophila cell population without cell isolation, using low-level bicistronic Dam fusions, GAL80ts timing, DpnI/DpnII processing and Dam-only normalization.",
+      "keywords": [
+        "targeted DamID",
+        "TaDa",
+        "Drosophila",
+        "chromatin profiling",
+        "GAL4/GAL80ts",
+        "DpnI",
+        "damidseq_pipeline"
+      ],
+      "sources": [
+        {
+          "citation": "Southall TD, Gold KS, Egger B, Davidson CM, Caygill EE, Marshall OJ, Brand AH. Cell-type-specific profiling of gene expression and chromatin binding without cell isolation: assaying RNA Pol II occupancy in neural stem cells. Developmental Cell. 2013;26(1):101-112.",
+          "link": "https://doi.org/10.1016/j.devcel.2013.05.020"
+        },
+        {
+          "citation": "Marshall OJ, Southall TD, Cheetham SW, Brand AH. Cell-type-specific profiling of protein-DNA interactions without cell isolation using targeted DamID with next-generation sequencing. Nature Protocols. 2016;11(9):1586-1598.",
+          "link": "https://doi.org/10.1038/nprot.2016.084"
+        },
+        {
+          "citation": "Aughey GN, Delandre C, McMullen JPD, Southall TD, Marshall OJ. FlyORF-TaDa allows rapid generation of new lines for in vivo cell-type-specific profiling of protein-DNA interactions in Drosophila melanogaster. G3 Genes|Genomes|Genetics. 2021;11(1):jkaa005.",
+          "link": "https://doi.org/10.1093/g3journal/jkaa005"
+        },
+        {
+          "citation": "Altemose N, Maslan A, Rios-Martinez C, Lai A, White JA, Streets A. microDamID: a microfluidic approach for joint imaging and sequencing of protein-DNA interactions in single cells. Cell Systems. 2020;11(4):354-366.e9.",
+          "link": "https://doi.org/10.1016/j.cels.2020.08.015"
+        },
+        {
+          "citation": "Marshall OJ, Brand AH. damidseq_pipeline: an automated pipeline for processing DamID sequencing datasets. Bioinformatics. 2015;31(20):3371-3373.",
+          "link": "https://doi.org/10.1093/bioinformatics/btv386"
+        }
+      ],
+      "word_file": "uploads/targeted-damid-tada-for-cell-type-specific-protein-dna-profiling-in-drosophila.docx",
+      "pptx_file": "uploads/targeted-damid-tada-for-cell-type-specific-protein-dna-profiling-in-drosophila.pptx",
+      "staged_dir": "review/2027-01-01/",
+      "source_notes": "The Nature Protocols 2016 reference was available to us only as its abstract and citation page; the enzymatic and library details were taken from the open-access FlyORF-TaDa and microDamID papers."
+    },
+    {
+      "title": "Tandem Affinity Purification (TAP) of Protein Complexes from Yeast",
+      "category": "Protein Analysis",
+      "organism": "Yeast",
+      "date": "2027-01-01",
+      "daily": true,
+      "duration": "2 days (1 day purification after harvest)",
+      "summary": "Purify native protein complexes from Saccharomyces cerevisiae through IgG capture, TEV cleavage and calmodulin affinity, yielding material clean enough for Coomassie gels and mass spectrometry.",
+      "keywords": [
+        "TAP tag",
+        "yeast",
+        "protein complex",
+        "TEV protease",
+        "calmodulin affinity",
+        "mass spectrometry"
+      ],
+      "sources": [
+        {
+          "citation": "Rigaut G, Shevchenko A, Rutz B, Wilm M, Mann M, Seraphin B. A generic protein purification method for protein complex characterization and proteome exploration. Nature Biotechnology. 1999;17(10):1030-1032.",
+          "link": "https://doi.org/10.1038/13732"
+        },
+        {
+          "citation": "Puig O, Caspary F, Rigaut G, Rutz B, Bouveret E, Bragado-Nilsson E, Wilm M, Seraphin B. The tandem affinity purification (TAP) method: a general procedure of protein complex purification. Methods. 2001;24(3):218-229.",
+          "link": "https://doi.org/10.1006/meth.2001.1183"
+        },
+        {
+          "citation": "Seraphin B, Puig O, Bouveret E, Rutz B, Caspary F. Tandem affinity purification to enhance interacting protein identification. In: Protein-Protein Interactions: A Molecular Cloning Manual. Cold Spring Harbor Laboratory Press; 2002:313-328.",
+          "link": "https://proteinsandproteomics.org/content/free/protocols_2/313-328-PI-Ch17.pdf"
+        },
+        {
+          "citation": "Gould KL laboratory, Vanderbilt University. Protocol for TAP tag purification from yeast (laboratory protocol).",
+          "link": "https://lab.vanderbilt.edu/wp-content/uploads/sites/33/public_files/TAP%20tag%20-%20KLG%20lab%20(New).pdf"
+        },
+        {
+          "citation": "Bio-protocol Exchange. TAP purification of yeast proteins. Bio-protocol; 2011.",
+          "link": "https://doi.org/10.21769/BioProtoc.17"
+        }
+      ],
+      "word_file": "uploads/tandem-affinity-purification-tap-of-protein-complexes-from-yeast.docx",
+      "pptx_file": "uploads/tandem-affinity-purification-tap-of-protein-complexes-from-yeast.pptx",
+      "staged_dir": "review/2027-01-01/",
+      "source_notes": "Puig et al. 2001 was read as its abstract and citation record; the buffer compositions and step conditions come from the Cold Spring Harbor chapter and the Vanderbilt laboratory protocol. The Bio-protocol Exchange entry's procedure section is empty online, so only its materials list was used."
     }
   ]
 }
