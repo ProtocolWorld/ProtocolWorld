@@ -728,6 +728,135 @@
       "pptx_file": "uploads/tandem-affinity-purification-tap-of-protein-complexes-from-yeast.pptx",
       "staged_dir": "review/2027-01-01/",
       "source_notes": "Puig et al. 2001 was read as its abstract and citation record; the buffer compositions and step conditions come from the Cold Spring Harbor chapter and the Vanderbilt laboratory protocol. The Bio-protocol Exchange entry's procedure section is empty online, so only its materials list was used."
+    },
+    {
+      "title": "SHAPE-MaP for RNA Structure Probing in Cells and In Vitro",
+      "category": "Genomics & Sequencing",
+      "organism": "Mammalian Cells",
+      "date": "2027-01-02",
+      "daily": true,
+      "duration": "3–4 days hands-on, plus sequencing",
+      "summary": "Probe RNA flexibility with 2′-OH acylation reagents (1M7, NAI, 2A3) in living cells or on folded transcripts, read the adducts out as mutations by Mn²⁺ reverse transcription, and turn the sequencing data into normalized reactivities that restrain secondary-structure models.",
+      "keywords": [
+        "SHAPE-MaP",
+        "RNA structure probing",
+        "mutational profiling",
+        "1M7",
+        "2A3",
+        "NAI",
+        "ShapeMapper 2",
+        "in-cell probing",
+        "RNA secondary structure"
+      ],
+      "sources": [
+        {
+          "citation": "Smola MJ, Rice GM, Busan S, Siegfried NA, Weeks KM. Selective 2′-hydroxyl acylation analyzed by primer extension and mutational profiling (SHAPE-MaP) for direct, versatile and accurate RNA structure analysis. Nature Protocols. 2015;10(11):1643–1669.",
+          "link": "https://doi.org/10.1038/nprot.2015.103"
+        },
+        {
+          "citation": "Smola MJ, Weeks KM. In-cell RNA structure probing with SHAPE-MaP. Nature Protocols. 2018;13(6):1181–1195.",
+          "link": "https://doi.org/10.1038/nprot.2018.010"
+        },
+        {
+          "citation": "Grzywacz K, Chełkowska-Pauszek A, Plucinska-Jankowska M, Żywicki M. The evaluation of SHAPE-MaP RNA structure probing protocols reveals a novel role of Mn²⁺ in the detection of 2′-OH adducts. International Journal of Molecular Sciences. 2023;24(9):7890.",
+          "link": "https://doi.org/10.3390/ijms24097890"
+        },
+        {
+          "citation": "Marinus T, Fessler AB, Ogle CA, Incarnato D. A novel SHAPE reagent enables the analysis of RNA structure in living cells with unprecedented accuracy. Nucleic Acids Research. 2021;49(6):e34.",
+          "link": "https://doi.org/10.1093/nar/gkaa1255"
+        },
+        {
+          "citation": "Busan S, Weeks KM. Accurate detection of chemical modifications in RNA by mutational profiling (MaP) with ShapeMapper 2. RNA. 2018;24(2):143–148.",
+          "link": "https://doi.org/10.1261/rna.061945.117"
+        }
+      ],
+      "word_file": "uploads/shape-map-for-rna-structure-probing-in-cells-and-in-vitro.docx",
+      "pptx_file": "uploads/shape-map-for-rna-structure-probing-in-cells-and-in-vitro.pptx",
+      "staged_dir": "review/2027-01-02/",
+      "source_notes": "Reference [1] is a long protocol and was read in part (the folding, probing, control and MaP reverse-transcription sections); references [2]–[5] were read in full."
+    },
+    {
+      "title": "Hydrogen–Deuterium Exchange Mass Spectrometry (HDX-MS)",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "date": "2027-01-02",
+      "daily": true,
+      "duration": "2–3 days (labeling day ~6 h)",
+      "summary": "Map the conformational dynamics and ligand-binding interfaces of a purified protein at peptide resolution by following backbone amide deuterium uptake, with a low-pH cold quench, online pepsin digestion and a cold reversed-phase LC-MS readout.",
+      "keywords": [
+        "HDX-MS",
+        "hydrogen deuterium exchange",
+        "protein dynamics",
+        "pepsin digestion",
+        "back-exchange",
+        "epitope mapping",
+        "conformational change",
+        "mass spectrometry"
+      ],
+      "sources": [
+        {
+          "citation": "Masson GR, Burke JE, Ahn NG, Anand GS, Borchers C, Brier S, et al. Recommendations for performing, interpreting and reporting hydrogen deuterium exchange mass spectrometry (HDX-MS) experiments. Nature Methods. 2019;16(7):595–602.",
+          "link": "https://doi.org/10.1038/s41592-019-0459-y"
+        },
+        {
+          "citation": "Meng Q, Song Y-L, Zhou C, He H, Zhang N, Zhou H. A hydrogen–deuterium exchange mass spectrometry-based protocol for protein–small molecule interaction analysis. Biophysics Reports. 2023.",
+          "link": "https://doi.org/10.52601/bpr.2023.230006"
+        },
+        {
+          "citation": "Berry L, Patterson A, Pence N, Peters JW, Bothner B. Hydrogen deuterium exchange mass spectrometry of oxygen sensitive proteins. Bio-protocol. 2018;8(6):e2769.",
+          "link": "https://doi.org/10.21769/BioProtoc.2769"
+        },
+        {
+          "citation": "James EI, Murphree TA, Vorauer C, Engen JR, Guttman M. Advances in hydrogen/deuterium exchange mass spectrometry and the pursuit of challenging biological systems. Chemical Reviews. 2022;122(8):7562–7623.",
+          "link": "https://doi.org/10.1021/acs.chemrev.1c00279"
+        }
+      ],
+      "word_file": "uploads/hydrogen-deuterium-exchange-mass-spectrometry-hdx-ms.docx",
+      "pptx_file": "uploads/hydrogen-deuterium-exchange-mass-spectrometry-hdx-ms.pptx",
+      "staged_dir": "review/2027-01-02/",
+      "source_notes": "References [1] and [4] are long articles and were read in part (the recommendations and workflow sections quoted here); references [2] and [3] were read in full. The journal for reference [2] is taken from its DOI prefix."
+    },
+    {
+      "title": "Chlamydomonas reinhardtii Flagella and Axoneme Isolation",
+      "category": "Biochemistry",
+      "organism": "Other Organisms",
+      "date": "2027-01-02",
+      "daily": true,
+      "duration": "1 day (hands-on ~5 h), plus 2–3 days of culture",
+      "summary": "Deflagellate Chlamydomonas by pH shock or dibucaine, purify the shed flagella over a 25% sucrose cushion, and split them into a membrane-plus-matrix fraction and dynein-bearing axonemes for proteomics, motility work or electron microscopy.",
+      "keywords": [
+        "Chlamydomonas reinhardtii",
+        "flagella isolation",
+        "axoneme",
+        "deflagellation",
+        "pH shock",
+        "dibucaine",
+        "sucrose cushion",
+        "cilia",
+        "dynein"
+      ],
+      "sources": [
+        {
+          "citation": "Craige B, Brown JM, Witman GB. Isolation of Chlamydomonas flagella. Current Protocols in Cell Biology. 2013;Chapter 3:Unit 3.41.",
+          "link": "https://doi.org/10.1002/0471143030.cb0341s59"
+        },
+        {
+          "citation": "Lin Y, Yao S, Long H, Huang K. Comparative proteomics of plasma and flagellar membranes in Chlamydomonas reinhardtii. International Journal of Molecular Sciences. 2026;27(14):6141.",
+          "link": "https://doi.org/10.3390/ijms27146141"
+        },
+        {
+          "citation": "Dentler W. Deflagellation and regeneration in Chlamydomonas. Bio-protocol. 2014;4(12):e1155.",
+          "link": "https://doi.org/10.21769/BioProtoc.1155"
+        },
+        {
+          "citation": "Witman GB. Isolation of Chlamydomonas flagella and flagellar axonemes. Methods in Enzymology. 1986;134:280–290. Bench version distributed by the Witman laboratory, University of Massachusetts Chan Medical School.",
+          "link": "https://cms-tenant2.umassmed.edu/globalassets/witman-lab/documents/flagellaprepprotocol-witman1986.pdf"
+        }
+      ],
+      "word_file": "uploads/chlamydomonas-reinhardtii-flagella-and-axoneme-isolation.docx",
+      "pptx_file": "uploads/chlamydomonas-reinhardtii-flagella-and-axoneme-isolation.pptx",
+      "staged_dir": "review/2027-01-02/",
+      "source_notes": "Reference [3] (Bio-protocol e1155) was only partly readable: its procedure sections did not render, so all step conditions come from references [1], [2] and [4], which were read in full."
     }
   ]
 }

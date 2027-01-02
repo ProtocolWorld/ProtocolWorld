@@ -4302,6 +4302,24 @@
       "category": "Protein Analysis",
       "organism": "Yeast",
       "status": "staged"
+    },
+    {
+      "title": "SHAPE-MaP for RNA Structure Probing in Cells and In Vitro",
+      "category": "Genomics & Sequencing",
+      "organism": "Mammalian Cells",
+      "status": "staged"
+    },
+    {
+      "title": "Hydrogen–Deuterium Exchange Mass Spectrometry (HDX-MS)",
+      "category": "Protein Analysis",
+      "organism": "General Lab Methods",
+      "status": "staged"
+    },
+    {
+      "title": "Chlamydomonas reinhardtii Flagella and Axoneme Isolation",
+      "category": "Biochemistry",
+      "organism": "Other Organisms",
+      "status": "staged"
     }
   ]
 }
